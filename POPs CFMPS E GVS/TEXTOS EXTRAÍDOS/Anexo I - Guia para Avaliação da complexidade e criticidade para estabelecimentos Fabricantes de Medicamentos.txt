@@ -1,0 +1,120 @@
+PARTE I - AVALIAÇÃO DA COMPLEXIDADE
+CaracterísticasA B A x B
+Pontuação
+(1, 2 ou 3)*Peso Atribuído Complexidade
+NºBaixa Complexidade Média Complexidade Alta Complexidade
+1Número de 
+colaboradores ≤ 50Número de 
+colaboradores entre 
+51 e 149Número de 
+colaboradores ≥ 150 2
+2Baixa diversidade de 
+processos produtivos
+(≤ 3)Média diversidade de 
+processos produtivos
+(4 ou 5)Alta diversidade de 
+processos produtivos 
+(≥ 6)4
+3Equipamentos de 
+produção dedicadosN/A Equipamentos de 
+produção multiproduto5
+4Circulação Nacional N/A Circulação Nacional 
+e/ou Internacional1
+5Portfólio de produtos 
+≤ 20Portfólio de produtos 
+entre 21 e 49Portfólio de produtos ≥
+502
+6Não atua como 
+prestador de serviços
+de fabricação 
+(terceirista)N/A Atua como prestador 
+de serviços de 
+fabricação (terceirista)3
+Anexo I – Determinação da Complexidade e Cri Ɵcidade para Estabelecimentos Fabricantes de Medicamentos – Procedimento: Planejamento de Inspeções para Veriﬁcação das Boas Prá Ɵcas de
+Fabricação de Medicamentos e Insumos Farmacêu Ɵcos com Base no Risco Sanitário Associado. POP-O-GVSPSS-CFMPS- 011 – Revisão 4-AN-I-0.7Fabricação de 
+produtos oficinais, da
+medicina tradicional 
+ou gases medicinais.Fabricação de 
+medicamentos 
+fitoterápicos não 
+enquadrados como 
+da medicina 
+tradicional, conforme 
+Resolução RDC nº 
+10/2012 ou suas 
+atualizaçõesFabricação de 
+produtos 
+biológicos,radiofármac
+os e estéreis.
+5
+8Operações produtivas
+em equipamentos 
+fechados/ cabinados 
+e a transferência de 
+matérias-primas/ 
+intermediários por 
+meio de tubulaçõesOperações produtivas
+restritas à fabricação 
+de produtos líquidos 
+ou semissólidos, 
+quando realizadas em
+sistema abertoOperações produtivas 
+que possibilitem a 
+dispersão de pós ao 
+ambiente, quer pelo 
+desenho dos 
+equipamentos 
+utilizados ou pela 
+natureza das 
+operações de 
+transferência de 
+matérias-primas/ 
+intermediários3
+9Liberação imediata N/A Liberação modificada. 2
+10Produtos de baixa 
+potênciaN/A Produtos de alta 
+potência, hormônios 
+sexuais, anabolizantes,
+sensibilizantes ou 
+citotóxicos4
+Anexo I – Determinação da Complexidade e Cri Ɵcidade para Estabelecimentos Fabricantes de Medicamentos – Procedimento: Planejamento de Inspeções para Veriﬁcação das Boas Prá Ɵcas de
+Fabricação de Medicamentos e Insumos Farmacêu Ɵcos com Base no Risco Sanitário Associado. POP-O-GVSPSS-CFMPS- 011 – Revisão 4-AN-I-0.11Sem utilização de 
+terceiros para etapas 
+produtiva ou análises 
+de liberação do 
+produto acabado.N/A Com utilização de 
+terceiros para etapas 
+produtivas ou análises 
+de liberação do 
+produto acabado.2
+12Produtos/ insumos 
+não termolábeisN/A Produtos/ insumos 
+termolábeis (cadeia 
+fria)2
+13Produtos unitários N/A Produtos compostos. 1
+TOTAL
+* Atribuir 1 ponto quando considerada de baixa complexidade; 2 pontos quando considerada de média
+complexidade e 3 pontos quando considerada de alta complexidade.
+RESULTADO COMPLEXIDADE
+☐BAIXA COMPLEXIDADE (36-54)
+☐MÉDIA COMPLEXIDADE(55-90)
+☐ALTA COMPLEXIDADE (91-108)
+Anexo I – Determinação da Complexidade e Cri Ɵcidade para Estabelecimentos Fabricantes de Medicamentos – Procedimento: Planejamento de Inspeções para Veriﬁcação das Boas Prá Ɵcas de
+Fabricação de Medicamentos e Insumos Farmacêu Ɵcos com Base no Risco Sanitário Associado. POP-O-GVSPSS-CFMPS- 011 – Revisão 4-AN-I-0.PARTE II - AVALIAÇÃO DA CRITICIDADE
+Características de Alta Criticidade
+Vacinas integrantes do Programa Nacional de Imunização (PNI),
+ou
+Hemoderivados fornecidos por um único fabricante ou com a demanda do mercado compartilhada entre diferentes fabricantes,
+ou
+Medicamentos do tipo  life saving,  tais como soros integrantes do Programa Nacional de Imunização (PNI) e outros insumos
+farmacêuticos ativos sem alternativa terapêutica imediata fornecidas por um único fabricante.
+Características de MédiaCriticidade
+Grupo 1, do Anexo I, da Portaria 1.554 de 30 de julho de 2013, do Ministério da Saúde, e/ou suas respectivas atualizações, desde que
+não especificado como de alta criticidade (conforme anexo V deste POP).
+ou
+Medicamentos constantes na Relação Nacional de Medicamentos doComponente Estratégico da Assistência Farmacêutica, desde que
+não especificados como de alta criticidade (conforme Anexo V deste POP).
+Características de Baixa Criticidade
+Demais produtos não citados nos grupos acima.
+Anexo I – Determinação da Complexidade e Cri Ɵcidade para Estabelecimentos Fabricantes de Medicamentos – Procedimento: Planejamento de Inspeções para Veriﬁcação das Boas Prá Ɵcas de
+Fabricação de Medicamentos e Insumos Farmacêu Ɵcos com Base no Risco Sanitário Associado. POP-O-GVSPSS-CFMPS- 011 – Revisão 4-AN-I-0.

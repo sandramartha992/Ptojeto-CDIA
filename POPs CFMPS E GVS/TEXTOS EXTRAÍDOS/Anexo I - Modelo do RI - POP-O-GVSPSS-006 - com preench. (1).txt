@@ -1,0 +1,552 @@
+ 
+Página 1 de 14 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+(Em caso de inspeção conjunta, inserir a  logo  da outra instituição.)  
+ 
+ 
+ 
+ 
+ 
+RELATÓRIO DE INSPEÇÃO  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+Empresa: (Preencher com a Razão Social da empresa conforme inscrição na Receita  
+Federal.)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+      Cidade, XX de XX de XXXX  
+(Preencher com a cidade da inspeção e a data de elaboração do relatório.)  
+  
+Página 2 de 14 
+ 
+ 1. IDENTIFICAÇÃO DA EMPRESA  
+1.1. Nome fantasia : Preencher com o nome fantasia da empresa.  
+1.2. Razão Social: Preencher com a razão social da empresa conforme inscrição na Receita 
+Federal.  
+1.3. CNPJ:    Matriz   Filial Preencher com o número do CNPJ do estabelecimento 
+objeto da inspeção.  Informar a opção que corresponde ao estabelecimento, marcando uma das 
+caixas: Matriz ou Filial.   
+1.4. Endereço: Preencher com o endereço completo do estabelecimento - logradouro, b airro, 
+município, estado e CEP.  
+1.5. Fone:  Preencher com telefone e fax atualiz ados, inclusive código de área.  
+1.6. E-mail: Preencher com o correio eletrônico da empresa.  
+1.7.Responsável legal:   CPF: Informar o nome completo do representante legal com 
+o respectivo CPF. Caso haja mais de um, informar todos no mesmo  campo, com os respectivos 
+CPF.                      
+1.8. Responsável técnico:                  CR /UF: Informar o nome completo e o registro no Conselho 
+Regional de Farmácia com a  respectiva unidade federativa.  
+1.9. Alvará de Licença Sanitária n°      concedido em:  __/__/___        Data do vencimento:   __/__/___  
+ Não possui Licença.  
+ Preencher com o número da licença de funcionamento concedida pela SUVISA e a data de 
+publicação ou emissão. Assinalar o campo específico quando o estab elecimento não possuir 
+Licença.  
+1.10. Outros documentos importante s: devem ser verificados outros documentos importantes 
+para a empresa como Certificado de Vistoria do Corpo de Bombeiros, Licença dos Órgãos 
+Ambientais, Certificado da Polícia Federal, entre outros q ue o inspetor achar necessário.  
+1.11. Produtos licenciados : marcar os campos correspondentes aos produt os que a empresa 
+trabalha.  
+ Alimentos   Cosméticos   Medicamentos  
+ Produtos para Saúde   Saneantes  Outros  
+ 
+1.12. Atividades Licenciadas:  marcar os campos correspondentes ao licenciamento.  
+1.12.1.  Alimentos  
+ Distribuir   Importar   Expedir  
+ Transportar    Transporte Próprio   Transporte p/ Terceiros  
+ Armazenar   Armazenamento Próprio  Armazenamento p/ Terceiros  
+ Reembalar   Outras   
+ 
+ 
+ 
+  
+Página 3 de 14 
+ 
+ 1.12.2.  Cosméticos  
+ Distribuir   Importar   Expedir  
+ Transportar    Transporte Próprio   Transporte p/ Terceiros  
+ Armazenar   Armazenamento Próprio  Armazenamento p/ Terceiros  
+ Reembalar   Outras   
+ 
+1.12.3.  Medicamentos  
+ Distribuir   Importar   Expedir  
+ Transportar    Transporte Próprio   Transporte p/ Terceiros  
+ Armazenar   Armazenamento Próprio  Armazenamento p/ Terceiros  
+ Reembalar   Outras   
+ 
+1.12.4.  Produtos para Saúde  
+ Distribuir   Importar   Expedir  
+ Transportar    Transporte Próprio   Transporte p/ Terceiros  
+ Armazenar   Armazenamento Próprio  Armazenamento p/ Terceiros  
+ Reembalar   Outras   
+ 
+1.12.5.  Saneantes  
+ Distribuir   Importar   Expedir  
+ Transportar    Transporte Próprio   Transporte p/ Terceiros  
+ Armazenar   Armazenamento Próprio  Armazenamento p/ Terceiros  
+ Reembalar   Outras   
+ 
+1.13.  Relação dos demais estabelecimentos:  
+Informar todos os demais estabelecimentos (matriz/ filial) que a empresa possui. Caso a empresa 
+não possua outros estabelecimentos, preencher com “Não se aplica”.  
+1.14.  Documentos anexos:  
+Sugestão de documentos a serem solicitados para anexar: Lista mestra de documentos da 
+qualidade, relação dos produtos comercializados, Certificado ISO se houver.  
+ 
+2. DADOS DA AUTORIZAÇÃO DE FUNCIONAMENTO  
+2.1. Autorização de Funcionamento n° :                publicada em : __/__/___  
+Preencher com os dados relativos à AFE concedida pela Anvisa: número da autorização; data de 
+publicação em DOU; e resolução específica. Marcar os campos correspondentes às atividades 
+autorizadas.  
+  
+Página 4 de 14 
+ 
+ 2.1. 2.  Atividades:  
+2.1.2.1.  Cosméticos  
+ Distribuir   Armazenar   Expedir  
+ Transportar    Importar   Exportar  
+ Reembalar    Outras   
+ 
+2.1.2.2.   Medicamentos  
+ Distribuir   Armazenar   Expedir  
+ Transportar    Importar   Exportar  
+ Reembalar    Outras   
+ 
+2.1.2.3.  Produtos para Saúde  
+ Distribuir   Armazenar   Expedir  
+ Transportar    Importar   Exportar  
+ Reembalar    Outras   
+ 
+2.1.2.4.   Saneantes  
+ Distribuir   Armazenar   Expedir  
+ Transportar    Importar   Exportar  
+ Reembalar    Outras   
+ 
+2.2. Autorização Especial n°         publicada em:   __/__/___     (RE nº ______________)  
+(Preencher com os dados relativos à AE concedida pela Anvisa: número da autorização; data de 
+publicação em DOU; marcar os campos correspondentes às atividades autorizadas.)  
+2.2.1. Atividades : 
+ Distribuir   Armazenar   Expedir  
+ Transportar    Importar   Reembalar  
+ Outras    
+ 
+3. INSPEÇÃO  
+3.1. Período : ____ / _____ / _____ à _____/ _____ / _____  preencher com a data do início e 
+encerramento da inspeção.  
+3.2. Objetivo da inspeção:  preencher com o objetivo da inspeção, considerando verificação de 
+Boas Práticas de Distribuição, A rmazenamento e Transporte, assim como o cumprimento dos 
+requisitos para a garantia da qualidade de medicamentos importados ou investigação de desvio 
+de qualidade.  
+3.3. Período da última inspeção : _____ / _____ / ____ à _____ / ____ / _____ preencher com o 
+período da última inspeção. Assinalar o campo específico se a empresa está sendo inspecionada 
+pela primeira vez.  
+ A empresa está sendo inspecionada pela primeira vez .  
+Página 5 de 14 
+ 
+ 4. PESSOAS CONTACTADAS NA EMPRESA  
+Preencher com o nome completo das pessoas responsáveis por acompanhar a inspeção, os 
+respectivos cargos e contatos (telefone ou correio eletrônico.  
+4.1. Nome:                     Cargo:  
+Telefone:                                    E -mail:                                  
+4.2. Nome:                     Cargo:  
+Telefone:                                    E -mail:          
+4.3. Nome:    Cargo  
+Telefone:    E-mail:    
+           
+5. PRODUTOS DISTRIBUÍDOS: Informar quais as categorias de produtos distribuídos pela 
+empresa, no caso de produtos para saúde incluir a lista de produtos distribuídos contendo o 
+nome técnico do produto, número de cadastro ou número de registro, validade do  registro e 
+Classe de Risco.  
+Caso a relação seja muito extensa, esta poderá ser anexada ao relatório.  
+Produto  Fabricante  Fornecedor/proce
+dência  Nº cadastro / 
+Registro  Validade  
+     
+     
+ 
+6.  INFORMAÇÕES GERAIS:  
+Descrever o estabelecimento de maneira geral, quanto ao número de funcionários, tamanho da 
+área, número de prédios, características do local (arredores), em quantos setores a empresa se 
+divide. Se apresentou organograma. Como se dividem os cargos e funções. Documentos legais 
+(licenças/ autorizações emitidas por órgãos de segurança pública, de segurança do trabalhador, 
+parecer de aprovação de projeto arquitetônico incluído as áreas de armazenamento e controle de 
+qualidade, se aplicáveis, etc.), entre outras que o inspetor julgar necessárias.  
+ 
+7. NÃO CONFORMIDADES ANTERIORES:  
+Quando aplicável, revisar e descrever as evidências da efetividade de ações corretivas adotadas 
+em função de não conformidades identificadas em inspeções prévias.  
+ 
+8. TERCEIRIZAÇÃO E PRESTAÇÃO DE SERVIÇOS  
+Preencher este campo com informações relacionadas à terceirização de ensaios de controle de 
+qualidade, transporte ou armazenamento.  
+No caso de prestação de serviços, preencher com informações que possam influenciar na 
+qualidade dos produtos distribuídos, como por exemplo: calibração de equipamentos/ 
+instrumentos, devendo ser verificada a regularidade do estabelecimento perante o órgão 
+sanitário.   
+Página 6 de 14 
+ 
+ Caso o estabelecimento não terceirize atividades, ou algum campo da tabela não se aplicar, 
+preencher como “Não Aplicável”.  
+Caso a relação seja muito extensa, esta poderá ser anexada ao relatório.  
+Preencher os campos da tabela com as seguintes informações:  
+Atividades terceirizadas: descrever as atividades terceirizadas.  
+Empresa (s) contratada (s): preencher este campo com a Razão Social da empresa contratada 
+conforme inscrição na Receita Federal.  
+CNPJ: preencher este campo com o número do CNPJ da empresa contratada.  
+AFE: preencher este campo com o número da AFE da empresa contratada, quando aplicável.  
+AE: preencher este campo com o número da AE da empresa contratada, quando aplicável.  
+Produto/Ensaio: quando se tratar de terceirização de ensaios de Controle de Qualidade, 
+preencher este campo com o nome do produto e o ensaio objeto da terceirização.  
+Atividades 
+Terceirizadas  Empresas 
+contratadas  CNPJ  AFE AE Produto/Ensaio  
+      
+      
+ 
+8.1. Qualificação do prestador de serviço  
+Verificar o Relatório de Qualificação do prestador de serviço que contemple todos os requisitos 
+da gestão da qualidade incluindo investigação de desvios de qualidade e as medidas preventivas 
+e corretivas adotadas após a identificação das causas, controle de mudanças reclamações, 
+validação de sistemas computadorizados, entre outros que tenham impacto na qualidade dos 
+produtos. Informar como o estabelecimento distribuidor estruturou o Sistema de Gestão de 
+Qualidade incluindo a relação com as instalações e operações do prestador de serviço 
+contratado. Informar se os processos que impactam na qualidade dos produtos são mapeados, e 
+se existem procedimentos e registros relativos a estes processos.  
+Informar sobre o contrato de prestação de serviço firmado entre as partes que estabeleça as 
+responsabilidades.  
+Informar sobre os ensaios realizados, especificação e validação de métodos analíticos, quando 
+aplicável.  
+ 
+9. PESSOAL  
+Descrever se o estabelecimento dispõe de pessoal qualificado e devidamente capacitado. Citar 
+informações sobre o programa de treinamento dos funcionários do estabelecimento. Informar os 
+tipos de treinamento, a periodicidade e o sistema de avaliação.  
+9.1. Higiene Pessoal e Saúde do Trabalhador  
+Este campo deve ser preenchido com as informações referentes aos procedimentos relacionados 
+à higiene do pessoal e à saúde e riscos ocupacionais, avaliação se os empregados e ou outras 
+pessoas que estejam em contato com o produto ou com seu ambiente estejam limpos, saudáveis 
+e vestidos adequadamente para a atividade a ser desempenhada e regras de comportamento nas  
+Página 7 de 14 
+ 
+ áreas de armazenamento. Uniformes, identificação dos funcionários, uso de EPIs. Se apresentou 
+PPRA, PCMSO.  
+ 
+10. PROGRAMA DE SANITIZAÇÃO E HIGIENE  
+Este campo deve ser preenchido com as informações referentes as condições sanitárias básicas 
+como controle de pragas e higienização da caixa d’água, que deve estar em dia. atividades de 
+sanitização e higiene que devem abranger instalações e pessoal.  
+Verificar os registros de limpeza e sanitização e o treinamento dos funcionários para efetuar as 
+atividades.  
+ 
+11. ÁREAS FÍSICAS  
+11.1.  Recepção:  
+Descrever se o estabelecimento possui área de recepção localizada de forma a proteger as 
+remessas de produtos de qualquer risco, no momento do recebimento. Citar se a área de 
+recepção é separada da área de armazenamento, ou se existe delimitação da área comum, 
+codificação por cores ou outros procedimentos para diminuição do risco de trocas quando não 
+for possível a separação.  
+Informar se as remessas são examinadas no recebimento para verificar se as embalagens não 
+estão danificadas e se correspondem à encomenda.  
+Descrever se o estabelecimento possui POP para recepção e inspeção dos produtos.  
+Informar se as operações estão devidamente registradas quanto à integridade da embalagem, se 
+correspondem ao pedido de compras e o envio do produto à área de armazenamento de acordo 
+com o endereço pré -determinado, permitindo rastreabilidade dos lotes armazenados.  
+11.2.  Armazenamento:  
+Relatar o número de Almoxarifados, descrever a estrutura física dos almoxarifados e se há 
+capacidade para estoque ordenado dos produtos observando a devida separação entre produtos 
+de natureza e finalidade diferentes. Preencher com informações acerca dos procedimentos para 
+assegurar que não ocorram inversões (trocas), danos, deterioração que afetem os produtos, 
+incluindo cuidados durante seu transporte. Descrever os procedimentos para identificação de 
+produto durante todas as fases de manuseio, armazenamento, distribuição e instalação (quando 
+couber).  
+Descrever sobre as condições de armazenamento dos produtos. Prestar informações quanto à 
+existência de áreas para produtos sujeitos a controle especial, produtos que exigem condições 
+especiais de armazenamento, rejeitados, devolvidos e recolhidos, materiais impresso,  áreas  
+destinadas ao armazenamento de produtos perigosos e/ou inflamáveis etc . Este campo ainda 
+deve conter informações relativas às instalações e parâmetros ambientais de armazenamento 
+(temperatura e umidade), conforme as recomendações dos fabricantes e os seus respectivos 
+registros, bem como medidas adotadas em casos de desvios. Descrever se o estabelecimento 
+possui POP e registros para todas as atividades relacionadas com o armazenamento, tais como 
+controle de vetores, limpeza e manutenção das instalações, devolução, etc.   
+Página 8 de 14 
+ 
+ Contemplar aspectos relacionados ao controle de estoque de materiais. Descrever o sistema de 
+controle de estoque utilizado pela empresa informando a situação de validação. Informar se a 
+empresa faz uma avaliação periódica e adota medidas quanto aos produtos com validade próxima 
+ao vencimento.  
+11.3.  Expedição:  
+Informar se a empresa possui área específica de expedição localizada de forma a proteger as 
+remessas de produtos – de qualquer risco – no momento da expedição. A área de expedição deve 
+ser separada da área de armazenamento  
+Descrever se o estabelecimento possui POP que contemple instruções específicas para a 
+expedição, incluindo conferência dos produtos e manutenção das condições de temperatura 
+conforme as recomendações dos fabricantes.  
+Informar se as operações estão devidamente registradas e permitem a manutenção da 
+rastreabilidade da movimentação dos lotes.  
+Informar se o estabelecimento adota o sistema “Primeiro que Expira, Primeiro que Sai” (PEPS).  
+Descrever como o estabelecimento garante que somente distribui produtos registrados pela 
+Anvisa.  
+Descrever como a empresa garante que só distribui produtos registrados e ou cadastrados pela 
+Anvisa. Verificar se há POP para gerenciamento de produtos rejeitados, fraude ou falsificação e 
+as medidas adotadas.  
+ 
+12. SISTEMAS / EQU IPAMENTOS DE TRATAMENTO DE AR E MONITORAMENTO AMBIENTAL  
+Mencionar se as instalações possuem sistema de ventilação, exaustão, temperatura e umidade 
+que sejam adequados e se são devidamente monitorados e controlados. Informar sobre a 
+qualificação térmica do armazém.  
+ 
+13. EQUIPAMENTOS (manutenção, limpeza, calibração, qualificação)  
+Descrever se existem procedimento e programa de qualificação, manutenção e calibração dos 
+equipamentos e instrumentos e se este é cumprido. Informar se estão qualificados e/ou 
+calibrados, quando aplicável. Informar sobre qualificação térmica de refrigeradores/câmara fria, 
+quando couber.  
+ 
+14. TRANSPORTE  
+No caso de estabelecimentos , exclusivamente , transportadoras , informar se possuem vínculo 
+contratual com seus clientes contendo suas responsabilidades definidas.  
+Descrever se o estabelecimento possui POP que inclua instruções específicas para o transporte, 
+conforme as recomendações dos fabricantes.  
+Relacionar os veículos próprios utilizados no transporte e informar a situação, manutenção, 
+limpeza e sanitização dos veículos.  
+Em caso de entrepostagem ou sublocação de serviços de transportes, informar sobre os 
+mecanismos adotados para utilização de empresas devidamente autorizadas e licenciadas.   
+Página 9 de 14 
+ 
+ Informar se as condições de transporte de produtos de categorias/naturezas distintas, ou 
+produtos não sujeitos ao controle sanitário, quando existentes, não interferem na qualidade dos 
+medicamentos transportados.  
+Descrever sobre os monitoramentos e controles de temperatura realizados durante o transporte, 
+quando aplicável.  
+Descrever se as condições do transporte de medicamentos termolábeis (incluindo a qualificação 
+da caixa térmica), radiofármacos e produtos sujeitos a controle especial cumprem os dispositivos 
+legais vigentes.  
+Informar se há POP para gerenciamento de medicamentos rejeitados, roubos, sinistros, fraude ou 
+falsificação, assim como, as medidas adotadas.                                                                                                                     
+14.1. Qualificação de Transporte  
+Informar se os meios de transporte utilizados foram qualificados adequadamente. Analisar o 
+estudo de mapeamento térmico conduzido previamente, a análise de risco para os piores casos 
+de transporte, que deverá considerar o modal utilizado, o fornecedor de serviço, a análise das 
+estações mais quentes e frias do ano, a amplitude máxima de temperatura identificada, o tempo 
+máximo de transporte, o modelo/ solução de transporte definido, assim como as especificações 
+do produto.  
+ 
+15. SEGURANÇA BIOLÓGICA  
+Quando aplicável este campo deve ser preenchido com as informações referentes às evidências 
+de que a empresa segue as normas de segurança biológica.  
+ 
+16. SISTEMA DE GESTÃO DA QUALIDADE  
+Informar se o estabelecimento possui um Sistema de Gestão de Qualidade implementado e se há 
+definição de todos os responsáveis no estabelecimento pela sua implementação.  
+Verificar se a empresa possui uma Política da Qualidade que contemple os princípios, intenções e 
+objetivos da organização, especificamente com relação à qualidade, demonstrando o 
+compromisso com o SGQ. A Política da Qualidade pode estar definida no Manual da Qualidade ou 
+em outro documento que a empresa julgar pertinente.  
+Informar se os processos que impactam na qualidade dos produtos são mapeados, e se existem 
+procedimentos e registros relativos a estes processos. Quais são os POPs para cada setor que 
+impacta na qualidade dos produtos.  
+16.1. Gerenciamento das Documentações  
+Informar sobre a sistemática adotada para elaboração, revisão, codificação, aprovação, 
+distribuição, controle, guardada e obsolescência dos documentos da qualidade . 
+Nos casos em que os serviços de armazenamento e expedição são terceirizados, informar sobre 
+a sistemática adotada para elaboração, revisão, codificação, aprovação, distribuição, controle, 
+guarda e obsolescência dos documentos da qualidade referente às atividades de armazenamento 
+e expedição executadas no prestador de serviço de armazenamento.  
+16.2. Cadastro de Fornecedores e Clientes/ Controle de Compras   
+Página 10 de 14 
+ 
+ Descrever se o estabelecimento possui um cadastro atualizado dos seus fornecedores, dos 
+estabelecimentos farmacêuticos e dos serviços de saúde para os quais distribui.  
+Citar ainda, se o estabelecimento possui POP que assegure que os fornecedores e clientes 
+estejam licenciados e/ou autorizados pelos entes do SNVS, quando couber.  
+Descrever se o estabelecimento possui um cadastro atualizado dos seus clientes incluindo as 
+etapas e os critérios de qualificação e desqualificação. Preencher informações sobre o registro 
+das compras efetuadas, incluindo a conformidade com as especificações estabelecidas e 
+aprovação de pessoa designada.  
+16.3. Responsabilidade Gerencial  
+Este campo deve ser preenchido com informações sobre a política de qualidade, o manual da 
+qualidade, a organização da empresa, a responsabilidade e autoridade, os recursos e o pessoal 
+para verificação das atividades desenvolvidas na empresa, representante da gerência e a revisão 
+gerencial.  
+16.4. Recolhimento e Devolução  
+Descrever se o estabelecimento possui POP para recolhimento e devolução dos produtos do 
+mercado, ressaltando as responsabilidades de execução desta ação. Informar se o plano de 
+recolhimento permite a rastreabilidade de forma eficiente.  
+Informar se o estabelecimento possui áreas adequadas para armazenamento de produtos 
+devolvidos, recolhidos e impróprios para uso, e se realiza as comunicações aos órgãos sanitários 
+(recolhimentos, extravio/ roubo de cargas).  
+No caso de terceirização do armazenamento, descrever as responsabilidades do estabelecimento 
+distribuidor e do prestador de serviço de armazenamento para a execução desta ação. Informar 
+se o plano de recolhimento permite a rastreabilidade de forma eficiente, bem como as 
+comunicações aos órgãos sanitários (recolhimentos, extravio/ roubo de cargas).  
+Informar a sistemática adotada pelo prestador de serviço de armazenamento para estabelecer 
+áreas adequadas para armazenamento de produtos devolvidos, recolhidos e impróprios para uso 
+e como o estabelecimento distribuidor tem acesso às informações dos produtos armazenados.  
+16.5. Autoinspeção  
+Descrever o programa de autoinspeção, ressaltando a abrangência, frequência, 
+responsabilidades de execução e ações decorrentes das não conformidades.  
+16.6. Gerenciamento de Resíduos  
+Descrever se o estabelecimento possui um plano para Gerenciamento de Resíduos e os 
+respectivos registros . 
+16.7. Sistema de investigação de desvios e controle de ações corretivas  
+Informar se o estabelecimento possui um sistema formal de investigação de desvios de qualidade 
+e as medidas preventivas e corretivas adotadas após a identificação das causas.  
+Informar sobre a sistemática adotada pelo estabelecimento quanto ao controle de mudanças que 
+tenham impacto na qualidade dos produtos.  
+16.8. Gerenciamento de reclamações  
+Descrever se o estabelecimento possui POP para reclamações, ressaltando as responsabilidades 
+de execução destas ações.   
+Página 11 de 14 
+ 
+ 16.9. Sistemas computadorizados  
+Informar sobre a existência de sistemas computadorizados que impactem na qualidade e 
+segurança dos insumos ou produtos e a sua validação.  
+No caso de terceirização da atividade de armazenamento, informar sobre os procedimentos 
+adotados quanto à interface entre o sistema informatizados do estabelecimento distribuidor e do 
+prestador de serviço de armazenamento, de forma a garantir a rastreabilidade e confiabilidade 
+dos dados gerados.  
+16.10. Mecanismos de gerenciamento de medicamentos sujeitos ao controle especial  
+Neste campo devem ser incluídas informações acerca do gerenciamento de medicamentos sob 
+controle especial, tais como, áreas específicas de armazenamento, soluções utilizadas para 
+restrição de acesso, escrituração e balanços (RMV - Relação Mensal de Vendas).  
+No caso de terceirização da atividade de armazenamento, informar sobre os procedimentos 
+adotados para a interface entre o estabelecimento distribuidor e prestador de serviço de 
+armazenamento, incluindo informações acerca do gerenciamento de medicamentos sob controle 
+especial, tais como, áreas específicas de armazenamento, soluções utilizadas para restrição de 
+acesso, escrituração e balanços (RMV - Relação Mensal de Vendas).  
+ 
+17. INSTALAÇÃO DE EQUIPAMENTO E ASSISTÊNCIA TÉCNICA  
+Descrever os procedimentos e registros relacionados à instalação e assistência técnica dos 
+produtos, quando couber.  
+17.1.  Assistência Técnica  
+Este campo deve ser preenchido com informações referentes ao procedimento de Assistência 
+Técnica. Verificar se a empresa efetua análise de tendências dos registros de atividades de 
+assistência técnica, correlacionando -os com o gerenciamento de risco estabelecido pelo 
+fabricante.  
+ 
+18. CONTROLE DE QUALIDADE  
+Este item aplica -se apenas aos estabelecimentos importadores, que por determinação legal 
+devem possuir laboratório de controle de qualidade próprio.  
+18.1 Instalações  
+Descrever as áreas dedicadas ao controle de qualidade, fornecendo informações relacionadas às 
+instalações do laboratório e ao sistema de tratamento de ar quando se tratar do laboratório de 
+controle microbiológico.  
+18.2 Atividades  
+Este campo deve conter a indicação das atividades desenvolvidas pelo controle de qualidade. 
+Descrever as atividades de qualificação, manutenção e calibração de equipamentos utilizados 
+pelo controle de qualidade.  
+Relatar se os métodos não farmacopeicos empregados pelo estabelecimento estão validados e se 
+os métodos farmacopeicos tiveram sua adequabilidade comprovada nas condições operacionais 
+do laboratório.   
+Página 12 de 14 
+ 
+ No caso de métodos microbiológicos, informar sobre a realização de testes de promoção de 
+crescimento, bem como do controle negativo dos meios de cultura. Descrever quais são as cepas 
+de referência utilizadas pelo laboratório, seu manejo e manutenção. Mencionar o número de 
+repiques permitidos nas cepas.  
+18.3. Padrões de referência e especificações  
+Descrever o armazenamento de padrões, certificados, controle e uso. Informar se existem 
+especificações e metodologias analíticas para os medicamentos importados e se são realizadas 
+todas as análises requeridas pela Legislação.  
+18.4. Investigação de resultados fora de especificação  
+Descrever como é realizada a investigação de resultados fora de especificação, quais os critérios 
+utilizados para a realização de retestes e reamostragem.  
+18.5. Liberação de lotes  
+Neste campo deve ser descrito o processo de liberação de lotes de medicamentos importados, a 
+segurança deste processo e o envolvimento do responsável  técnico.  
+ 
+19. CONSIDERAÇÕES GERAIS / AVALIAÇÃO DE RISCOS / RECOMENDAÇÕES  
+Elaborar neste item uma avaliação de risco dos pontos não conformes encontrados na inspeção, 
+de forma a justificar a conclusão do relatório.  
+ 
+20. CONCLUSÃO  
+(Deve expressar em qual das seguintes classificações a empresa será enquadrada)  
+20.1.  SATISFATÓRIA  
+Empresa que cumpre integralmente com os requisitos de 
+boas práticas .    18.1.1.Atividades:  
+20.2.  CONDIÇÃO TÉCNICO OPERACIONAL  
+Classificação temporária aplicada aos estabelecimentos, 
+dotados de capacidade técnica e operacional adequada a 
+distribuição, armazenagem e/ou transporte de cosméticos e 
+saneantes, medicamentos e/ou produtos para saúde, nos 
+casos de primeira inspeção no estabelecimento, ampliação 
+ou introdução de atividades/áreas, e, liberação de após 
+interdição.   18.2.1. Atividades:       
+20.3.  EXIGÊNCIA  
+Empresa que possui não conformidades que não impactam 
+na qualidade do produto e/ou risco a saúde.  18.3.1. Atividades:       
+20.4.   INSATISFATÓRIA  
+Empresa que possui não confo rmidades que impactam na 
+qualidade do produto e/ou risco a saúde, podendo culminar 
+em medidas administrativas, abrangendo áreas ou setores . 18.4.1. Atividades:   
+Página 13 de 14 
+ 
+ do estabelecimento.   
+ 
+21. MEDIDAS ADOTADAS/ DOCUMENTOS EMITIDOS  
+No caso de estabelecimentos classificados como ‘em exigência’ é importante requerer a 
+apresentação de plano de ação da empresa inspecionada, com cronograma definido, que deverá 
+ser analisado e acompanhado pelo SNVS.  
+No caso de estabelecimentos classificados como ‘exigência’ ou ‘insatisfatório’ é importante a 
+avaliação do risco das não conformidades verificadas (menor, maior ou crítica), tomando como 
+referências a POP SNVS 014, para a definição das ações sanitárias de mitigação de risco, como: 
+recolhimento de produto, interdição de lotes, interdição de áreas e da própria empresa, até a 
+adequação das não conformidades identificadas que apresentem risco iminente ao produto, 
+assim como aos usuários.  
+No caso de identificação de infrações sanitárias frente à RDC 430/2020, assim como em relação a 
+outras normas associadas, devem também ser tomadas ações punitivas, no que couber, 
+conforme devido na Lei 6437/77.  
+22. EQUIPE INSPETORA  
+Inspetores/Instituição  Matrícula  Assinatura  
+Inserir o nome completo dos 
+inspetores que participaram da 
+inspeção e a respectiva 
+instituição/gerência/unidade de 
+trabalho.  Inserir o número de 
+identificação do inspetor 
+na Anvisa.  Cada inspetor deve 
+assinar no campo 
+específico.  
+ 
+23. ANEXOS  
+ 
+24. REGISTRO DE REVISÃO PELA GARANTIA DA QUALIDADE : 
+(Preencher os campos com assinatura do Técnico Revisor.)  
+24.1. Assinatura do Técnico Revisor :____________________________________________________  
+ 
+24.2. Assinatura do Técnico Revisor :____________________________________________________  
+ 
+25.  REGISTRO DE ENTREGA DO RELATÓRIO, TERMOS E AUTOS  
+25.1.  Termos e autos entregues:  (preencher com os números dos termos e autos 
+entregues.)  _________________________________________________________________________  
+25.2.  Recebido em:  ____/____/_____. (Preencher com a data de entrega do relatório.)  
+25.3.  Nome do Responsável Legal ou Técnico : (preencher com o nome completo do Responsável 
+Legal ou Técnico.)  ___________________________________________________________________   
+Página 14 de 14 
+ 
+ 25.4.  Documento de identificação:  (preencher com o número, tipo e órgão expedidor do 
+documento de identificação do Responsável Legal ou Técnico.) 
+_______________________________________  
+25.5.  Assinatura:  (solicitar a assinatura do Responsável Legal ou Técnico.)  ___________________  
+ 
+ 

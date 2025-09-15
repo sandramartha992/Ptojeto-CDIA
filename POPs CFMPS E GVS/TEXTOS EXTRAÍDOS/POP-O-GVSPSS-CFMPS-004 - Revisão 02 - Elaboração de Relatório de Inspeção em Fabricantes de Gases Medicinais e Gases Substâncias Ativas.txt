@@ -1,0 +1,1071 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+1/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ 1. INTRODUÇÃO  
+Este procedimento estabelece modelo de relatório de inspeção em estabelecimentos 
+fabricantes de gases medicinais e gases substâncias ativa s. A orientação sobre 
+conteúdo mínimo e forma de redação do relatório são necessários para a 
+harmonização d os procedimentos de inspeção sanitária e padronização das 
+informações nelas obtidas.  
+O relatório é o produto de uma inspeção sanitária realizada com base no regulamento 
+técnico que versa sobre as boas práticas de fabricação de gases medicinais e gases 
+subs tâncias ativas.  
+A inspeção é um dos instrumentos de fiscalização sanitária que permite aos inspetores 
+do Sistema Nacional de Vigilância Sanitária (SNVS) verificar in loco as condições 
+sanitárias, de boas práticas de fabricação e da conformidade da legislaç ão sanitária de 
+um estabelecimento fabril.  
+ 
+2. OBJETIVO  
+Orientar sobre a elaboração do relatório de inspeção para verificação do cumprimento 
+das boas práticas de fabricação de gases medicinais e gases substâncias ativa s. 
+Definir o procedimento de revisão d e relatório por par técnico e os prazos para entrega.  
+ 
+3. ABRANGÊNCIA  
+Integrantes da CFMPS/GVSPSS responsáveis pelas atividades de inspeção em 
+estabelecimentos fabricantes de gases medicinais e gases substâncias ativas.  
+Este procedimento não é aplicável à produção e ao manuseio dos gases medicinais em 
+serviços de saúde para uso próprio, os quais estão sujeitos à legislação específica 
+vigente.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+2/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ 4. REFERÊNCIAS  
+• Decreto Federal nº 8.077/2013 - Regulamenta as condições para o funcionamento de  
+empresas sujeita s ao licenciamento sanitário, e o registro, controle e monitoramento, 
+no âmbito da vigilância sanitária, dos produtos de que trata a Lei nº 6.360, de 23 de 
+setembro de 1976, e dá outras providências;  
+• IN nº129 /2022 - Dispõe sobre as Boas Práticas de Fabri cação complementares a 
+Gases Substâncias Ativas e Gases Medicinais (revogou a IN 38, de 21 de agosto de 
+2019);  
+• IN nº134 /2022 - Dispõe sobre as Boas Práticas de Fabricação complementares aos 
+sistemas computadorizados utilizados na fabricação de Medicament os (revogou a IN 
+43, de 21 de agosto de 2019);  
+• IN nº138 /2022 - Dispõe sobre as Boas Práticas de Fabricação complementares às 
+atividades de qualificação e validação (revogou a IN 47, de 21 de agosto de 20 19); 
+• Lei Federal nº 6.360/1976 - Dispõe sobre a v igilância sanitária a que ficam sujeitos os  
+medicamentos as drogas, os insumos farmacêuticos e correlatos, cosméticos, 
+saneantes e outros produtos, e dá outras providências;  
+• POP -O-SNVS -015 – Planejamento de Inspeções para Verificação das Boas Práticas 
+de Fabricação de Medicamentos e Insumos Farmacêuticos com Base no Risco 
+Sanitário Associado, versão vigente;  
+• POP -O-SNVS -019 – Elaboração de Relatório se Inspeção em Estabelecimentos 
+Fabricantes de Gases Medicinais e Gases Substâncias Ativas, versão vigente ; 
+• POP -O-SNVS -020 - Categorização de Não Conformidades, Classificação de 
+Estabelecimentos quanto ao cumprimento das Boas Práticas em Estabelecimentos 
+Fabricantes de Gases Medicinais e Gases Substâncias Ativas com Base no Índice de 
+Risco Associado, versão vigente;  
+• POP -O-SNVS -023 - Fluxo das Informações de Vigilância Sanitária Relacionadas aos   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+3/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações, versão vigente.  
+• RDC nº 67/ 2022 – Dispõe sobre os critérios técnicos para a concessão de AFE de 
+empresas fabricantes e envasadoras de gases medicinais (revogou a Resolução RDC 
+nº 32/2011);  
+• RDC nº 166/2017 – Dispõe sobre a validação de métodos analíticos e dá outras 
+providências;  
+•RDC nº 658 /2022 - Dispõe sobre as Diretrizes Gerais de Boas Práticas de Fabricação 
+de Medicamentos (revogou a Resolução RDC nº 301, de 21 de agosto de 2019);  
+•RDC nº 497 /2021 - Dispõe sobre os procedimentos administrativos para concessão de 
+Certificação de B oas Práticas de Fabricação e de Certificação de Boas Práticas de 
+Distribuição e/ou Armazenagem, Ano 2021.  
+ 
+5. DEFINIÇÕES  
+Para melhor entendimento deste procedimento aplica -se a seguinte definição:  
+ Boas Práticas:  abrange um conjunto de medidas que devem ser  adotadas a fim de  
+garantir a qualidade sanitária e a conformidade dos produ tos com regulamentos 
+sanitários;  
+ Certificado de Boas Práticas de Fabricação: documento emitido pela Anvisa 
+atestando que determinado estabelecimento cumpre com os requisitos técnic os de 
+Boas Práticas de Fabricação, dispostos na legislação em vigor, necessári os à 
+comercialização do produto;  
+ Estabelecimentos classificado em AOD (Ação Oficial Determinada): 
+estabelecimento onde foram encontradas condições ou práticas (em desacordo com 
+as normas sanitárias/requerimentos de BPF vigentes) d urante a inspeção que 
+resultara na adoção por parte da Autoridade Sanitária Competente, devido a  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+4/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ manifestação precária, inadequada ou insuficiente por parte do esta belecimento, de 
+ações sanitária padroniz adas ao lote, produto ou linha de produção afetados;  
+ Estabelecimento classificado em AVI (Ação Voluntária Indicada): estabelecimento 
+onde foram encontradas condições ou práticas (em desacordo com as normas 
+sanitárias/requerimentos de BPF vigentes) durante a inspeção que resultaram na 
+adoção imediata e voluntária, por parte da empresa, de ações sanitárias 
+padronizadas ao lote, produto ou linha de produção afetados;  
+ Estabelecimento classificado em SAI (Sem Ação Indicada):  estabelecimento onde 
+não foram verifi cadas condições ou práticas (em desacordo com as normas 
+sanitárias/requerimentos BPF vigentes) durante a inspeção que indicassem a 
+necessidade de adoção imediata de ações sanitárias padronizadas ao lote, produto 
+ou linha de produção afetados;  
+ Fabricante de  gases medicinais:  empresa responsável por quaisquer das etapas de 
+fabricação de gases medicinais, tais como: fabricação de GSA, fabricação de gás 
+criogênico medicinal, envase de cilindros, envas e em tanques criogênicos móveis;  
+ Formulário de Comunicação de  Não Conformidades:  formulário contendo a lista  das 
+não-conformidades detectadas durante a inspeção e entregue ao final da inspeção;  
+ Gás medicinal:  gás destinado a tratar ou prevenir doenças em humanos, ou 
+administrados a humanos para fins de diagnóstico m édico ou para restaurar, corrigir 
+ou modificar funções fisiológicas. É considerado gás medicinal o GSA quando 
+armazenado e pronto para uso;  
+ Gás substância ativa (GSA):  qualquer gás destinado a ser substância ativa para um 
+medicamento. Nos casos excepcionai s dos processos contínuos, em que o 
+armazenamento/acondicionamento intermediário do GSA (entre a produção do 
+próprio GSA e a produção do medicamento) é impossível/não ocorre, o próprio 
+GSA, já acondicionado e pronto para uso, é considerado gás medicinal;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+5/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+  Inspeção:  verificação do cumprimento das boas práticas em estabelecimentos de 
+produtos sujeitos a VISA;  
+ Não Conformidade:  não cumprimento de um requisito especificado relativo às BPF,  
+identificado em inspeção sanitária, nas instalações fabris de um estabele cimento e 
+formalizada no relatório de inspeção;  
+ Relatório de Inspeção:  documento formal elaborado pela equipe inspetora que 
+descreve as condições da empresa frente às boas práticas de fabricação;  
+ Sistema “Sanitary Inspections”:  Sistema desenvolvido pela ár ea de inspeção da 
+Anvisa, responsável pelo gerenciamento de inspeções, equipes inspetoras e pela 
+elaboração, controle e arquivo de relatórios de inspeção.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+ AFE: Autorização de Funcionamento de Empresa;  
+ Anvisa: Agência Nacional de  Vigilância Sanitária;  
+ AOD: Ação Oficial Determinada;  
+ AVI: Ação Voluntária Indicada;  
+ BPF: Boas Práticas de Fabricação;  
+ CFMPS:  Coordenação de Fiscalização, Monitoramento de Medicamentos e 
+Produtos para Saúde;  
+ CNPJ: Cadastro Nacional de Pessoa Jurídica;  
+ CTO:  Condição Técnico Operacional;  
+ GVSPSS: Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde;  
+ POP: Procedimento Operacional Padrão;  
+ SAI: Sem Ação Indicada;  
+ SNVS: Sistema Nacional de Vigilância Sanitária;  
+ Suvisa: Superintendência de Vigilância em  Saúde;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+6/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+  Visa: Vigilância Sanitária;  
+ Visas: Vigilâncias Sanitárias Estaduais, Municipais e Distrital.  
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade dos gestores e t écnicos 
+das áreas de inspeção da CFMPS/GVSPSS/Suvisa . 
+ 
+8. PRINCIPAIS PASSOS  
+8.1. Formatação do Relatório de Inspeção  
+Todos os campos do relatório de Inspeção deverão ser numerados e preenchidos 
+conforme a instruções do Anexo I e devem contemplar o mesmo padrão de capa e 
+formatação.  
+Devem ser escritos em letra  Arial tamanho 10, com espaçamento entre linhas 1,5 e 
+espaçamento entre parágrafos igual a 0 para antes e depois.  
+A configuração da página deve seguir os seguintes parâmetros:  
+Margem Superior  2,5 cm  
+Margem esquerda  3 cm  
+Margem inferior  1,75 cm  
+Margem d ireita  1,5 cm  
+ 
+A formatação dos relatórios de reinspeção segue a mesma formatação acima, 
+devendo -se, após a descrição da inspeção, destacar o item Reinspeção  em negrito e 
+itálico, seguido de dois pontos. O texto de reinspeção (sem negrito, apenas itálico)  
+inicia -se na linha seguinte e deverá estar separado do texto de inspeção, por um 
+espaço.  
+As páginas do Relatório deverão ser numeradas iniciando pela capa utilizando o 
+formato Página X de Y .  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+7/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ Nota 1 : No rodapé do relatório deve constar apenas a numeração d as páginas 
+conforme modelo descrito acima, não devendo conter nenhuma informação de anexo 
+de procedimentos da GVSPSS.  
+ 
+Os modelos de relatórios contemplando a formatação acima, com  modelo de capa e o 
+conteúdo mínimo que deve conter em cada item (em vermelh o e negrito), estará 
+disponível em arquivo Word/LibreOffice, para consulta , no Sistema Eletrônico de 
+Informação - Sei!, ou acessando o servidor de arquivos da Suvisa, clicando no ícone 
+“Computador”, clicar em “ cgq_normas$  (\\tenda o) (Q:)”,  depois na pasta “Modelos de 
+Relatórios com Instruções de Preenchimento” depois no arquivo Word/LibreOffice 
+“Modelo de RI em Fabricantes de Gases Medicinais e Substâncias Ativas ”. 
+ 
+Nota 2 : Nas inspeções com participação de mais de um ente do SNVS , inserir na capa 
+do relatório a logo da outra instituição.  
+ 
+Nota 3 : O relatório de Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais e Substâncias Ativas , será revisado pelo “PAR TÉCNICO”, conforme 
+previsto no POP -O-GVSPSS -005 - Condu ção de Inspeção, versão vigente.  
+ 
+8.2. Descrevendo uma Não Conformidade  no Relatório de Inspeção  
+Os relatórios de inspeção/reinspeção  devem obedecer à descrição da não 
+conformidade e categorização, conforme modelos abaixo:  
+As não conformidades nos relatór ios são descritas formando uma sequência  de 
+informações.  
+A primeira informação é a negativação da norma. Em seguida, deve ser escrito o termo 
+“ descumprindo o item”, negritado, após o qual o respaldo legal infringido. Depois use a 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+8/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ frase “ conforme evidênci a abaixo: ” , toda em letra minúscula. Por fim, a evid ência da 
+infração é apresentada no próximo parágrafo.  
+ 
+1. Descrição da não conformidade e categorização no Relatório de Inspeção:  
+“ Não há  procedimento escrito para definição de lote para as operações de  
+Enchimento , descumprindo o Artigo 36, da IN 129/2022, da RDC 658/2022 , 
+conforme evidência abaixo:  
+O procedimento POP -XXXX -54.001, revisão 04, Triagem de Cilindros, data 01/08/2022, 
+tem as instruções necessárias para a realização da triagem de cilindros, entretanto não  
+contempla a definição de lotes para operação de enchimento. ”  
+Categorização:  Não conformidade Maior ( Anexo I) . 
+ 
+2. Descrição das ações corretivas apresentadas pela empresa para sanar as não 
+conformidades descritas e categorizadas durante inspeçã o:  
+Ação Corretiva:   
+Durante a inspeção a empresa apresentou documento com os itens observados e 
+corrigidos, pelos seus colaboradores. Neste documento foi tratada a revisão do 
+documento PPT -GOIA -54.044, sendo alterada e/ou inserida as seguintes informações : 
+- Solicitação e verificação da retirada de etiquetas de lotes anteriores ao novo processo 
+de enchimento;  
+- Efetuar a retirada de 100% do gás residual de todos os cilindros e a viragem manual 
+de cilindros de até 10 litros para verificação da presença de l íquidos no seu interior;  
+- Inserção das atividades realizadas na triagem no coletor de dados “pocket”, refletindo 
+na checagem do processo de pré -inspeção de cilindros do dossiê do produto.  
+Foram verificados os registros de treinamento e avaliação dos colab oradores. Item 
+Cumprido  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+9/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ A “Ação Corretiva” deverá ser descrita após a categorização da não conformidade no 
+relatório de inspeção.  
+ 
+3. Descrição do cumprimento da não conformidade no Relatório de Reinspeção 
+(itálico).  
+Reinspeção:  
+A empresa abriu um RMQ nº 39358 em 25/10/2017 onde decidiu pela reciclagem e 
+novos testes e apresentou Lista de Presença de Treinamento no curso PTQ D6/DV 
+realizado em 01/11/2017 junto às avaliações . Item Cumprido.  
+ 
+4. Na ocorrência de mais de uma reinspeção na mesma empresa, deve enumerar a 
+partir da segunda, seguido da palavra “Reinspeção” e a data da ocorrência, em negrito 
+e itálico (arial 10), conforme modelo abaixo:  
+2ª Reinspeção – 01/01/2018;  
+3ª Reinspeção – 03/03/2018.  
+ 
+8.3. Instruções de preenchimento  
+Ao elaborar o relatório , a equipe inspetora deve apagar as orientações de 
+preenchimento constantes do modelo proposto (Anexo I).  
+Caso a informação solicitada por determinado campo não seja cabível ao 
+estabelecimento inspecionado, escrever o texto “Não aplicável”, o item não deve  ser 
+excluído. Este documento contempla as informações mínimas que devem conter no 
+relatório de inspeção para fins de verificação do cumprimento das boas práticas de 
+fabricação e envase de gases medicinais.  
+Caso seja necessário contemplar outras informaçõe s, que não são solicitadas neste 
+documento, estas devem ser incluídas nos campos correspondentes ao assunto em 
+pauta.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+10/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ Caso algum item permaneça inalterado desde a inspeção anterior, deve ser feita 
+referência à data dessa inspeção. Deve ser registrada a con clusão da equipe inspetora 
+com relação ao cumprimento ou não do item.  
+Exemplo:  
+ “Não houve nenhuma modificação em relação a situação deste item em comparação a 
+última inspeção realizada na empresa no período de  /  /  à   /  /  , conforme transcrição 
+abaix o”:   
+“Transcrição do item da última inspeção entre aspas”.  
+ 
+Os documentos verificados que forem citados ao longo do relatório de inspeção devem 
+ser referenciados, contendo, no mínimo, o código, versão/revisão, título  e data de 
+aprovação. O inspetor deve descrever a sua avaliação sobre o documento , não 
+devendo apenas copiar trechos do procedimento e repassá -los para o relatório.  
+As não conformidades evidenciadas durante a inspeção, devem ser descritas e 
+categorizadas quanto ao risco (em críticas, maiores o u menores) no Formulário de 
+Comunicação de Não Conformidades (Anexo II) pelo Sistema de Inspeções Sanitária.  
+Com o intuito de que as não conformidades detectadas durante a inspeção sejam 
+completa e adequadamente sanadas, com ações corretivas adotadas, esta s devem ser  
+descritas e categorizadas no Formulário de Comunicação de Não Conformidades, 
+subsidiando enquadramento da empresa , conforme POP -O-GVSPSS -CFMPS -011-
+Planejamento de Inspeções para Verificação das Boas Práticas de Fabricação de 
+Medicamentos e Insu mos Farmacêuticos com Base no Risco Sanitário Associado. 
+(POP -O-SNVS -015). Excetuam -se as não conformidades previamente identificadas 
+pela empresa e em curso de plano de ação, conforme disposto no POP -O-GVSPSS -
+CFMPS -002-Categorização de Não Conformidades, Classificação de Estabelecimentos   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+11/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ quanto ao cumprimento das Boas Práticas em Estabelecimentos Fabricantes e 
+Envasadores de Gases Medicinais com Base no Índice de Risco Associado.  (POP -O-
+SNVS -020). 
+No caso de inspeções de CTO, não cabe o preenchimento do An exo II (Formulário de 
+Não Conformidades) , devendo as não conformidades serem descritas e devidamente 
+tipificadas no  corpo do relatório de inspeção . 
+As iniciais de cada inspetor para identificação de autoria de trechos do relatório podem  
+ser usadas na etapa de elaboração, podendo ser retiradas durante a revisão pelo par 
+técnico.  
+Quando forem realizadas inspeções conjuntas entre Anvisa e Visas, o formato do 
+relatório internalizado pelo estado deve ser utilizado.  
+Os inspetores devem preencher os anexos apropria dos do procedimento de 
+planejamento de inspeções para verificação das boas práticas de fabricação com base 
+no risco sanitário associado, visando à atualização/ determinação do Índice de Risco 
+do estabelecimento e o início do planejamento da próxima inspeçã o.  
+ 
+8.3.1 Das Instruções de preenchimento do relatório via Sistema Sanitary 
+Inspections.  
+O sistema Sanitary Inspections apresenta inúmeras vantagens em relação ao 
+tradicional preenchimento dos relatórios de inspeção via modelos em Microsoft Word 
+Além do p reenchimento autoguiado, o sistema também possibilita o gerenciamento das 
+equipes inspetoras e das próprias inspeções, portanto, o SNVS recomenda o 
+preenchimento dos relatórios de inspeção diretamente neste sistema.  
+O uso do sistema Sanitary Inspections é opcional, podendo ser substituído pelo modelo 
+tradicional constante no Anexo I ou por outros sistemas existentes no SNVS que 
+internalizam este anexo.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+12/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ Os campos do sistema Sanitary Inspections que não se aplicarem a gases medicinais 
+devem ser deixados em br anco ou deve -se adicionar “não aplicável” ao local 
+correspondente.  
+ 
+8.3.1.1. Do  acesso ao Sistema Sanitary Inspections.  
+O relatório de inspeção (Anexo I) está disponível para preenchimento no sistema 
+Sanitary Inspections ( https://relatoriobpx.anvisa.gov.br/auth/login ) 
+Os usuários externos à Anvisa devem acessar o sistema utilizando -se do e -mail 
+cadastrado conforme o cadastro de inspetor (Anexo VI do PROG -SNVS -001). Os 
+usuários da Anvisa devem ace ssar o sistema com seus dados de login da rede.  
+ 
+8.3.1.2 Da criação de inspeções no Sistema Sanitary Inspections.  
+A criação de novas inspeções no sistema Sanitary Inspections somente é possível aos  
+gestores que estejam cadastrados na CGPIS/GGFIS com perfil  de gestores deste 
+sistema (para solicitar o cadastro, enviar e -mail para cgpis@anvisa.gov.br ). 
+Adicionalmente, somente estes possuem também a permissão de convocar inspetores 
+para as inspeções que foram cadastrad as. 
+Para a criação de uma nova inspeção, o gestor deve acessar o sistema, incluir o CNPJ 
+ou cadastro único da empresa internacional ou a razão social do estabelecimento e 
+selecionar o ícone “+ Nova Inspeção”.  
+A figura 1 representa as informações requisitad as na tela quando da seleção do ícone 
+“+ Nova Inspeção”.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+13/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+  
+ 
+ 
+Figura 1 – Tela do sistema Sanitary Inspections relativa ao cadastro de uma nova inspeção  
+ 
+No item “ Tipo da inspeção :” o gestor deve selecionar a categoria do produto da 
+inspeção . 
+No item “ Data Inicial :” o gestor deve selecionar a data planejada para o primeiro dia da 
+inspeção.  
+No item “ Data Final :” o gestor deve selecionar a data planejada para o último dia da 
+inspeção.  
+No item “ Alocar inspetores :” o gestor deve selecionar os inspetores que serão parte 
+da equipe inspetora.  
+ 
+NOTA 4:  Somente os inspetores devidamente cadastrados conforme o Anexo VI do 
+PROG -GVSPSS -001-Programa de Qualificação, Capacitação dos Inspetores de 
+Estabelecimentos Fabricantes de Medicamentos, Insumos Farmacêuticos e Pro dutos  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+14/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ para Saúde ( PROG -SNVS -001) e qualificados de acordo com este, estão disponíveis 
+para a alocação na inspeção.  
+ 
+No item “Logo do Órgão de Vigilância Sanitária” o gestor tem a possibilidade de incluir, 
+via upload, o logo utilizado por seu órgão nos rela tórios de inspeção, para que este seja 
+utilizado pelo sistema no momento da geração do relatório.  
+ 
+8.3.1.3. Do  preenchimento dos relatórios de inspeção  no Sistema Sanitary 
+Inspections . 
+Após a criação da inspeção pelo gestor da unidade conforme diretrizes d o item 
+anterior, o relatório da referida inspeção pode ser criado pelos inspetores convocados 
+para esta.  
+A criação do relatório de inspeção deve ser realizada por meio da seleção do ícone 
+“Criar” e da escolha da opção “Relatório de Inspeção”, conforme ilus trado na figura 2.  
+ 
+ 
+Figura 2 – Seleção do ícone “Criar” e a escolha da opção “Relatório de Inspeção”  
+ 
+Após a criação do relatório, as orientações de preenchimento de cada campo são 
+automaticamente mostradas pelo sistema, ao passo que, quando do início do  
+preenchimento de um campo estas são excluídas pelo próprio sistema. O primeiro 
+campo disponível para preenchimento é o referente às informações sigilosas.  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+15/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ NOTA 5: O campo de informações sigilosas deve ser preenchido quando houver 
+informações da inspeção a serem compartilhadas ou transmitidas apenas entre as 
+vigilâncias sanitárias. A empresa não tem acesso às informações deste campo e seu 
+conteúdo não é exportado quando da geração do relatório.  
+ 
+Os campos de “atividades licenciadas” e “informações da empre sa” são 
+automaticamente preenchidos pelo sistema com as informações existentes no sistema 
+DATAVISA, entretanto, a edição destes campos permanece como opcional aos 
+inspetores.  
+No caso de divergências entre o preenchido automaticamente pelo sistema e o 
+informado pela empresa para as atividades licenciadas e para as informações gerais, 
+cabe ao inspetor solicitar à empresa que corrija seu cadastro junto à área de 
+autorização de funcionamento da Anvisa.  
+Listas, quadros ou tabelas podem ser preenchidos diretament e no sistema ou por meio  
+da exportação da planilha modelo quando esta funcionalidade estiver disponível.  
+Caso o inspetor opte pela exportação da planilha modelo, o preenchimento se dará no 
+editor de planilhas do seu computador, acrescentando celeridade ao processo. Ao final 
+do preenchimento, o inspetor deve importar esta planilha modelo ao sistema, que 
+automaticamente coloca as informações postas na tabela ou lista correspondente à 
+planilha.  
+Todos os campos do relatório são opcionais, entretanto, os campos de seleção por lista  
+fechada ou os campos numéricos têm o preenchimento recomendado, para que seja 
+possível construir um histórico de informações na empresa.  
+Os campos abertos, ou seja, aqueles em que o inspetor faz a entrada de texto livre, 
+não possuem li mitações de tamanho de texto, entretanto, caracteres especiais, como 
+os presentes em idiomas não latinos não devem ser utilizados, pois podem ocasionar 
+falhas  de exportação do relatório em PDF.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+16/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ Caso os inspetores julguem importante contemplar outras inform ações, ou mesmo 
+outros componentes de BPF que não estejam descritos no modelo, tais informações 
+podem ser acrescentadas nos campos correspondentes ao assunto em pauta.  
+Os documentos verificados que forem citados ao longo do relatório de inspeção devem  
+ser referenciados, contendo, no mínimo, o código, versão/revisão, título  e data de 
+aprovação.  
+O sistema armazenará os dados incluídos por cada inspetor, não sendo necessário 
+incluir as iniciais de cada inspetor para identificação de autoria de trechos do relat ório. 
+A inclusão de anexos se faz ao final do relatório por meio da seleção do ícone “Importar  
+arquivos” ou por meio da seleção do arquivo e seu arraste e soltura até o campo “clique 
+ou arraste os arquivos para fazer upload”, conforme Figura 3. Não existem  limitações 
+quanto ao número de anexos.  
+ 
+Figura 3 – Ícone do sistema utilizado para a incorporação de anexos ao relatório  
+ 
+8.3.1.4 Do preenchimento das não conformidades no Sistema Sanitary  
+Inspections . 
+As não conformidades evidenciadas durante a inspeçã o devem ser informadas no 
+Anexo II , disponível no sistema Sanitary Inspections.  
+(https://relatoriobpx.anvisa.gov.br/auth/login ). 
+As NCs devem ser informadas com sua respectiva classificação de r isco (menor, maior 
+ou crítica) , conforme POP -O-GVSPSS -CFMPS -002, Categorização de Não 
+Conformidades, Classificação de Estabelecimentos quanto ao cumprimento das Boas 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+17/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ Práticas em Estabelecimentos Fabricantes e Envasadores de Gases Medicinais com 
+Base no Índ ice de Risco Associado, versão vigente . 
+A classificação da empresa (SAI, AVI ou AOD) será automaticamente definida pelo 
+sistema.  
+ 
+8.4. Da comunicação das não conformidades  
+O Formulário de Comunicação de Não Conformidades deve ser entregue ao 
+representante da empresa inspecionada ao final da inspeção ou reinspeção de BPF.  
+ 
+NOTA 6: Excepcionalmente, nas situações em que a equipe inspetora denotar a 
+necessidade de tempo adicional para a formulação do Anexo II, este pode ser entregue 
+em no máximo 3 dias úteis a pós a inspeção.  
+ 
+8.5. Da apresentação do plano de ação por parte da empresa inspecionada  
+A empresa deve apresentar no prazo máximo de 5 dias úteis após o recebimento do 
+Anexo II, o plano de ação corretiva em decorrência do formulário de comunicação de 
+não conformidades.  
+O plano de ação deve estar em consonância com o exig ido pelo POP -O-GVSPSS -
+CFMPS -002, Categorização de Não Conformidades, Classificação de 
+Estabelecimentos quanto ao cumprimento das Boas Práticas em Estabelecimentos 
+Fabricantes e Envasadores de Gases Medicinais com Base no Índice de Risco 
+Associado, versão vigente, em termos de ações sanitárias padronizadas.  
+Em casos de risco iminente à saúde, a equipe inspetora pode solicitar que o plano de 
+ação para eliminação do risco seja apresentado duran te a inspeção.  
+O plano de ação deve ser protocolado de acordo com as disposições descritas no 
+campo Notificação do Anexo II.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+18/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ No caso de inspeções de CTO que a empresa estiver classificada como “sem 
+condições técnicas operacionais”, esta, após adequar todas  as não conformidades, 
+deve oficializar a autoridade responsável pela inspeção para planejamento de inspeção 
+ou análise das evidências de adequação das não conformidades detectadas. A análise 
+documental das inspeções em CTO deve ser realizada em até 30 dia s. 
+ 
+8.6. Da avaliação do plano de ação  
+A avaliação do plano de ação deve ser realizada pelas autoridades competentes que  
+participaram da inspeção.  
+A equipe de inspeção deve avaliar se as medidas restritivas estão em consonância 
+com o descrito em termos de ações sanitárias padronizadas no POP -O-GVSPSS -
+CFMPS -002-Categorização de Não Conformidades, Classificação de Estabelecimentos  
+quanto ao cumprimento das Boas Práticas em Estabelecimentos Fabricantes e 
+Envasadores de Gases Medicinais com Base no Índice de Ri sco Associado. (POP -O-
+SNVS -020). Esta  avaliação, juntamente com a tomada de medidas necessárias em 
+caso de inação por parte da empresa, deve ser realizada em até 5 dias úteis.  
+Adicionalmente, devem ser avaliadas as demais correções e ações corretivas sem 
+ação padronizada indicada, em termos de adequabilidade e mecanismo de 
+monitoramento, previstos no Anexo II.  
+Esta avaliação juntamente com a elaboração do relatório tem prazo total de 15 dias 
+úteis a contar da entrega do plano de ação pela empresa.  
+Caso exis ta discordância em relação às correções ou ações corretivas propostas pela 
+empresa em relação às não conformidades sem ação sanitária padronizada, o plano de 
+ação deve ser rejeitado pela autoridade competente e a empresa notificada a 
+apresentar novo plano de ação dentro de 5 dias úteis, iniciando -se a partir desta data, 
+nova contagem dos prazos de elaboração do relatório.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+19/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ Caso este novo plano de ação seja novamente julgado como insatisfatório, a 
+classificação final do estabelecimento será movida para AOD e a verificação das 
+correções e ações corretivas será realizada quando da próxima inspeção.  
+A manifestação decorrente da análise do plano de ação deve ser realizada de forma 
+conjunta e sinalizada no Anexo II.  
+A avaliação do plano de ação pode ser realizada p elo inspetor líder ou pela equipe 
+inspetora conforme definição do sistema de qualidade de cada ente do SNVS.  
+ 
+8.7. Da composição final do relatório de inspeção e do  dossiê de inspeção  
+Um relatório de inspeção será considerado completo para entrega à empres a quando  
+houver:  
+a) Formulário de Comunicação de Não Conformidades preenchido de forma preliminar 
+quando do final da inspeção;  
+b) Plano de ação apresentado pela empresa;  
+c) Potenciais  termos resultantes de medidas administrativas restritivas aplicada por 
+inação da empresa em relação às ações sanitárias padronizadas;  
+d) Anexo I deste procedimento devidamente preenchido;  
+e) Anexo II - Formulário de Comunicação de Não Conformidades , deste procedimento 
+preenchido na totalidade com a avaliação do plano de ação;  
+O dossiê do processo de inspeção sanitária será considerado completo para arquivo 
+pelo órgão sanitário competente quando houver:  
+a) Evidência de preparação da inspeção;  
+b) Formulário de Comunicação de Não Conformidades preenchido de forma preliminar 
+quando  do final da inspeção;  
+c) Plano de ação apresentado pela empresa;  
+d) Potenciais termos resultantes de medidas administrativas restritivas aplicada por 
+inação da empresa em relação às ações sanitárias padronizadas;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+20/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ e) Anexo I deste procedimento devidamente preenchido;  
+ f) Anexo II - Formulário de Comunicação de Não Conformidades deste procedimento 
+preenchido na totalidade com a avaliação do plano de ação;  
+g) Evidência da revisão pelo par técnico;  
+ h) Anexos aplicáveis do POP -O-GVSPSS -CFMPS -011 ( POP -O-SNVS -015); 
+ i) Comprovação de encaminhamento aos demais entes aplicáveis do SNVS.  
+ 
+8.8. Da visão geral dos prazos aplicáveis  
+ 
+Figura 4 – Prazos aplicáveis a finalização do relatório após o término da inspeção  
+Nota 7 : Para inspeções de CTO direcionadas para novo s estabelecimentos ou 
+estabelecimentos interditados que não estejam em funcionamento ou inspeção de BPF 
+sem detecção de não  conformidades o relatório deve ser elaborado em 15 dias úteis e 
+a finalização do relatório em 10 dias úteis.  
+ 
+Nota 8 : As linhas trac ejadas representam os prazos adicionais quando o Anexo II é 
+entregue após o último dia da inspeção, com prazo máximo de 3 dias úteis.  
+ 
+9.  ANEXO  
+Anexo I – Modelo de Relatório de Inspeção   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+21/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+ Anexo II – Formulário de Comunicação de Não Conformidades  
+ 
+10. HISTÓR ICO DE REVISÃO  
+Nº. da 
+Revisão  Item Alterações  
+00 N/A Emissão Inicial.  
+ 
+ 
+01 Cabeçalho  Alteração do nome da Gerência de Vigilância 
+Sanitária de Produtos para: Gerência de Vigilância 
+Sanitária de Produtos e Serviços de Saúde.  
+Siglas  Alteração das siglas G VSP para GVSPSS e CFM 
+para CMIFMPS.  
+Anexo l  Inclusão da assinatura do responsável pela 
+Garantia da Qualidade, no item 12.9.2.  
+02 Todas as 
+Páginas  Alterações para internalização do POP -O-SNVS -
+019, revisão 01, vigência 18/04/2022.  
+Anexo II       Inclusão  do Formulário de Comunicação de     
+Não Conformidades.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -CFMPS -004 Revisão:  
+02 Página : 
+22/22 Vigência:  
+05/2022  
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Gases 
+Medicinais  e Gases Substâncias Ativas  
+ 
+  
+12. APROVAÇÃO  
+ 
+Responsabilidade  Nome  Setor  Assinatura  
+Elaborado por  Sander Antônio  
+Pereira  da Silva  CFMPS   
+Revisado  por Aparecida Gomes 
+dos Santos  Lousa  CGQ   
+Aprovado por  Eliane R odrigues da 
+Cruz  GVSPSS   
+ 
+ 
+Assinado de forma 
+digital por 
+APARECIDA GOMES 
+DOS SANTOS LOUSA:61304620182 
+Dados: 2022.05.03 
+07:13:08 -03'00'
+ 
+ 
+ 
+  
+ GOVERNO DO ESTADO DE GOIÁS
+SECRETARIA DE ESTADO DA SAÚD
+FISCAL DE VIGILÂNCIA
+      GVSPSS/ SUVISA/SES/GO
+ 
+ GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚD E 
+DE VIGILÂNCIA  SANITÁRIA  
+SUVISA/SES/GO  Assinado de forma 
+digital por SANDER ANTONIO PEREIRA DA SILVA:87708426120 
+Dados: 2022.05.03 
+08:04:23 -03'00'
+ 
+GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚDE 
+GERENTE DE VIGILÂNCIA SANITÁRIA 
+GVSPSS/SUVISA/SES/GO  
+Assinado de forma 
+digital por ELIANE RODRIGUES DA CRUZ:78535182187 Dados: 2022.05.11 
+15:17:23 -03'00'

@@ -1,0 +1,1231 @@
+ 
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 1 de 29  
+ 
+ 
+(Em caso de inspeção conjunta, inserir a logo da outra instituição.)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+RELATÓRIO DE INSPEÇÃO  
+      (Fonte: Arial 18)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+EMPRESA :(Preencher com a Razão Social da empresa conforme inscrição na Receita 
+Federal.)  (FONTE ARIAL 16) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Cidade, XX de XX de XXXX.  
+(Fonte Arial: 12)  
+ 
+ 
+ 
+ 
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 2 de 29 1. IDENTIFICAÇÃO DA EMPRESA  
+1.1. Razão Social: preencher com a razão social atual da empresa.  
+1.2. CNPJ : preencher com o CNPJ do estabelecimento e assinalar se matriz ou filial.  
+  Matriz  Filial  
+1.3. Endereço: preencher com o endereço da empresa conforme descrito na sua autorização de 
+funcionamento ou no AMP da em presa (com a informação que for mais completa).  
+1.4. Telefone: preencher com o número do telefone do responsável técnico pela planta.  
+1.5. Responsável legal: preencher com o nome do responsável legal da empresa.  
+1.6. Responsável técnico : preencher com o nome do responsá vel técnico da empresa. CRF/UF: 
+preencher com o número da inscrição do RT e unidade da federação.  
+1.7. Licença de Funcionamento n°: preencher com o número da licença.      Data: preencher 
+com a data da publicação da licença atual.  
+  Não possui Licença.  
+1.8. Autorização de Funcionamento n°: preencher com o número da Autorização de 
+Funcionamento concedida pela ANVISA.   
+1.9. Autorização Especial n°: preencher com o número da Autorização de Funcionamento 
+concedida pela ANVISA.  
+1.10.  Outros documentos importantes: preencher com outros tipos de licenças que forem 
+relevantes (documentos legais (licença ambiental, corpo de bombeiros etc.).  
+ 
+2. ATIVIDADES LICENCIADAS (Assinalar as atividades licenciadas/ autorizadas ) 
+2.1. Atividades licenciadas  
+2.1.1.  Medicamentos  
+ Produzir   Importar   Exportar   Distribuir  
+Reembalar  Envasar   Armazenar   Transportar  
+ Fabricar   Embalar   Outras:  
+ 
+2.1.2.  Insumos  
+Sintetizar   Transformar  Exportar  Fracionar  
+ Extrair   Armazenar  Transportar  Fabricar  
+Outras:  
+ 
+2.2. AFE:  
+2.2.1 Medicamentos  
+ Produzir   Importar   Exportar  Distribuir  
+ Reembalar   Envasar   Armazenar   Transportar  
+Fabricar   Embalar  Outras  
+  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 3 de 29 2.2.2. Insumos Farmacêuticos  
+Sintetizar   Transformar   Exportar  Fracionar  
+ Extrair   Armazenar   Transportar   Fabricar  
+Outras:  
+ 
+2.3. AE:  
+2.3.1. Medicamentos  
+Produzir   Importar   Exportar   Distribuir  
+Reembalar   Envasar   Armazenar   Transportar  
+Fabricar   Embalar   Outras  
+ 
+2.3.2. Insumos Farmacêuticos  
+Sintetizar   Transformar   Exportar  Fracionar  
+ Extrair   Armazenar  Transportar  Fabricar  
+Outras:  
+ 
+3. INSPEÇÃO  
+3.1. Período: Preencher com a data do início e a data de encerramento da inspeção.  
+3.2. Objetivo da Inspeção: preencher com a informação sobre o tipo de inspeção – BPF, 
+investigativa, monitoramento de plano de ação.  
+3.3 Linhas/formas farmacêuticas/etapas produtivas objetos da inspeção (se houver, no caso de 
+medicamentos) / Formas de obtenção do(s) insumo (no caso de insumos): preencher 
+detalhadamente com as linhas, formas farmacêuticas, etapas e classes terapêuticas, quando 
+aplicável, conforme o Vocabulário Controlado de Formas Farmacêuticas, Vias de Administração e 
+Embalagens de Medicamentos.  
+3.4 Período da última inspeção: Preencher  com a data da última inspeção.  
+ 
+4. EQUIPE  INSPETORA  
+Nome do inspetor 1: preencher com o nome completo do inspetor 1.  
+Código do inspetor 1: preencher com o código de cadastro do inspetor na Anvisa.  
+Nome do inspetor 2: preencher com o nome completo do inspetor 2.  
+Código do inspetor 2: preencher com  o código de cadastro do inspetor na Anvisa.  
+ 
+5. PESSOAS CONTACTADAS  
+Nome: preencher com o nome completo da pessoa contatada  Cargo: preencher com o cargo 
+da pessoa contatada  Contato: preencher com o e -mail da pessoa  contatada.   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 4 de 29 Nome:    Cargo:    Contato:  
+Nome:    Cargo:    Contato:  
+Nome:    Cargo:    Contato  : 
+ 
+6. PRODUTOS/INSUMOS FABRICADOS  
+Produtos  Categoria do 
+produto  Tipo de 
+liberação  Embalagem 
+primária  Local da 
+embalagem 
+secundária  Número do 
+registro / 
+Vencimento 
+do Registro  
+ IFA Biológicos; 
+Radiofármacos; 
+Estéreis  
+Outros 
+(fitoterápicos)  
+ Rotulados 
+como de 
+liberação 
+controlada ou 
+prolongada  
+ 
+Medicamentos 
+de liberação 
+imediata.   
+  
+ 
+ Os produtos acima informados possuem como alguns de seus constituintes  seringas com agulha, 
+filtros, cateteres.  
+ Nenhum dos produtos acima informados possuem como alguns de seus constituintes  seringas com 
+agulha, filtros, cateteres.  
+ 
+ 
+Insumos  Forma de obtenção  Material de partida  
+Preencher com o 
+nome do insumo 
+conforme DCB, ou 
+na sua falta a DCI 
+da mat éria-prima 
+ativa.  
+ Preencher com a forma de obtenção 
+discriminando aqueles que pertencem 
+às classes terapêuticas especiais 
+(penicilínicos, citotóxicos, hormonais, 
+cefalosporínicos, c arbapenêmicos).   
+   
+ 
+ 
+7. INFORMAÇÕES GERAIS  
+Breve descrição da empresa inspecionada e das atividades desenvolvidas   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 5 de 29 7.1 Quantitativo de prédios/unidades fabris:  Inserir somente números  
+7.2 Quantitativo de colaboradores nas áreas de Produção, Controle de Qualidade e Garantia da 
+Qualidade :  
+ menor ou igual a 50;  
+ de 51 a 100;  
+ de 100 a 149;  
+ maior que 150  
+7.3 Tamanho da área fabril em m2: Inserir somente números  
+7.4 Tamanho da área limpa em m2: Inserir somente números  
+7.5 Quantitativo de medicamentos:  
+ maior ou igual a 50  
+ 21 a 49  
+ menor ou igual a 20  
+7.6 Se fab ricante de insumo farmacêutico, quantitativo de insumos farmacêuticos ativos:  
+ maior ou igual a 20  
+11 a 19  
+ menor ou igual a 10  
+7.7 Caract erística da empresa:  
+ terceirista  
+ empresa do mesmo grupo da solicitante  
+ fabrican te de insumo ativo  
+fabricante de excipiente  
+7.8 Diversidade de processos produtivos:  
+ formas farmacêuticas sólidas  
+ formas farmacêuticas sólidas citotóxicas  
+ formas farmacêuticas sólidas hormonais do tipo sexual ou tireoidiano  
+ formas farmacêuticas sólidas penicilínicas  
+ formas farmacêuticas sólidas cefalosporínicas  
+ formas farmacêuticas sólidas carbapenêmicas  
+ formas farmacêuticas sólidas monobactâmicas  
+ formas farmacêuticas líquidas  
+ formas farmacêuticas líquidas citotóxicas  
+ formas farmacêuticas líquidas hormonais do tipo sexual ou tireoidiano  
+ formas farmacêuticas líquidas penicilínicas  
+ formas farmacêuticas líquidas cefalosporínicas  
+formas farmacêuticas líquidas carbapenêmicas  
+ formas farmacêuticas líquidas monobactâmicas  
+ formas farmacêuticas semissólidas  
+ formas farmacêuticas semissólidas citotóxicas  
+ formas farmacêuticas semissólidas hormonais do tipo sexual ou tireoidiano  
+ formas farmacêuticas semissólidas penicilínicas   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 6 de 29  formas farmacêuticas semissólidas cefalosporínicas  
+formas farmacêuticas semissólidas carbapenêmicas   
+ formas farmacêuticas semissólidas monobactâmicas  
+ formas farmacêuticas com esterilização terminal  
+ formas farmacêuticas com esterilização terminal citotóxicas  
+ formas farmacêuticas com esterilização terminal hormonais do tipo sexual ou tireoidian o  
+ formas farmacêuticas com esterilização terminal penicilínicas  
+ formas farmacêuticas com esterilização terminal cefalosporínicas  
+ formas farmacêuticas com esterilização terminal carbapenêmicas  
+ formas farmacêuticas com esterilização terminal monobactâmicas  
+ formas farmacêuticas com preparação asséptica  
+ formas farmacêuticas com preparação asséptica citotóxicas  
+ formas farmacêuticas com preparação asséptica hormonais do tipo sexual ou tireoidiano  
+ formas farmacêuticas com preparação asséptic a penicilínicas  
+ formas farmacêuticas com preparação asséptica cefalosporínicas  
+ formas farmacêuticas com preparaçã o asséptica carbapenêmicas  
+ formas farmacêuticas com preparação asséptica monobactâmicas  
+7.9 Destinação da Produção:  
+ Nacional  
+ Internacional  
+7.10 A empresa  Fabrica Medicamentos:  
+ em que a dose diária recomendada seja menor que 500µg;  
+ medicamentos sensibilizantes (penicilínicos, cefalosporínicos, carbapenêmicos ou monobactâmicos);  
+ hormônios sexuais, anabolizantes  ou citotóxicos  
+ outros  
+ 
+Descrever a empresa de maneira geral, se há outras plantas envolvidas na fabricação do(s) 
+insumo(s)/medicamentos, identificando e indicando a situação destas qu anto à inspeção, demais 
+insumos produzidos pela empresa, se há fabricação de produtos que não sejam insumos 
+farmacêuticos/medicamentos, características do local (arredores), informações legais, grupo 
+empresarial, entre outras que o inspetor julgar necessár ias. 
+ 
+Nota 1: ainda que importante o controle/escrituração de substâncias e produtos sujeitos a controle 
+especial (Portaria 344/98), não necessariamente, em termos de inspeção de BPF, tal tema deverá 
+ser abordado em toda inspeção.  
+ 
+7.11 Informações sobre Compartilhamento  
+Descrever informações sobre compartilhamento de áreas e/ou equipamentos com produtos 
+veterinários, produtos para saúde, produtos de higiene, cosméticos, alimentos, entre outros. Nos 
+casos em que há necessidade de aut orização prévia informar o número do expediente protocolado 
+na Anvisa.   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 7 de 29 7.12 Informações sobre liberação Paramétrica.  
+Descrever se a empresa adota este sistema de liberação de produto.  
+7.13 Arquivo Mestre da Planta (AMP)  
+Descrever neste item a versão anal isada do AMP, além de sua conformidade com relação ao Guia 
+para Elaboração de Arquivos Mestres de Plantas, Anvisa – 2017.  
+ 
+8. MUDANÇAS MAIORES DESDE A INSPEÇÃO ANTERIOR  
+Quando aplicável, revisar e descrever as mudanças mais significativas ocorridas nas instalações, 
+equipamentos, utilidades e sistemas, desde a última inspeção.  
+ 
+9. NÃO CONFORMIDADES ANTERIORES  
+Quando aplicável, revisar e descrever as evidências da efetividade de ações corretivas adotadas 
+em função de não conformidades identificadas em inspeçõ es prévias.  
+ 
+10. UTILIDADES  
+10.1  Sistema de Água  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+10.1.1.  Sistema de Água – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+10.1.2.  Sistema de Água – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+10.1.3.  Sistema de Água – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+10.2 Sistema de Ar  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+10.2.1  Sistema de Ar – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+     
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 8 de 29 10.2.2  Sistema de Ar – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+10.2.3  Sistema de Ar – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+10.3 Outros Sistemas de Suporte  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+10.3.1  Outros Sistemas de Suporte – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+10.3.2  Outros Sistemas de Suporte – Alterações de maior relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+10.3.3   Outros Sistemas de Suporte – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+11 AMOSTRAGEM, ARMAZENAMENTO E TRANSPORTE DE MATERIAIS/PRODUTO  
+11.1 Amostragem  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+11.1.1  Amostragem – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+11.1.2  Amostragem – Alterações de Maior Relevância   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 9 de 29 Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relata das. 
+ 
+11.1.3  Amostragem – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+11.2  Armazenamento  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+11.2.1  Armazenamento – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+11.2.2  Armazenamento – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+11.2.3  Armazenamento – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+11.3  Transporte  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+11.3.1  Transporte – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+11.3.2  Transporte – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 10 de 29 sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas . 
+ 
+11.3.3  Transporte – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+12 . PRODUÇÃO E CONTROLE EM PROCESSO  
+12.1 Áreas de Pesagem e Produção/ Fluxos de Produção e Controles em Processo  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+12.1.1  Áreas de Pesagem e Produção/ Fluxos de Produção e Controles em Processo – 
+Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+ 
+12.1.2  Áreas de Pesagem e Produção/ Fluxos de Produção e Controles em Processo – Alterações 
+de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão  e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+12.1.3  Áreas de Pesagem e Produção/ Fluxos de Produção e Controles em Processo -Descrição 
+das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+12.2  Embalagem/Rotulagem  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+12.2.1  Embalagem/Rotulagem – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+12.2.2  Embalagem/Rotulagem – Alterações de Maior Relevância  
+Ordem  Descrição   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 11 de 29  Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+12.2.3  Embalagem/Rotulagem – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+12.3 Dossiês de Produção  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+12.3.1  Dossiês de Produção – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+12.3.2  Dossiês de Produção – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+12.3.3  Dossiês de Produção – Descri ção das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+12.4 Equipamentos (manutenção, limpeza, calibração, qualificação)  
+12.4.1   Equipamentos (manutenção, limpeza, calibração, qualificação) – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+12.4.2  Equipamentos (manutenção, limpeza, calibração, qualificação) - Alterações de Maior 
+Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 12 de 29  
+12.4.3  Equipamentos (manutenção, limpeza, calibra ção, qualificação) - Descrição das Não 
+Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+12.5  Outros  
+Listar os documentos que foram  verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo.  
+12.5.1  Outros – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+12.5.2  Outros – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+12.5.3  Outros – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+13 CONTROLE DE QUALIDADE  
+13.1 . Instalações/ Atividades  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+13.1.1  . Instalações/Atividades – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+13.1.2  Instalações/Atividades – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento d e procedimentos não precisam ser relatadas.   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 13 de 29 13.1.3  . Instalações /Atividades – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+13.2  Padrões de Referência e Especificações  
+Listar os documentos que  foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+13.2.1  Padrões de Referência e Especificações – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+13.2.2  Padrões de Referência e Especificações – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+13.2.3  Padrões de Referência e Especificações – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+13.3 Cepas de Referência  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+13.3.1  . Cepas  de referência – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+13.3.2  . Cepas  de Referência – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+13.3.3  . Cepas de Referência – Descrição das Não Conformidades  
+Ordem  Descri ção da Não Conformidade  Descrição da Evidência   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 14 de 29    
+   
+ 
+13.4  Especificações/ Controle de Impurezas  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+13.4.1   Especificações/ Controle de Impurezas – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+13.4.2   Especificações/ Controle de Impurezas – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+13.4.3  Especificações/ Controle de Impurezas – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+13.5  Equipamentos/Instrumentos (manutenção, limpeza, calibração, qualificação)  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+13.5.1  Equipamentos/Instrumentos (manutenção, limpeza, calibração, qualificação) – Documentos 
+Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+13.5.2  Equipamentos/Instrumentos (manutenção, limpeza, calibração, qualificação) - Alterações 
+de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+13.5.3  . Equipamentos /Instrumentos (manutenção, limpeza, calibração, qualificação) - Descrição 
+das Não Conformidades   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 15 de 29 Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+13.6  Investigação de Resultados Fora de Especificação/Tendência/Expectativa  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+13.6.1   Investigação de Resultados Fora de Especificação/Tendência/Expecta tiva – Documentos 
+Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+13.6.2   Investigação de Resultados Fora de Especificação/Tendência/Expectativa – Alterações de 
+Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+13.6.3  Investigação de Resultados Fora de Especificação/Tendência/Expectativa – Descrição das 
+Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da  Evidência  
+   
+   
+ 
+13.7 Amostras de Retenção  
+Listar os documentos que foram  verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+13.7.1  Amostras de Retenção – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+13.7.2  Amostras de Retenção – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 16 de 29 13.7.3  Amostras de Retenção – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+13.8 Outros  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+13.8.1  Outros – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+13.8.2  . Outros  – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+13.8.3  Outros – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+14 VALIDAÇÃO  
+14.1 Plano Mestre de Validação  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+14.1.1  Plano Mestre de Validação – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+14.1.2  Plano Mestre de Validação – Alterações de maior relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+14.1.3  Plano Mestre de Validação – Descrição das Não Conformidades   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 17 de 29 Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+14.2 Validação de Métodos Analíticos  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+14.2.1  Validação de Métodos Analíticos – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+14.2.2  . Validação de Métodos Analíticos – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+14.2.3  . Validação de métodos analíticos – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+14.3  Validação de Limpeza  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+14.3.1  Validação de Limpeza – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+14.3.2  . Validação de Limpeza – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+14.3.3  . Validação  de Limpeza – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+    
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 18 de 29    
+ 
+14.4 Validação de Processos Produtivos  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+14.4.1   Validação de Processos Produtivos – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+14.4.2   Validação de Processos Produtivos – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+14.4.3   Validação de Processos Produtivos – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+14.5 Validação de Sistemas Computadorizados  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+14.5.1   Validação de Sistemas Computadorizados – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+14.5.2  Validação de Sistemas Computadorizados – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+14.5.3  Validação de Sistemas Computadorizados – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 19 de 29 14.6 Validação de Transporte  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+14.6.1  Validação de transporte – Documentos Avaliados  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+14.6.2  Validação de Transporte – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+14.6.3  Validação de Transporte – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+14.7 Outros  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+14.7.1  Outros – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+14.7.2  Outros – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+14.7.3  Outros – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+15 REPROVAÇÃO E REUTILIZAÇÃO DOS MATERIAIS  
+15.1 Reprocesso/Retrabalho   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 20 de 29 Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+15.1.1  Reprocesso/Retrabalho – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+15.1.2  Reprocesso/Retrabalho – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+15.1.3  Reprocesso/Retrabalho – Descrição das Não Conformidades  
+Ordem  Descri ção da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+15.2 Recuperação de Materiais e Solventes (exclusivo para insumos farmacêuticos)  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+15.2.1  Recuperação de Materiais e Solventes (exclusivo para insumos farmacêuticos) – 
+Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+15.2.2  Recuperação de Materiais e Solventes (exclusivo para insumos farmacêuticos) - Alterações 
+de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+15.2.3  Recuperação de Materiais e Solventes (exclusivo para insumos farmacêuticos) - Descrição 
+das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 21 de 29 15.3  Outros  
+15.3.1  Outros – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+15.3.2  Outros – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+15.3.3  Outros – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+16 ESTABILIDADE  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+16.1 Estabilidade – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+16.2  Estabilidade – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+16.3 Estabilidade – Descrição das Não Conformidades  
+Ordem  Descrição da Nã o Conformidade  Descrição da Evidência  
+   
+   
+ 
+17 . GERENCIAMENTO DA QUALIDADE  
+17.1  Informações Técnicas do Produto  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.1.1  Informações Técnicas do Produto – Documentos Avaliados   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 22 de 29 Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.1.2  Informações Técnicas do Produto – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.1.3  Informações Técnicas do Produto – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.2 Gerenciamento da Documentação  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.2.1  Gerenciamento da Documentação – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.2.2  Gerenciamento da Documentação – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.2.3  Gerenciamento da Documentação – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.3  Revisão Periódica do Produto  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.3.1  Revisão Periódica do Produto – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+     
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 23 de 29     
+ 
+17.3.2  Revisão Periódica do Produto – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.3.3  Revisão Periódica do Produto – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.4 Autoinspeção  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.4.1  Autoinspeção – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.4.2  Autoinspeção – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.4.3  Autoinspeção – Descrição das Não Conformidades  
+Ordem  Descrição da Nã o Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.5 Controle de Mudanças  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.5.1  Controle de Mudanças – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 24 de 29 17.5.2  Controle de Mudanças – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.5.3  Controle de Mudanças – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.6 Recolhimento  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.6.1  Recolhimento – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.6.2  Recolhimento – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.6.3  Recolhimento – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.7  Reclamação  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.7.1  Reclamação – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.7.2  Reclamação – Alterações de Maior Relevância  
+Ordem  Descrição   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 25 de 29  Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.7.3  Reclamação – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.8 Devolução  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.8.1  Devolução – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.8.2  Devolução – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.8.3  Devolução – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.9 Treinamento  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.9.1  Treinamento – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.9.2  Treinamento – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 26 de 29 aperfeiçoamento de procedime ntos não precisam ser relatadas.  
+ 
+17.9.3  Treinamento – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.10  Qualificação de Fornecedores  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.10.1  Qualificação de Fornecedores – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.10.2  Qualificação de Fornecedores – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.10.3  Qualificação de Fornecedores – Descrição das Não Conformi dades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.11  Numeração de Lotes  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.11.1  Numeração de Lotes – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.11.2  Numeração de Lotes – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 27 de 29 17.11.3  Numeração de Lotes – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.12  Liberação de Lotes  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.12.1  Liberação de Lotes – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.12.2  Liberação de Lotes – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+ 
+17.12.3  Liberação de Lot es – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.13  Sistema de Investigação de Desvios e Controle de Ações Corretivas e Preventiva  
+Listar os documentos que foram verificados na inspeção e a avaliação de conformidade destes, 
+conforme tabela modelo:  
+17.13.1  Sistema de Investigação de Desvios e Controle de Ações Corretivas e Preventiva – 
+Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.13.2  Sistema de Investigação de Desvios e Controle de Ações Corretivas e Preventiva – 
+Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoa mento de procedimentos não precisam ser relatadas.  
+  
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 28 de 29 17.13.3  Sistema de Investigação de Desvios e Controle de Ações Corretivas e Preventiva – 
+Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+17.14  Outros  
+17.14.1  Outros – Documentos Avaliados  
+Ordem  Documento  Título  Versão  
+    
+    
+ 
+17.14.2  Outros – Alterações de Maior Relevância  
+Ordem  Descrição  
+ Utilizar este item caso seja necessário atualizar alguma informação crítica que tenha 
+sido alterada desde a última inspeção. Alterações rotineiras, como a revisão e 
+aperfeiçoamento de procedimentos não precisam ser relatadas.  
+17.14.3  Outros – Descrição das Não Conformidades  
+Ordem  Descrição da Não Conformidade  Descrição da Evidência  
+   
+   
+ 
+18 CONSIDERAÇÕES FINAIS / AVALIAÇÃO DE RISCOS  
+Durante a inspeção foram feitas avaliações em uma amostra limitada e aleatória de documentos, 
+processos e instalações da empresa que de forma geral demonstrou possuir um sistema de 
+qualidade estruturado capaz de mitigar os riscos inerentes associado s à produção do 
+PRODUTO/IFA/LINHA e FORMA FARMACÊUTICA inspecionada.  
+ 
+19 CONCLUSÃO  
+Informar o nível de cumprimento da empresa com relação às Boas Práticas de Fabricação, 
+utilizando os seguintes status:  
+19.1 . Inspeções de BPF:  
+  Cumpre as Boas Práticas de Fabricação : IFA o u Linhas e Formas Farmacêuticas  
+ Cumpre as Boas Práticas de Fabricação com Ação Correti va: IFA ou Linhas e Formas 
+Farmacêuticas  
+  Não cumpre as Boas Práticas de Fabricação:  IFA ou Linhas e Formas Farmacêuticas  
+19.2 . Inspeções de Escala Comercial:  
+ Em Condições Téc nicas Operacionais  
+ Sem Condições Técnicas Operacionais   
+Anexo II– Modelo de Relatório de In speção Simplificado – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos –POP -O-GVS-CFMPS -001– Rev. 1 5 – AN-II-2 
+Página 29 de 29  
+A conclusão deve descrever de forma clara, quais as linhas e formas farmacêuticas foram objeto 
+de medidas restritivas (quando houver) e quais linhas e formas farmacêuticas podem permanecer 
+funcionando/iniciar funcionamento.  
+ 
+20 MEDIDAS ADOTADAS/ DOCUMENTOS EMITIDOS  
+Descrever quais foram as medidas adotadas e documentos emitidos pela autoridade sanitária 
+(termos, autos).  
+ 
+21 AMOSTRAS FISCAIS  
+Descrever se foram tomadas amostras fiscais, referenciar o número do Termo de coleta de 
+amostras.  
+ 
+22 LISTA DE ANE XOS  
+Descrever os documentos que serão anexados ao relatório.  
+ 
+23 ASSINATURAS  
+Nome do inspetor  
+(informar se o inspetor 
+atuou como observador)  Nome/Sigla da 
+Instituição  
+(a qual o 
+inspetor 
+pertence)  Esfera de Atuação 
+do Inspetor  
+(Federal, Estadual 
+ou Municipal)  Assinatura  
+    
+    
+    
+ 
+24. REGISTRO DE REVISÃO  
+23.1 Assinatura do Par Técnico __________________________________________________________  
+ 
+24 REGISTRO DE ENTREGA DO RELATÓRIO, TERMOS E AUTOS  
+24.1 Termos e Autos entregues : (preencher com os números dos termos e autos entregues).  
+24.2 Recebido em: ____/____/_____. (preencher com a data de entrega do relatório)  
+24.3 Nome e título do responsável pelo recebimento do relatório: _______________________________  
+24.4 Documento de identificação: (preencher com o número, tipo e órgão expedidor do documento 
+de identificação)  
+24.5. Assinatura: _____________________________________________________________________  
+ 

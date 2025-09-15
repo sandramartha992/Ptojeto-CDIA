@@ -1,0 +1,731 @@
+Anexo I – Ferramenta de Categorização de Não Conformidades -Categorização de Não Conformidades, Classificação de Estabelecimentos quanto ao Cumprimento das Boas 
+Práticas e Determinação do Risco Regulatório . POP -O-GVS -CFMPS -010, rev 5 -AN-I-0. 
+Página 1 de 8  Anexo I. Ferramenta de Categorização de Não Conformidades.  
+Passo  Pergunta decisória  Resposta  Guia interpretativo  Resposta 
+inicial 
+mantida  Decisão  
+Passo 1  Houve uma prática que leva 
+a um risco significativo de 
+produzir um produto que 
+seja prejudicial ao 
+paciente?  Sim 
+ Adote a categoria 
+disposta na Decisão.  N/A N/A NC Crítica  
+Não 
+ Siga para o Passo 2.  
+Passo 2  Houve alguma evidência ou 
+fraude observada, 
+apresentação 
+intencionalmente incorreta 
+de dados ou falsificação 
+intencional de produtos ou 
+dados?  Sim 
+Adote a categoria 
+disposta na Decisão . 
+N/A N/A  
+Não 
+ Siga para o Passo 3 . 
+Passo 3  Houve um risco significativo 
+de contaminação ou 
+contaminação cruzada?  Sim 
+Confirme esta resposta 
+por meio da análise do 
+Guia interpretativo . Riscos significativos de contaminação ou contaminação 
+cruzada referem -se àqueles que podem levar a níveis 
+de contaminação acima dos limites de exposição diária 
+ou outras situações em que a contaminação do 
+medicamento possa acontecer.  
+Exemplos ilustrativos envolvem a falta de sistemas de 
+filtragem de ar para eliminar contaminantes 
+transportados pelo ar, mal funcionamento de sistemas 
+de ventilação com evidência de contaminação cruzada 
+extensa, separação inadequada entre áreas de 
+fabricaçã o (ou áreas de teste) de outras áreas de 
+fabricação destinadas a produtos de alto risco, acúmulo 
+generalizado de resíduos que indicam limpeza 
+inadequada ou graves infestações de pragas.  Sim 
+Adote 
+inicialmente a 
+categoria disposta 
+na Decisão e siga 
+para o Passo 18.  
+NC Crítica  
+Não 
+ Siga para o Passo 4 . Não 
+ Siga para o 
+Passo 4  
+Passo 4  Houve um risco significativo 
+relacionado ao 
+equipamento?  Sim 
+Confirme esta resposta 
+por meio da análise do 
+Guia interpretativo.  Riscos significativos associados a equipamentos são 
+aqueles que, por si só, representam um risco 
+considerável.  
+Exemplos ilustrativos podem envolver falhas em 
+autoclaves ou vazamentos de líquido refrigerante devido 
+a problemas na integridade de tanques “encamisados”. Sim 
+ Adote 
+inicialmente a 
+categoria disposta 
+na Decisão e siga 
+para o Passo 18 . NC Crítica  Anexo I – Ferramenta de Categorização de Não Conformidades -Categorização de Não Conformidades, Classificação de Estabelecimentos quanto ao Cumprimento das Boas 
+Práticas e Determinação do Risco Regulatório . POP -O-GVS -CFMPS -010, rev 5 -AN-I-0. 
+Página 2 de 8  Não 
+ Siga para o Passo 5.  A qualifica ção inadequada (ou ausência de qualificação) 
+não seria classificada como uma Não Conformidade 
+crítica, a menos que esteja sujeita a outros fatores que 
+aumentem o risco, como evidências de mau 
+funcionamento ou falta de monitoramento adequado 
+para comprovar a funcionalidade.  Não 
+ Siga para o 
+Passo 5  
+Passo 5  Houve um risco significativo 
+relacionado ao pessoal?  Sim 
+ Confirme esta resposta 
+por meio da análise do 
+Guia interpretativo.  Exemplos ilustrativos de riscos significativos associados 
+ao pessoal podem abranger indivíduos encarregados do 
+controle de qualidade ou produção que não detêm as 
+qualificações necessárias para suas funções e não 
+possuem experiência prática adequada em sua área de 
+responsabilidade.  Sim 
+ Adote 
+inicialmente a 
+categoria disposta 
+na Decisão e siga 
+para o Passo 18.  NC Crítica  
+Não 
+ Siga para o Passo 6.  Não 
+ Siga para o 
+Passo 6.  
+Passo 6   
+Houve um risco 
+significativo relacionado 
+ao sistema de qualidade?   
+Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo .  
+Exemplos ilustrativos de riscos significativos 
+relacionados ao sistema de qualidade podem 
+envolver a inexistência de um depa rtamento de 
+controle de qualidade ou garantia da qualidade que 
+seja uma unidade separada e autônoma, desprovida 
+de autoridade efetiva para tomada de decisões, 
+acompanhada de evidências de decisões revogadas 
+pelo departamento de produção ou pela gestão.  Sim 
+ Adote 
+inicialmente a 
+categoria 
+disposta na 
+Decisão e siga 
+para o Passo 
+18. NC Crítica  
+Não 
+ Siga para o Passo 7  Não 
+ Siga para o 
+Passo 7 . 
+ 
+ 
+ 
+ 
+ 
+ 
+Passo 7   
+ 
+ 
+ 
+ 
+Houve um risco 
+significativo relacionado à 
+integridade dos dados?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Ao classificar esta Não Conformidade (NC) como 
+crítica, as considerações devem incluir:  
+a) o dado original relacionado ao produto demonstra 
+que este não atende às suas especificações na 
+liberação ou ao longo da vida útil;  
+b) a comunicação de um resultado “desejado” em vez 
+de um resultado fora das especificações reais ao 
+reportar testes de controle de qualidade, parâmetros 
+críticos do produto ou processo.  
+É fundamental construir uma visão geral da 
+adequação dos elementos -chave (processo de 
+governança de dados, design de sistemas para 
+facilitar o registro de dados em conformidade, uso e Sim 
+ Adote 
+inicialmente a 
+categoria 
+disposta na 
+Decisão e siga 
+para o Passo 
+18.  
+ 
+ 
+ 
+ 
+NC Crítica   
+Não 
+ Siga para o NC 
+Crítica Passo 8 . Não 
+ Siga para o 
+Passo 8 . Anexo I – Ferramenta de Categorização de Não Conformidades -Categorização de Não Conformidades, Classificação de Estabelecimentos quanto ao Cumprimento das Boas 
+Práticas e Determinação do Risco Regulatório . POP -O-GVS -CFMPS -010, rev 5 -AN-I-0. 
+Página 3 de 8  verificação de trilhas de auditoria e acesso dos 
+usuários de TI, etc.) para realizar uma avaliação 
+sólida se há uma falha em toda a organização ou 
+uma Não Conformidade de alcance/impacto limitado.  
+ 
+ 
+Passo 8  Houve um risco 
+significativo relacionado a 
+processos de fabricação 
+estéreis?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Exemplos ilustrativos de riscos significativos 
+relacionados aos processos de fabricação podem 
+abranger a falta de validação ou validação 
+extremamente insuficiente de processos críticos de 
+esterilização, sistemas de água para injetáveis não 
+validados e com evidências de problemas, como 
+contagens microbianas/endotoxinas fora dos limi tes, 
+ausência de simulações do processo asséptico, falta 
+de controles ambientais ou monitoramento de 
+microrganismos viáveis durante o envase de produtos 
+produzidos assepticamente, operações de envase 
+assépticos realizadas mesmo após resultados 
+insatisfatór ios das simulações do processo asséptico, 
+lotes rejeitados no teste inicial de esterilidade sem 
+investigação adequada, condições ambientais 
+impróprias para operações assépticas ou ausência de 
+testes de vazamento em ampolas.  Sim 
+ Adote 
+inicialmente a 
+categ oria 
+disposta na 
+Decisão e siga 
+para o Passo 
+18.  
+ 
+ 
+ 
+ 
+ 
+ 
+NC Crítica  
+Não 
+ Siga para o NC 
+Crítica Passo 9 . Não 
+ Siga para o 
+Passo 9 . 
+ 
+ 
+ 
+ 
+ 
+Passo 9  Houve alguma Não 
+Conformidade que tenha 
+produzido ou possa 
+produzir um produto que 
+não esteja em 
+conformidade com seu 
+registro sanitário, 
+autorização de ensaio 
+clínico, especificação, 
+requisitos da farmacopeia 
+ou dossiê de registro 
+sanitário?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Qualquer Não Conformidade não crítica relacionada 
+ao descumprimento do registro sanitário, autorização 
+de ensaio clínico, especificação, requisitos de 
+farmacopeia ou instrução de fabricação pode ser 
+considerada uma Não Conformidade maior.  Sim 
+ Adote 
+inicialmente a 
+categoria 
+disposta n a 
+Decisão e siga 
+para o Passo 
+15.  
+ 
+ 
+ 
+ 
+ 
+NC Maior  
+Não 
+ Siga para o Passo 10  Não 
+ Siga para o 
+Passo 10 . 
+Passo 10  Houve circunstâncias que 
+não garantiram a 
+implementação efetiva 
+das medidas de controle 
+de BPF exigidas?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Qualquer Não Conformidade não crítica pode ser 
+considerada uma Não Conformidade maior, se 
+houver falha em assegurar a implementação eficaz 
+das medidas de controle exigidas pelas Boas Práticas 
+de Fabricaç ão (BPF). Essas Não Conformidades 
+incluem aquelas que:  
+a) impactam atributos de qualidade;  Sim 
+ Adote 
+inicialmente a 
+categoria 
+disposta na 
+Decisão e siga 
+para o Passo  
+ 
+ 
+ 
+ Anexo I – Ferramenta de Categorização de Não Conformidades -Categorização de Não Conformidades, Classificação de Estabelecimentos quanto ao Cumprimento das Boas 
+Práticas e Determinação do Risco Regulatório . POP -O-GVS -CFMPS -010, rev 5 -AN-I-0. 
+Página 4 de 8  b) afetam operações e parâmetros críticos, ou  
+c)influenciam equipamentos ou instrumentos 
+relacionados a um processo.  
+Exemplos ilustrativos podem envolver falhas na 
+validação, descumprimento de parâmetros validados, 
+falhas na abordagem baseada em risco para controle 
+ou falhas em seguir a estratégia de controle 
+estabelecida – desde que nenhuma dessas falhas se 
+enquadre no âmbito de “dano ao paciente”  15.  
+NC Maior  
+Não 
+Siga para o Passo 11 . Não 
+Siga para o 
+Passo 11 . 
+Passo 11  Houve um desvio 
+significativo dos termos 
+do registro sanitário ou da 
+licença sanitária?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.   
+Qualquer Não Conformidade não crítica pode ser 
+considerada uma Não Conformidade maior se ocorrer 
+um desvio dos termos estabelecidos no registro 
+sanitário ou na licença sanitária.  
+ 
+ 
+ Sim 
+ Adote 
+inicialmente a 
+categoria 
+disposta na 
+Decisão e siga 
+para o Passo 
+15.  
+ 
+NC Maior  
+ 
+Não 
+Siga para o Passo 12  Não 
+Siga para o 
+Passo 12.  
+Passo 12  Houve uma falha em 
+realizar satisfatoriamente 
+os procedimentos para 
+liberação de lotes?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Qualquer Não Conformidade não crítica pode ser 
+considerada uma Não Conformidade maior se houver 
+falha em executar adequadamente os procedimentos 
+para liberação de lotes.  
+Exemplos ilustrativos incluem procedimentos de 
+liberação que apresentam deficiências a ponto de 
+resultar em:  
+a) liberação de produto que não está em 
+conformidade com o registro sanitário;  
+b) falha em assegurar a implementação eficaz das 
+medidas de controle, exigidas pelas Boas Práticas de 
+Fabricação (BPF).  Sim 
+ Adote 
+inicialmente a 
+categoria 
+disposta na 
+Decisão e siga 
+para o Passo 
+15.  
+ 
+NC Maior  
+ 
+Não 
+Siga para o Passo 13.  Não 
+Siga para o 
+Passo 13.  
+ 
+ 
+Passo 13   
+Houve algum risco 
+relacionado à integridade 
+de dados?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Exemplos ilustrativos de riscos relacionados à 
+integridade de dados incluem:  
+a) Impacto no produto sem risco à saúde do paciente: 
+• Dados sendo reportados incorretamente, por 
+exemplo, resultados originais “dentro da 
+especificação” alterados para apresentar uma 
+tendência mais favorável;  Sim 
+ Adote 
+inicialmente a 
+categoria 
+disposta na 
+Decisão e siga 
+para o Passo  
+ 
+ 
+ 
+ Anexo I – Ferramenta de Categorização de Não Conformidades -Categorização de Não Conformidades, Classificação de Estabelecimentos quanto ao Cumprimento das Boas 
+Práticas e Determinação do Risco Regulatório . POP -O-GVS -CFMPS -010, rev 5 -AN-I-0. 
+Página 5 de 8  • Relato de um resultado “desejado” em vez de um 
+resultado real fora da especificação ao reportar dados 
+que não estão relacionados a testes de controle de 
+qualidade, produtos críticos ou parâmetros de 
+processo;  
+• Falhas decorrentes de sistemas de coleta de dados 
+mal projetados (por exemplo, uso de pedaços de 
+papel para registrar informações para transcrição 
+posterior).  
+b) Sem impacto no produto, mas com evidência de 
+falha generalizada:  
+• Práticas inadequadas e sistemas mal projetados 
+que podem resultar em oportunidades para 
+problemas de integridade de dados ou perda de 
+rastreabilidade em diversas áreas funcionai s (Sistema 
+de Qualidade, produção, controle de qualidade, etc). 
+Cada uma, isoladamente, não tem impacto direto na 
+qualidade do produto.  
+É importante construir uma visão geral da adequação 
+dos principais elementos (processo de governança de 
+dados, design de sistemas para facilitar o registro de 
+dados em conformidade, uso e verificação de trilhas 
+de auditoria e acesso do usuário de TI, etc.) para 
+realizar uma avaliação sólida, se há uma falha em 
+toda a organização ou uma deficiência limitada.  15.  
+ 
+ 
+NC Maior  
+ 
+Não 
+Siga para o Passo 14.  Não 
+ Siga para o 
+Passo 14.  
+Passo 14  Categorize a Não 
+Conformidade como 
+“outra” e siga para o 
+passo 15 . N/A 
+N/A N/A 
+Outras 
+NC 
+N/A N/A 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Passo 15  
+ A Não Conformidade 
+pode ter sua categoria 
+inicial elevada em face a 
+sua repetição e 
+recorrência identificadas 
+em inspeções anteriores?  Sim 
+  Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Deficiências repetitivas ou recorrentes são aquelas 
+que também foram identificadas em uma inspeção 
+anterior, onde as correções ou ações corretivas 
+apropriadas não foram implementadas. Em certos 
+casos, deficiências recorrentes podem ser 
+consideradas como su jeitas a um efeito de aumento 
+de risco para permitir a atualização da categoria de 
+risco inicial, especialmente se for evidente que há um 
+esforço intencionalmente neglicencioso ou 
+insatisfatório para resolver a deficiência. Um efeito de Sim 
+ Aumente a 
+classificação de 
+risco da NC em 
+um nível caso a 
+categoria inicial 
+seja “outra” ou 
+“maior”   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+ Anexo I – Ferramenta de Categorização de Não Conformidades -Categorização de Não Conformidades, Classificação de Estabelecimentos quanto ao Cumprimento das Boas 
+Práticas e Determinação do Risco Regulatório . POP -O-GVS -CFMPS -010, rev 5 -AN-I-0. 
+Página 6 de 8   
+ 
+  
+Não 
+Siga para o Passo 16 . aumento de risco só  deve ser considerado quando:  
+• Houver uma falha grave no sistema de qualidade 
+que não identifica satisfatoriamente as possíveis 
+causas da deficiência ou não aborda adequadamente 
+essas causas sem outros fatores redutores de risco 
+estarem presentes, ou  
+• Houver  outros fatores a serem considerados, de 
+modo que a definição da categoria de risco superior 
+seja alcançada pela NC atual, por exemplo, como nas 
+situações em que a implementação 
+desproporcionalmente prolongada de ações 
+corretivas faz com que a NC represent e um risco 
+superior.  
+ 
+Observação: espera -se que a atualização da 
+categoria para uma deficiência recorrente exija o 
+entendimento dos potenciais fatores que possam ter 
+levado à recorrência.   
+Não 
+Siga para o 
+Passo 16.   
+ 
+ 
+ 
++ 1 Nível  
+ 
+Passo 16  
+ Diferente Não 
+Conformidades de 
+categoria “Outra” ou 
+“maior” podem ser 
+agrupadas para a 
+geração de uma NC de 
+categoria superior por 
+representarem uma falha 
+sistêmica do processo/ 
+sistema/ Instalação.  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Durante uma inspeção, diversos problemas 
+identificados podem ser agrupados ou combinados 
+em uma única Não Conformidade, caso cada 
+problema esteja relacionado ou reforce a principal 
+Não Conformidade declarada. Um efeito de aumento 
+de risco pode ser aplicado para elevar a classificação 
+de risco inicial em um nível, quando a definição da 
+classificação de risco atualizada for atingida.  
+ 
+ 
+Exemplos de várias Não Conformidades classificadas 
+como “Outras”, que isoladamente não seriam 
+consideradas “Maiores”, mas que juntas possam 
+representar uma Não Conformidade “Maior”, devem 
+ser explicados e relatadas dessa forma.  Sim 
+ Crie uma NC 
+de categoria 
+superior 
+resultante do 
+agrupamento 
+das NCs de 
+categoria 
+inferior.  + 1 Nível  
+Não 
+Siga para o Passo 17.  Não 
+Siga para o 
+Passo 17.  
+Passo 17  
+ A Não Conformidade está 
+associada às 
+propriedades inerentes 
+que classificam um 
+produto como de alto 
+risco, de forma que, no Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Algumas instalações de fabricação lidam com 
+produtos e processos que envolvem riscos 
+significativamente maiores do que outros.  
+Um exemplo disto, s ão os Produtos de alto risco, que 
+são aqueles com alta suscetibilidade à contaminação 
+durante o processo de fabricação e vida útil, como Sim 
+ Aumente a 
+classificação de 
+risco da NC em 
+um nível caso a 
+categoria inicial  
+ 
+ 
+ 
+ 
+ Anexo I – Ferramenta de Categorização de Não Conformidades -Categorização de Não Conformidades, Classificação de Estabelecimentos quanto ao Cumprimento das Boas 
+Práticas e Determinação do Risco Regulatório . POP -O-GVS -CFMPS -010, rev 5 -AN-I-0. 
+Página 7 de 8  contexto desse produto 
+específico, uma Não 
+Conformidade 
+classificada como “outra” 
+ou “maior” deve ser 
+elevada devido ao 
+aumento significativo do 
+risco que e la provoca 
+neste produto específico?  contaminação microbiológica ou química.  
+Para produtos de alto risco, certas classificações de 
+“Não Conformidade Maior” ou “Outra Não 
+Conformidade” podem ser atualizadas para “Não 
+Conformidade Crítica” ou “Não Conformidade Maior”, 
+respectivamente. Essa atualização pode ser aplicada 
+quando as circunstâncias da Não Conformidade em 
+análise se enquadram na interpretação da defi nição 
+de uma “Não Conformidade Crítica”.  seja “outra” ou 
+“maior”   
+ 
+ 
+ 
+ 
+ 
+ 
++ 1 Nível   
+Não 
+Siga para o Passo 18.  Não 
+Siga para o 
+Passo 18  
+Passo 18  
+ A Não Conformidade está 
+associada às 
+propriedades inerentes 
+que classificam um 
+produto como de baixo 
+risco, de forma que, no 
+contexto desse produto 
+específico, uma Não 
+Conformidade 
+classificada como “maior” 
+ou “crítica” deve ser 
+rebaixada devido à 
+redução do ris co 
+proporcionada pelas 
+características do 
+produto?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Algumas instalações de fabricação trabalham com 
+produtos e processos que apresentam riscos mais 
+baixos em comparação a outros.  
+Um ex emplo disto são os produtos de baixo risco, 
+que têm menor probabilidade de contaminação 
+durante o processo de fabricação e ao longo da vida 
+útil. 
+Produtos de baixo risco podem ter classificações de 
+“Não Conformidade Crítica” ou “Não Conformidade 
+Maior” reb aixadas para “Não Conformidade Maior” ou 
+“Outra Não Conformidade”, respectivamente. No caso 
+de produtos de baixo risco, uma “Não Conformidade 
+Crítica” pode ser rebaixada para “Não Conformidade 
+Maior”, desde que a definição de “Não Conformidade 
+Maior” seja atendida.  Sim 
+ Rebaixe a NC 
+em um nível 
+caso a categoria 
+inicial seja 
+“crítica” ou 
+“maior”.   
+ 
+ 
+ – 1 Nível  
+ Não 
+ Siga para o Passo 
+19. Não 
+Siga para o 
+Passo 19  
+Passo 19  
+ As ações de controle já 
+existentes ou 
+implementadas como 
+resposta no plano de 
+ação para lidar com as 
+Não Conformidades 
+identificadas atuam no 
+mecanismo de falha ou 
+no controle do efeito 
+dessa falha, permitindo 
+que a Não Conformidade 
+seja rebaixada?  Sim 
+ Confirme esta 
+resposta por meio da 
+análise do Guia 
+interpretativo.  Quando fatores redutores de risco estão presentes 
+para atenuar o risco associado a uma Não 
+Conformidade, a classificação de risco pode ser 
+diminuída. Fatores redutores de risco adicionais só 
+devem ser considerados quando um sistema 
+secundário foi estabelecido  para mitigar os riscos 
+relacionados a uma Não Conformidade.  
+Por exemplo, um sistema validado de inspeção de 
+embalagens que verifica 100% dos produtos 
+embalados, pode ser visto como um fator redutor de 
+risco para uma Não Conformidade relacionada ao 
+armazen amento desorganizado de materiais de 
+embalagem impressos, que poderiam causar 
+misturas. Se existirem diversos fatores que 
+aumentam e reduzem o risco, leve em conta todos os Sim 
+ Rebaixe a NC 
+em um nível 
+caso a categoria 
+inicial seja 
+“crítica” ou 
+“maior”   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ – 1 Nível  
+ Não 
+Siga para o Passo 20.  Não 
+Siga para o 
+Passo 20.  Anexo I – Ferramenta de Categorização de Não Conformidades -Categorização de Não Conformidades, Classificação de Estabelecimentos quanto ao Cumprimento das Boas 
+Práticas e Determinação do Risco Regulatório . POP -O-GVS -CFMPS -010, rev 5 -AN-I-0. 
+Página 8 de 8  fatores de risco simultaneamente e estabeleça uma 
+avaliação geral de risco para ele var ou reduzir o risco 
+inicial.  
+Passo 20  
+ Não existem fatores de 
+aumento ou diminuição 
+de risco? (Passo 15 a 
+19). Não existem  
+ Mantenha a 
+categoria obtida para a 
+Não Conformidade nos 
+passos anteriores.  N/A N/A Grau de 
+Risco 
+Mantido  
+ 
+ 
+ 
+ 
+ 

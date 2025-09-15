@@ -1,0 +1,131 @@
+ 
+Anexo I – Guia para avaliação da complexidade de estabelecimentos fabricantes de produtos para a saúde – Procedimento: Planejamento para Verifica ção das Boas Pr áticas de Fabrica ção de 
+Produtos para a Sa úde com Base n o Risco S anitário Associado  - POP -O-GVS-CFMPS-016 – Rev. 5-AN-I-0. 
+Página 1 de 5  
+ 
+   
+          Estado de G oiás  ANEXO I - GUIA PARA AVALIAÇ ÃO DA COMPLEXIDADE  DE ESTABELECIMENTOS  
+FABRICANTES DE  PRODUTOS PARA A SAÚDE  
+ 
+ 
+PARTE I - AVALIAÇÃO DA COMPLEXIDADE  
+Características  A B A x B  
+Pontuação  
+(1, 2 ou  3) Peso 
+Atribuído  Complexidade  Nº Baixa Comple xidade  
+(1 ponto)  Média Complexidade  
+(2 pontos)  Alta Complexidade  
+(3 pontos)  
+1 Classe I e II  Classe III  Classe IV   5  
+2 Fabrica produtos não 
+estéreis  Fabrica produtos não estéreis 
+a serem esterilizados no 
+serviço de saúde  Fabrica prod utos 
+estéreis   4  
+3 Fabrica 1 linha de 
+produtos*  Fabrica 2 linhas de produtos*  Fabrica 3 linhas de 
+produtos*   3  
+4 Baixa diversidade de 
+tecnologias (1)  Média diversidade de 
+tecnologias (2 a 4)  Alta diversidade de 
+tecnologias (≥ 5)   3  
+5 Não atua como 
+prestado r de serv iços 
+de fabricação 
+(terceirista)  N/A Atua como prestador 
+de serviços de 
+fabricação (terceirista)   2   
+Anexo I – Guia para avaliação da complexidade de estabelecimentos fabricantes de produtos para a saúde – Procedimento: Planejamento para Verifica ção das Boas Pr áticas de Fabrica ção de 
+Produtos para a Sa úde com Base n o Risco S anitário Associado  - POP -O-GVS-CFMPS-016 – Rev. 5-AN-I-0. 
+Página 2 de 5  
+ 6 Terceiriza a maior parte 
+ou a totalidade das 
+etapas de produção 
+dos produtos 
+fabricados  Terceiriza parte das etapas de 
+produção dos produ tos 
+fabricados  Não terceiriza etapas 
+de produção dos 
+produtos fabricados   2  
+TOTAL   
+ * Linhas de Produtos: Materiais, Equipamentos Eletromédicos e Produtos para Diagnóstico de Uso in vitro  
+ 
+RESULTADO COMPLEXIDADE  
+ BAIXA COMPLEXIDADE ( 19-31) 
+ MÉDIA COMPLEXIDADE  (32-44) 
+ ALTA COMPLEXIDADE ( 45-57) 
+  
+Anexo I – Guia para avaliação da complexidade de estabelecimentos fabricantes de produtos para a saúde – Procedimento: Planejamento para Verifica ção das Boas Pr áticas de Fabrica ção de 
+Produtos para a Sa úde com Base n o Risco S anitário Associado  - POP -O-GVS-CFMPS-016 – Rev. 5-AN-I-0. 
+Página 3 de 5  
+  
+ 
+Referências de Cálculo para a Diversidade de Tecnologias (Linha 3)  Materiais Médicos  Tecnologias  Exemplos de produtos  
+✓ Produtos implantáveis (exceto implan tes 
+odont ológicos)   Implantes cardiovasculares não -ativos  
+ Implantes ortopédicos não -ativos  
+ Implantes para tecidos moles não -ativos  
+✓ Produtos destinados ao tratamento de lesões   Band agens  
+ Material de sutura  
+ Outros  
+✓ Produtos para uso odontológico   Instrumentais para uso odontológico  
+ Implantes odontológicos  
+ Materiais diversos  
+✓ Materiais  em ge ral  Materiais para anestesia, emergência e cuidado intensivo  
+ Materiais para injeção, infusão, transfusão e diálise  
+ Materiais para uso em ortopedia ou reabilitação  
+ Materiais p ara us o oftalmo lógico  
+ Instrumentais em geral  
+ Produtos destinados a contracepção  
+✓ Outros materiais médicos   Especificar : 
+ 
+ 
+  
+Anexo I – Guia para avaliação da complexidade de estabelecimentos fabricantes de produtos para a saúde – Procedimento: Planejamento para Verifica ção das Boas Pr áticas de Fabrica ção de 
+Produtos para a Sa úde com Base n o Risco S anitário Associado  - POP -O-GVS-CFMPS-016 – Rev. 5-AN-I-0. 
+Página 4 de 5  
+  
+ 
+Equipamentos Eletromédicos não -implantáveis  ✓ Dispositivos para monitorame nto  Equipamentos para monitoramento de parâmetros fisiológicos  
+✓ Dispositivos de diagnóstico por imagem  - 
+✓ Dispositivos para terapias por radiação e 
+termoterapia   Equipamentos que utilizam radiação  
+ Equipam entos par a termoterapia  
+ Equipamentos para Litotripsia  
+✓ Equipamentos eletromédicos não -implantáveis em 
+geral   Equipamentos para circulação extracorpórea ou infusão  
+ Equipamentos para terapia resp iratór ia, oxige nioterapia, e 
+anestesia por inalação  
+ Equipamentos para estimulação ou inibição  
+ Equipamentos para cirurgia  
+ Equipamentos para uso oftalmológico  
+ Equipamentos para uso o dontol ógico  
+ Equipamentos para desinfecção e esterilização  
+ Equipamentos para reabilitação e próteses ativas  
+ Equipamentos destinados ao posicionamento e transporte do 
+paciente  
+ Softwa res 
+✓ Equipamen tos para diagnóstico de uso in vitro  - 
+✓ Outros equipamentos eletromédicos  - 
+  
+Anexo I – Guia para avaliação da complexidade de estabelecimentos fabricantes de produtos para a saúde – Procedimento: Planejamento para Verifica ção das Boas Pr áticas de Fabrica ção de 
+Produtos para a Sa úde com Base n o Risco S anitário Associado  - POP -O-GVS-CFMPS-016 – Rev. 5-AN-I-0. 
+Página 5 de 5  
+  
+ 
+Equipamentos 
+Eletromédicos implantáveis  ✓ Equipamentos para estimulação ou inibição  - 
+✓ Equipamentos que infundem drogas ou outras 
+substâncias  - 
+✓ Equipamentos q ue sub stituem f unções de órgãos  - 
+✓ Outros equipamentos eletromédicos implantáveis  - Produtos para 
+Diagnóstico de 
+uso in vitro  
+✓ Reagentes, calibradores e materiais de controle para 
+Diagnóstico de uso in vitro  - Produtos 
+combinados  
+✓ Produtos para Saúde que incorp orem outr as 
+tecnologias ou substâncias específicas   Produtos para saúde que contenham medicamentos  
+ Produtos para saúde que tenham matéria prima de origem animal  
+ Produtos para saúde que con tenham  substânc ias absorvíveis  
+ 

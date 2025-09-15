@@ -1,0 +1,806 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+1/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+1. INTRODUÇÃO  
+O compartilhamento e o fluxo de informações entre os integrantes do Sistema 
+Nacional de Vigilância Sanitária (SNVS) proporcionam a harmonização das ações de 
+vigilância sanitária.  
+ 
+2. OBJETIVO  
+Definir o fluxo de informações n a GVSPSS  relaci onado:  
+ Aos relatórios de inspeção e reinspeção;  
+ Aos relatórios de inspeção investigativa e seus desdobramentos;  
+ Às medidas administrativas de interesse sanitário (autos de infração sanitária, 
+interdição cautelar, suspensão, interdição de linhas fabris e /ou empresas, de 
+imposição de penalidade e das ações de recolhimento);  
+ Às solicitações , feitas pela Anvisa,  de esclarecimento s em relação aos relatórios de 
+inspeção/reinspeção e suas respectivas respostas;  
+ Aos planos de ações corretivas de estabeleciment os classificados “em exigência” e 
+“insatisfatório”, quando de inspeção conjunta;  
+ Às avaliações do cumprimento das ações corretivas de estabelecimentos 
+classificados “ em exigência” e “insatisfatório” , quando de inspeção conjunta;  
+ Aos cronogramas de inspeç ão sanitária elaborados de acordo com os 
+procedimentos de planejamento  de inspeção com base no risco . 
+ 
+3. ABRANGÊNCIA  
+Integrantes do GVSP SS/Suvisa  responsáveis pelas atividades de inspeção e 
+fiscalização sanitária.  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+2/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+4. REFERÊNCIAS  
+ Lei nº 6437/1977. Conf igura infrações à legislação sanitária federal, estabelece 
+as sanções respectivas, e dá outras providências.  
+  Instrução Normativa nº 32/2019. Dispõe sobre os procedimentos, fluxos, 
+instrumentos e cronograma relativos ao cumprimento, pelos estados, Distrito  
+Federal e municípios, dos requisitos para delegação da inspeção para 
+verificação das Boas Práticas de Fabricação de fabricantes de insumos 
+farmacêuticos ativos, produtos para a saúde de classe de risco III e IV e 
+medicamentos, exceto gases medicinais, par a fins de emissão da Autorização 
+de Funcionamento e do Certificado de Boas Práticas de Fabricação.  
+ Instrução Normativa - IN n° 118, de 10 de fevereiro de 2022. Altera a Instrução 
+Normativa - IN nº 32, de 12 de abril de 2019, em observância ao Decreto nº 
+10.139, de  28 de novembro de 2019.  
+ POP -O-GVSP SS-005 - Condução de Inspeção.  
+ POP -O-GVSP SS-006-Elaboração de Relatório de Inspeção de Importadora, 
+Distribuidora, Armazenadora e/ou Transportadora de Produtos sujeitos a 
+Vigilância Sanitária.   
+ POP -O-GVSP SS-CFMPS -014- Elaboração de Relatório de Inspeção em 
+Fabricantes, Importadoras Distribuidoras e Armazenadoras de Produtos para 
+Saúde.  
+ POP -O-GVSP SS-CFMPS -016-Planejamento de Inspeções para Verificação 
+das Boas Práticas de Fabricação de Produtos para a Saúde com Bas e no 
+Risco Sanitário  Associado .  
+ POP -O-GVSPSS -CFMPS -015-Categorização de não conformidades e 
+classificação de estabelecimentos fabricantes de produtos para saúde quanto 
+ao cumprimento das boas práticas e determinação do risco regulatório.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+3/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+  POP -O-SNVS -003, Revisão 5. Fluxo das Informações de Vigilância Sanitária 
+Relacionadas aos Fabricantes, Distribuidores e Importadores de Produtos para 
+Saúde, Medidas Administrativas e Acompanhamento de Ações.  
+ 
+5. DEFINIÇÕES  
+Para efeito deste procedimento aplicam -se as seg uintes definições:  
+ Inspeção investigativa : inspeção realizada com foco na avaliação de uma ou 
+mais queixas técnicas recebidas, com objetivo de obter indícios ou provas que 
+confirmem ou descartem suspeitas de irregularidades de produtos, de modo a 
+embasar a adoção de medidas sanitárias cabíveis;  
+ Plano de ação : Plano de trabalho elaborado pelo estabelecimento 
+contemplando as propostas de ações corretivas com prazos para a dequação 
+das não conformidades.  
+ 
+6. SÍGLAS E ABREVIATURAS  
+ Anvisa: Agência Nacional de Vigilância Sanitária ; 
+ BPDA: Boas Práticas de Distribuição e Armazenagem ; 
+ BPF: Boas Práticas de Fabricação ; 
+ CFMPS: Coordenação de  Fiscalização , Monitoramento  de Medicamentos e 
+Produtos para Saúde;  
+ GVSP SS: Gerência de Vigilância Sanitária de Produtos  e Servi ços de Saúde ; 
+ PAS: Processo Administrativo Sanitário;  
+ POP: Procedimento Operacional Padrão ; 
+ SNVS : Sistema Nacional de Vigilância Sanitária ; 
+ Visa: Vigilância Sanitária ;  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+4/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+ Visas: Órgãos de Vigilâncias Sanitárias Estaduais, Municipais e do Distrito 
+Federal (DF) ; 
+ Suvisa: Superintendência de Vigilância em Saúde.  
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade dos gestores e 
+técnicos das áreas de inspeção e fiscalização d a GVSP SS/CFMPS .  
+ 
+8. PRINCIPAIS PASSOS  
+8.1.  Do canal padr onizado para o  envio de rela tórios de inspeção , reinspeção , 
+fiscalização  para Produtos para Saúde.   
+O fluxo padronizado no SNVS para o envio de relatórios de inspeção, reinspeção ou 
+fiscalização para produtos para saúde deve ser realizado no Sistema Eletrô nico de 
+Informações da Anvisa – SEI Anvisa, por meio do peticionamento eletrônico, nas suas 
+modalidades “novo” ou “intercorrente”.  
+Para que o peticionamento eletrônico no Sistema SEI Anvisa seja possível entre as 
+partes, as Visas devem providenciar o cadas tro das autoridades sanitárias que devem 
+fazer a transmissão e troca de informações referentes aos relatórios citados junto à  
+Anvisa, como “Usuário Externo” no SEI.  
+O número de usuários externos cadastrados pelas Visas não possui limitação, 
+podendo ser cad astradas todas as autoridades sanitárias que estejam envolvidas com 
+o fluxo.   
+As diretrizes de cadastro como “Usuário Externo” no sistema SEI Anvisa estão 
+disponíveis  em: 
+https://sei.anvisa.gov.br/sei/controlador_externo.php?acao=usuario_externo_avisar_c
+adastro&id_orgao_acesso_externo=0 . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+5/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+Uma vez realizado o cadastro, as diretrizes específicas quanto ao peticionamento 
+novo ou q uanto ao peticionamento intercorrente são dadas no Manual do Usuário 
+Externo SEI -Anvisa, especificamente em sua seção 5 – Peticionamento Eletrônico.  
+O Manual do Usuário Externo SEI -Anvisa pode ser acessado em :  
+https://www.gov.br/anvisa/pt -br/sistemas/sei , podendo também o arquivo ser obtido 
+diretamente em https://www.gov.br/anvisa/pt -br/sistemas/sei/arquivos/manual -do-
+usuario -externo -sei-anvisa.pdf  
+NOTA 1:  Caso as Visas possuam SEI instalado e em barramento com a Anvisa, o 
+cadastro como usuário externo torna -se desnecessário, sendo as comunicações 
+realizadas diretamente do SEI -Visas para o SEI -Anvisa. Adicionalmente o tipo de 
+processo para envio de ve ser adaptado em relação às possibilidades existentes.  
+ 
+8.2. Do envio de relatórios de inspeção, reinspeção, fiscalização para produtos 
+para saúde  
+Os relatórios de inspeção e reinspeção para verificação do cumprimento dos 
+requisitos técnicos vigentes de boas práticas de fabricação de produtos para saúde, 
+os relatórios de fiscalização e as cópias das medidas administrativas adotadas pela 
+equipe inspetora para estes mesmos estabelecimentos, devem ser encaminhados à 
+Anvisa, via SEI -Anvisa, pelas Vigilâncias Sanitárias Estaduais e do Distrito Federal, 
+podendo ser esse envio delegado pelo estado ao município, respeitadas as 
+pactuações existentes.  
+ 
+NOTA 2 : Relatórios destinados à emissão de Autorização de Funcionamento e 
+relatórios destinados à concessão/renovaç ão de CBPDA para produtos para saúde 
+NÃO DEVEM  ser enviados via SEI -Anvisa. O envio destes é realizado pelas 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+6/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+empresas e o peticionamento ocorre conjuntamente à petição da Autorização de 
+Funcionamento ou  Certificação de Boas Práticas (CBPDA), como parte do processo.  
+O agrupamento dos relatórios de inspeção, reinspeção e fiscalização, juntamente com 
+as medidas administrativas decorrentes destas ações, devem ocorrer  por CNPJ do 
+estabelecimento alvo da ação no sistema SEI -Anvisa. Destarte, todos os relatórios d e 
+um mesmo estabelecimento, devem ser agrupados em um processo único no sistema 
+SEI-Anvisa.  
+Para que a organização exigida no parágrafo anterior ocorra, o primeiro relatório 
+enviado pelas Visas de um estabelecimento qualquer deve ser remetido como 
+Peticion amento Novo e todos os relatórios subsequentes daquele estabelecimento, 
+devem ser remetidos como Peticionamento Intercorrente , observando o  número do 
+processo do peticionamento original.  
+Para tanto, as diretrizes de protocolo no sistema SEI -Anvisa para Pe ticionamento 
+Novo (primeiro relatório enviado para o estabelecimento nas condições deste novo 
+procedimento) estão descritas no Quadro 1. As diretrizes de protocolo no sistema 
+SEI-Anvisa para Peticionamento Intercorrente (todos os demais relatórios 
+subseque ntes do mesmo estabelecimento) estão descritas no Quadro 2.  
+ 
+NOTA 3:  Os conceitos de empresa e estabelecimentos não devem ser confundidos. 
+Uma mesma empresa pode ter diferentes estabelecimentos, portanto, terá quantos 
+processos no SEI -Anvisa quantos forem seus estabelecimentos. Estabelecimentos 
+diferentes são enviados em processos diferentes no sistema SEI -Anvisa.  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+7/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+Quadro 1 – Diretrizes de protocolo no sistema SEI -Anvisa para Peticionamento Novo (Primeiro  
+relatório de inspeção, reinspeção ou fiscalização  de estabelecimentos fabricantes de produtos  
+para saúde, encaminhado pelas diretrizes deste novo procedimento).  
+Categoria de Peticionamento  Selecionar :  “Peticionamento Novo”  
+Tipo de Processo  Selecionar : Inspeção Sanitária: Certificado de Boas Práticas de  
+Produtos para a Saúde  
+Especificação  Codificar como : VISA/UF/Tipo de Relatório/Data do 
+Relatório/Empresa  
+Onde UF representa a sigla do estado do órgão que envia o 
+Relatório  
+Onde Tipo de Relatório deve ser Inspeção, Reinspeção ou 
+Fiscalização de  
+acordo com  a situação.  
+Onde Data do Relatório é a data de início da inspeção objeto do 
+envio  
+Onde Empresa é o segundo nome da Razão Social.  
+Interessado  Selecionar : “Pessoa Jurídica”.  
+Informar dados da empresa responsável pelo produto.  
+Documento Principal  Fazer Upl oad do Relatório de Inspeção, Reinspeção ou  
+fiscalização objeto  do envio  
+Tipo de Documento  Selecionar   “Relatório”  
+Nível de Acesso  Selecionar  “Restrito” com justificativa “Documento Preparatório”  
+Formato  Selecionar  “Digitalizado”  
+Documentos  Complement ares Não aplicável  
+ 
+NOTA 4:  O protocolo por Peticionamento Novo de relatórios de inspeção  deve gerar, 
+por parte da Anvisa em sua respectiva coordenação responsável, a imediata 
+concessão de  acesso ao processo gerado no SEI para visualização, a todos os 
+gestores do órgão  estadual respectivo que estejam corretamente informados como  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+8/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+tal no cadastro de  gestores da CGPIS e devidamente cadastrados como “usuários 
+externos” no SEI.  
+ 
+Quadro 2 – Diretrizes de protocolo no sistema SEI -Anvisa para Peticionamento In tercorrente  
+(Relatórios subsequentes de inspeção, reinspeção ou fiscalização de estabelecimentos  
+fabricantes de produtos para saúde, encaminhado pelas diretrizes deste novo procedimento)  
+Categoria de Peticionamento  Selecionar  “Peticionamento Intercorrente ”. 
+Número do Processo  Informar  Os 17 números do Processo no qual foi realizado o  
+protocolo no sistema SEI -Anvisa do primeiro envio de relatório 
+realizado para este estabelecimento.  
+Documento  Fazer Upload  do Relatório de Inspeção, Reinspeção ou Fiscalizaç ão 
+objeto do envio  
+Tipo de Documento  Selecionar  Relatório  
+Complemento do Documento  Informar  VISA/UF/Tipo de Relatorio /Data do Relatorio  
+Onde UF representa a sigla do estado do órgão que envia o Laudo  
+Onde Tipo de Relatório deve ser Inspeção, Reinspeção  ou 
+Fiscalização  de acordo com a situação.  
+Onde Data do Relatório é a data de início da inspeção objeto do 
+envio.  
+Nível de Acesso  Selecionar  Restrito com justificativa  Documento Preparatório  
+Formato  Selecionar  Digitalizado  
+ 
+Todos os documentos integrante s da ação de inspeção, quer sejam  relatórios, 
+anexos,  autos, termos, medidas, publicações, formulários, devem ser protocolados 
+como envio  único no Sistema SEI -Anvisa tanto para o Peticionamento Novo  como 
+para o  Peticionamento Intercorrente , portanto, a  condensação prévia destes 
+documentos em  um único PDF é necessária.  
+Imediatamente após o envio pela modalidade de Peticionamento Novo, a Vigilância  
+Sanitária recebe o número de protocolo, que corresponde ao número do Processo.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+9/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+Para o Peticionamento Interc orrente, o número do processo no sistema SEI -Anvisa  
+permanece o mesmo.  
+ 
+8.3 Dos prazos de envio dos relatórios de inspeção e reinspeção de BPF e 
+BPDA.   Os prazos aplicáveis estão dispostos no Quadro 3.  
+Quadro 3 – Prazos de envio dos relatórios de inspeção e reinspeção.  
+Relatório   Prazo  
+Relatórios de inspeção ou reinspeção de fabricantes que  
+demandem a adoção de medidas preventivas de  
+interesse sanitário em âmbito nacional.  72h após entrega à empresa  
+Relatórios de inspeção ou reinspeção de distribuidores e  
+importadores que demandem a adoção de medidas  
+preventivas de interesse sanitário em âmbito nacional.  72h após a entrega à empresa  
+Demais relatórios.  10 dias úteis após entrega à 
+empresa  
+ 
+Para a finalidade de certificação de boas práticas, o relatório de  inspeção de  
+fabricantes  deve ter validade estipulada de acordo com a frequência de inspeção 
+determinada   conforme versão vigente do procedimento de planejamento de inspeção 
+com base no   risco POP -O-GVSPSS -CFMPS - 016 -Planejamento de Inspeções para 
+Verific ação das Boas Práticas de Fabricação de Produtos para a Saúde com Base no 
+Risco Sanitário  Associado , versão vigente  (POP -O-SNVS -017).  
+Para efeito da validade disposta acima, os relatórios de inspeção devem estar  
+acompanhados dos respectivos anexos do proc edimento  POP -O-GVSPSS -CFMPS - 
+016, que  estabelecem a complexidade, a criticidade (quando aplicável), o índice de 
+risco e a  frequência de inspeção do estabelecimento . Caso não sejam enviados os 
+anexos do procedimento citado, deve  ser aplicado um prazo  de va lidade de 18 
+meses para relatórios de inspeção de fabricantes de produtos para a   saúde.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+10/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+No caso de relatórios de inspeção de distribuidoras e/ou importadoras de produtos 
+para  saúde, deve ser aplicado um prazo de validade de 48 meses.  
+ 
+NOTA 5:  A análise d os relatórios de inspeção com conclusão insatisfatória ou com 
+adoção de medidas preventivas de interesse sanitário que requeiram ação em âmbito 
+nacional pela Anvisa não deve seguir a ordem cronológica de entrada, tendo estes 
+prioridade de análise sobre os demais.  
+ 
+8.4 Dos prazos de envio dos relatórios de inspeção investigativa.  
+Os prazos aplicáveis estão dispostos no Quadro 4.  
+Quadro 4 – Prazos de envio dos relatórios de inspeção investigativa.  
+Relatório  Prazo  
+Relatórios de inspeção investigativa que dema ndem a 
+adoção de medidas preventivas de interesse sanitário em  
+âmbito nacional.  72h após entrega à empresa  
+Demais relatórios de inspeções investigativas.  10 dias úteis após a entrega à empresa  
+As cópias das medidas administrativas adotadas pela equipe in spetora, (com a 
+ciência de entrega para empresa), como autos e termos, devem ser digitalizados e 
+anexados ao relatório de inspeção ou documento pertinente para serem 
+encaminhados à Anvisa.  
+ 
+8.5 Do recebimento, triagem e cadastro dos relatórios por parte da  Anvisa.  
+A caixa de Entrada do SEI -Anvisa deve ser triada diariamente pelas pessoas 
+delegadas, sempre no início e no fim da jornada de trabalho, visando a garantia da 
+temporalidade  das ações derivadas dos relatórios de inspeção recebidos.  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+11/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+8.6 Das solicita ções de esclarecimento em relação aos relatórios de 
+inspeção/reinspeção.  
+Conforme disposto na Instrução Normativa nº 32/2019 e suas alterações, não são 
+passíveis de esclarecimento, os relatórios elaborados pelas vigilâncias sanitárias com 
+a competência de inspeção delegada.  
+Sendo assim, devem ser emitidas solicitações de complementação, apenas quando 
+os dados faltantes impossibilitarem a produção dos efeitos administrativos devidos ao 
+relatório recebido.  
+Nestes casos, a Anvisa deve requerer por e -mail no si stema SEI -Anvisa, as 
+informações necessárias à produção dos efeitos do relatório.  
+O órgão de vigilância sanitária deve responder ao que foi requisitado no prazo de 20 
+dias úteis.  
+ 
+8.7 Dos planos de ação.  
+Para todas as inspeções em que o estabelecimento ins pecionado for classificado 
+como “em exigência” ou “insatisfatório”, a Vigilância Sanitária responsável pela 
+inspeção deve notificar a empresa quanto à necessidade de apresentação de plano 
+de ação corretiva ou evidências da adequação das não conformidades n o prazo 
+máximo de 15 dias úteis após a entrega do relatório.  
+No caso de inspeções conjuntas, o protocolo do plano de ação corretiva deve ser 
+realizado na autoridade competente. A manifestação decorrente da análise do plano 
+de ação corretiva deve ser realiz ada de forma conjunta.  
+A apresentação do plano de ação corretiva para estabelecimentos classificados como 
+“insatisfatórios” não se aplica para áreas interditadas.  
+O plano de ação corretiva recebido dever ser analisado pela autoridade competente 
+com manifes tação à empresa em até 20 dias úteis após seu recebimento.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+12/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+Em caso de indeferimento dos prazos ou das ações propostas, os pontos de 
+discordância devem ser informados quando da manifestação à empresa, devendo 
+esta apresentar nova versão do plano de ação em até 5 dias úteis.  
+Em caso de deferimento do plano apresentado, a Visa responsável deve notificar a 
+empresa para o cumprimento dos prazos e das ações propostas.  
+Para empresas classificadas como “satisfatórias”, a verificação do cumprimento de 
+não conformida des de grau 1 pode ser realizada quando de nova inspeção.  
+ 
+NOTA 6:  Caso não haja evidências de adequação das não conformidades no prazo 
+de até 120 dias após a entrega do relatório, devem ser indeferidas eventuais petições 
+de Certificação existentes na Anvi sa e/ou deve ser cancelado o certificado  de boas 
+práticas vigente.  
+ 
+8.8 Da avaliação do cumprimento das ações corretivas.  
+O protocolo do cumprimento do plano de ações corretivas deve ser realizado na 
+autoridade competente. A avaliação do cumprimento das a ções corretivas pode ser 
+de forma documental e/ou por meio de reinspeção.  
+No caso do descumprimento dos prazos e ações propostas, devem ser adotadas  
+medidas administrativas cabíveis, conforme estabelecido na legislação vigente.  
+ 
+8.9 Dos cronogramas de insp eção sanitária de fabricantes.  
+Os cronogramas de inspeção sanitária devem ser elaborados de acordo com o 
+procedimento de planejamento de inspeção com base no risco POP -O-GVSPSS -
+CFMPS - 016 (fabricantes de produtos para saúde).  
+As Visas estaduais devem dispo nibilizar à Anvisa, caso solicitadas, os cronogramas 
+de inspeção elaborados com base no risco e suas atualizações.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+13/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+9. ANEXOS  
+Não aplicável.  
+ 
+10. HISTÓRICO DE REVISÃO  
+Nº. da 
+Revisão  Item Alterações  
+00 N/A Emissão Inicial  
+ 
+ 
+ 
+01 Cabeçalho  Alteração do nome da Gerência para: Gerência de Vigilância 
+Sanitária de  Produtos e Serviços de Saúde;  
+Alteração da sigla GVSP para GVSPSS e CFM para 
+CMIFMPS.  
+9 Exclusão de recursos necessários.  
+ N/A Revisão sem impacto em 04/2020.  
+ 
+ 
+ 
+ 
+02 Item 8.1  Retirada da previsão de envio de relatórios de CBPDA de 
+produtos para a saúde para fins de certificação em todos os 
+casos.  
+Autorização para o recebimento de e -mail de remetentes 
+particulares.  
+Item 8.2  Alteração do prazo de validade dos relatórios de 
+distribuidoras e/ou imp ortadoras de produtos para a saúde de 
+24 para 48 meses.  
+ 8.1 Inclusão de item contendo as explicações sobre o canal 
+padronizado de envio de relatórios à Anvisa (SEI)  
+ 8.2 8.1 original passa a constar como 8.2, discriminando a forma 
+de envio de relatório s pelo SEI -Anvisa. Excluídas orientações  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+14/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+de envio de relatório via e -mail bpx@anvisa.gov.br (extinto).  
+ 8.3 8.2 original passa a constar como 8.3 sem alterações.  
+03 8.4 8.3 original passa a constar como 8.4 sem alterações  
+ 8.5 8.4 original passa a const ar como 8.5 com orientações para a 
+triagem no Sistema SEI  
+ 8.6; 8.7; 
+8.8;e 8.9  8.5, 8.6, 8.7 e 8.8 originais passam a constar como 8.6, 8.7, 
+8.8 e 8.9  – sem alterações.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitári a de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+  Número:  
+POP -O-GVSPSS -CFMPS -013 Revisão:  
+03 Página: 
+15/11 
+ Vigência:  
+ 04/2022  
+Título : Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidore s e Importadores de Produtos para Saúde, Medidas 
+Administra tivas e Acompanhamento de Ações  
+ 
+ 
+11.   APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+ 
+Elaboraçã o  
+Aparecida Gomes dos 
+Santos Lousa   
+CGQ   
+ 
+Revisão   
+Sander Antonio Pereira 
+da Silva   
+CFMPS   
+ 
+Aprovação   
+Eliane Rodrigues da Cruz   
+GVSPSS  
+  
+ 
+ 
+Assinado de forma 
+digital por 
+APARECIDA GOMES 
+DOS SANTOS LOUSA:61304620182 
+Dados: 2022.04.01 
+11:21:40 -03'00'
+ 
+ 
+ 
+  
+ GOVERNO DO ESTADO DE GOIÁS
+SECRETARIA DE ESTADO DA SAÚD
+FISCAL DE VIGILÂNCIA
+      GVSPSS/ SUVISA/SES/GO
+ 
+ GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚD E 
+DE VIGILÂNCIA  SANITÁRIA  
+SUVISA/SES/GO  Assinado de forma 
+digital por SANDER ANTONIO PEREIRA DA 
+SILVA:87708426120 
+Dados: 2022.04.01 11:44:52 -03'00'
+ 
+GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚDE 
+GERENTE DE VIGILÂNCIA SANITÁRIA 
+GVSPSS/SUVISA/SES/GO  
+Assinado de forma 
+digital por ELIANE 
+RODRIGUES DA 
+CRUZ:78535182187 Dados: 2022.04.04 
+12:12:54 -03'00'

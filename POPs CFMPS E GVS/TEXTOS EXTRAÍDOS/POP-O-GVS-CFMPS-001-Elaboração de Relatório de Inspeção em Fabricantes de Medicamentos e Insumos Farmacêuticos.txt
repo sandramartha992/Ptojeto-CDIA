@@ -1,0 +1,1464 @@
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+1/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ 1. INTRODUÇÃO  
+Este procedimento guia as ações para elaboração de Relatório de Inspeção (RI) de 
+empresas fabricantes de medicamentos, insumos farmacêuticos e produtos biológicos, 
+para padronizar o conteúdo mínimo do relatório.  
+A inspeção é um dos instrumentos  de fiscalização sanitária que permite, aos inspetores 
+integrantes da GVS/CFMPS, verificar ( in loco  ou inspeção por meio remoto) as 
+condições sanitárias, de boas práticas de fabricação e a conformidade de um 
+estabelecimento fabril.  
+ 
+2.  OBJETIVO  
+Orientar sobr e o correto preenchimento do modelo do Relatório de Inspeção para 
+Autorização de Funcionamento (AFE) e do modelo de Relatório de Inspeção para  
+verificação das Boas Práticas de Fabricação de medicamentos, insumos farmacêuticos 
+e produtos biológicos de indústrias fabricantes. Ainda, definir o procedimento de 
+revisão de relatório por  par técnico e os prazos para entrega de RI.   
+ 
+3. ABRANGÊNCIA  
+Integrantes da GVS/CFMPS, responsáveis pelas atividades de inspeção em indústrias 
+fabricantes de medicamentos, insumos farmacêuticos e produtos biológicos  e demais 
+técnicos da GVS, treinados nesta  área.  
+ 
+4. REFERÊNCIAS  
+• Lei Federal nº 6.360/1976. Dispõe sobre a vigilância sanitária a que ficam sujeitos os 
+medicamentos as drogas, os insumos farmacêuticos e correlatos, cosméticos, 
+saneantes e outros produtos, e dá outras providências;  
+•  Decreto Federal nº  8.077/2013. Regulamenta as condições para o funcionamento de 
+empresas sujeitas ao licenciamento sanitário, e ao registro, controle e monitoramento, 
+no âmbito da vigilância sanitária, dos produtos de que trata a Lei nº 6.360, de 23 de 
+setembro de 1976, e d á outras providências;  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+2/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ • POP -O-SNVS -001 - Elaboração de Relatório de  Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos ; 
+•  POP -O-GVS -CFMPS -010 – Categorização de não conformidades, classificação de 
+estabelecimentos quanto ao cumprimento das boas práticas e determinação do risco 
+regulatório, versão vigente;  
+•  POP -O-GVSPSS -CFMPS -011 – Planejamento de  Inspeções, para Verificação das 
+Boas Práticas de Fabricação de Medicamentos e Insumos, com Base no Risco 
+Sanitário Associado, versão vigente;  
+•  POP -O-GVSPSS -CFMPS -012 – Fluxo das Informações de Vigilância Sanitária 
+Relacionadas aos Fabricantes, Distribuido res e Importadores de Medicamentos e 
+Insumos Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações, 
+versão vigente;  
+•  Resolução RDC nº 31/2013 . Aprova o Regulamento Técnico de procedimentos 
+comuns para as inspeções nos estabelecimentos farmacêuti cos nos Estados Partes e 
+conteúdo mínimo de relatórios de inspeção nos estabelecimentos farmacêuticos nos 
+Estados Partes;  
+•  Resolução RDC nº 16/2014. Dispõe sobre os Critérios para Peticionamento de 
+Autorização de Funcionamento (AFE) e Autorização Especial (AE) de Empresas ; 
+•  Resolução RDC n° 166/2017. Dis põe sobre a validação de métodos analíticos e dá 
+outras providências;  
+•  RDC n° 268/ 2019. Dispõe sobre alteração da Resolução da Diretoria Colegiada – 
+RDC nº 234/2018. (revogou a RDC n° 257, de 18 de dezembro de 2018);  
+•  RDC nº 318/2019 – Estabelece os crité rios para a realização de Estudos de 
+Estabilidade de insumos farmacêuticos ativos e medicamentos, exceto biológicos, e dá 
+outras providências;  
+•  Resolução RDC n° 412/2020. Estabelece os requerimentos e condições para a 
+realização de estudos de estabilidade para fins de registro e alterações pós -registro de 
+produtos biológicos e dá outras providências;  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+3/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ •  Resolução RDC nº 497/2021 . Dispõe sobre os procedimentos administrativos para 
+concessão de Certificação de Boas Práticas de Fabricação e de Certificação de Bo as 
+Práticas de Distribuição e/ou Armazenagem;  
+•  Vocabulário Controlado de Formas Farmacêuticas, Vias de Administração e 
+Embalagens de Medicamentos, 1ª edição / Agência Nacional de Vigilância Sanitária, 
+Brasília: Anvisa, 2011;  
+•  Instruções Normativas 35/19,  127/22, 128/22, 129/22, 130/22, 131/22, 132/22, 133/22, 
+134/22, 135/22, 136/22, 137/22, 138/22 e 139/22;  
+•  Resolução RDC nº 654/2022. Dispõe sobre as Boas Práticas de Fabricação de 
+Insumos Farmacêuticos Ativos. (revoga a RDC nº 69/2014);  
+•  Resolução RDC nº 658/2022. Dispõe sobre as Diretrizes Gerais de Boas Práticas de 
+Fabricação de Medicamentos (revoga a RDC nº 301/19);  
+•  RDC nº 53/2015. Estabelece parâmetros para a notificação, identificação e 
+qualificação de produtos de degradação em medicamentos com subst âncias ativas 
+sintéticas e semissintéticas, classificados como novos, genéricos e similares, e dá 
+outras providências;  
+•  Lei Estadual 16.140/2007, alterada pela Lei 22.456, de 08 de dezembro de 2023. 
+Dispõe sobre o Sistema Único de Saúde – SUS, as condições  para a promoção, 
+proteção e recuperação da saúde, a organização, regulamentação, fiscalização e o 
+controle dos serviços correspondentes e dá outras providências;  
+• Lei 20.328/2018, que altera a Lei nº 16.140, de 02 de outubro de 2007, que dispõe 
+sobre o Sis tema Único de Saúde – SUS, as condições para a promoção, proteção e 
+recuperação da saúde, a organização, regulamentação, fiscalização e o controle dos 
+serviços correspondentes;  
+• Lei 22.456/2023, que a ltera a Lei nº 16.140, de 02 de outubro de 2007, que disp õe 
+sobre o Sistema Único de Saúde – SUS, as condições para a promoção, proteção e 
+recuperação da saúde, a organização, regulamentação, fiscalização e o controle dos 
+serviços correspondentes;  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+4/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ •  Lei Estadual nº 13.800/2001. Regula o processo administrativo no  âmbito da 
+Administração Pública do Estado de Goiás;  
+ 
+5. DEFINIÇÕES  
+Para melhor entendimento deste procedimento aplica -se a seguinte definição:  
+Boas Práticas:  abrange um conjunto de medidas que devem ser adotadas a fim de 
+garantir a qualidade sanitária e a conformidade dos produtos com regulamentos 
+sanitários.  
+Estabelecimento/linha(s) de produção classificado como “Cumpre as Boas 
+Práticas de Fabricação”: Estabelecimento/linha(s) de produção onde não foram 
+encontradas NC em relação às normas sanitárias.  
+Estab elecimento/linha(s) de produção classificado como “Cumpre as Boas 
+Práticas de Fabricação com Ação Corretiva”: Estabelecimento/linha(s) de produção 
+onde foram encontradas NC em relação às normas sanitárias. Contudo, tais NC foram 
+corrigidas de maneira adequ ada ou estão sendo gerenciadas por um plano de ação 
+aprovado pela autoridade sanitária, o qual abordou e controlou os riscos de forma 
+eficiente.  
+Estabelecimentos/ linha(s) de produção classificado como “Não cumpre as Boas 
+Práticas de Fabricação”: Estabelec imento/linha(s) de produção onde foram 
+encontradas NC em relação às normas sanitárias e que tais NC não foram corrigidas 
+de maneira adequada ou o plano de ação apresentado não controla os riscos de forma 
+eficiente. A depender do risco ocasiona a adoção de medidas preventivas por parte da 
+autoridade sanitária competente, e/ou indicação desfavorável ao licenciamento 
+sanitário e certificação de boas práticas de fabricação.  
+Medidas preventivas ou cautelares: Medida preventiva é uma providência 
+acautelatória amp arada no art. 6º da Lei 9.782/1999, art. 6º e 7º da Lei 6.360/1976, art. 
+23 da Lei 6.437/1977 e art. 45 da Lei 9.784/1999. Permite a criação de uma situação 
+provisória de segurança diante de um perigo iminente a fim de promover a proteção da 
+saúde da popul ação. As medidas preventivas indicadas por esse procedimento não 
+possuem caráter definitivo, sancionatório nem alberga a inutilização de produtos.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+5/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ Não Conformidade Crítica: Uma NC é considerada “Crítica”: quando resulta ou 
+apresenta um risco significativo de resultar em um produto prejudicial ao paciente. Uma 
+NC Crítica também ocorre quando o fabricante se envolve em fraude, má 
+representação1 ou falsificação de produtos. Além disso, uma NC Crítica pode ser 
+composta por várias NC inter -relacionadas, que indi vidualmente não seriam 
+consideradas críticas, mas juntas representam uma NC Crítica. Geralmente, uma NC 
+Crítica está associada a uma medida preventiva.  
+a) 1má representação (deturpação) pode ser intencional ou não intencional,  
+b) 1 a redação na diretriz PI C/S PI 040 -1 foi escolhida para deixar claro que deturpar os 
+fatos precisa ser intencional para que a deficiência seja considerada crítica.  
+Não Conformidade Maior: Trata -se de uma NC que não fora classificada como crítica, 
+mas resultou, ou pode resultar, e m um produto não conforme com seu registro sanitário, 
+autorização de ensaio clínico, especificações do produto, requisitos farmacopeicos. 
+Também se aplica quando não garante a implementação efetiva das medidas de 
+controle de BPF exigidas, indica um desvio significativo dos termos do registro sanitário 
+ou aponta uma falha na realização de procedimentos adequados para a liberação de 
+lotes. Além disso, pode consistir em várias NC Outras inter -relacionadas, que juntas 
+podem representar uma Não Conformidade Maio r, devendo ser explicadas e relatadas 
+dessa forma.  
+Não Conformidade Outra: Trata -se de uma NC que não se enquadra nas categorias 
+Crítica ou Maior, mas aponta uma inconsistência em relação às Boas Práticas de 
+Fabricação. Uma NC pode ser classificada como Ou tra quando não há informações 
+suficientes para categorizá -la como Crítica ou Maior.  
+Não Conformidade/Deficiência: desvio relacionado com as diretrizes de BPF 
+estabelecidas na legislação sanitária, identificado em inspeção sanitária e 
+documentado no relatór io de inspeção. As NC são categorizadas como Críticas, 
+Maiores e Outras.  
+Produto prejudicial ao paciente: refere -se a um produto que pode representar um 
+risco à saúde, resultando em consequências graves como morte, danos permanentes 15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+6/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ ou temporários, hospita lização ou necessidade de assistência médica devido a 
+condições não previamente identificadas como efeitos adversos.  
+Formulário de Comunicação de Não Conformidades: formulário contendo a lista das 
+não-conformidades detectadas durante a inspeção e entregue ao final da inspeção.  
+Inspeção: verificação do cumprimento das boas práticas em estabelecimentos de 
+produtos sujeitos a VISA.  
+Não Conformidade: desvio relacionado com as diretrizes de BPF estabelecidas na 
+legislação sanitária, identificado em inspeção sani tária e documentado no relatório de 
+inspeção.  
+Relatório de Inspeção: documento formal elaborado pela equipe inspetora que 
+descreve as condições da empresa verificadas durante a inspeção frente as Boas 
+Práticas de Fabricação.  
+Sistema “Sanitary Inspections” : Sistema desenvolvido pela área de Anvisa, 
+responsável pelo gerenciamento de inspeções, equipes inspetoras e pela inspeção da 
+elaboração, controle e arquivo de relatórios de inspeção.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• AMI: Arquivo Mestre do Insumo;  
+• AMP: Arquivo Me stre da Planta;  
+• AE: Autorização Especial;  
+• AFE:  Autorização de Funcionamento de Empresa;  
+• Anvisa:  Agência Nacional de Vigilância Sanitária;  
+• BPF:  Boas Práticas de Fabricação;  
+• CFMPS: Coordenação de Fiscalização e Monitoramento de Medicamentos e Produtos 
+para S aúde;  
+• CNPJ: Cadastro Nacional de Pessoa Jurídica;  
+• CTO: Condição Técnico Operacional;  
+• DCB: Denominação Comum Brasileira;  
+• DCI: Denominação Comum Internacional;  
+• DOU: Diário Oficial da União;  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+7/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ • GVS: Gerência de Vigilância Sanitária;  
+• POP: Procedimento Operacional  Padrão;  
+• NC: Não Conformidade;  
+• SNVS: Sistema Nacional de Vigilância Sanitária;  
+• Suvisa: Superintendência de Vigilância em Saúde;  
+• VISA: Vigilância Sanitária;  
+• VISA’s: Vigilâncias Sanitária Estaduais, Municipais e do Distrito Federal.  
+ 
+7. RESPONSABILIDADES  
+A corr eta aplicação deste procedimento é de responsabilidade dos gestores e técnicos 
+das áreas de inspeção de medicamentos da GVS/CFMPS.  
+ 
+8. PRINCIPAIS PASSOS  
+8.1. Formatação do Relatório de Inspeção  
+Todos os campos do relatório de Inspeção deverão ser numerados e  preenchidos 
+conforme a instruções do Anexo I (Modelo de Relatório de Inspeção Completo) , Anexo 
+II (Modelo de Relatório de Inspeção simplificado) devem contemplar o mesmo padrão 
+de capa e formatação e Anexo VI ( Modelo de Relatório de Inspeção para Autoriza ção 
+de Funcionamento de Empresa (AFE).  
+A formatação dos documentos deve observar as orientações a seguir. A padronização 
+de fonte e parágrafos, deve ser realizada conforme o Quadro  1. 
+Quadro 1 – Padronização de fonte e parágrafo  para documentos da GVS.  
+Parâmetro  Padronização  
+Texto Fonte: Arial 
+Tamanho da fonte  10 
+Espaçamento entre linhas  1,5 
+Espaçamento entre parágrafos  0 pt (antes e depois)  
+ 
+Quadro  2 – Configuração de Página  
+Parâmetro  Padronização  
+Margem Superior  2,5 cm  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+8/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+Margem esquerda  3 cm 
+Margem inferior  1,75 cm  
+Margem direita  1,5 cm  
+Medianiz  0 
+Posição da Medianiz  Esquerda  
+ 
+A formatação dos relatórios de reinspeção segue a mesma formatação acima, 
+devendo -se, após a descrição da inspeção, destacar o item ‘ Reinspeção”  em negrito e 
+itálico, segui do de dois pontos. O texto de reinspeção (sem negrito, apenas itálico) 
+inicia -se na linha seguinte e deverá estar separado do texto de inspeção, por um 
+espaço.  
+As páginas do Relatório deverão ser numeradas iniciando pela capa utilizando o 
+formato Página X de Y.  
+ 
+Nota 1 : No rodapé do relatório deve constar apenas a numeração das páginas 
+conforme modelo descrito acima, não devendo conter nenhuma informação de anexo 
+de procedimentos da GVS.  
+ 
+Os modelos de relatórios contemplando a formatação acima, com  modelo de capa e o 
+conteúdo mínimo que deve conter em cada item (em vermelho e negrito), estará 
+disponível no AVA -SUVISA.  
+ 
+Nota 2 : Nas inspeções com participação de mais de um ente do SNVS, inserir na capa 
+do relatório a logo da outra instituição.  
+ 
+Nota 3 : O rela tório de Inspeção de Empresas Fabricantes de Medicamentos e Insumos 
+Farmacêuticos,  será revisado pelo “PAR TÉCNICO”, conforme previsto no POP -O-
+GVS -005 – Condução de Inspeção, versão vigente.  
+ 
+8.2. Da Aplicabilidade dos Modelos de Relatório.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+9/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+8.2.1. Anexo I  – Modelo de Relatório de Inspeção Completo  
+O Anexo I se aplica:  
+• Na primeira inspeção para linha produtiva para verificação sistemática das Boas 
+Práticas de Fabricação.  
+• Na primeira inspeção para verificação da capacidade da linha para produção em 
+escala co mercial. Neste caso, apenas as disposições dadas pelos parágrafos únicos 
+dos Art. 15 e 31 da RDC nº 497/2021.  
+ 
+Nota 4:  Complementarmente, outros campos do Anexo I, podem ser utilizados pelos 
+inspetores, conforme necessidades determinadas, durante a inspeçã o, não ficando 
+estes, restritos ao determinado acima.  
+ 
+8.2.2. Anexo II  – Modelo de Relatório de Inspeção Simplificado  
+O Anexo II se aplica:  
+• Quando a empresa tiver sido avaliada anteriormente, para a mesma linha com o uso 
+do Anexo I.  
+• Quando há ampliação de linhas farmacêuticas/ formas farmacêuticas em que seja 
+possível a descrição das mudanças no campo alterações de maior relevância de cada 
+seção no modelo de relatório.  
+ 
+8.2.3. Anexo VI - Modelo de Relatório de Inspeção para Autorização de 
+Funcionamento de E mpresa (AFE).  
+O Anexo VI se aplica apenas na Autorização de Funcionamento da Empresa para 
+liberação do Alvará Sanitário, sendo este , antes da inspeção para verificação das 
+condições Técnicas Operacionais (CTO).  
+ 
+8.3 Instruções Gerais de Preenchimento  
+8.3.1 Anexo I e II  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+10/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ O preenchimento dos campos disponíveis deve seguir as orientações de 
+preenchimento constantes no Anexo I ou II, e estas orientações devem ser apagadas 
+na edição do RI.  
+Nos casos em que os inspetores julguem importante descrever outras informa ções ou 
+componentes de BPF que não estejam previstos nos modelos, pode -se ser 
+acrescentado os relatos nos campos correspondentes ao assunto em pauta.  
+Caso algum quadro do modelo simplificado (Anexo II) não seja preenchido, deverá ser 
+escrito “Não aplicável ”. 
+Os itens do Anexo II são divididos em: documentos avaliados, alterações de maior 
+relevância e descrição das NC.  
+No campo de documentos avaliados deve -se preencher a ordem em que os 
+documentos foram avaliados, o código do documento, seu título (incluind o-se a data de 
+emissão do documento se for relevante) e versão.  
+No campo de descrição de alterações de maior relevância devem ser descritas as 
+alterações que foram realizadas nos documentos avaliados desde a última inspeção 
+realizada. As alterações rotine iras, como a revisão e aperfeiçoamento de 
+procedimentos, não devem ser relatadas. O título e a versão dos documentos também 
+devem ser preenchidos nesse campo.  
+ 
+8.3.2 Anexo lll  
+O preenchimento do Anexo III é aplicável para inspeção de novas linhas produtiva s ou 
+novas formas farmacêuticas em escala comercial, quando os estabelecimentos já 
+tiveram sido autorizados, licenciados e em funcionamento.  
+No caso de inspeções em estabelecimentos interditados não cabe o preenchimento e 
+envio do Anexo III. Ou seja, as NC  devem ser descritas devidamente no corpo do 
+relatório de inspeção e quando houver apresentação de plano de ação para as NC, a 
+avaliação das ações deve indicar a desinterdição quando houver evidências da 
+eliminação ou mitigação dos riscos sanitários que le varam à interdição.  
+No caso de inspeções em estabelecimentos  novos (in ício das atividades ) para AFE/ 
+liberação do Alvará Sanitário não cabe o preenchimento e envio do Anexo III.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+11/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ Os documentos verificados que forem citados ao longo do relatório de inspeção devem 
+ser referenciados cont endo no mínimo o código, título, versão/revisão e data de 
+aprovação. As iniciais de cada inspetor para identificação de autoria de trechos do 
+relatório podem ser usadas na etapa de elaboração, podendo ser retiradas durante a 
+revisão pelo par técnico.  
+Quan do forem realizadas inspeções conjuntas entre Anvisa e Visas, o formato do 
+relatório internalizado pelo estado deve ser utilizado.  
+ 
+8.3.3 - Anexo Vl:  
+O preenchimento do  Anexo VI se aplica apenas na Autor ização de Funcionamento da 
+Empresa para liberação do Alvará Sanitário  e deve seguir as orientações de 
+preenchimento constantes no Anexo Vl, e estas orientações devem ser apagadas na 
+edição do RI. No caso de inspeções em estabelecimentos para AFE/ liberação  do 
+Alvará Sanitário não cabe o envio do Anexo lll. 
+ 
+8.4. Das Instruções de preenchimento do Relatório Via Sistema Sanitary 
+Inspections   
+O sistema Sanitary Inspections, apres enta inúmeras vantagens em relação ao 
+tradicional preenchimento dos relatórios de inspeção via modelos em Microsoft Word . 
+Além do preenchimento autoguiado, o sistema também possibilita o gerenciamento das  
+equipes inspetoras e das próprias inspeções, portan to, o SNVS recomenda o 
+preenchimento dos relatórios de inspeção diretamente neste sistema.  
+ 
+Nota 5: O uso do sistema Sanitary Inspections é opcional, podendo ser substituído pelo  
+modelo tradicional ou por outros sistemas existentes no SNVS.  
+ 
+8.4.1. Do Ac esso ao Sistema Sanitary Inspections   
+Os relatórios de inspeção (Anexo I e II) estão disponíveis para preenchimento no 
+sistema Sanitary Inspections https://appinspecaosanitariapdprod 02.azurewebsites.net/home   
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+12/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ Os usuários externos à Anvisa devem acessar o sistema utilizando -se do e -mail 
+cadastrado conforme o cadastro de inspetor (Anexo VI, do PROG -GVS -001). Os 
+usuários da Anvisa devem acessar o sistema com seus dados de login da rede.   
+8.4.2. Da criação de inspeções no Sistema Sanitary Inspections  
+A criação de novas inspeções no sistema Sanitary Inspections somente é possível aos  
+gestores que estejam cadastrados na CGPIS/GGFIS, com perfil de gestores deste  
+sistema (para solicitar o ca dastro, enviar e -mail para cgpis@anvisa.gov.br).  
+Somente estes possuem também a permissão de convocar inspetores para as 
+inspeções que foram cadastradas.  
+Para a criação de uma nova inspeção , o gestor deve acessar o sistema, incluir o 
+CNPJ ou cadastro úni co da empresa internacional ou a razão social do 
+estabelecimento e selecionar o ícone “+ Nova Inspeção”.  
+A figura 1 representa as informações requisitadas na tela quando da seleção do ícone 
+“+ Nova Inspeção”.  
+ 
+ 
+Figura 1 – Tela do sistema Sanitary Inspect ions relativa ao cadastro de uma nova inspeção  
+ 
+No item “ Tipo da inspeção :” o gestor deve selecionar a categoria do produto da  
+inspeção.  
+No item “ Data Inicial :” o gestor deve selecionar a data planejada para o primeiro dia da  
+inspeção.  
+No item “ Data Fina l:” o gestor deve selecionar a data planejada para o último dia da  
+inspeção.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+13/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ No item “ Alocar inspetores :” o gestor deve selecionar os inspetores que serão parte  
+da equipe inspetora.  
+ 
+Nota 6 : Somente os inspetores devidamente cadastrados no SNVS, conforme  o Anexo 
+VI, do PROG -GVS -001, versão vigente e qualificados estão disponíveis para a 
+alocação na inspeção.   
+ 
+No item “Logo do Órgão de Vigilância Sanitária” o gestor tem a possibilidade de incluir,  
+via upload, a logo utilizada por seu órgão nos relatórios  de inspeção, para que este no  
+momento da geração do relatório seja utilizado pelo sistema.  
+ 
+8.4.3. Do Preenchimento dos RI no Sistema Sanitary Inspections  
+Após a criação da inspeção pelo gestor da unidade conforme diretrizes do item anterior, 
+o relatório  da referida inspeção pode ser criado pelos inspetores convocados para esta.  
+A criação do relatório de inspeção deve ser realizada por meio da seleção do ícone  
+“Criar” e da escolha da opção “Relatório de Inspeção”, conforme ilustrado na figura 2.  
+ 
+ 
+Figur a 2 – Seleção do ícone “Criar” e a escolha da opção “Relatório de Inspeção”  
+ 
+Após a criação do relatório, as orientações de preenchimento de cada campo são  
+automaticamente mostradas pelo sistema, ao passo que, quando do início do  
+preenchimento de um campo,  estas são excluídas pelo próprio sistema. O primeiro 
+campo disponível para preenchimento é o referente às informações sigilosas.  
+ 
+Nota  7: O campo de informações sigilosas deve ser preenchido quando houver 
+informações da inspeção a serem compartilhadas ou  transmitidas apenas entre as   15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+14/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ vigilâncias sanitárias. A empresa não tem acesso às informações deste campo e seu  
+conteúdo não é exportado quando da geração do relatório.  
+Os campos de “atividades licenciadas” e “informações da empresa” são  
+automaticamente preenchidos pelo sistema, com as informações existentes no sistema  
+DATAVISA, entretanto, a edição destes campos permanece como opcional aos  
+inspetores.  
+No caso de divergências entre o preenchido automaticamente pelo sistema e o 
+informado pela empresa para  as atividades licenciadas e para as informações gerais, 
+cabe ao inspetor solicitar à empresa que corrija seu cadastro junto à área de 
+autorização de funcionamento da Anvisa.  
+Listas, quadros ou tabelas podem ser preenchidos diretamente no sistema ou por m eio 
+da exportação da planilha modelo quando esta funcionalidade estiver disponível.  
+Caso o inspetor opte pela exportação da planilha modelo, o preenchimento se dará no 
+editor de planilhas do seu computador, acrescentando celeridade ao processo. Ao final 
+do preenchimento, o inspetor deve importar esta planilha modelo ao sistema, que  
+automaticamente coloca as informações postas na tabela ou lista correspondente à  
+planilha.  
+Todos os campos do relatório são opcionais, entretanto, os campos de seleção por lista  
+fechada ou os campos numéricos têm o preenchimento recomendado, para que seja 
+possível construir um histórico de informações na empresa.  
+Os campos abertos, ou seja, aqueles em que o inspetor faz a entrada de texto livre, 
+não possuem limitações de tamanho  de texto, entretanto, caracteres especiais, como 
+os presentes em idiomas não latinos não devem ser utilizados, pois podem ocasionar 
+falhas de exportação do relatório em PDF.  
+Caso os inspetores julguem importante contemplar outras informações, ou mesmo 
+outros componentes de BPF que não estejam descritos no modelo, tais informações 
+podem ser acrescentadas nos campos correspondentes ao assunto em pauta.  
+Para o preenchimento do Anexo II, os documentos verificados que forem citados ao 
+longo do relatório de ins peção devem ser referenciados, contendo, no mínimo, o código, 
+versão/revisão, título e data de aprovação.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+15/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ O sistema armazenará os dados incluídos por cada inspetor, não sendo necessário  
+incluir as iniciais dos inspetores para identificação de autoria de t rechos do relatório.  
+A inclusão de anexos se faz ao final do relatório por meio da seleção do ícone “Importar  
+arquivos” ou por meio da seleção do arquivo e seu arraste e soltura até o campo “clique  
+ou arraste os arquivos para fazer upload”, conforme Figu ra 3. Não existem limitações  
+quanto ao número de anexos.  
+ 
+ 
+Figura 3 – Ícone do sistema utilizado para a incorporação de anexos ao relatório  
+ 
+8.4.4. Do preenchimento das Não Conformidades no Sistema Sanitary 
+Inspections  
+As não conformidades evidenciadas  durante a inspeção, devem ser informadas no 
+Anexo III disponível no sistema Sanitary Inspections . 
+(https://relatoriobpx.anvisa.gov.br/auth/login).  
+As NCs devem ser informadas com sua respectiva classificação de risco (Críticas, 
+Maior ou Outras ), conforme  POP -O-GVS -CFMPS -010, Categorização de não 
+conformidades, classificação de estabelecimentos quanto ao cumprimento das boas 
+práticas e determinação do risco regulatório , versão vigente.  
+ 
+Nota 8: A inspeção cujo objetivo é a verificação de Condições Técnic as Operacionais 
+para ampliação de área , com a liberação para produção em escala comercial de novas 
+formas farmacêuticas, novos insumos farmacêuticos ou novas linhas de 
+produção/estabelecimentos , as NCs devem ser informadas com sua respectiva 
+classificação de risco (Críticas, Maior es ou Outras), conforme POP -O-GVS -CFMPS -
+010, Categorização de não conformidades, classificação de estabelecimentos quanto 
+ao cumpr imento das boas práticas e determinação do risco regulatório , versão vigente.  
+ 15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+16/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ 8.5. Da Comunicação das Não Conformidades  
+O Formulário de Comunicação de Não Conformidades  deve ser entregue ao 
+representante da  empresa inspecionada ao final da inspeção ou r einspeção de BPF. 
+Nos casos de inspeção em empresas interditadas, as NC devem ser enviadas no 
+modelo de RI do (Anexo I).   
+ 
+Nota 9: Nas situações em que a equipe inspetora perceber a necessidade de tempo 
+adicional para a formulação do Anexo III, este anexo III pode ser entregue no prazo máximo de 5 dias 
+úteis após a inspeção.  
+ 
+Nota 10: Quando houver falha de Sistema, o preenchimento e o envio do Anexo III, à 
+empresa pode realizar por via alternativa ao Sanitary Inspection, utilizando -se do 
+modelo em Microsoft Word, constante como Anexo III deste POP. De toda forma, ao se  
+restabelecer o Sistema, os dados preenchidos no arquivo em Word, devem ser 
+inseridos.  
+ 
+8.6. Da Apresentação do Plano de Ação por Parte da Empresa Inspecionada  
+A empresa deve apresentar no prazo máximo de 10 dias úteis , após o recebimento 
+do Anexo III.  
+O plano de ação deve direcionar a correção das NC identificadas e com a devida 
+mitigação do risco.  
+A equipe de inspeção poderá receber e avaliar planos de ação e melhorias durante a 
+inspeção, a seu critério, a notando as informações no relatório de inspeção e no Anexo 
+III do POP -O-GVS -CFMPS -001 (POP -O-SNVS -001). Sendo que nesses casos, quando 
+houver avaliação positiva, faculta -se a emissão das NC com plano de ação aprovado 
+no Formulário de Comunicação que for en tregue à empresa.  
+No caso de inspeções de empresas interditadas em que a situação indique a 
+classificação como “sem condições técnicas operacionais”, as próprias empresas 
+devem oficializar a autoridade sanitária responsável pela inspeção após se adequar 
+todas as não conformidades.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+17/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ 8.7. Da Avaliação do Plano de Ação  
+A avaliação do plano de ação deve ser realizada pelas autoridades competentes, que 
+participaram da inspeção. A avaliação do plano de ação pode ser realizada pelo 
+inspetor líder ou pela equipe in spetora conforme definição da GVS/CFMPS.  
+A equipe de inspeção deve avaliar se o Plano de Ação (1º e 2º) se direciona para a 
+correção da NC ou a devida mitigação do risco de forma específica, mensurável, 
+atingível, relevante e dentro de um prazo de tempo pr é-definido e alcançável. Esta 
+avaliação, juntamente com a elaboração do relatório, tem prazo de 10 dias úteis , após 
+a entrega do plano de ação pela empresa.  
+As ações corretivas contidas no plano de ação devem ser avaliadas em termos de 
+adequabilidade e mec anismos de monitoramento, previstos no Anexo III (p. exemplo: 
+inspeção de acompanhamento, avaliação documentação etc.). No caso que a equipe 
+de inspeção discorde que às correções ou ações corretivas propostas pela empresa 
+corrijam ou mitiguem os riscos san itários, o primeiro plano de ação deve ser rejeitado e 
+a empresa deve ser notificada a apresentar segundo plano de ação em 10 dias úteis . 
+O pedido de novo plano de ação não deve procrastinar a tomada de medidas restritivas 
+cautelares ou preventivas por par te das autoridades sanitárias competentes no caso de 
+não conformidades que levem a produto prejudicial ao paciente. Caso o segundo plano 
+de ação seja novamente julgado como insatisfatório, a classificação final do 
+estabelecimento deve ser como “Não cumpre as Boas Práticas de Fabricação” . A 
+manifestação decorrente da análise do plano de ação deve ser sinalizada no Anexo III. 
+A empresa deve ser comunicada da reprovação do plano de ação , no momento da 
+entrega do relatório e a verificação das correções e ações corretivas deve ser realizada, 
+a critério da equipe de inspeção numa próxima inspeção ou avaliação documental.   
+ 
+8.8. Das ações adotadas voluntariamente pela empresa e medidas 
+preventivas/cautelares.  
+A equipe de inspeção deve avaliar se as medidas restritivas apresentadas 
+voluntariamente pela empresa durante a inspeção, ou no plano de ação, mitigam o 
+risco. Esta avaliação, juntamente com a tomada de medidas necessárias em caso de 15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+18/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ inação  por parte da empresa, deve ser realizada no prazo de até 20 dias úteis  após entrega do 
+Plano  de Ação. A depender da Criticidade da NC e da urgência do caso, medidas 
+preventivas  podem ser tomadas imediatamente. Neste momento, a necessidade de 
+emissão de alerta rápido ao SNVS deve ser verificada  de acordo com as regras do 
+POP -O-SNVS-023. 
+ 
+8.9 Das Inspeções de Monitoramento  
+As inspeções de monitoramento dos planos de ação apresentados devem ocorrer de 
+acordo com os prazos apro vados no plano de ação.  
+Durante a inspeção de acompanhamento, caso novas não conformidades sejam 
+identificadas, estas devem receber tratamento por meio de novo Anexo III, 
+independente do primeiro e de acordo com as regras deste procedimento. A emissão 
+de um novo relatório pelo Anexo II é facultada, a depender do risco, complexidade e 
+quantidade de não conformidades.  
+  
+8.10. Da composição Final do Relatório de Inspeção e do Dossiê de Inspeção  
+Um relatório de inspeção será considerado completo para entrega à empresa quando 
+houver:  
+a) Anexo III preenchido, de forma preliminar, quando do final da inspeção (facultado);  
+b) Plano de ação apresentado pela empresa (facultado);  
+c) Termos resultantes de medidas administrativas restritivas aplicadas por inação da 
+empresa;  
+d) Anexo I,  II ou VI deste procedimento devidamente preenchido;  
+e) Anexo III deste procedimento preenchido na totalidade com a avaliação do plano de 
+ação, quando couber;  
+O dossiê do processo de inspeção sanitária será considerado completo para arquivo, 
+pelo órgão san itário competente, quando houver:  
+a) Evidência de preparação da inspeção ( Convocação da Equipe Inspetora, 
+Comunicação da inspeção para Empresa, Agenda de Inspeção, Registro de Planejamento 
+de Inspeção);  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+19/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ b)  Anexo III preenchido de forma preliminar, quando do fi nal da inspeção;  
+c) Plano de ação apresentado pela empresa;  
+d) Termos resultantes de medidas administrativas restritivas aplicadas por inação da 
+empresa em relação às ações sanitárias padronizadas;  
+e) Anexo I ou II ou VI, deste procedimento devidamente preenchido;  
+f) Anexo III deste procedimento preenchido na totalidade com a avaliação do plano de 
+ação, quando couber;  
+g) Evidência da revisão pelo par técnico;  
+h) Anexos aplicáveis do POP -O-GVS -CFMPS -011-Planejamento de Inspeções para 
+Verificação das Boas Práticas de Fabricação de M edicamentos e Insumos 
+Farmacêuticos com Base no Risco Sanitário Associado, versão vigente;  
+i) Comprovação de encaminhamento aos demais entes aplicáveis do SNVS;  
+j) Comprovação de recebimento do Relatório de Inspeção pela empresa.  
+k) Demais documentos constantes no anexo IV deste POP;  
+Para as inspeções de estabelecimentos interditados, o conteúdo disposto nos blocos 
+acima deve ser adaptado com a retirada dos documentos não aplicáveis (Anexo III e 
+documentos decorrentes da comunicação das não conformidades: Plano de a ção e 
+Avaliação do Plano de Ação).  
+ 
+8.11. Da visão Geral dos Prazos Aplicáveis  
+Os prazos de entrega de relatório serão monitorados em planilha (anexo V).  
+ 
+Figura 4 – Prazos aplicáveis para relatório, Anexo III, formulário de Não conformidade (NC) e  após o término da inspeção  15/ 
+PS 
+ Etapa	Prazo
+
+ Prazos para entrega do relatório de inspeção: 
+Entrega do Formulário de NC	Imediato (final da inspeção);
+Elaboração do Anexo III (excepcional)	Até 5 dias úteis;
+Apresentação do plano de ação pela empresa	Até 10 dias úteis após Anexo III;
+Avaliação do plano de ação pela equipe	Até 10 dias úteis após recebimento;
+Entrega do 2º plano de ação (se o 1º for rejeitado)	Até 10 dias úteis;
+Avaliação final + medidas preventivas pela equipe	Até 20 dias úteis;
+Relatório final (quando não há NC)	Até 20 dias úteis (10 + 10);
+ 
+Resumo dos Prazos Aplicáveis à Finalização do Relatório de Inspeção 
+Situação	Documento / Etapa	Prazo Máximo
+Inspeção com NC (não conformidades)	Entrega do Formulário de Comunicação de NCs (Anexo III)	Imediato (ao final da inspeção)
+Quando houver necessidade de tempo adicional p/ elaborar Anexo III	Entrega do Anexo III	Até 5 dias úteis após inspeção
+Sistema fora do ar (Sanitary Inspection indisponível)	Envio do Anexo III em Word	Entrega imediata (inserção posterior no sistema)
+Plano de ação da empresa após recebimento do Anexo III	Apresentação do plano de ação	10 dias úteis
+Avaliação do 1º plano de ação pela equipe	Análise e preenchimento final do Anexo III	10 dias úteis após recebimento
+Caso o 1º plano seja rejeitado	Apresentação do 2º plano de ação pela empresa	10 dias úteis
+Avaliação de ações voluntárias / medidas cautelares pela equipe	Tomada de decisão com base no plano de ação	Até 20 dias úteis após entrega do plano
+Inspeção sem NCs identificadas	Elaboração do relatório	10 dias úteis
+Finalização do relatório	+10 dias úteis → Total: 20 dias úteis
+Inspeção de monitoramento (seguimento do plano de ação)	Nova inspeção ou avaliação documental	Conforme prazo definido no plano de ação
+Identificação de novas NCs durante inspeção de monitoramento	Emissão de novo Anexo III	Imediata (nova contagem de prazos)
+Entrega formal do relatório à empresa	Relatório considerado completo	Após preenchimento completo do Anexo III e anexos aplicáveis
+Encaminhamento do relatório completo a outros entes do SNVS	Envio formal	Não há prazo específico, mas deve constar no dossiê
+
+
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+20/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+  
+Nota 11:  Para inspeções sem detecção de NC, o relatório deve ser elaborado em 10 
+dias úteis  e a finalização do relatório em outros 10 dias úteis . Desta forma 
+totalizando -se 20 dias úteis  para informar a entrega do RI à empresa.  
+ 
+9. ANEXOS  
+Anexo I: Modelo do Relatório de  Inspeção completo.  
+Anexo ll: Modelo do Relatório de Inspeção simplificado.  
+Anexo lll: Formulário de Comunicação de Não Conformidades no link: 
+https://appinspecaosanitariapd02.azu rewebsites.net/auth/login   
+Anexo IV: Composição do Dossiê do Processo de Inspeção Sanitária.  
+Anexo V: Planilha de Monitoramento Ativo dos Prazos das Ações Relacionadas à 
+Inspeção Sanitária em Fabricantes de Medicamentos e Insumos Farmacêuticos.  
+Anexo VI - Modelo de Relatório de Inspeção para Autorização de Funcionamento de 
+Empresa (AFE).  
+ 
+10. HISTÓRICO DE REVISÃO  
+Nº. da 
+Revisão  Item Alterações  
+00 N/A Emissão Inicial  
+ 
+01 6.Todas 
+as pág s.  – Atualização das referências  
+ – Alteração do logotipo do Estado  
+ 
+ 
+ 
+02 Todas 
+as 
+páginas   – Adequação conforme procedimentos harmonizados do 
+SNVS.  
+ – Alteração da estrutura organizacional de SVISA para Suvisa 
+e Inclusão de Legislações.  
+ 
+ 
+ 
+ 
+03 4. 8.13 
+11. 14 
+Todas 
+as pág s  – Adequação conforme procedimentos harmoniz ados do 
+SNVS.  
+  – Inclusão de Legislações.  
+ – Alteração do texto.  
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+21/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+   – Criação do item.  
+ – Inclusão do campo de aprovação.  
+ 
+04 4 
+11   – Inclusão de legislação.  
+  – Alteração texto.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+05 3 
+ 
+4 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+16 
+ 
+ 
+ 
+17   – Inclusão de abreviatura e correção de  outra.  
+ – Alteração das instruções de preenchimento, item 8.1, 
+incluindo o procedimento de descrição de não conformidades 
+e o preenchimento dos anexos apropriados do procedimento 
+de Planejamento de Inspeções para Verificação das Boas 
+Práticas de Fabricaçã o. 
+  – Adequação das instruções de preenchimento dos itens 12 
+e 13, de acordo com o procedimento de categorização de não 
+conformidades vigentes.  
+  – Adequação das definições de “Exigência, Satisfatória e 
+Insatisfatória.  
+ 
+ 
+ 
+ 
+06 4 
+ 
+ 
+5 
+ 
+Anexo I    – Inserção do item 8.1. Formatação do Relatório de 
+Inspeção.  
+  – Inclusão de nota.  
+ – Alteração da formatação com definição da logo do estado.  
+07 4 
+8.1 
+ 
+ 
+8.2 
+ 
+ 
+15 
+   – Atualização das Referências.  
+ – Alteração das orientações gerais, com inclusão da 
+descrição de não  conformidade seguindo as diretrizes do 
+POP -O-GVSP -CFM -010. 
+  – Inclusão do item – Orientações gerais, com inclusão da 
+descrição de não conformidade seguindo as diretrizes do 
+POP -O-GVSP -CFM -010. 
+  – Adequação das instruções de preenchimento para incluir a 
+informação quanto as não conformidades e suas 
+categorizações.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+22/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ 08 N/A 
+ 
+4 
+5 
+8.2 
+ 
+ 
+ 
+ 
+10 
+ 
+11 
+ 
+ 
+ 
+13  – Formatação do texto, correções ortográficas e de arquivos.  
+  – Atualização das Referências.  
+  – Inclusão do item 5.3. Empresas Prestadoras de Serviços  
+ – Orientações gerais: com alteração da descrição dos 
+documentos de” vigente em” para “aprovado em”;  acréscimo 
+ao texto de como descrever o cumprimento da não 
+conformidade no Relatório de Reinspeção e  como descrever a 
+partir da 2ª reinspeção.  
+  – Inclusão de “No ta 5”, revisão do relatório pelo inspetor 
+líder.  
+  – Inclusão dos itens 10.4 e 10.5.  
+  – Inclusão dos itens 11.18. Saúde do trabalhador, 11.19. 
+Controle de Pragas e 11.20 -Programa ambiental da empresa.  
+  – Inclusão do item 13. 9. Registro de Revisão por P ar 
+Técnico.  
+09 N/A 
+ 
+ 
+Todas 
+as 
+páginas  – Adequação conforme procedimentos harmonizados do 
+SNVS POP -O-SNVS -001, revisão 4.  
+ – Alteração da codificação da Gerência – GVSP, para 
+GVSPSS, por mudança da estrutura organizacional da 
+SUVISA e junç ão das G erências  Vigilância Sanitária de 
+Produtos e Gerência de Vigilância Sanitária de S erviços de 
+Saúde  e união da CFM e CFPS, formando a CMIFMPS.  
+10 5  – Exclusão das referências as normas de estabilidade: 
+Resolução RE nº 01, de 29 de julho de 2005 -Determina a 
+publicaç ão do “Guia para a realização de estudos de 
+estabilidade”, Ano 2005 e Resolução RDC n°45 de 09 de 
+agosto de 2012. Dispõe sobre a realização de estudos de 
+estabilidade de insumos farmacêuticos ativos, Ano 2012. 15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+23/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ Revogadas em 07.11.2019.  
+ – Inclusão da referê ncia a norma de estabilidade publicada 
+em 07.11.2019: RESOLUÇÃO – RDC nº 318/ 2019 – 
+Estabelece os critérios para a realização de Estudos de 
+Estabilidade de insumos farmacêuticos ativos e 
+medicamentos, exceto biológicos, e dá outras providências.  
+ 
+ 
+ 
+ 
+ 
+8.3  – Alteração do texto para que todas as não conformidades, 
+mesmo as sanadas durante a inspeção, sejam incluídas no 
+Anexo III.  
+ – Inclusão de texto proveniente dos Anexos I e II informando 
+que as não conformidades de CTO devem ser listadas no 
+corpo do rel atório não cabendo o preenchimento do Anexo III.  
+ – Inclusão da possibilidade de retirada de quadros não 
+preenchidos no modelo simplificado de relatório anexo II, 
+mediante justificativa da exclusão e sem a alteração da 
+numeração dos itens.  
+8.5   – Inclus ão de detalhamento para apresentação de plano de 
+ação em caso de CTO.  
+8.8   – Adição de nota na figura 1.  
+8.9   – Exclusão de Instruções de preenchimento do relatório  
+9   – Exclusão de Recursos necessários  
+10   – Exclusão de Desvios e ações necess árias  
+11 Anexo l   – Inclusão de detalhamento sobre o Notivisa no item 
+Reclamações.  
+  – Inclusão de detalhamento sobre CTO no item 17.  
+  – Ajustes na formatação do item 18.  
+Anexos  
+I e II  – Exclusão das orientações para o não preenchimento do 
+Anexo III p ara inspeções de CTO nos anexos, incluindo no 
+corpo do procedimento.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+24/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ Anexo II   – Retirada das sugestões de conteúdo dos itens 10.2.3; 10.3; 
+11.2.3; 11.3.3.  
+Ajustes na formatação do anexo.  
+8.1   – Complementação do texto com acréscimo do Anexo l e 
+Anexo  ll. 
+ – Descrição do texto na nota 3: item 8.5 – Relatório de 
+Inspeção por par técnico.  
+8.4   – Mudança da numeração da Nota 5.  
+8.5   – Mudança da numeração da Nota 6.  
+8.8.    – Mudança da numeração da Nota 7.  
+Anexo 
+IV   – Inclusão do item: Data da  Entrega relatório de inspeção 
+para empresa.  
+Nota 8    – Inserção da Nota 8: Os  prazos aplicáveis a finalização do 
+relatório de inspeção são acompanhados por um programa no 
+Sinavisa para Monitoramento Ativo, conforme descrito no 
+anexo V deste POP.  
+Anexo  V   – Inserção do anexo V – Planilha de Monitoramento Ativo 
+dos prazos aplicáveis ao processo de inspeção sanitária.  
+11.1 8.1, 8.4 
+e 9  – O POP -O-GVSPSS -CMIFMPS -001-Elaboração de Relatório 
+de Inspeção em Fabricantes de Medicamentos e Insumos 
+Farmacêutico s e anexos, versão vigente está disponível para 
+consulta , no Sistema Eletrônico de Informação – Sei! 
+ Exclusão do link FormSus e alteração para acesso ao anexo 
+III – Formulário de Comunicação de Não -Conformidades para 
+o endereço eletrônico abaixo:  
+https://appinspecaosanitariapd02.azurewebsites.net/auth/login . 
+Anexo III   – Subversionamento para atualização do link de acesso ao 
+formulário de comunicação de não conformidades, devid o à 
+descontinuação do FormSus. (Subversionamento AN -III-0.1) 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+25/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ N/A   – Revisão sem impacto realizada em 11/05/202.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+12 1   – Inclusão de inspeção remota.  
+4   – Atualização das referências.  
+5   – Inclusão da defini ção do Sistema Sanitary Inspections.  
+8.2  – Maior detalhamento da aplicabilidade dos modelos de   
+relatório.  
+  – Numeração da Nota para 1;  
+8.3.   – Instruções gerais mais detalhadas de preenchimento do 
+anexo II – modelo simplificado de relatório.  
+  – Inclusão de texto sobre preenchimento do Anexo III ser 
+aplicável quando da inspeção de CTO para NOVAS linhas 
+produtivas ou NOVAS formas farmacêuticas em 
+estabelecimentos já autorizados, licenciados ou em 
+funcionamento.  
+  – Criação do Item 8.3 - “Das instruç ões de preenchimento do 
+relatório via Sistema Sanitary Inspections ” - alteração do link 
+de acesso ao Sistema para 
+https://relatoriobpx.anvisa.gov.br/auth/login.  
+  – Inclusão de Nota 2, sobre o Sistema Sanitary Inspection.  
+  – Inclusão da Nota 3 – O uso do sistema Sanitary Inspections 
+é opcional,  podendo ser substituído pelo modelo tradicional ou 
+por outros sistemas existentes no SNVS.  
+8.3   – Inclusão da Nota 8.  
+8.3   – Inclusão da Nota 9.  
+8.4  – Item renumerado de 8.3 para 8.4 – “Da comunicação das 
+NC”. 
+ – Incluída a exceção: comunicação das NC no relatório 
+completo (Anexo I) para casos de CTO em novos 
+estabelecimentos ou interditados.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+26/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+   – Inclusão da Nota 10.  
+  – Inclusão de Nota 11 – em casos excepcionais de falha no 
+Sistema Sanitary Inspection , pod e-se utilizar o modelo de 
+anexo III em Word, devendo -se alimentar o Sistema quando 
+do seu reestabelecimento.  
+8.5  – Atualizada a informação: “A análise documental deve ser 
+realizada em até 30 dias” para “A análise documental das 
+inspeções em CTO deve ser  realizada em até 30 dias úteis ”. 
+ – Detalhamento do caso de CTO para novos 
+estabelecimentos ou interditados com classificação “SEM 
+condições técnicas operacionais”.  
+8.6   – Avaliação do Plano de ação, Detalhamento da composição 
+final do dossiê de inspeç ão em caso de verificação de CTO de 
+novos estabelecimentos ou interditados.  
+ 8.7   – Criação do item 8.7 – “Das inspeções de monitoramento”.  
+8.8   – Da composição final do relatório de inspeção e do dossiê 
+de inspeção.  
+8.9   – Figura renumerada de 1 p ara 4, e atualizada com 
+extensões de prazo.  
+  – Nota numerada para Nota 14.  
+  – Incluída Nota 15 – esclarece as extensões de prazo da 
+figura 4.  
+   – Inclusão de instruções no item “Conclusão” para deixar 
+claro quais as linhas/formas farmacêuticas foram a fetadas por 
+ações sanitárias padronizadas e quais as linhas que 
+permanecem em funcionamento.  
+13 4 - Atualização das normas em razão da 5ª Etapa de Revisão e 
+Consolidação das normas da Anvisa em cumprimento ao 
+Decreto nº 10.139/2019.  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+27/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ - Inclusão das referê ncias: • Instruções Normativas 127/22, 
+128/22, 129/22, 130/22, 131/22, 132/22, 133/22, 134/22, 
+135/22, 136/22, 137/22, 138/22 e 139/22. • Resolução RDC nº 
+654, de 24 de março de 2022. Dispõe sobre as Boas Práticas 
+de Fabricação de Insumos Farmacêuticos Ati vos. Ano 2022 
+(revoga a RDC nº 69/2014).  
+- Resolução RDC nº 658, de 30 de março de 2022. Dispõe 
+sobre as Diretrizes Gerais de Boas Práticas de Fabricação de 
+Medicamentos, Ano 2022 (revoga a RDC nº 301/19).  
+8.2.3  - Inclusão do item 8.2.3. Anexo VI – Model o de Relatório de 
+Inspeção de acompanhamento.  
+6 
+8.3  – Alteração da sigla da gerência GVSPSS para GVS.  
+ –Transformação da Nota 4 em texto e renumeração das 
+demais notas.  
+Anexo l   – Alteração do item 11. Controle de Qualidade, 
+Especificações/Controle de  impurezas, do Anexo I (Modelo do 
+Relatório de Inspeção Completo – Procedimento Operacional: 
+Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos), para descrever se 
+a empresa desenvolveu matriz de risco que defina a 
+sequência de avaliação dos produtos de seu portfólio 
+contemplando as categorias de risco "muito alto", "alto", 
+"médio", "baixo" e "muito baixo" para a presença de 
+nitrosaminas, conforme RDC 677/2022 (págs. 13 e 14).  
+Anexo 
+Vl - Inclusão do Modelo de Relató rio de Inspeção de 
+Acompanhamento  
+14  
+ 
+ • Inclusão das definições de:  
+• Estabelecimento/linha(s) de produção classificado como 
+“Cumpre as Boas Práticas de Fabricação”;  15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+28/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+  
+ 
+ 
+ 
+5 • Estabelecimento/linha(s) de produção classificado como 
+“Cumpre as Boas Prátic as de Fabricação com Ação 
+Corretiva”:  
+• Estabelecimentos/ linha(s) de produção classificado como 
+“Não cumpre as Boas Práticas de Fabricação”;  
+• Medidas preventivas ou cautelares;  
+• Não Conformidade Crítica;  
+• Não Conformidade Maior;  
+• Não Conformidade  Outra;  
+• Não Conformidade/Deficiência;  
+• Produto prejudicial ao paciente.  
+• Exclusão dos símbolos e abreviaturas:  
+• AVI;  
+• AOD;  
+• SAI 
+• Exclusão dos campos relacionados com as categorizações 
+de NC, classificação de estabelecimento.  
+• Alteração da s informações das conclusões dos relatórios de 
+inspeção.  
+• Alteração da não conformidade Menor para Outra.  
+Anexo 
+lV - Exclusão do Modelo de Relatório de Inspeção de 
+Acompanhamento.  
+15 4 Inclusão de legislação (Lei 20.328/2018 e Lei 22.456/2023)  
+8.2.3  Inclusão do item  
+8.4 Inclusão da nota 10  
+ 
+ 
+ 15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -001 Revisão:         
+15 Página:   
+29/29 Vigência:  
+08/20 24 
+Título: Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos.  
+ 
+ 11. APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+Elaboração  Aparecida Gomes 
+dos Santos Lousa  CGQ   
+Revisão  Sander Antônio 
+Pereira da Silva  CFMPS   
+Aprovação   
+ 
+Eliane Rodrigues 
+da Cruz  
+ 
+ GVS   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ GOVERNO DO ESTADO DE GOIÁS
+SECRETARIA DE ESTADO DA SAÚD
+FISCAL DE VIGILÂNCIA
+      GVSPSS/ SUVISA/SES/GO
+ 
+ GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚD E 
+DE VIGILÂNCIA  SANITÁRIA  
+SUVISA/SES/GO  Assinado de forma 
+digital por SANDER 
+ANTONIO PEREIRA DA 
+SILVA:87708426120 Dados: 2024.08.29 
+16:41:29 -03'00'

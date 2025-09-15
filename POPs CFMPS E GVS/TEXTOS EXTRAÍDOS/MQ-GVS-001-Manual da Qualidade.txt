@@ -1,0 +1,3306 @@
+ 
+ 
+ 
+ 
+ Superintendên cia de Vigilância em Saúde  
+Gerência  de Vigilância Sanitária  
+Manual da Qualidade  
+ 
+Número:  
+MQ-GVS -001  
+Revisão:  
+06  
+Folha:  
+1/69  
+Vigência:  
+08/2023  
+Título : Manual da Qualidade  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MANUAL DA QUALIDADE  
+ 
+GERÊNCIA DE VIGILÂNCIA SANITÁRIA  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+2/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+ 
+ 
+ 
+ 
+ 
+Superintendente de Vigilância em Saúde  
+Flúvia Pereira Amorim da Silva  
+ 
+ 
+ 
+Gerente de Vigilância Sanitária de Produtos e Serviços de Saúde  
+Eliane Rodrigues da Cruz  
+ 
+ 
+ 
+Elabo ração/Revisão  
+Aparecida Gomes dos Santos Lousa  
+Guilherme José Duarte  
+Lucio da Ressurreição Santos  
+Márcia Regina de Moura Dias  
+Morgana Souto de Souza Pedrosa  
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+3/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+Sumário  
+1. INTRODUÇÃO  ................................ ................................ ................................ ............  6 
+1.1 Prefácio  ................................ ................................ ................................ ...........  6 
+1.2 Referências  ................................ ................................ ................................ ..... 7 
+1.3. Termos, Definições e Siglas  ................................ ................................ ..........  7 
+1.4. Histórico  ................................ ................................ ................................ .........  9 
+2. OBJETIVO DO MANUAL DA QUALIDADE  ................................ .............................  14 
+3. SISTEMA DE GE STÃO DA QUALIDADE  ................................ ................................  14 
+3.1. Escopo do SGQ  ................................ ................................ ...........................  14 
+3.2. Cadeia de Valor  ................................ ................................ ...........................  15 
+3.3. Macroprocessos ................................ ................................ ...........................  15 
+3.4. Processos  ................................ ................................ ................................ .... 15 
+3.5. Política da Qualidade  ................................ ................................ ...................  18 
+3.6 Objetivos da Qualidade  ................................ ................................ .................  18 
+3.7. Indicadores da Qualidade  ................................ ................................ ............  18 
+3.8 Identidade Estratégica  ................................ ................................ ..................  19 
+3.8.1. Missão  ................................ ................................ ................................ ..........  19 
+3.8.2. Visão  ................................ ................................ ................................ ............  19 
+3.8.3 Valores  ................................ ................................ ................................ ..........  19 
+5. RECURSOS HUMANOS/FINANCEIROS  ................................ ................................ . 20 
+5.1. Estrutura Organizacional  ................................ ................................ .............  20 
+5.2. Estrutura Interna Geral da GVS  ................................ ................................ ... 21 
+5.3. Fundamentação Legal  ................................ ................................ .................  23 
+5.4 Recursos Financeiros  ................................ ................................ ...................  24 
+6. RESPONSABILIDADES E ATRIBUIÇÕES DA GERÊNCIA DE VIGILÂNCIA 
+SANITÁRIA – GVS  ................................ ................................ ................................ ....... 25 
+6.1. Coordenação Geral de Apoio às Ações de Vigilância Sanitária  ..................  26 
+6.2 Coordenação Geral de Fiscalização Monitoramento de Serviços de 
+Saúde  ................................ ................................ ................................ .................  27 
+6.3. Coordenação de Avaliação de Projetos Arquitetônicos  ...............................  27 
+6.4. Coordenação de Cadastro e Registro  ................................ ..........................  28 
+6.5 Coordenação de Processos Administrativos Sanitários  ................................  29 
+6.6. Coordenação de Gestão Administrativa e Documental  ...............................  29 
+6.7 Coordenação da Garantia da Qualidade  ................................ ......................  30 
+6.8. Coordenação de Fiscaliz ação e Monitoramento de Medic amentos e 
+Produtos para Saúde.  ................................ ................................ .........................  32 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+4/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+6.9. Coordenação de Fiscalização do Comércio de Medicamentos e 
+Produtos Controlados  ................................ ................................ .........................  35 
+6.10. Coordenação de Fiscalização e Monitoram ento de Cosméticos, 
+Produtos de Higiene, Perfumes e Saneantes  ................................ .....................  37 
+6.11. Coordenação de Fiscalização e Monitoramento de Aliment os ..................  39 
+6.12. Coordenação de Segurança do Paciente e Controle de Infecção.  ............  42 
+6.13. Coordenação de Fiscalização e Monitoramento de  Serviços de 
+Saúde  ................................ ................................ ................................ .................  44 
+6.14. Coordenação de Fiscalização e Monitoramento de Serviços de 
+Interesse à Saúde.  ................................ ................................ ..............................  46 
+6.15. Coordenação d e Programas Especiais em Serviços de Saúde  .................  49 
+7. ATRIBUIÇÕES DO FISCAL SANITÁRI O ................................ ................................ . 51 
+7.1. Atribuições do Inspetor de Boas Prática s de Fabricação .............................  53 
+7.2. Atribuições do Inspetor de Boas Práticas de Funcionamento  ......................  54 
+8. REVISÃO GERENCIAL/ANÁLISE CRÍTICA DE GES TÃO  ................................ ...... 55 
+9. AUDITORIAS INTERNA DA QUALIDADE  ................................ ...............................  56 
+10. MELHORIA DA QUALIDADE  ................................ ................................ .................  56 
+11. AÇÃO CORRETIVA  ................................ ................................ ................................  57 
+12. DENÚNCIAS/ RECLAMAÇÕES  ................................ ................................ .............  57 
+12.1. INVESTIGAÇÃO DE QUEIXAS TÉCNICAS/EVENTO ADVERSO  .....................  58 
+13. VIGILÂNCIA PÓS MERCADO E RELAÇÃO COM OS LABORATÓRIOS OFICIAIS 
+DE CONTROLE  ................................ ................................ ................................ ............  59 
+14. SISTEMA DE ALERTA RÁPIDO  ................................ ................................ ............  60 
+15. LICENCIAMENTO SANITÁRIO  ................................ ................................ ..............  60 
+15.1. Licença Sanitária na abertura de estabelecimentos sujeitos a 
+Vigilância Sanitária  ................................ ................................ .............................  60 
+15.2. Análise de Projeto Arquitetônico  ................................ ................................  61 
+15.3. Renovação da Licença Sanitária dos estabelecimentos sujeitos a 
+Vigilância Sanitária  ................................ ................................ .............................  61 
+16. FISCALIZAÇÃO SANITÁRIA/ INSPEÇÃO SANITÁRIA  ................................ ........  61 
+16.1. Inspeção de Boas Práticas de Fabricação, Fracionamento e 
+Distribuição  ................................ ................................ ................................ .........  62 
+16.2. Inspeção para verificação de Condição Técnico Operacional (CTO)  ........  62 
+16.3. Inspeção em Fabricantes, Distribuidores, Operador Logístico, 
+Transporta doras e Comércio de Produtos  ................................ ..........................  62 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+5/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+16.4. Inspeção em Boas Práticas de Funcionamento  ................................ .........  63 
+17. INFORMAÇÃO DOCUMENTAD A ................................ ................................ ..........  63 
+17.1. Ciclo de Vida dos Documentos da Qualidade na GVS  ..............................  64 
+17.2. Elaboração  ................................ ................................ ................................ . 64 
+17.3. Rev isão / Alterações na Documentação da Qualidade  ..............................  64 
+17.4. Aprovação  ................................ ................................ ................................ .. 65 
+17.6. Validade  ................................ ................................ ................................ ..... 65 
+17.7. Distr ibuição  ................................ ................................ ................................  65 
+17.8. Treinamento  ................................ ................................ ...............................  66 
+17.9. Obsolescência/ Recolhimento e Arquivo  ................................ ...................  67 
+18. ANEXOS  ................................ ................................ ................................ .................  67 
+19. HISTÓRICO  ................................ ................................ ................................ ............  67 
+20. APROVAÇ ÃO ................................ ................................ ................................ .........  69 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+6/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+1. INTRO DUÇÃO  
+1.1 Prefácio  
+A Superintendência de Vigilância em Saúde – Suvisa, foi instituída na estru tura 
+organizacion al da Secretaria de Estado da Saúde de Goiás em 2011, com a finalidade 
+de promover a integração das ações de vigilân cia epidemiológica, sanitária , saúde 
+ambiental e de saúde do trabalhador, quando antes, eram divididas em apenas duas 
+super intendências, até  2010.  
+A Lei Federal nº 8080/1990, em seu parágrafo 1º, diz que “entende -se por vigilância 
+sanitária, um conj unto de  ações capazes de eliminar, d iminuir ou prevenir riscos à 
+saúde e de intervir nos problemas sanitários, decorrentes do meio  ambiente, da 
+produção e circulação de bens e da prestação de serviços de interesse da saúde” Em 
+consonância com isso, a Suvis a, ente ndendo a saúde como direito f undamental do ser 
+humano, assim como seu dever em promover ações que contribuam para o 
+cumprim ento deste direit o e, também, cumprindo a referida Lei, sempre procura 
+melhoria dos serviços prestados, em atenção à saúde da populaç ão. 
+Ainda visando à melhoria dos processos de trabalho, foi implementado o Sistema da 
+Garantia da Qualidade, regimentado pe lo Manual da Qual idade. Isso coloca a Suvisa 
+harmonizada com as ações de Vigilância Sanitária da ANVISA. Este documento 
+contem pla a e strutura interna da Gerência de Vigilância Sanitária, incluindo: recursos 
+humanos; recursos financeiros; responsabilidades e atribuições; e processo de trabalho 
+interno do Sistema de Gestão da Qualidade, implantado nesta Gerência, por meio da 
+Coorde nação d e Garantia da Qualidade.  
+Atualmente a Suvisa/GO é dividida em gerências, sendo elas:  
+• Gerência de Vigilância Sanitária;  
+• Gerê ncia de Vigilânci a Epidemiológica de Doenças Transmissíveis;  
+• Gerência de Emergências em Saúde Pública;  
+• Gerência de Imunização;    
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+7/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Gerên cia de Vigilância Epidemiológ ica de Agravos Não Transmissíveis e Promoção 
+à Saúde;  
+• Gerência de Vigilância Ambiental e Saúde  do Trabalhador.  
+1.2 Referências  
+• ABNT NBR ISO 19011:2018 - Diretrizes para Auditoria de Sistemas de Gestão.  
+• ABNT NBR ISO 9001: 2015 - Gestão da qualidade – Requisi tos para Sistema de 
+Gestão da Qualidade.  
+• NSAI Guidelines for Auditing Management Systems – ISO 19011:2018 (Nati onal 
+Standards Authority of Ireland).  
+• POP -Q-SNVS -006, rev. 0, Elaboração do Manual da Qualidade dos Entes do SNVS,  
+28/09/2011.  
+• WHO Guideline on t he Implementation of Quality Management Systems for National 
+Regulatory Authorities – Working document QAS/19.78 3 – January 2019.  
+• Guia para Implantação de Sistema de Gestão da Qualidade em Unidades do 
+Sistema Nacional de Vigilâ ncia Sanitária.  
+1.3. Termos, Definições e Siglas  
+• ANVISA: Agência Nacional de Vigilância Sanitária;  
+• BPDA: Boas Práticas de D istribuição e Arma zenamento;  
+• BPF: Boas Práticas de Fabricação;  
+• BPF: Boas Práticas de Funcionamento em Serviços de Saúde;  
+• BP: B oas Pr áticas;  
+• CAPA: Coordenação de Avaliação de Projetos Arquitetônicos;  
+• CCR: Coordenação de  Cadast ro e Registro ; 
+• CPAS: Coordenação de Processo  Administrativos Sanit ário; 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+8/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• CBPF: Certificado de Boas Prática s de Fabricação, documento legal emitido pela 
+Autoridade  Sanitária competente, ate stando que determi nada linha de produção da 
+empresa, cumpre com os requisitos de Boas Práticas de Fabricação;  
+• CCIRAS:  Comissões  de Controle  de Infecção  em Serviços  de Saúde;  
+• CGAVS : Coordenação Geral de Apoio às Ações de Vigilância  Sanitária;  
+• CGFMSS: Coorde nação Geral de Fis calização e Monitoramento de Serviços de 
+Saúde;  
+• CGQ: Coordenação da Garantia da Qualidade;  
+• CGAD: Coo rdenação de Gestão Administrativa e Documental;  
+• CFMPS: Coordenação de Fiscalização e Monitoramento de Medicam entos e 
+Produtos para Saúde ; 
+• CFCMPC: Coordenação de Fiscalização do Comércio de Medicamentos e Produtos 
+Controlados;  
+• CFMCS: Coord enação de Fiscaliz ação e Monitoramento de Cosméticos e 
+Saneantes;  
+• CFMA: Coordenação de Fiscalização e Monitoramento de Alimento s; 
+• CSPCI : Coordenação de Seguran ça do Paciente e Controle de Infecção ;  
+• CFMSS: Coordenação de Fis calização e Monito ramento de Serviços de Saúde ; 
+• CFMSIS: Coordenação de Fiscalização e Monitoramento de Serviços de Interesse 
+da Saúde;  
+• CPESS: Coordenação de Progr amas Especiais em Serviços de  Saúde;  
+• CTO: Condição Técnico Operacional;  
+• DOU: Diário Oficial d a União;  
+• DTA: Doen ça Transmitida por Alimentos;  
+• EA: Evento Adverso;  
+• GVS: Gerência de Vigilância Sanitária;  
+• GVSPSS: Gerência de Vigilância Sanitária de Produtos e S erviços de Saúde;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+9/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• IRAS: Infec ções Relacionadas à Assistência à Saúde;  
+• LACEN/GO: Laboratório C entral de Saúde Pú blica do Estado de Goiás;  
+• NOTIVISA: Sistema de Notificação da ANVISA;  
+• NSP:  Núcleos  de Segurança  do Paciente;  
+• POP: Procedimento Operacional Padrão ; 
+• QT: Queixa Técnica, qualque r notificação de suspeita de alteração/irregularidade de 
+um prod uto/empresa relaci onada a aspectos técnicos ou legais, e que poderá ou 
+não causar dano à saúde individual e coletiva;  
+• RDC: Res olução de Diretoria Colegiada;  
+• SEI: Sistema Eletrônico de Inform ações;  
+• SES: Secretaria Estadual da Saúde;  
+• SGQ: Sistema Garantia da Qualidade;  
+• SINA VISA: Sistema Nacional de Informação em Vigilância Sanitária;  
+• SNVS: Sistema Nacional de Vigilância Sanitária;  
+• SUNAS: Superintendência das Unidade s Assistenciais de Saúde;  
+• Suvisa: Superintendência de Vigilância em Saúde;  
+• SVISA:  Superinten dência de Vigilânc ia Sanitária;  
+• UTI: Unidade de Terapia Intensiva;  
+• VIGIPÓS: Vigilância Pós -Comercialização ;  
+• VISA: V igilância Sanitária;  
+• VISAs : Vigilân cias Sanitárias Estaduais, Mu nicipais e do Distrito Federal.  
+1.4. Histórico  
+Ao longo da déca da de 80 e 90, vár ias mudanças ocorreram no cenário político, 
+econômico e social, que afetaram substancialmente, o modo de comp reender a 
+regulação e o monitorament o de produtos sujeitos à vigi lância sanitária. Essas 
+mudanças culminaram em uma política que exigiu a elaboraçã o de normas,  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+10/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+regulamentos e leis, para a preservação e a correção das regras gerais, existentes à 
+época, visa ndo atender às demandas da sociedade , no campo da saúde.  
+Desde a  publicação da Lei Orgânica da Saúde – Lei Federal nº 8.080/1990  e Lei 
+Federal 8.1 42/1990, o Sistema Nacional de Vigilância Sanitária (SNVS), definido pela 
+Lei nº 9.782, de 26/01/1999, é um i nstrumento privilegiado de que o SUS  dispõe, para 
+realizar seu ob jetivo de prevenção e promoção da saúde. Engloba unidades nas tr ês 
+esferas de gove rno (Federal, Estadual e Municipal), com responsabilidades 
+compartilhadas.  
+Na esfera Federal, estão a Agênci a Nacional de Vigilância Sanitária ( Anvisa) e o 
+Instituto Naciona l de Controle de Qualidade em Saúde (INCQS/FIOCRUZ). Compete à 
+Anvisa, definir e c oordenar os sistemas de Vigilância Sanitária, estabelecer normas e 
+executar a vigilância de portos, aeroporto s e fronteiras.  
+O órgão de Vigilânci a Sanitária e o Laboratório C entral (LACEN), de cada uma das 
+Unidades da Federação, estão na esfera Estadual. É  competência das Vigilâncias 
+Sanitárias  (VISA’s) Estaduais coordenarem e executarem, em caráter complementar,  
+as ações e serviços de Vigilância S anitária.  
+Os serviços de VIS A do Distrito Federal e de cada Município brasileiro, estão nas 
+esferas Distritais  e Municipais e, nesta última, muitos estão em fase de implantação. É 
+responsabilidade destas VISA’s, executa r os serviços de Vigilância Sanitári a, em sua 
+área territorial. V ale ressaltar ainda, que os Conselhos Nacional, Estadual, Distri tal e 
+Municipal ta mbém, participam do SNVS, assim como, os órgãos e instituições 
+governamentais ou não, de diversas áreas.  
+Em G oiás, no ano de 1963, foi criada a O rganização de Saúde do Estado  de Goiás 
+(OSEGO), com funções normatizadoras e executoras em to do território goia no. Em 
+1980, a OSEGO recebeu maior poder, no campo das ações sanitárias, e passou a 
+assessorar os Poderes do Estado, na elaboração da legislação sanitária. Em 1984, 
+concebeu -se a Unidade Operacional de Vigilância Sanitária, porém, com a 
+promulgação da Cons tituição de 1988 e a implantação do Sistema Único de Saúde  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+11/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+(SUS), extinguiu -se a OSEGO, substituindo -a pela S ecretaria Estadual de Saúde, que 
+criou a Superintendência de Vigi lância Sanitária (SVISA).  
+Em 2003, devido à inserção da vigilânc ia ambiental, foi criada uma nova estrutura 
+organizacional para a Superintendência, que passou a se chamar Superintendência de 
+Vigilância Sanitária e Ambiental.  
+No ano de 2011, a partir da re estruturação administrativa e organizacional da 
+Secretaria de Es tado da Saúde, int egraram -se as áreas da saúde coletiva, que 
+estavam distribuídas em duas Superintendências, e instituiu -se a S uperintendência de 
+Vigilância em Saú de (Suvisa). Assim, foram atr ibuídas as seguintes competências à 
+Suvisa: promoção, vigilância , proteção, preven ção e/ou controle de riscos de doenças e 
+agravos à saúde, com a finalidade de integrar e realizar as ações de  saúde na 
+vigilância epidemiológica,  sanitária, saúde ambiental e  de saúde do trabalhador, em 
+todos os níveis de complexidade e o rganização do sist ema.  
+Em 2018 foi publicada a RDC nº 207, que dispõe sobre a organização das ações de 
+Vigilância Sanitária e regulamenta, no seu art. 2º, item VI,  a implementação de Sistema 
+de Gestão da Qualidade - SGQ, como requisito estruturante para a qualificação das 
+ações de Vigilância Sanitária, exercidas por União, estados, Distrito Federal e 
+municípios. Portanto, assume -se o SGQ como modelo de gestão a ser seguido, em 
+consonância com a s atuais diretrizes da Organização Mundial de Saúde - OMS e as 
+iniciativas prévias  da própria Anvisa, no sentido de harmonizar procedimentos 
+operacionais padrão, em âmbito tripartite.  
+Em junh o de 2019, foi publicada uma nova re forma administrativa, no Diár io Oficial do 
+Estado, contemplando a junção da Gerência de Vigil ância Sanitária de  Produtos 
+(GVSP) com a Gerência de Vigilância Sanitária de Serviços de Saúde (GVSS), que 
+passa a se chamar Ge rência de Vigilância Sanitária de Pr odutos e Serviços de Saúde 
+(GVS). 
+Em meados de fevereiro de 2020, em decorrência da Pandemia da covid -19, houve  
+modificações nos processos de trabalho da Suvisa. Os treinamentos nos  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+12/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+procedimentos dos servidores, que até então, eram realizados de forma pres encial, 
+passaram a ser realiz ados de forma eletrônica. Os procedimentos foram, então, 
+inserid os no Sistema Elet rônico de Informação (SEI!), onde eles foram disponibilizados, 
+acompanhados de seus anexos. O s técnicos foram  comunicados, via e -mail, sobre a 
+versão aprovada, para realiz arem autotreinamento, antes da execução da atividade . 
+Atualmente, a lguns arquivos dos  documentos e procedimentos estão disponíveis no 
+SEI!, cada qual com seu número de processo, para que sejam a cessados pelos 
+técnicos, sempre que necessário.  
+A medida que os Processos de POP’s ficam obsoletos no Sei!, a CGQ faz alterações , 
+no nível de aces so. Nesse caso, o documento não é mais visualizado pelos servidores. 
+As novas versões dos procedimentos são i nseridas no Ambiente Virtual de 
+Apre ndizagem -AVA-Suvisa, implemen tado em 2022.  
+Em 2020, foi publicada pela OMS, as “Diretrizes pa ra Implementação d e Sistemas de 
+Gestão da Qualidade em Autoridades Regulatórias Internacionais” - como Anexo 13, do 
+WHO Expert Committee on Specifications for Phar maceutical Preparations: 54th  Report 
+(“Comitê de Especialistas da OMS sobre Especificações pa ra Preparações 
+Farmacêuticas: 54º Relatório). Desde então, o tema “Gestão da Qualidade” assumiu 
+notoriedade na agenda regulatór ia da Anvisa, em função da evolução dos modelos de 
+gestão na Admi nistração Pública Brasileira, da implantação do SUS e do SNVS, a lém 
+da necessária adequação dos processos de regulação sanitária, visando à 
+convergência com práticas regulatórias internaciona is. 
+Em 2021, a Anvisa passa a integr ar, oficialmente, o PIC/S (Es quema de Cooperação 
+em Inspeção Farmacêutica), no qual é reconhe cida internacional mente, pela excelência 
+das inspeções em Boas Práticas de Fabricação de medicamentos e Insumos 
+farmacêuticos. Dentre os principais benefícios, com o integrante do PIC/S, está o  fato 
+de que os medicamentos produzidos são percebidos como de q ualidade, se torna ndo 
+mais competitivos, por ser supervisionado por uma autoridade sanitária considerada  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+13/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+equivalente às princip ais do mundo, além de facilidades no  processo de exportação, 
+que aceitam a certificação de autoridades regulatórias, membros do P IC/S.  
+A RDC nº 560 /2021 revoga a RDC nº 207/2018 e mantém a organização das ações de 
+Vigilância Sanitária, no âmbito federal, e stadual e municipal, com foco na ges tão do 
+SNVS, garantindo artic ulação e integração dos entes federados, além de estabelecer, 
+como princípio, o gr au de risco intrínseco às atividades e aos produtos sujeitos à 
+vigilância e ao cumprimento de critérios e req uisitos necessários à sua execução.   
+Em 2022, a GVS participou d o projeto “Qualificação da Gestão das Ações Estratégicas 
+de Vigi lância Sanitária n o SNVS – IntegraVisa II”, modelo que visa à implementação da 
+cultura de Gestão da Qualidade, nas vigilâncias sanitárias estaduais e municipais, a  
+partir de práticas baseadas em ferramentas e instrumentos do SGQ, a fim de contribuir 
+para a  disponibilização,  com segurança e qualidade, de produtos e serviços sujeitos à 
+Vigilância Sanitária.  
+Em 2023, foi publicada um a nova organização administrativa no  Diário Oficial do 
+Estado (De creto Estadual nº 10.218/2023), contemplando à Suvisa com seguin tes 
+gerências:  
+− Gerência de Vigilância Sanitária;  
+− Gerência de Vigilância Epidemiológica de Doenças Transmissíveis;  
+−  Gerência de  Emergências em Saúde Pública;  
+− Gerê ncia de Imunização;  
+− Gerência  de Vigilância Epidemiológica de Agravos Não Transmissíveis e Pr omoção 
+à Saúde;  
+− Gerência de Vigilância Ambiental e Saúde do Trabalhador;  
+− Gerência de Suporte Administrativo.  
+Na Gerência de Vigilância Sanitária, foram criadas duas coordenações gerais: 
+Coordenação Geral de Apoio às Ações de Vigilância Sanitária (CGAVS)  e 
+Coordenação Ger al de Fiscalização e Monitoramento de Serviços.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+14/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+ 2. OBJETIVO DO MANUAL DA QUALIDADE  
+O Manual da Qualidade é um documento que sintetiza os proce ssos relacionados ao 
+Sistema de Gestão da Qualidade (SGQ), na GVS, bem como assegura a unifor midade 
+e a eficácia  dos processos de trabalho e demonstra o comprometimento da instituição 
+em atender às expectativas do setor r egulado, cidadão/sociedade, órgãos e instituições 
+parceiras e se rvidores da GVS.  
+ 
+3. SISTEMA DE GESTÃO DA QUALIDADE  
+O Sistema de Gestão da Qualid ade – SGQ, é um conjunto de elementos inter -
+relacionados ou interativos que estabelecem estrutura, papéis e r esponsabilidades, 
+planejamento, ope ração, políticas, práticas, r egras, crenças, objetivos da organização e 
+processos para alcanç ar esses objetivos.   
+Os princípios de gestão de qualidade como: engajamento das pessoas, abordagem de 
+processos, melhoria contín ua, tomada de decisão baseada em ev idências e gestão de 
+relacion amento, contribuem para o alcance dos objetivos da organização.  
+A implantação dos princípios e diretrizes da Gestão da Qualidade, constitui -se em 
+importante iniciativa para a melhoria contínu a e o aperfeiçoamento da gestão, vi sando 
+à maior eficiência, efi cácia e efetividade das ações de promoção e proteção à saúde, 
+com o objetivo de for talecer a ação do SNVS, no âmbito do SUS.  
+Na estruturação do SGQ, na GVS, foram identificados os processos qu e abrangem 
+todas as áreas da GVS e que possuem impacto nas parte s interessadas, quer sejam 
+internos ou externos.  
+3.1. Escopo do SGQ  
+O escopo de tra balho do SGQ, definido na GVS, é o Licenciamento Sanitário. Este 
+escopo foi escolhido por ser um processo tra nsversal que envolve várias áreas d a 
+GVS.  
+Desta forma, a GVS dis põe de informações documentadas do Licenciamento Sanitário, 
+na abertura de novos es tabelecimentos de produtos ou serviços de saúde; na alteração  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+15/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+de endereço, na renovação do licenciamento Sani tário, bem como os projetos 
+arquite tônicos dos estabelecimentos sujeito a Vigilância Sanitária.  
+3.2. Cadeia de Valor  
+Cadeia de Valor é a represent ação do conjunto de atividades da organização com o 
+propósito de agregar valor para os clientes -cidadãos.  
+A GVS/Suvisa construiu os processos e macroprocessos que compõem a Cadeia de 
+Valor, coletivamente. Na Cadeia de Valor, os macroproc essos são classific ados como 
+gerenciais, finalísticos e apoio.  
+3.3. Macroprocessos  
+Macroprocessos são um conjunto de processos.  Os macroprocessos gerenciais, são os 
+processos de gerenciamento , com foco na gestão da GVS. Os macroprocessos 
+finalísticos são os processos que en tregam os serviços e produtos, relacionados à 
+finalidade principal da GVS, com foco nas partes interessadas. Os macroprocessos de 
+apoio, são os processos operacionais que dã o suporte aos processos gerenciais e 
+finalísticos, com foco na o rganização.  
+3.4. Pr ocessos  
+Processo é um conjunto de atividades inter -relacionadas ou interativas que utilizam 
+entradas para en tregar um resultado pretendido. As entradas para um processo são  
+geralmente saídas de outros processos e as saídas de um process o são geralmente as  
+entradas para outros processos. Dois ou mais processos inter -relacionados ou que 
+interagem em série podem se r referidos como processos.  
+A gest ão da Vigilância Sanitária id entifica seus processos e macroprocessos (conjunto 
+de processos)  e descreve a relaç ão entre eles e a sua lógica de organização para o 
+alcance dos objetivos e finalidades estratégicos da organi zação.  
+Quadro 1 – Macroprocessos Ge renciais  
+Macroprocessos  Proce ssos  
+Programas e − Gestão das ações de V igilância Sanitária  de Produtos, Serviços de  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+16/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+Planejamento 
+Estratégico  Saúde e de interesse à saúde;  
+− Gestão do desenvolvimento de projetos e programas par a monitorar 
+e controlar a qualidade  dos produtos, serviços de sa úde e de 
+interesse à saúde.  
+− Gestão do cumprimento do Programa A nual de Saúde -PAS;  
+− Gestão do programa compliance  nos 04 eixos (Gestão de Riscos, 
+ética, Transparência e Responsabilização).  
+Avaliação do 
+Desempenho  − Gestão dos p rocessos administrativos sani tários de todas as áreas 
+da Gerência;  
+− Gestão do desempenho dos c lientes internos da  GVS.  
+Garantia da 
+Qualidade  − Gestão dos documentos da qualidade;  
+− Gestão das auditorias interna e externa do SGQ;  
+− Gestão da qualificação dos se rvidores;  
+Quadro 2 – Macroprocessos Finalísticos  
+Macroprocessos  Processos  
+Licenciamento  
+Sanitário  − Licencia mento Sanitário na abertura de novos estabelecimentos 
+de produtos ou serviços de saúde;  
+− Licenciamento Sani tário na alteração de endereço ou pro jeto 
+arquitetônico;  
+− Renovaçã o do licenciamento Sanitário.  
+Fiscalização/  
+Inspeção Sanitária  − Inspeção de Boas P ráticas de Fabricação ou Boas Práticas de 
+Distribuição e Armazenamento para CBPDA e CBPF;  
+− Inspeção de Aval iação de Condição Técnica Operacional  – CTO;  
+− Avaliação de Boas Pr áticas de Funcionamento em serviços de 
+saúde.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+17/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+Monitoramento e 
+Investigação Sanitár ia − Atendimento ao monitoramento dos programas de 
+acompanhamento da qualidade dos produtos;  
+− Inspeção de Aco mpanhamento das ações corretivas pont uadas 
+nas inspeções;  
+− Inspeçã o de Investigação de denúncias, surtos, rumores e óbitos;  
+− Monit oramento dos bancos  de dados em Vigilância Sanitária.  
+Educação Sanitária  − Orientação sanitária ao setor regulado e à populaçã o (partes 
+interessadas).  
+Quadro 3 – Macroprocessos de Apoio  
+Macroprocessos  Processos  
+Suporte 
+Administrativo  − Operação do Sistem a de Solicitação de  Diárias – SSD;  
+− Acompanhamento do processo;  
+− Operação dos Sistemas Frequência dos Servidores da GVS;  
+− Apoio  à Gerência e áreas técnicas, na oper ação dos ciclos no 
+Sistema In tegrado de Avaliação de Desempenho Individual 
+Integrado – SIADI.  
+Documentação da 
+Gerência  − Gestão documental de processos físicos e processos no Sei!  
+− Consolidado de atividades realizadas pel as áreas técnicas da GVS 
+(mensalmente ) para abastecimento dos sist emas SIA -SUS e 
+SIPLAM.  
+Suporte à Tecnologia 
+da Informação  − Apoio  a operação dos Sis temas de Informação de Vigilância 
+Sanitária – Sinavisa;  
+− Apoio à operação da Agência Virtual (meio eletrônic o para 
+atendimento das partes interes sadas).  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+18/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+3.5. Política da Qu alidade  
+A Política da Qualidade representa princípios, intençõe s e objetivos relat ivos à 
+qualidade, criados pela GVS/Suvisa, que representam os princípios norteadores, as 
+diretrizes gerais do SGQ e deve ser conhecida e compree ndida por toda a Gerência.  
+A Política da qualidade está alinhada com os objetivos da qualidad e e indicadores 
+estabelecidos pela GVS/Suvisa  e está voltada para melhoria contínua do SGQ. As 
+diretrizes da política da quali dade estão assim definidas:  
+• Valorizar  os servidores, com a capacit ação permanente, propiciando um crescimento 
+pessoal e profission al; 
+• Aperfeiçoar os processos de trabalho, por meio da melhoria contínua da qualidade;  
+• Propiciar condições favoráveis no ambien te de trabalho individual e em equipe , que 
+seja cooperativo, amist oso, onde os servidores sintam -se bem;  
+• Promover a sustentabilida de, com a redução d o uso de recursos.  
+3.6 Objetivos da Qualidade  
+Os objetivos da qualidade são a concretização da Política da Qualidade e, portanto, 
+permitir à GVS /Suvisa, medir e analisar o d esempenho do SGQ, para o cumprimento 
+das suas diretrizes.  
+Os Obj etivos da qualidade  são: 
+• Capacitação permanente, harmonização das ações sanitárias e integração das 
+equipes;  
+• Promover a melho ria contínua dos processos de trabalh o para satisfação das partes 
+interessadas;  
+• Promover satisfação da equipe em relação ao ambien te e processos de t rabalho;  
+• Propiciar um ambiente de trabalho sustentável com a redução do uso de recursos.  
+3.7. Indicadores d a Qualidade  
+Para cumprimento da Polít ica da Qualidade, a GVS/Suvis a estabeleceu, para cada 
+objetivo da qualidade, os indicadores n ecessários para ver ificar melhorias no SGQ.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+19/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+Esses indicadores auxiliam na definição das ações a serem realizadas, assim como 
+melhorias, na GVS. A apresentação dos indicadores ocorre nas reuniõ es gerenciais.  
+3.8 Identidade Estratégica  
+Representa os alicerce s, as bases, os fun damentos da instituição, identifica o seu 
+objetivo, sua razão de existir. Isso reflete o conjunto: Missão, Visão e Valores.  
+ 3.8.1. Missão  
+Servir ao cidadão do Estado de Go iás, no mais alto padrão de excelência de vigilância 
+em saúde, s endo agente ativo n a promoção de ações de saúde e de prevenção de 
+riscos e agravos, por meio do envolvimento de todos os parce iros e integração de suas 
+áreas, visa ndo à melhoria da qualidade d e vida, em consonância com os princípios e 
+diretrizes do SUS.  
+3.8.2. Visão  
+Ser mod elo de excelência em vigilância em saúde, propiciando sua evolução, dentro de 
+um sistema integrado, ágil, t ransparente e harmônico, na promoção da saúde e 
+prevenção de risco s e agravos.  
+3.8.3 Valores  
+– Conhecimento como fonte da ação;  
+– Transparência;  
+– Cooperação;  
+– Responsabilização;  
+– Compromisso com os resultados;  
+– Apreço a graduados padrões de ética.  
+ 
+4. PARTES INTERESSADAS  
+Correspondem às  pessoas, grupos de pessoas e  instituições privadas ou públicas que 
+afetam ou são afetadas pe la Suvisa, ou seja,  que possuem algum interesse  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+20/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+relacionado à atuação da instituição, representadas pelo setor regulado, a s ociedade e 
+servidores da GVS.  
+No que se  refere ao setor regulado, os  produtos a serem entregues, são os alvarás 
+sanitários, as infor mações e relatórios  de inspeções. Ao cidadão, respostas em tempo 
+hábil às denúncias e queixas técnicas, evitando comprometim ento da saúde da 
+população e aos servid ores da GVS, infraestrutura a dequada ao bom andamento do 
+trabalho.  
+ 
+5. RECURSOS HUMANOS/FINAN CEIROS  
+5.1. Estrutu ra Organizacional  
+A Gerência de Vigilância Sanitária (GVS) está dividida em quatorze (14) coordenações, 
+sendo duas (02) coordenações gerais:  
+• Coordenação Geral de Apoio às Aç ões de Vigilância Sanitária ( CGAVS ); 
+• Coordenação Geral de Fiscal ização e Monitorame nto de Serviços de Saúde 
+(CGFMSS);  
+• Coordenação da Garantia da Qualidade (CGQ); Coordenação de Avaliação de 
+Projetos Arquitetônicos (CAPA);  
+• Coor denação de Processo administr ativo Sanitário (CPAS);  
+• Coordenação de Cadastro e Registro (CCR) ; 
+• Coordenação de Ge stão Administrativa e Documental (CGAD);  
+• Coordenação de Fiscalização e Monitoramento de Medicamentos e Pr odutos para 
+Saúde (CFMPS);  
+• Coordenação de Fiscalização do Comércio d e Medicamentos e Produtos 
+Controlados (CFCMPC);  
+• Coordenação de F iscalização  e Monit oramento de Cosméticos e Saneantes 
+(CFMCS);  
+•  Coordenação de Fiscalização e Monitoramento de Alimentos (CF MA);   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+21/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Coordenação de Segurança do Pacien te e Controle de Infecção (CSPCI); 
+•  Coordenação de Fiscalização e Moni toramento de Serviç os de Saúde (CMFSS) ; 
+• Coordenação de Fiscalização e Monitoramento de Serviços de Interesse da Saúde 
+(CMFSI S); 
+•  Coordenação de Programas Especiais em Serviços de Saúde ( CPESS).  
+A estrutura organizac ional da GVS /Suvisa/GO está disponível no  Anexo I, deste 
+Manual da Qualidade, estão descritas, conforme apresentado no organograma.  
+5.2. Estrutura Interna Geral da G VS 
+A GVS assegura que os profissionais apresentem competência técnica para 
+desempenhar as a tividades da área na qual atuam. Além dos  conhecimentos e 
+habilidades dos profissionais,  a Gerência propicia a participação em treinamentos e 
+demais atividades que p romovam o desenvolvimento pessoal de seus colaboradores.  
+Para  conhecimento da estrutura da  GVS, descrevemos abaixo os perfis das 
+competências instituc ionais, necessárias à execução das atribuições, de cada um dos 
+níveis de pessoal da Gerência, conforme de monstrado na Figura 1.  
+ 
+Figura 1  – Estrutura da Organização i nterna da GVS/SUVISA/GO  
+(Carg os/nível estratégico)   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+22/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Gerente:  Pessoa des ignada para coorde nar e acompanhar as ações de todas as 
+Coordenações, que compõem a GVS (atribuições especificadas no item 8). O 
+gerente é subordinado ao Superintendente de Vigilância em  Saúde, possuindo 
+cargo de An alista Técnico de Saúde – Fiscal Sanitári o e função de Gere nte, 
+investido por meio de Portaria do Gabinete da Secretaria de Estado da Saúde.  
+• Coordenador Geral:  Pess oa designada para coordenar e acompanhar as ações 
+de todas as C oordenações, que compõem a GV S (atribuições especificadas no 
+item 8) . Sendo este subordi nado à Gerência, possuindo cargo de Analista Técnico 
+de Saúde – Fiscal Sanitário e função de Coordenador Geral, investido por meio de 
+Portaria do Gabinete da Secretaria  de Estado da Saúde.  
+• Coordena dor: Pessoa designada para coordenar e ex ecutar as ações da  
+coordenação, conforme descrito no item 8. O coordenador é subordinado a uma  
+Coordenação Geral (CGAVS ou CGFMSS), podendo possuir as funções de Fiscal 
+Sanitário e/ou de  Coordenador, que são investi das por meio de Portaria do 
+Gabinete da S ecretaria de Estad o da Saúde.  
+• Subcoordenador:  Pessoa designada para executar as ações da respectiva 
+Coordenação. O Subcoord enador é  subordinado ao Coordenador, bem como 
+responsável por d esenvolver atividades constan tes, no plano de trabalho da 
+Coordenação.  A função de Subco ordenador é investida através de Portaria do 
+Gabinete da Secretaria de Estado da Saúde.  
+• Analista Técnico de Saúde : Cargo de nível superior de diferentes formações, com 
+atribuições voltadas para as atividades técnicas da Gerência.  
+• Fiscal S anitário:  Cargo de  nível superior, de diferentes formações, com função 
+fiscalizadora, investidos por meio de Portaria (Lei Estadual 16.140 de 07/10/2007). 
+O Fiscal Sanitário possui atrib uições voltadas às atividades  de inspeção, 
+fiscalização, controle da p rodução e comercia lização de produtos. As atividades de  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+23/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+fiscalização em produtos e serviços de saúde, são exercidas necessa riamente, por 
+Fiscal Sanitário – nível superior.  
+• Assistente Téc nico de Saúde:  Cargo de nível  superior e médio, com atribuições 
+voltad as para as ativida des técnicas e administrativas da Gerência.  
+• Executor Administrativo:  Cargo de nível superior e médio, com  atribuições 
+voltadas para o exercício de atividades administra tivas e logísticas, relativas  ao 
+exercício das competências legais a c argo da SUVISA, fa zendo uso de todos os 
+equipamentos e recursos disponíveis para a consecução dessas atividades.  
+• Assistente  de Gestão Administrativa:  Cargo de nível superior ou médio de 
+diferentes formações, com atr ibuições voltadas para assessoria às ativ idades 
+técnicas e administrativas da Gerência e Coordenações.  
+• Auxiliar Técnico Administrativo: Cargo de nível superior e mé dio, com 
+atribuições voltadas para as atividades técnicas e adm inistrativas da Gerência.  
+• Auxiliar Administrativo: Cargo de nível supe rior e médio, com atribuições 
+voltadas para o exercício de atividades administrativas e logísticas, relativas ao 
+exercício das competências legais, a cargo da Suvisa, fazendo uso de todo s os 
+equipamentos e recursos disponíveis, para a consecução dessas ati vidades.  
+• Estagiári o: Pessoa contratada para ato educativo escolar supervisionado, 
+desenvolvido em ambiente laborativo. Visa  à preparação para o trabalho produtivo 
+do educando, que freque nta o ensino regular em insti tuições de educação superior, 
+profissiona lizante, de ensino  médio, da educação especial e dos anos finais do 
+ensino fundamental, na modalidade profissional da educa ção de jovens e adultos.  
+5.3. Fundamentação Legal  
+O Regime Jur ídico do quadro dos servidore s da GVS/Suvisa/GO e demais servidores 
+da SUVISA, foi insti tuído pela Lei estadual n.º 20.756, de 28 de janeiro de 2020(Dispõe 
+sobre o regime jurídico dos servidore s públicos civis do Estado de Goiás, das 
+autarquias e fundações  públicas estaduais, e dá out ras providências). A função de  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+24/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+Fiscal San itário, na Suvisa/ GO, é exercida por integrantes do quadro de servidores 
+públicos estaduais e servidores dos Municípios a d isposição da SES, conforme a Lei 
+18.464 de 13 de maio de 2014, e investidos por meio de Port aria do Gabinete da 
+Secretaria de Estado de Saúde/GO, tendo  em vista que, somente os servidores 
+atribuídos nas funções fiscalizadoras, possuem competência legal par a fiscalizar os 
+estabelecimentos sujeitos ao controle sanitário . 
+Entende -se por exercício de  funções de vigilância sanitária e fiscal ização sanitária o s 
+trabalhos desenvolvidos pelo servidor, interna ou externamente, quando referentes 
+diretamente à normati zação, monitoramento da qualidade de produtos, serviços e 
+ambie ntes, fiscalização sanitária,  educação e comunicação em saúde, que com põem 
+um conjunto d e ações capazes de eliminar, diminuir ou prevenir riscos à saúde e de 
+intervir nos problemas sanitários d ecorrentes do meio ambiente, da produção e 
+circulação de bens e  da prestação de serviços de saúde e de interesse da saúde.  
+A Lei 16.1 40, de 02 de outub ro de 2007, estabelece o Código Sanitário Estadual em 
+Goiás. Esta e demais legislações, estabelecidas pel a Anvisa, compõem o arcabouço 
+jurídico que fundamenta a atuação  dos técnicos da GVS/Suvisa/G O, durante as 
+inspeções.  
+No que concerne aos princípios e d everes funcionais, destacamos que o servidor não 
+poderá se valer do vínculo funcional, para auferir benef ícios ou tratamento diferenciado 
+para si, ou para outrem, junto  de outras pessoas, entidades  públicas, privadas ou 
+filantrópicas, nem  se utilizar, em p roveito próprio ou para terceiros, de meios técnicos e 
+de recursos humanos ou materiais, a que tenha aces so, em razão do exercício 
+funcional na Suvisa/GO, conforme Port aria 170/2019 – SES que “Apro va o Código de 
+Ética dos Servidores que e xercem a função de  fiscal de Vigilância Sanitária”.  
+5.4 Recursos Financeiros  
+O financiamento das ações da Suvisa/GO é prove niente dos recursos financeiros 
+Federais do Componente da Vigil ância Sanitária, do Bloco de Financiamento de  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+25/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+Vigilância em Saúde para  Estados, Distrito  Federal e Municípios, de que trata o inciso II 
+do artigo 13, da Portaria nº 1.378/GM/MS de 09 de julho d e 2013.  
+  
+6. RESPONSABILIDADES E ATRIBUIÇÕES DA GERÊNCIA DE VI GILÂNCIA 
+SANITÁRIA – GVS  
+• Participar do planejamento, da coordenação, d o controle e da av aliação das ações 
+de vigilância sanitária de produtos, serviços de saúde e de interesse à saúde;  
+• Coordena r e executar, em caráter complementar e suplementar, as ações d e 
+fiscalização e inspeção dos  estabelecimentos, incluindo as atividade s para 
+Certificaçã o de Boas Práticas de Fabricação (CBPF) e Boas Práticas de 
+Distribuição (BPDA) e concessão de Autorização  de Funcionamento de Empresa 
+(AFE);  
+•  Autorizar a liberação de Alvará Sanitário, para os est abelecimentos localizados em 
+municípios n ão pactuados para atividade de fiscalização;  
+• Coordenar as ações de monitoramento dos Programas Especiais de Serviços de 
+Saúde com radiação ionizante;  
+• Supervisionar e executar os Program as Nacionais, Estaduais e Mun icipais de 
+monitoramento da qualidade dos  produtos, dos ser viços de saúde e de interesse à 
+saúde;  
+• Planejar, coordenar e executar o Programa Estadual de Segurança d o Paciente;  
+• Estruturar e executar as atividades de vigilância pós-comercialização/pós -uso, 
+compreendendo ações de cosmetovigilância,  farmacovigilância , hemovigilância, 
+nutrivigilância, tecnovigilância e vigilância pós -comercialização de saneantes;  
+• Coorde nar e executar o Programa Estadual de Inspeção em Estabelecimen tos 
+de Sangue, Tecidos, Célul as e Órgãos;  
+• Investigar e encaminhar pro vidências relativa s a denúncias, no âmbito de sua 
+competência;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+26/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Coordenar e implementar o Sistema de Gestão da Qualidade na  Gerência;  
+• Organizar a elaboração de normas técnicas e rotinas,  além de desenvolver 
+ferramen tas para as ações de vigilância sanitária  de alimentos, cos méticos, 
+medicamentos, produtos para a saúde, saneantes, serviços de saúde e de 
+interesse à saúde;  
+• Acomp anhar e subsidiar a Coordenação de Avaliação de Projetos Arquit etônica em 
+relação à análise técnica de projetos arquitetônicos e memo riais descritivos de 
+atividades dos estabelecimentos;  
+• Coordenar e executar o Programa Estadual de Inspeção em Estabelecime ntos 
+Prestadores do Serviço de Terapia Renal Substitutiva (hemo diálise e diálise 
+peritoneal) ; 
+• Fazer cumprir o rito dos processos admi nistrativos sanitá rios; 
+• Proceder à análise e distribuição de processos administrativos sanitários;  
+• Colaborar com os Municí pios, para a organização e o desenvolvimento das ações 
+de vigil ância sanitária de produtos, serviços de saúde, de interesse à saúde e  
+segurança do paci ente;   
+• Auditar os órgãos de vigilância sanitária municipal, com relação ao cumprimento 
+das atividades de fiscalização sanitária pactuada em bipartite;  
+• Assessorar, apoi ar e avaliar tecnicamente, as  ações de vigilância sanitária de 
+produto s, serviços de saú de e de interesse à saúde, realizadas pelas Regionais de 
+Saúde e pelos Municípios;  
+• Participar da program ação e subsidiar a execução de ações de educação em 
+saúde e ela boração de material educativo , com outras áreas da Superintendência, 
+destinado ao setor regulado e população;  
+• Realizar outras atividades correlatas.  
+6.1. Coordenação Geral de Apoio às Ações de Vigilância Sanitária  
+• Apoio à gestão na GVS;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+27/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Apoio Técnico e Adm inistrativo às Coordenações d a GVS;  
+• Interlocução com as Regionais de S aúde e GVS;  
+• Orient ação das equipes de fiscalização das Regionais, quanto às ações de 
+Vigilância Sanitária;  
+• Apoio técnico na  harmonização e organização dos processos de trabalho em 
+comum,  das áreas técnicas da GVS;  
+6.2 Coordenação Geral de Fiscalização Moni toramento de Servi ços de Saúde  
+• Apoio à gestão na GVS;  
+• Apoio Técnico e Administrativo às Coordenações de Serviços de Saúde, Serviços 
+de Interesse e Saúde e Segurança do Paciente da GVS;  
+• Interlocução com as Regionais  de Saúde e GVS;  
+• Orientação das equipes d e fiscalização das  Regionais, quanto às ações de 
+Vigilância Sanitária;  
+• Apoio técnico na harmonização e organização dos proc essos de trabalho em 
+comum das áreas técnicas da GVS.  
+• Executar outras atividades afins.  
+6.3. Coordenação de Avaliação de Proje tos Arqu itetônicos  
+• Realizar a análise e aprovação de projetos de estrutura física, fluxo de setores e 
+memoriais descritivos de atividades e d a obra de estabele cimentos sujeitos à 
+vigilância san itária, em conformidade com a legislação sanitária;  
+• Acompanhar os técni cos de vigilância sanitária, quando necessário, em fiscalização 
+ao local da edificação;  
+• Orientar a adequação dos projetos de estrutur a física e fluxos de setores em 
+conformidade com a l egislação sanitária;  
+• Manter arquivo de projetos de estrutura fí sica e o s anexos aprovados pela 
+Coordenação;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+28/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Participar dos processos de desenvolvimento e qualificação de profissionais de 
+saúde do Estado e  dos Municípios, e m vigilância em saúde;  
+• Assessorar,  apoiar e avaliar tecnicamente, as ações realizadas pelas Gerên cias 
+das Regionais de Saúde e pelos Municípios, em sua área de atuação;  
+• orientar tecnicamente, equipes de fiscalização sanitária e os usuário s/contribuintes, 
+quanto à área de engenharia/arquite tura, na Vigilância Sanitária;  
+• Realizar o controle do agendamen to de an álise de projetos arquitetônicos pela 
+Coordenação;  
+• Coordenar, executar e avaliar os requisitos do Sistema de Gestão da Qualidade 
+nos processos de traba lho, pertinentes à área;  
+• Executar outras atividades afins à Coordenação de Avaliação de Projetos 
+Arquitet ônicos – CAPA.  
+• Executar outr as atividades afins.  
+ 6.4. Coordenação de Cadastro e Registro   
+• Planejar, coordenar e orientar a execução das atividades pertinentes a sua 
+coordenação;  
+• Orien tar o requerente, via telefone e/ou e -mail e/ou presencial com assertividade e 
+presteza, com a fin alidade  de atender às demandas apresentadas pelos 
+requerentes;  
+• Realizar e atualizar os dados cadastrais dos estabelecimentos sujeitos a vigi lância 
+Sanitária, no Sistema de Informação de Vigilância Sanitária - Sinavisa;  
+• Realizar o cadastro de profissionais,  para e missão de receituário especial, tipos A, 
+B e C;  
+• Emitir ou reemitir Documentos de Arrecadação Fiscal – DARE’s;  
+• Fazer download diariame nte dos Documentos  de Arrecadação Fiscal –
+DARE’s/Multas, no sistema Filezilla e Sinavisa;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+29/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Conferir os documentos en viados por e -mail pelo requerente, para dar baixa nas 
+empresas;  
+• Enviar requerimento para área técnica analisar documentos, para renovação de  
+alvará sanitário;  
+• Enviar por e -mail o alvará sanitário, quando solicitado pelo requerente;  
+• Realizar o cadastro no S inavisa  e iniciar processo Sei! para autorização de 
+medicamento especial (isotretinoína e misoprostol);  
+• Atender as demandas administrativas,  via Sei!, e elabo rar relatório mensal de 
+produção da coordenação;   
+• Cadastrar novos endereços (rua, avenida, bairro)  no Sist ema CORP;  
+• Coordenar, exec utar e avaliar os requisitos do Sistema de Gestão da Qualidade 
+nos processos de trabalho, pertinentes à área;  
+• Executar outr as atividades afins.  
+6.5 Coordenação  de Processos Administrativos Sanitários  
+• Orien tar o requerente, via telefone e/ou e -mail e/ou presencial com assertividade e 
+presteza, com a fin alidade  de atender às demandas apresentadas pelos 
+requerentes;  
+• Atender as deman das adm inistrativas  pertinentes a coordenação , via Sei!,  
+• Instaurar, acompanhar e finalizar o trâmite de Processos administrativos Sanitários -
+PAS e processos de Termos de Intimação no Sei! e Sinavisa;  
+• Coordenar, exec utar e avaliar os requisitos do Sistema d e Gestão da Qualidade 
+nos processos de trabalho, pertinentes à área;  
+• Executar outr as atividades afins.  
+6.6. Coordenação de Gestão Administrativa e Documental  
+• Dar suporte administrativo e técnico nas áreas de recurs os humanos, 
+admini stração e logística;  
+• Redigir documen tos utilizando redação oficial;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+30/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Registrar a entrada e saída de docume ntos;  
+• Triar, conferir e distribuir documentos;  
+• Identificar irregularidades nos documentos;  
+• Submeter pareceres para apreciação da chef ia; 
+• Acompanhar pro cessos administrativos;  
+• Localizar pr ocessos;  
+• Encaminhar protocolos internos;  
+• Atender usuários internos e  externos no local ou à distância;  
+• Fornecer informações;  
+• Identificar natureza das solicitações dos usuários;  
+• Orientar servidores sob re direitos e deve res; 
+• Auxiliar no control e das frequê ncias dos servidores;  
+• Dar suporte administrativo e técnico na área de  materiais, patrimônio;  
+• Esclarecer e orientar os servidores da unidade, quanto à utilização do Sistema 
+Eletrônico de Informações -SEI, Sistema de Integr ado de Avaliação do 
+Dese mpenho Indiv idual -SIADI e protocolo de processos referentes a licenças 
+médicas;  
+• Monitorar prazos de demandas remetidas pelo Ministério Público;  
+• Solicitação e prestação de contas de diárias da unidade (gerência);  
+• Dispensação de mater iais (máscaras descartáv eis, álcool líquido, sacos plásticos).  
+• Executar outr as atividades afins.  
+6.7 Coordenação da Garantia da Qualidade  
+• Participar do planejamento, da coorden ação, do controle e avaliação das ações da 
+Garantia da Qualidade;  
+• Coordenar e implementar o Sistema de G estão da Qualidade na GVS;  
+• Coordenar e avaliar  o cumprimento do Sistema de Gestão da Qualidade, nos 
+processos de trabalho de todas as coordenações da GV S;  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+31/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Promover melhor ia do Sistema de Garantia da Qualidade;  
+•  Coordenar, supervisionar e subsidiar a gestão  de documentos, no âmbito da GVS;  
+• Coordenar e supervisionar as atividades de capacitação e treinamento dos 
+técnicos, no âmbito da GVS;  
+• Supervisionar e a valiar a execução das rotinas operacionais, descritas nos 
+Procedimentos Operacionais Padrão (POP’s);  
+• Coordenar a realização  de auditorias internas e e xternas, nos processos de 
+trabalho da GVS, realizando diagnósticos, apontando oportunidades de melhoria e 
+tratando desvios, com o emprego de ações preventivas e/ou corretivas, caso 
+necessário;  
+• Revisar os relató rios técnicos prove nientes das áreas de fiscal ização, da GVS;  
+• Assegurar o cumprimento dos procedimentos operacionais padrão, em sua área 
+de atuação;  
+• Analisar e avaliar as  necessidades de atualização dos servidores lotados na 
+Coordenação da Garantia da Qual idade;  
+• Participar,  em caráter complementar, d as inspeções realizadas nas coordenações 
+de fiscalização;  
+• Assessorar, apoiar e avaliar as Regionais de Saú de e Municípios, n o 
+desenvolvimento e organização dos processos de garantia da qualidade, nos 
+trabalhos de vigilância sanit ária de produtos, serviços de saúde, serviço de 
+interesse à saúde e segurança do paciente;  
+• Participar do processo de elaboração e ava liação dos indicad ores da qualidade, 
+dos processos de trabalho, na CGQ e em toda GVS;  
+• Participar da prog ramação e subsidiar  a execução de ações de edu cação em 
+saúde e a elaboração de material educativo, em parceria com outras áreas da 
+Superintendência, des tinados ao setor r egulado e à população;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+32/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Participar dos processos de desenvolvimento e qualificação de p rofissionais da 
+área de saúde do Estado e dos Municípios, no que diz respeito à vigilância 
+sanitária de produtos, serviços de saúde, serviço de interess e à saúde e 
+segura nça do paciente;  
+• Executar outras atividades pertinentes à Coordenação de Garantia da Q ualidade.  
+6.8. Coor denação de Fiscalização e M onitoramento de Medicamentos e Produtos 
+para Saúde.  
+• Participar do planejamento, coordenação, do controle e  avaliação das açõ es de 
+vigilância sanitária de medicamentos, produtos para saúde e ações de vigilância 
+pós-comercialização ;  
+• Participar da elaboração  de normas técnicas e rotinas, bem como desenvolver 
+ferramentas para as ações de vigilância sanitária de m edicamentos e prod utos 
+para saúde e vigilância pós -mercado;  
+• Promover integração da Coordenação com os de mais setores da 
+Superintendência, para o desen volvimento das ações da Suvisa;  
+• Coordenar, executar e avaliar os requisitos do Sistema de Gestão da Qualid ade 
+nos processos de trabalho, pertinentes à área;  
+• Participar do desenvolvimento de estudos e promover a  articulação 
+interi nstitucional, para identifi cação de condições de risco à saúde pública, 
+pertinentes a medicamentos e produtos para saúde;  
+• Promover o desenvolvimento de  estudos e pesquisas para aperfeiçoamento 
+científico e tecnológico da vigilância sanit ária de medicamento s e produtos para 
+saúde;  
+• Coordenar e executar fiscalização sanitária nos estabelecimentos voltados à 
+produção, fabricação, fracioname nto, distribuição e transporte de medicamentos, 
+produtos para saúde e insumos farmacêuticos, incluindo a s atividades de  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+33/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+inspeções para verificação de Boas Práticas de Fabricação, Distribuição e 
+Transporte e inspeções para verificação de Condição Técnica Op eracional (CTO);  
+• Coordenar e executar as ações dos programas nacionais e estaduais de 
+monitoramento da q ualidade de medicam entos e produtos para saúde , no âmbito 
+do Estado de Goiás;  
+• Realizar inspeções investigativas e tomar as devidas providências, relativ as a 
+denúncias e V igilância Pós -Comercialização, em sua área de atuação;  
+• Participar do planejamento, coo rdenação e avaliaçã o das ações de vigilância p ós-
+comercialização, em sua área de atuação;  
+• Executar outras atividades de Vigilância Pós -Comercialização, referentes às açõe s 
+de vigilância sanitária de medicamentos e produtos para saúde;  
+• Autorizar Alvará Sani tário dos estabelec imentos sujeitos à fiscaliz ação, em sua 
+área de atuação;  
+• Assegurar o cumprimento dos procedimentos operacionais padrão, em sua área 
+de atuação;  
+• Analisa r e avaliar as necessidades de atualização dos servidores lotados na 
+CFMPS;  
+• Acompanhar  e subsidiar a área  de Controle de Projetos Ar quitetônicos, em relação 
+aos estabelecimentos de sua área de atuação;  
+• Realizar os procedimentos de análise  de defesa e emiss ão de parecer técnico em 
+processo administrativo sanitário;  
+• Avaliar e garantir o cumpr imento do rito dos processos administrativos s anitários 
+na CFMPS;  
+• Participar do processo de elaboração e avaliação dos indicadores da qualidade, 
+dos pro cessos de trabalho , na CFMPS;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+34/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Participar da programação e subsidiar a execução de ações de educação em 
+saúde e elaboração d e material educativo, com o utras áreas da Superintendência, 
+destinado ao setor regulado e à população;  
+• Participar dos processos de de senvolvimento e qu alificação de profissionais da 
+área de saúde, do Estado e dos Municípios, responsáveis  pela fiscalização de 
+medicamentos e produtos para saúde;  
+• Assessorar, apoiar e avaliar tecnicamente as ações de vigilância sanitária de 
+produtos, realiz adas pelas Regiona is de Saúde e pelas VISAs Municipais;  
+• Executar as atividades e realizar inspeções de F armacovigilância, H emovigilância 
+e Tecnovigilâ ncia;  
+• Executar as atividades de atualização e gerenciamento do Sistema de Informação 
+NOTIVISA, ou outro qu e venha a substitu í-lo; 
+• Divulgar o Sistema de Notificação NOTIVISA e promover a notificação de queixas 
+técnicas e eventos a dversos por parte dos profi ssionais de saúde e instituições de 
+saúde no âmbito do Estado;  
+• Gerenciar as notificações de queixas técnic as (QT) e eventos adversos (EA) 
+relacionados a medicamentos e produtos para saúde;  
+• Analisar a tendência de agravos e monito rar os indicadores relacion ados à 
+qualidade sanitária de medicamentos e produtos para saúde, no âmbito do Estado;  
+• Instaurar, conduzir  e dar providência s nos processos de investigação e/ou 
+administrativos relativos a notificações, denúnci as e laudos de anál ise laboratorial 
+insatisfat órios, dos programas de monitoramento de medicamentos e produtos 
+para saúde;  
+• Coordenar a elaboração e a di vulgação dos alert as sanitários de medicamentos e 
+produtos para saúde, no âmbito do Estado;  
+• Promover e p articipar de ações intersetoriais para fomento  das notificações de 
+queixas técnicas e eventos adversos no âmbito do Estado;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+35/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Executar outras atividades p ertinentes à CFMPS . 
+6.9. Coordenação de Fiscalização do Comércio de Medicamentos e Produtos 
+Controlados  
+• Participar do plane jamento, da coordenação, do  controle e avaliação das ações de 
+Vigilância Sanitária do Comércio de Medicamentos e Produtos Controlados ; 
+• Participar da el aboração de normas técnicas e rotinas, bem como desenvolver 
+ferramentas para as ações de vigilância sanit ária do comércio de medicam entos e 
+produtos controlados;  
+• Promover a integração da Coordenação com os demais setores da 
+Superintendênc ia para o desenvol vimento das ações da SUVISA;  
+• Coordenar, executar e avaliar os requisitos do Sistema de  Gestão da Qualidad e, 
+nos processos de trabalh o pertinentes à área;  
+• Participar do desenvolvimento de estudos e promover a articulação 
+interinstitucional , para identificaç ão de condições de risco à saúde pública, 
+pertinentes ao comércio de medicamentos e me dicamentos controla dos; 
+• Promover o desenvolvim ento de estudos e pesquisas para aperfeiçoamento 
+científico e tecnológico da vigilância sanitária do comér cio de medicamento s; 
+• Coordenar e executar fiscalização sanitária, nos estabelecimentos voltados à 
+comerc ialização de medica mentos, incluindo inspeções  para CTO;  
+• Cadastrar e realizar o controle de profissionais, instituições e estabelecimentos que 
+prescreve m e dispensam medi camentos sujeitos ao regime de controle especial, 
+liberando Notificações de Receitas, conforme Legislação  vigente;  
+• Analisar e autori zar as solicitações de alvará sanitário dos estabelecimentos 
+sujeitos à fiscalização desta Coordenação;  
+• Analisar os Planos d e Gerenciamento de Resíduos de Serviços de Saúde, 
+apresentados por empresas relacionad as às áreas de atua ção desta Coordenação, 
+fiscalizando sua implantação e implementação;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+36/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Investigar e tomar providências relativas às denúncias em sua ár ea de atuação;  
+• Analisar os Procedimentos Operacionais Padrão, apresentados por empresas 
+relacionadas às áreas de atuação de sta coordenação, fiscalizan do sua 
+implantação e implementação;  
+•  Assegurar o cumprimento dos Procedimentos Operacionais Padrão, em sua  área 
+de atuação;  
+• Analisar e avaliar as necessidades de atualização dos servidores lotados na 
+CFCMPC;  
+• Acompanhar e subsidia r a área de Controle de Pro jetos Arquitetônicos, em relação 
+aos estabelecimentos de sua área de atuação, quando necessário;  
+• Realizar os procedimentos d e análise de defesa e emissão de parecer técnico, em 
+processo administrativo sanitário ; 
+• Avaliar e garanti r o cumprimento do rito dos  processos administrativos sanitários 
+na CFCMPC;  
+• Participar do processo de elaboração e avaliação dos indi cadores da qualida de, 
+dos processos de trabalho na CFCMPC;  
+• Participar da programação e subsidiar a execu ção de ações de edu cação em 
+saúde e elaboração  de material educativo, em parceria com outras áreas da 
+Superintendência, destinados ao setor regulado e à  população;  
+• Partic ipar dos processos de desenvolvimento e qualificação de profissionais da 
+área de saúde  do Estado e dos Mu nicípios, em sua área de at uação;  
+• Assessorar, apoiar e avaliar tecnicamente as ações de vigilância sanitária de 
+produtos realizados p elas Regionais de Saúde e pelos Municípios;  
+• Realizar atividades de controle e treinamento, referentes à prescrição e 
+dispen sação de Talidomida, confor me legislação vigente;  
+• Executar outras atividades pertinentes à CFCMPC.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+37/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+6.10. Coordenação de Fiscalização e  Monitoramento de Cosméticos, Produtos de 
+Higiene, Perfumes e Saneantes  
+• Participar do planejamento, coo rdenação e avaliação  das ações de vigilância 
+sanitária de cosméticos, produtos de Higiene pessoal, perfumes e saneantes de 
+Vigilância Pós -Comercialização ; 
+• Participar da el aboração de normas técnicas e rotinas, bem como desenvolver 
+ferramentas para as ações  de vigilância sanit ária, em sua área de atuaç ão; 
+• Promover integração da Coordenação com os demais setores da Superintendência, 
+para o desenvolvimento da s ações da Suvisa -GO; 
+• Coordenar, executar e avaliar os requisitos do Sistema de Gestão da Qualidade, 
+nos processos de traba lho pertinentes à área;  
+• Participar do desenvolvimento de estudos e promover a articulação 
+interinstitucional, para identificação de c ondições de risco à saúde pública, 
+pertinentes a cosméticos, produtos de higiene pessoal, perfumes e sa neantes e ao 
+comérci o de agrotóxicos;  
+• Promover  o desenvolvimento de estudos e pesquisas, para aperfeiçoamento 
+científico e tecnológico da vigilância sani tária, em sua área  de atuação;  
+• Coordenar e executar a fiscalização de estabelecimentos de sua área de a tuação;  
+• Executar as ações dos programas nacion ais e estaduais, de monitoramento da 
+qualidade de cosméticos e saneantes, referentes à Vigilância Pós -Comer cialização, 
+no âmb ito do Estado de Goiás;  
+• Realizar inspeções investigativas e tomar as devidas providên cias, relativas a 
+denúncias e Vigilância Pós -Comercialização, em sua área de atuação;  
+• Participar do planejamento, coordenação e avaliação das ações de vi gilância pós -
+comer cialização, em sua área de atuação;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+38/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Executar outras atividades de Vigilância Pós -Come rcialização, referen tes a ações 
+de vigilância sanitária de cosméticos, produtos de higiene, perfumes e saneantes e 
+do comércio de agrotóxicos;  
+• Executar a s atividades de at ualização e gerenciamento do Sistema de Informação 
+NOTIVISA, ou outro que venha a sub stituí -lo, no âmbito  do Estado;  
+• Gerenciar as n otificações de queixas técnicas (QT) e eventos adversos (EA) 
+relacionados a cosméticos, produtos de Higiene  pessoal, perfumes  e saneantes;  
+• Divulgar o Sistema de Notificação NOTIVISA e promover a notificação de queixas 
+técnicas e e ventos adversos, por parte  dos profissionais de saúde e instituições de 
+saúde, no âmbito do Estado;  
+• Promover e participar de ações In tersetoriais, para  fomento das notificações de 
+queixas técnicas e eventos adversos, no âmbito do Estado ; 
+• Analisar a tendênc ia de agravos e monitorar os indicadores relacionados à 
+qualidade sanitária de produtos, no âmbito do Estado;  
+• Instaurar e conduzir pr ocessos de investi gação e/ou administrativos, relativos a 
+notificações, denúncias e laudos de análise l aboratorial insatisf atórios, dos 
+programas de monitoramento de cosméticos e saneantes;  
+• Coordenar a elaboração e a divulgação dos alertas sanitários de co sméticos, 
+produtos  de higiene, perfumes e saneantes, no âmbito do Estado;  
+• Assessorar, apoiar e avaliar tecnicamente as açõe s realizadas pelas Regiona is de 
+Saúde e pelos municípios, para a organização e desenvolvimento das ações de 
+vigilância sanitária, em sua área de atuaçã o; 
+• Acompanhar e subsidiar a área de Controle de Projetos Arquitetônicos, em relação 
+aos estabelecimentos,  de sua área de atuação;  
+• Autorizar a liberação de alvará sanitário dos estabelecimentos sujeitos à 
+fiscalização, desta Coordenação;  
+• Avaliar e garantir o cumprimento do rito dos processos administrativos sanitários;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+39/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Participar dos proced imentos de análise d e defesa e emissão de pare cer técnico, 
+em processo administrativo sanitário;  
+• Assegurar o cumprimento dos procedimentos operacionais p adrão, em sua área  de 
+atuação;  
+• Analisar e avaliar, sistematicamente, as necessidades de atualização dos  
+servidores lotados na CFMCS;  
+• Participar do pr ocesso de elaboração e avaliação dos indicadores da qualidade, 
+dos processos de trabalho na CFMCS;  
+• Particip ar da programação e subsidiar a execução de ações de educação em 
+saúde e a elaboração de material educa tivo, com outras áre as da 
+Superintendência, de stinados ao setor regulado e à população;  
+• Participar dos processos de desenvolvimento e qualificação de pro fissionais da 
+área de saúde, do Estado e dos Municípios, pertinentes a área de escopo desta 
+Coordenação ; 
+• Executar outras at ividades pertinentes à CFM CS. 
+6.11. Coordenação de Fiscalização e Monitoramento de Alimentos  
+• Participar do planejamento, coordenação e  avaliação das açõ es de vigilância 
+sanitária de alimentos, suplementos alimentares, água mineral e águ a adicionada 
+de sais;  
+• Participar da elaboração  de normas técnicas e rotinas, bem como desenvolver 
+ferramentas para as ações de vigilância sanitária de ali mentos, suplemento s 
+alimentares, água mineral e água adicionada de sais e vigilância pós - mercado;  
+• Participar do desenvolvi mento de estudos e promov er a articulação 
+interinstitucional, para identificação de condições de risco à saúde pública, 
+pertinentes a  alimentos, suplem entos alimentares, água mineral e água adicionada 
+de sais;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+40/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Promover o desenvolviment o de estudos e pesqui sas, para aperfeiçoamento  
+científico e tecnológico da vigilância sanitária de alimentos;  
+• Promover integração da Coordenação, com os d emais setores da 
+Superintendência, para o desenvolvimento das ações da Suvisa;  
+• Coordenar, executar e a valiar os requisitos do Sistema de Gestão da Q ualidade 
+nos processos de trabalho, pertinentes à área;  
+• Coordenar e executar os programas nacionais e estadu ais, de monitorame nto da 
+qualidade de alimentos no âmbito do Estado de Goiás;  
+• Realizar inspeções inves tigativas e encaminha r as devidas providências , relativas a 
+denúncias e Vigilância Pós -Comercialização, em sua área de atuação;  
+• Participar do planejamento , coordenação e av aliação das ações de vigilância pós -
+comercialização em sua área de atuação;  
+• Executar  as atividades de Vig ilância Pós -Comercializaç ão, à vigilância sanitária de 
+alimentos.  
+• Coordenar e executar a fiscalização de estabelecimentos que produze m, 
+distribuem, tra nsportam e comercializem alimentos, suplementos alimentares, água 
+mineral e água adi cionada de sais;  
+• Participar da investigação de  surtos de Doenças de Origem Alimentar (DTA) e do 
+estabelecimento de estratégias de intervenção, em conjunto  com as Vigilância s 
+Sanitárias Municipais, Vigilância Epidemiológica e Laboratório Central de Saúde 
+Pública – LACEN/GO;  
+• Acompanhar e subsidiar a ár ea de Controle de Projetos Arquitetônicos, em relação 
+aos estabelecimentos de sua área de atuação;  
+• Participa r do processo de a nálise e encaminhamento de registro ou dispensa da 
+obrigatoriedade de registro de al imentos, aditivos, co adjuvantes de tecnologia e 
+embalagens, nacionais e importados;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+41/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Autorizar a liberação de alvará sanitário, dos estabelecimentos sujeit os à 
+fiscalização desta Coordenação;  
+• Participar dos procedimentos de análise de defesa e emissão de pa recer técnico, 
+em pro cesso administrativo sani tário;  
+• Avaliar e garantir o cumprimento do rito dos processos administrativos sanitários na 
+CFMA;  
+• Assegurar o cumprimento dos procedimentos operacionais padrão, em sua área de 
+atuação;  
+• Analisar e avaliar, siste maticamente, as neces sidades de atualização do s 
+servidores lotados na CFMA;  
+• Participar do processo de elaboração e avaliação dos indicadores da qualidade,  
+dos processos de trabalho na CFMA;  
+• Participar da programação e subsidiar a execução de ações de educa ção em 
+saúde e elabor ação de material educativ o, com outras áreas da Superintendência, 
+destinado ao setor regulado e à população;  
+• Participar dos processos  de desenvolviment o e qualificação de profissionais da 
+área de saúde do Estado e dos Municípios, em su a área de atuação;  
+• Assessorar, apoiar e avalia r tecnicamente as ações de vigilância sanitária de 
+produtos realizados pelas Regionais de Saúde e pelos Muni cípios;  
+• Instaurar e conduzir processos de investigação e/ou administrativos relativos a 
+notificações, denúncias e laudos de  análise laboratorial ins atisfatórios dos 
+programas de monitoramento de produtos;  
+• Coordenar a elaboração e a divulgação dos alertas s anitários de medic amentos e 
+produtos para saúde, no âmbito do Estado;  
+• Executar outras atividades perti nentes à CFMA.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+42/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+6.12. Coordenação de Segurança do Paciente e Controle de Infecção .  
+• Trabalhar em conjunto com as demais Coorde nações, para siste matizar e difundir 
+conhecimentos sobre Segurança do Paciente e Controle de Infecção em Serviços 
+de Saúde;  
+• Assesso rar os Serviços de Saúde de qualquer entidade mantenedora (público, 
+privado, filantrópico, civil, militar, com ações de ensin o e pesquisa) na i mplantação 
+dos Núcleos de Segurança do Paciente (NSP), na realização de cadastro do NSP e 
+notificações de  eventos  adversos no NOTIVISA;  
+•  Assessorar os Serviços  de Saúde de qualquer entidade mantenedora (público, 
+privado, filantrópico, civ il, militar, com a ções de ensino e pesquisa) na implantação 
+das Comissões de Controle de Infecção, em Serviços de Saúde (CC IRAS), 
+cadastros dos serviços de prevenção e controle de IRAS e notificações de 
+infecções, relacionadas à assistência à Saúde (IrAS);  
+• Notificação de ev entos adversos, com atenção especial as IrAS, priorizando os 
+serviços com UTI;  
+• Gerenciar a notificação de  evento adverso grave e óbito, bem como a investigação , 
+inclusive in loco, se necessário;  
+• Estabelecer medidas específicas para enfren tamento de agravos  emergentes e 
+reemergentes para a prevenção de eventos adversos e IrAS, nos serviços de 
+saúde do estado d e Goiás;  
+• Realizar visitas técnicas nos serviços de saú de, para orientar e monitorar a 
+implantação do Programa de Controle de Infecção  Hospitalar, bem c omo da 
+implantação do Plano de Segurança do Paciente;  
+• Monitorar as notificações de eventos adversos e IrA S dos se rviços de saúde do 
+estado de Goiás, realizadas  através do NOTIVISA;  
+• Analisar, orientar e investigar, inclusive in loco , se ne cessário, os surto s de IrAS, 
+como também never events  e óbitos;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+43/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Investigar denúncias e rumores de eventos adversos e surtos  de IrAS , in loco , se 
+necessário, para coleta de infor mações pertinentes ao caso, e oferecer pronta 
+resposta aos órgãos competentes;  
+• Consolidar, analis ar e avaliar os casos notificados de rumores de eventos adversos 
+e surtos de IrAS no Estado e os dados ag regados de Municípios e regionais de 
+saúde;  
+• Orientar o s Municípios quanto à implantação das coordenações Municipais de 
+prevenção e co ntrole de IRAS e N SP; 
+• Apoiar tecnicamente às coordenações Municipais, quanto às medidas de 
+prevenção e controle de IRAS e S egurança  do Paciente;  
+• Estabelecer medidas específicas para enfrentamento de agravos emergentes e 
+reemergentes, para a prevenção de ev entos adversos e I rAS, nos serviços de 
+saúde do Estado de Goiás;  
+• Estabelecer medidas pertinentes para aumentar a segurança do pacie nte, 
+promovendo a criação dos NSP e implementa ção dos programas de segurança do 
+paciente, que contemplem os protocolos e o es tímulo à notificaç ão de incidentes, 
+relacionados à assistência à saúde;  
+• Estabelecer medidas preventivas para evitar recorrê ncia, di sseminação ou 
+propagação de eventos adversos e  IrAS, nos serviços de saúde do Estado de 
+Goiás;  
+• Assessorar os Municípios e as regionais na inves tigação e na consolidação das 
+notificações, quando necessário;  
+• Elaborar e enviar relatórios à ANVISA, ref erentes aos eventos adversos e IRAS, 
+ocorridos no Esta do de Goiás;  
+• Atender às solicitações definidas como prioritárias pela ANVISA, r elativas ao 
+contro le de IRAS e Segurança do Paciente;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+44/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Implantar e implementar a sub -rede analítica de resistência microbian a em ser viços 
+de saúde, em parceria com o Lacen/GO e o s Municípios do Estado de Goiás;  
+• Promover e colaborar com os Municípios, as reg ionais e os serviç os de saúde na 
+formação e capacitação de profissionais em relação à prevenção de IrAS e 
+Segurança do Paci ente;  
+• Incentivar e verificar a participação dos serviç os de saúde, com leitos de UTI, na 
+autoavaliarão das práticas de segurança do p aciente, que acont ece anualmente.;  
+• Coordenar, executar e avaliar os requisitos do Sistema de Gestão da Qualidade, 
+nos proce ssos de trabalho pertinentes à área;  
+• Promover a educaç ão permanente em prevenção e controle de IrAS, bem como 
+para os profissionais d e saúde dos serviç os de saúde, regionais de saúde e 
+vigilâncias municipais do estado de Goiás;  
+• Executar outras atividades p ertinent es à Coordenação Estadual de Segurança do 
+Paciente e Controle de Infecção em Serviços de Saúde -CSPCI .  
+6.13. Coordenação de  Fiscalização e Mo nitoramento de Serviços de Saúde  
+• Fiscalizar estabelecimentos de saúde, tais como:  
+− Hospitais com e sem ce ntro cirúr gico;  
+− Unidades de Tratamento Intensivo (UTI);  
+− Unidade de Pronto Atendimento (UPA), Unidades Básicas de Saúde (UBS), 
+Centro s de Saúde, Postos  de Saúde, Estratégias de Saúde da Família (ESF); 
+Centro de Atendimento Psicossocial (CAPS);  
+− Clínicas Méd icas, Odon tológicas (sem raio -x), de Fisioterapia, de Ps icologia e de 
+Nutrição;  
+− Consultórios Médicos, Odontológicos (sem raio -x), de Fisioterapia, de P sicologia e 
+de Nutrição;  
+− Hemorrede – Hemocentros;  
+− Agências Transfusionais;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+45/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+− Bancos de Sangue;  
+− Núcleo de He moterapia;  
+− Central de Triagem Sorológica do Doador, Hemo centros;  
+− Unidades de Coleta e Transfusão;  
+− Terapia Renal Substitutiva (Hemodi álise, Diálise Per itonial Intermitente – DPI, 
+Diálise Peritonial Ambulatorial Contínua – DPAC);  
+− Laboratórios Clínicos;  
+• Participar do planejamento, coordenação e avaliação das açõe s de vigilância 
+sanitária de serviços de saúde;  
+• Participar da elaboração de n ormas técnicas, ro tinas e desenvolver ferramentas 
+para as ações de vigilância sanitária de serviços de saúde, em conjunto c om as 
+dema is áreas da Gerência;  
+• Promover a integração en tre as Coordenações;  
+• Acompanhar e subsidiar a Coordenação de Avaliação de Pro jetos Arquitetônic os 
+em relação aos estabelecimentos de sua área de atuação;  
+• Coordenar e executar as ações de fiscalização dos estabe lecimentos de sua área 
+de atuação, incluindo a  fiscalização de ações de prevenção e controle de infecções 
+relacionadas à as sistência em saúde ; 
+• Participar da investigação de surtos relacionados a serviços de saúde;  
+• Autorizar a emissão de alvará sa nitário em  sua área de atuação;  
+• Cadastrar e analisar os Planos de Gerenciamento de Resíduos de Serviços de 
+Saúde, fiscalizando sua im plantação e implem entação;  
+• Investigar e tomar providências relativas às denúncias em sua área de atuação;  
+• Participar da pro gramação e  subsidiar a execução de ações de educação em 
+saúde e elaboração de material educativo, em conjunto com outras áreas da 
+Superintendência, des tinados ao setor regulado e população;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+46/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Participar dos processos de desenvolvimento e qualificação de prof issionais da 
+área de saúde do Estado e dos Municípios em  sua área de atuação;  
+• Promover o desenvolvimento de estudos e pesquisas para aperfeiçoamento 
+científico e tecnológico da vigilância sanitária de serviços de saúde;  
+• Assessorar os Municípios para a orga nização e desenvolvimento das ações de 
+vigilância sanitá ria de serviços de saúde;  
+• Assessorar, apoiar e avaliar tecnicamente as ações de vigilância sani tária de 
+serviços de saúde realizadas pelas Regionais de Saúde e pelos Municípios;  
+• Coordenar, executar e avaliar os  requisitos do Sistema de Gestão da Qualidade 
+nos processos de trabalho, pertinentes à área;  
+• Coordenar a formulação e o des envolvimento de pr ojetos e programas para o 
+monitoramento;  
+• Executar outras atividades pertinentes à Coordenação de Fiscaliz ação e 
+Monitoramento de Serviços de Saúde – CFMSS.  
+6.14. Coordenação de Fiscalização e Monitoramento de Serviços de Interesse à 
+Saúde . 
+• Coordenar e exec utar, em caráter complementar, as ações de fiscalização dos 
+seguintes estabelecimentos:  
+− Piscinas Coletiv as, Clubes , Parques Aquáticos e Congêneres;  
+− Atividades d e Sauna e Banhos;  
+− Academia de Ginástica, Musculação e Condicionamento Físico;  
+− Hotel, Motel e Co ngêneres;  
+− Centros de Atenção Diária ou Centro de Convivência de Idosos;  
+− Estabelecimentos de Longa Permanê ncia para Idosos;  
+− Comunidade Terapêutica;  
+− Penitenciária,  Presídio, Unidade Prisional Avançada, Colônia Penal e 
+Penitenciária Agrícola ;  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+47/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+− Estabelecimentos  da Segurança Pública – Cadeias Públicas e Centros de 
+Detenção Provisórios;  
+− Estabelecimentos da Segurança  Pública – Delegacia de Polícia;  
+− Estabelecimento para Me nores Infratores: Centros Educacionais Regionais – 
+CER (medida Sócio -Educativ a de 6 meses a 3 a nos), Centros de Internação 
+Provisória – CIP (medida acautelatória de até 45 dias), e Casas de 
+Semiliberd ade – SL (medida socioeducativa até 3 anos);  
+− Estabelecim entos para Pessoas com Deficiência Intelectual – Ensino;  
+− Condomínios Residenc iais para Idosos e  Deficientes Físicos;  
+− Atividades de Assistência a Deficientes Físicos Imunodeprimidos e 
+Convalescentes – Acolhiment o e Hospedagem;  
+− Centro de Apoio a Pacientes co m Câncer e com Aids – Acolhimento e 
+Hospedagem;  
+− Hospital Veterinário;  
+− Clínica  Médica Veterinári a; 
+− Consultório Veterinário;  
+− Hotel de Animais;  
+− Banho e Tosa;  
+− Pet Shop;  
+− Alojamento de Animais Domésticos;  
+− Necrotério;  
+− Sala de Velório;  
+− Crematórios;  
+− Funerária;  
+− Translados de Restos Mortais Humanos;  
+− Serviços de Tatuagem e Piercing;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+48/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+− Salão de B eleza, Barbearia, Manicure, Pedicure, Podologia, Estética Facial e 
+Corporal e Massoterapia;  
+− Estabelecimento de Ensino – Fundamental, Médio, Superior e Outros 
+Estabelecimentos de E nsino;  
+− Estabelecimento de Ensino – Berçários, Creches e Pré -Escola;  
+− Tabacaria  – Comércio de Pro dutos Fumígenos/Locais para Consumo de 
+Produtos Fumígenos;  
+− Somatoconservação;  
+− Estabelecimentos de Artigos  Funerário s; 
+− Unidades de Acolhimento Adulto e Infantojuv enil; 
+− Estabelecimentos do Sistema Único De Assistência Social – Suas: Abrigo 
+Institucional;  
+− Estabelecimentos do Sistema Único de Assistência Social – Suas: Casa Lar;  
+− Estabelecimentos do Sistema Único de Assistê ncia Social – Suas: Casas de 
+Passagem;  
+− Serviço s Residenciais Terapêuticos em Saúde Mental;  
+− Instituto Médico Legal – IML; 
+− SVO – Serviço de Ver ificação de Óbitos;  
+− Academias da Saúde;  
+− Comércio Óptico;  
+− Serviços de Optometria;  
+− Lavanderias;  
+− Serviços de  Terapias Holistas/Naturalistas e Congêneres;  
+− Comércio V arejista de Artigos Médicos e Ortopédicos;  
+− Serviços de Prótese Dentária.  
+• Coor denar a elaboração  de normas técnicas, rotinas e desenvolvimento de  
+ferramentas para as ações;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+49/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Coordenar a formulação e o d esenvolvim ento de projetos e programas para o 
+monitorame nto; 
+•  Acompanhar e subsidiar a área de Avaliação de Projetos Arquitetônicos n a 
+avaliação dos pr ojetos de edificações;  
+• Participar da programação e subsidiar a execução de ações de educação em 
+saúde, be m como a e laboração de material educativo, em colaboraçã o com outras 
+áreas da Superintendência, destinada ao setor regulado e à popul ação;  
+• Realizar açõ es de cadastro, análise e fiscalização de Planos de Gerenciamento de 
+Resíduos de Serviços de Saúde (PGRSS ); 
+• Autoriz ar a emissão de Alvarás Sanitários;  
+• Investigar  e tomar as providências relativas às denúncias em sua área de atuação;  
+• Participar dos processo s de desenvolvimento e qualificação de profissionais da 
+área de serviços de interesse da saúde do Estado e dos Muni cípios;  
+• Promover o desenvolvimento de estudos e pesquisas para aperfeiçoamento 
+científico e tecnológico da vigilância sanit ária de serviços d e interesse da saúde;  
+• Assessorar os Municípios para a organização e desenvolvimento das ações de 
+vigilânc ia sanitár ia de serviços de interesse da saúde;  
+• Assessor ar, apoiar e avaliar tecnicamente as ações de vigilância sanitária de 
+serviço s de interesse da saúde realizado pelas Regionais de Saúde e pelos 
+Municípios;  
+• Coordenar, executar e avaliar os requisitos do Sistema  de Gestão da Qualidade 
+nos processos de traba lho, pertinentes à área;  
+• Executar outras atividades pertinentes à Coordenação  de Fiscalização 
+monitoramento de Serviços de interesse a Saúde – CFMSIS.  
+6.15. Coordenação de Programas Especiais em Servi ços de Saú de 
+• Participar do planejamento, coordenação e a valiação das ações de vigilância 
+sanitária de serviços de odontologia, radiol ogia, nefrologia e  hemoterapia;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+50/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Elaborar normas técnicas, rotinas e desenvolver ferramentas para as ações de 
+vigilância san itária de radiação ionizante, em conjunto com as demais áreas da 
+Gerência;  
+• Promover a integração da Coordenação com as áreas da Gerên cia; 
+• Acompanhar e subsidiar a Coordenação de Avaliação de Projetos Arquitetônicos 
+em relação aos estabelecimentos de sua ár ea de atua ção; 
+• Coordenar e executar, em caráter compleme ntar, as ações de fiscalização dos 
+estabelecimentos em sua área de atuação;  
+• Autorizar a emissão  de alvará sanitário em sua área de atuação;  
+• Analisar e avaliar quando pertinente, os Planos e Programas dos serviç os 
+auditados, fiscalizando sua implantação e i mplementação, em sua área de atuação, 
+de forma abrangente as Boas Práticas de  Funcionamento e o s Programas de 
+Garantia de Qualidade e, especificamente cada Plano/Programa/Política de Gestão 
+dos serviç os conform e legislações vigentes;  
+• Realizar o monitoramen to e avaliação de risco dos serviços de sua área de 
+atuação;  
+• Promover a integ ração da Coordenaç ão com as respectivas áreas/ações da Anvisa 
+e demais órgãos pertinentes;  
+• Investigar e encaminhar providên cias relat ivas às denúncias, em sua área de 
+atuação;  
+• Participar da programação e subsidiar a execução de ações de educação em 
+saúde e  elaboração de mat erial educativo, em conjunto com outras áreas da 
+Superintendência destinados ao setor regulado e populaçã o; 
+• Partici par dos processos de desenvolvimento e qualifi cação de profissionais da 
+área de saúde do Estado e dos Municípios, em sua ár ea de atuação;  
+• Promover o desenvolvimento de estudos e pesquisas para aperfeiçoamento 
+científico e tecnológico da vigilânci a sanitári a de serviços de saúde;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+51/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Assessorar os Municípi os para a organização e desenvolvimento das ações de 
+vigilância sanitária de serviços de saúde;  
+• Assessorar, apoiar e avaliar tecnicamente, as ações de vigilância sanitária de 
+serviços de saúde, realiz adas pelas  Regionais de Saúde e pelos Municípios;  
+• Coorde nar, executar e avaliar os requisitos do Sistema de Gestão da Qualidade 
+nos p rocessos de trabal ho, pertinentes à área;  
+• Executar outras atividades afins.  
+ 
+7. ATRIBUIÇÕES DO FISCAL SANITÁRIO  
+São at ribuições dos s ervidores da área de Vigilância Sanitária, inv estidos nas funções 
+fiscalizadoras:  
+• Fazer cumprir as leis e regulamentos  sanitários, visan do à prevenção e repressão 
+de tudo que possa comprometer a saúde pública;  
+• Atuar nas ações de vigilância, com o objetivo de eliminar, diminuir ou prevenir 
+riscos à saú de da população e de intervir nos problemas sanitários decorrentes do 
+meio ambiente, da pr odução e circulação de bens e da prestação de serviços de 
+interesse da saúde, abrangendo o controle de be ns de consumo e  serviços;  
+• Realizar atividades de fiscalização  sanitária de produtos e/ou serviços de saúde 
+e/ou do meio ambiente, inc luindo todos os am bientes nos quais desenvolvam 
+relações de trabalho ou que possam influenciar na saúde do trabalhador, em 
+conformidade co m os padrões técnicos estabelecidos na legisla ção sanitária, 
+demais normas e legislações pertinentes;  
+• Realizar visitas  técnicas, checar e prestar informações, emitir relatórios e parecer 
+técnico;  
+• Analisar preliminarmente documentos e process os para deliber ação do titular da 
+Unidade;   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+52/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Redigir documentos  oficiais (ofícios, despachos, atas, portarias), além de produzir 
+outros  materiais similar es de interesse do serviço da sua área de lotação;  
+• Operacionalizar sistemas informatizados – consultar, i ncluir e atuali zar dados 
+específicos em softwares e sistemas corporativos;  
+• Coletar as amostras necessárias à análise fiscal ou de con trole, lavrando o 
+respectivo termo e proceder à investigação e análise de risco;  
+• Proceder às inspeções, a fim de apurar inf rações ou event os relacionados com a 
+alteração dos produtos e  serviços, das quais lavrarão os respectivos termos;  
+• Verificar a observâ ncia das condições  de saúde e higiene pessoal exigidas dos 
+empregados que participem do processo de fabricação dos produtos  e prestação 
+de serviços;  
+• Verificar procedência e condições d os produtos, quando expostos a venda;  
+• Interditar, lavrando o respectivo termo, parcial ou totalmente, os estabelecimentos 
+em que se desenvolva atividade de prestação de serviços, comércio e indús tria de 
+produto s, seja por inobservância da legislação pertin ente ou por força de evento 
+natural ou sinistro que tenha modificado as condições sensoria is do produto ou as 
+de sua pureza e eficácia;  
+• Lavrar auto de infração para início de processo administrat ivo; 
+• Expedir in timações e demais termos necessários à fiscali zação sanitária;  
+• Atuar internamente no âmbito do Órgão fiscalizador, ass essorando na ação fiscal 
+com vista à eficaz apuração das infrações sanitárias;  
+• A toda verificação em que o Fiscal de Vigilâ ncia Sanitária concluir pela existência 
+de violação de precei to legal, deve corresponder, sob pena de responsabilidade 
+administrativa , a lavratura de a uto de infração;  
+• Os Fiscais de Vigilância Sanitária, observados os preceitos constitucionais, terão 
+livre acesso, median te identificação, a todas as habitações partic ulares ou 
+coletivas, prédios ou estabelecimentos de qualquer espécie, te rrenos, lugares e  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+53/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+logradouros públicos ou outros, neles fazendo observar o cumprimento da 
+legislação sanitária, a qualquer dia e hora;  
+• Realizar a fiscalização do processo, do ambiente e das condições em que o 
+trabalho se realiza urbano e rural fazendo cump rir, com rigor, as  normas e 
+legislações existentes, nacionais ou mesmo internacionais, quando relacionadas à 
+promoção da sa úde do trabalha dor. 
+7.1. Atribuições do Inspetor de Boas Prát icas de Fabricação  
+São atribuições dos Inspetores de Boas Práticas de Fa bricação:  
+• Cumprir as legislações específicas de cada área;  
+• Cumprir com os procedimentos implementados pela CGQ, na área de atuação;  
+• Cumpri r com os requisitos do art. 25, da RDC 560/202 1, quais sejam:  
+− Cognitivos: referem -se à formação profissional e à capac itação teórica e p rática, 
+obtida mediante realização de inspeções, na área de atuação.  
+− Estruturantes: referem -se à adoção d os procedimento s operacionais padrão 
+harmonizados (elaborados  em tripartite), suas versões internalizadas pela Suvisa e 
+os POP’s por ela elaborados; es tar investido na função de fiscal sanitário e não 
+possuir conflitos de interesse.  
+− Operacionais: referem -se ao acompanham ento das ações corretivas, em resposta 
+às exig ências apontadas pela equipe inspetora e a adoção de ações 
+administrativ as pertinentes.  
+• Ter postura profissional (ética, diplomática, observadora, ser perceptivo, versátil, 
+tenaz, decisivo, auto confiante, agir  com firmeza, colaborativo etc.);  
+• Elaborar cro nograma de inspeção  
+• Planejar a inspeção;  
+• Realizar reunião inicial e fina l com a empresa;  
+• Elaborar Relatório de Inspeção,   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+54/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+• Entregar o relatório no prazo estabelecido, definidos nos procedimentos es pecíficos 
+de ca da área;  
+• Receber e avaliar o plano de ação da empresa;  
+• Emitir Alerta Rápido, nos casos de risco eminente a saúde.  
+Os inspetores da CFMPS , além das atribuições anteriores, devem:  
+Realizar curso de capacitação em Boa Práticas de Fabricação – BPF, nas 
+modalid ades de inspeção A, B, C, D, E, F ou G, descri tas no Anexo I do “PROG - 
+GVSPSS -001 – Programa de Qualificação, Capacita ção e Treinamento dos 
+Inspetores  de Estabelecimentos Fabricantes de Medicamentos, Insumos 
+Farmacêuticos e  Produtos para S aúde”, versão v igente;  
+• Fazer o número de inspeções a cada biê nio, conforme descrito no “PROG -
+GVSPSS -001 – Programa de Qualificação, C apacitação e Trein amento dos 
+Inspetores de  Estabelecimentos Fabricantes de Medicamentos, Insumos 
+Farmacêuticos e Produtos para Saúde”, ve rsão vigente;  
+• Cumprir, no mínimo, 30 h de trei namento anual;  
+• Comunicar a empresa sobre a inspeção e legislação aplicad a; 
+• Elaborar a agen da de inspeção;  
+Ao final das inspeções em estabelecimentos fabricantes de medicamentos ou insumos 
+farmacê uticos, preench er o formulário de Não Conformidades (anexo ll l, do POP -O-
+GVSPSS -CFMPS -001-Elaboração de Relatório de Inspeção em Esta belecimentos 
+Fabri cantes de Medicamentos e insumos Farmacêuticos, versão  vigente) e enviar a 
+empresa;  
+7.2. Atribuições do Inspetor de Boa s Práticas de Funcionamento  
+São atribuições do s Inspetores de Boas Práticas de Funcionamento devem:  
+• Cumprir as legisla ções específicas d e cada área;  
+• Cumprir com os procedimentos implementados pela CGQ, na área de atuação;  
+• Cumprir com os requ isitos do art. 25, da RDC 560/2021:   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+55/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+− Cognitivos: referem -se à formação profissional e à capacitação teórica e prática, 
+obtida mediante  realização de ins peções, na área de atuação.  
+− Estruturantes: referem -se à adoção dos procedimentos operacionais padrão 
+harm onizados (elabo rados em tripartite), suas versões internaliza das pela 
+Suvisa e os POP’s por ela elaborados; estar investido na função  de fiscal 
+sanitár io e não possuir conflitos de interesse.  
+− Operacionais: referem -se ao acompanhamento das ações corretivas,  em 
+resposta às  exigências apontadas pela equipe inspetora e a adoção de ações 
+administrativas pertinentes. Ter postura profissional (ética, diplomátic a, 
+observadora, ser perceptivo, versátil, tenaz, decisivo, autoconfiante, agir com 
+firmeza, colaborativo etc.);  
+• Elaborar  Agenda de Inspeção;  
+• Planejar a inspeção;  
+• Elaborar a agenda de inspeção;  
+• Realizar avaliações das não conformidades obs ervadas durante a inspeção;  
+• Fornecer subsídios técnicos, que motivem o agente regulado a cumprir a legislação 
+sanitária;  
+Os inspetores que  atuam em Sangue, Células, Tecidos e Órgãos – STCO, devem 
+cumprir, além dos itens citados, com o PROG -GVS -CPESS -001-Diretrizes para 
+Qual ificação e Capacitação dos Inspetores do Sistema Nacional de Vigilância Sanitária 
+em Boas Práticas no Cic lo do Sangue e em Tecidos e Células, para fins terapêuticos, 
+versão vigente .  
+ 
+8. REVISÃO GERENCIAL/ANÁLISE CRÍTICA DE GESTÃO  
+Trata -se de Reuniões das equipes das coordenações com os gestores, para revisar a 
+eficiência do SGQ, bem como, traçar planos de aç ão para corrigi r possíveis erros e 
+implantar melhorias no pro cesso. Momento onde evidenciam -se os resultados obtidos  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+56/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+dos processos de finidos, pela GVS,  com o propósito de agregar valor às entregas para 
+as partes interessadas.  
+A análise crítica de gestão é  importante par a direcionar as equipes, na busca por 
+melhoria s na gestão da qualidade. Estabelece ações corretivas ou simplesmente de  
+melhorias, para a primorar o SGQ.  
+As ações da análise crítica são compostas pelo monitoramento, medição, análise e 
+avaliaç ão. 
+Na GVS as r euniões de Revisão Gerencial, são realizadas, conforme POP -O-GVSPSS -
+007 – Revisão Gerencial, versão vigente.  
+ 
+9. AUDIT ORIAS INTERNA DA Q UALIDADE  
+Processo sistemático, independente e documentado, com o fim de obter evidências 
+objetivas, para determinar a ex tensão na qual os critérios de auditoria são a tendidos. 
+Auditorias Internas são conduzidas pela própria organização, p ara análise crític a pela 
+direção ou para outros propósitos internos.  
+A GVS dispõe do “POP -O-GVSPSS -002-Auditoria interna”, versão vigente,  que define 
+os passos a serem seguidos na real ização de auditorias internas na GVS. Neste 
+procedimento são determinada s as frequências d as auditorias internas, assim como a 
+formação da equipe inspetora e as áreas a serem inspecionadas.  
+ 
+10. MELHORIA DA QU ALIDADE  
+Atividade recorrente para aumentar o desempenho. O processo de estabelecer 
+objetivos e identificar oportunida des para melhoria é um processo contínuo, através do 
+uso de constatações e conclusões da auditoria, análise de dados, gestã o, análises 
+críticas pela direção ou outros meios, e geralmen te conduz à ação corretiva ou 
+preventiva.  
+A Coordenação de Garantia da Q ualidade da GVS, t em por finalidade a melhoria 
+contínua do Sistema de Gestão da Qualidade procurando consolidar o trabalho nas  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+57/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+áreas. Com a auditoria interna é possível identificar pos síveis não conformidades, n as 
+análises dos processos internos de trabalh o e aplicação de m edidas preventivas e 
+corretivas.  
+A GVS a companha seus resultados e os indicadores de qualidade por meio d os 
+Relatórios d e Auditoria e Revisão Gerencial. As não confor midades identificadas por 
+meio de auditorias (internas, externas ou dete ctadas na rotina),  são tratadas com 
+tomada de ação imediata, emissão de relatório e acompanhamento das ações 
+corretivas ou preventivas ado tadas.  
+ 
+11. AÇÃO CORRETIVA  
+Ação para eliminar a causa de uma não conformidade detectada, ou outra situação 
+indesejável  e para prevenir r ecorrência.  
+As ações corretivas devem ser implementadas quando forem identificados trabalhos 
+não conform es ou desvios d as políticas e procedimentos no Sistema de Ges tão da 
+qualidade da GVS/Suvisa. A implantação e implementação destas açõ es deve ser 
+monito rada pelos gestores do Sistema de Gestão da Qualidade.  
+Qualquer servidor da GVS pode identificar uma não conformidade co mo resultado de: 
+falhas na execução de ativida des de rotina da área, auditorias (internas ou externas), 
+revisões geren ciais, investigaçõ es de reclamação (interna ou externa) ou qualquer 
+outra origem. Quando a não conformidade for detectada, o servidor deve  proceder 
+conforme o POP -O-GVSPSS -009-Gerencia mento de Não Conformidades e Ações 
+Corretivas na GVS, versão vigente.  
+ 
+12. DENÚNCIAS/ RECL AMAÇÕES  
+Denúncia é a comunicação da prática de ato ilícito, cuja solução dependa da atuação 
+de órgãos apu ratórios compet entes; é um direito do cidadão garantido pela Lei 13.460,  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+58/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+de 26 de junho de 2017 e Decreto 9.270, de 18 de julho de 20 18, que assegura o  
+direito a manifestações perante a Administração Pública.  
+Reclamação é a demonstração de insatisfação rel ativamente à de terminada política ou 
+serviço público ou produ to sujeito a Vigilância Sanitária;  
+As denúncias de produtos sujeitos a v igilância sanitári a da GVS são recebidas na 
+Coordenação de Comunicação e Registro, via e -mail ou pessoalmente.  
+Qualquer qu e seja a via de  entrada das denúncias, as mesmas são cadastra das no 
+Sei! e encaminhadas às coordenações pertinentes.  
+Todas as denúnc ias são investigad as e conforme POP -GVSPSS -003-Gestão de 
+Denúncias, versão vigente, desdobrando em inspeções investigativas  e processos 
+administrativos sanitário, se couber.  
+12.1. Inve stigação de Queixas Técnicas/Evento Adverso  
+A triagem de notificações de  queixas técnicas (QT) de medicamentos no Notivisa é de 
+responsabilidade exclusiva da Anvisa. A apuração de QT consideradas  de alto risco 
+(classes I e II) é também de responsabilidade da Anvisa, podendo envolver os demais 
+entes do SNVS, quando necessário. As demais QT de me dicamentos, consideradas 
+como de baixa prioridade de investigação, devem ser avaliadas pelas empresas, co m 
+vistas a rece berem tratamento apropriado.  
+Para possibilitar  a avaliação das QT de medicamentos de baixa prioridade, estas são 
+dispo nibilizadas às emp resas, pela equipe de triagem da Coime/Gimed/GGFIS/Anvisa, 
+diretamente pelo sistema Notivisa, mediante al teração do status da notificação para 
+“análise pela empresa”.  
+As queixas técnicas/eventos adversos, recebidas e registradas no Notivi sa são tratadas 
+e/ou monitoradas, conforme descrito no anexo VII -Gerenciamento do Notivisa do POP -
+O-GVS -005-Condução de Ins peção, versão v igente.  
+Nos casos de queixas técnicas/eventos adversos referentes a alimentos, são abertos 
+processos no Sei! e investi gadas e monitorada s pela área específica com a finalidade 
+de prevenir, diminuir ou interromper o dano.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+59/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+As notificações de Q ueixa Técnica e  Evento Adverso relacionadas a cosméticos e 
+saneantes, são gerenciadas, avaliadas e concluídas pela ANVISA. A Suvisa e  as 
+VISAM’s possue m acesso a essas notificações que servirão como banco de dados, 
+para nortearem suas inspeções de Boas Prá ticas de Fabric ação, nas empresas sob 
+sua jurisdição.  
+ 
+13. VIGILÂNCIA PÓS MERCADO E RELAÇÃO COM OS LABORATÓRIOS OFICIAIS 
+DE CONTROLE  
+As coordenações qu e são responsáveis pelo monitoramento pós mercado de produtos 
+sujeitos à vigilância Sanitária, realizam c oleta de produt os no mercado para 
+cumprimento dos programas d e monitoramento Nacional e Estaduais, investigação de 
+surto por Doença T ransmitida por Ali mento – DTA, atendimento de denúncia e 
+investigação de desvios de qualidade de produtos sujeitos à vigilâ ncia sanitária,  nos 
+casos em que estas são necessárias.  
+As c oletas são realizadas conforme POP -GVSPSS -004-Coleta de Amostras de 
+Prod utos para Análise Fiscal/Orientação, revisão 06.  
+Os produtos coletados para análise pela GVS são encaminhados ao Laboratór io 
+Central de S aúde Pública do Estado de Goiás – LACEN/GO, qu e é o Laboratório de 
+Referência da Secretaria de Estado da Saúde de Goiá s.  
+Os resultados das análises são tratados conforme POP -GVSPSS -017-Fluxos das 
+Informações Relacionadas a Laudos de Análise  Fiscal de Prod utos Sujeitos a Vigilância 
+Sanitária, revisão 00. 
+Os casos em que resultam em Auto de Infração – AI, são instaurados P rocessos 
+Administr ativos Sanitários no âmbito do Estado/Município, sede do local da empresa 
+fabricante ou importadora, conf orme preconizad o na Lei Federal 6.437/77 e Leis 
+Estaduais 16. 140/2007 e 13.800/2011.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+60/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+O plano amostral de análises do Programa Estadua l de Monitoramento  da Qualidade 
+de Produtos é definido por meio de projetos previamente elaborados pela Suvisa e 
+discutido com o LACEN/GO,  documentadas por meio de Atas de Reuniões e O fícios, 
+respeitando -se as especificidades e a infraestrutura de cada órg ão. 
+ 
+14. SISTEMA DE  ALERTA RÁPIDO  
+É a forma de comunicação com o objetivo de transmitir informações cuja urgência e 
+gravida de não permita qualquer atraso na comunicação. Uma vez identi ficados 
+produtos com desvios de qualidade, falsificações, risco iminente  à saúde pública, d este 
+Estado, e/ou de outros Estados, a GVS informa, por meio de alerta rápido, às 
+Vigilâncias Sanitárias  Municipais, no  e-mail ( rapidalerts@anvisa.gov.br ), para ações 
+fiscais imediatas, em  conformidade com P OP-O-GVSPSS -CFMPS -012-Fluxo das 
+Informações de Vigilância Sanitária Relacionadas aos Fabricantes, Distri buidores e 
+Impo rtadores de Medicamentos e Insumos Farmacêutic os, Medidas Administrativas e 
+Acompanhamento de Ações, versão vigente.  
+ 
+15. LICENCIAMENTO S ANITÁRIO  
+O licenciamento sanitário é o ato legal que permite o funcionamento de 
+estabelecimentos, consta tada sua conform idade com requisitos legais e 
+regulamentares. As áreas da GVS possuem responsabilidades e diretrizes descritas 
+em proc edimentos (POP’s) sobre análise de documentação referente à concessão, 
+renovação, alteração, cancelamento ou retificação d a Licença Sanitá ria.  
+15.1. Licença Sanitária na abertura de e stabelecimentos sujeitos a Vigilância 
+Sanitária  
+As empresas são cadastra das na Suvisa, por  ocasião da abertura e avaliação do 
+projeto arquitetônico. A Licença Sanitária é liberada conforme POP -GVSPSS -012-
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+61/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+Libera ção de Licença Sanitária na Abertura/ Alteraçã o de Estabelecimentos Sujeitos à 
+Vigilância Sanitária, versão vigente.  
+15.2. Análise de Pr ojeto Arquitetônico  
+A GVS possui a Coordenação de Avaliação de Projetos Arquitetônicos, que faz análise 
+de plantas dos e stabelecimentos, emite parecer técnico segundo  a legislação sanitária, 
+conforme POP -GVSPSS -010-Análise do Projeto Arqu itetônico de Estab elecimentos 
+Sujeitos a Vigilância Sanitária, versão vigente.  
+15.3. Renovação da Licença Sanitária dos es tabelecimentos s ujeitos a Vigilância 
+Sanitária  
+Para as ativida des de renovação/ alteração da licença sanitária, as empresas já devem 
+possuir cadastro na  Suvisa. A Licença Sanitária é liberada, conforme POP -GVSPSS -
+013-Liberação de Licença Sanitária na Renov ação de sujeitos  à Vigilância Sanitária, 
+versão vigente.  
+ 
+16. FISCALIZAÇÃO SANITÁRIA/ INSPEÇÃO SANITÁRIA  
+Fiscalização Sanitária:  conju nto de ações para verificação do cumprimento das 
+normas sanitárias de proteção da saúde e gerenciamento do risco sanitário , exercido 
+media nte o poder de polícia administrativo na cadei a de produção, transporte, 
+armazenamento, importação, distribuição e com ercialização de pr odutos e serviços 
+sujeitos à vigilância sanitária, conforme RDC/Anvisa 560/2021 . 
+Inspeção Sanitária : conjunto de procedi mentos técnicos e administrativos que visa a 
+proteção da saúde individual e coletiva, por meio da verificação in loco do cumprimento 
+dos marcos legal e regulatório sanitários relacionados às atividades desenvolvidas e às 
+condições sanitária s de estabelecim entos, processos e produtos. A inspeção permit e a 
+adoção de medidas de orientação e correção de situações que possam c ausar danos à 
+saúd e da população, conforme RDC/Anvisa 560/2021.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+62/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+16.1. Inspeção de Boas Práticas de Fabricação, Fracionamen to e Distribuiçã o 
+As Coordenações de Fiscalização possuem a re sponsabilidade de realizar inspeções 
+no nível Estadual e nos Municípios não pactuados, com  vistas à verificação do 
+cumprimento das Boas Práticas. A alimentação do sistema, a expedição e o 
+arquiv amento dos docum entos relacionados, também são de responsabili dade das 
+áreas que possui os processos de trabalho descritos em procedim entos operacionais  
+próprios.  
+16.2. Inspeção para verificação de Condição Técnico Operacional (CTO)  
+Condições Técnico -Opera cionais (CTO) é uma classificação aplicada, em território 
+nacional, aos estabelecimentos ou linhas de produção, em início de atividade s ou 
+também, às li nhas de produção já existentes, quando da inclusão de nova forma 
+farmacêutica/classe de risco, que possu em capacidade té cnica e operacional 
+adequada à fabricação, em escala industrial, de medicamentos ou produtos para 
+saúde;  
+As Coordenaçõ es de Fiscalização  realizam as inspeções de verificação de CTO, na 
+abertura de empresas fabricantes de produtos sujeitos a  Vigilância Sani tária ou na 
+primeira inspeção de uma nova plan ta, ou ampliação e/ou quando uma empresa é 
+interditada e pretenda retorn ar às atividades, desde que cumpra com os requisitos de 
+Boas Práticas aplicáveis.  
+16.3.  Inspeção em Fabricantes, Distribuid ores, Operador Logístico, 
+Transportadoras e Comércio de Produ tos 
+É de competência das coordenações de fiscalizações de produtos sujei tos a Vigilância 
+Sanitária, a inspeção para verificação do cumprimento das boas práticas de 
+importação, distribuição, armaz enamento e/ou t ransporte de Alimentos, Cosméticos, 
+Produtos d e Higiene, Perfumes e Saneantes, Medicamentos e Produtos para Saúde, 
+verificação de Condiçõ es técnico -operacionais (CTO), assim como o cumprimento dos 
+requisitos para a garantia da qualidade dos produtos import ados.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+63/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+16.4. Inspeção em Boas Práticas de Funci onamento  
+Abrange um conjunto de medidas que devem ser abordadas a fim de  garantir a 
+qualida de sanitária e a conformidade dos serviços de saúde cm regulamentos técnicos.  
+ 
+17. INFORMAÇÃO DOCUMENTAD A 
+É a info rmaçã o que deve ser controlada e mantida pela  GVS/S uvisa. S e refere ao 
+sistema de gestão da qualidade, incluindo processos relacionados; infor mação criada 
+para a gerência operar (documentação); evidência de resultados alcançados (registros)  
+A Coo rdenação da Gar antia da Qualidade/GVS, que detém a responsabi lidade pela 
+correta implementação e execução do controle e gerenciamento  de documentos no 
+âmbito da Gerência.  
+Os documentos da Garantia da Qualidade são divididos em:  
+• Manual da Qualidade;  
+• Program a de Qualificaç ão e Capacitação dos Inspetores do SNVS harmon izado em 
+tripartite: PROG -GVSPSS -001-Programa de Qualificação, Capacitaç ão e Treinamento 
+dos Inspetores de Estabelecimentos Fabricantes de Medicamentos, Insumos 
+Farmacêuticos e Produtos para Saúd e, versão vigen te e PROG -GVS -CPESS -001-
+Diretrizes para qualif icação e capacitação dos inspetores do Sistema Nacional de 
+Vigilância Sa nitária em Boas Prá ticas no Ciclo do Sangue e em Tecidos e Células para 
+fins terapêuticos, versão vigente;  
+• Procedimentos Op eracionais Padr ão (POP’s), que incluem os procedimentos 
+defin idos por área de atuação e seus respectivos fluxos e processos de trabal ho; 
+• Registros de Tr einamento e avaliação de procedimentos.  
+Cada área possui procedimentos específicos e estes estão descrit os em uma Lista  
+Mestra, que possui índice em ordem cronológic a de todos os procedimentos criados 
+pela Gerência de Vigilância Sanitári a. Sua atualização e guarda é de responsabilidade 
+da Coordenação da Garantia da Qualidade, conforme descrito no “POP -O-GVS PSS-
+001 – Gerenc iamento de Documentos no âmbito da GVS”, versã o vigente.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+64/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+17.1. Ciclo de Vida dos Documentos da Qualidade na GVS  
+O ciclo de vida  dos docum entos refere -se aos estágios pelos quais um documento  
+passa, desde a criação até o arquivamento ou destr uição.  
+Os docum entos da GVS são criados e gerenciados assegur ando que eles sejam 
+elaborados, aprovados, distribuídos eletronicamente e obsoletados, sem que o Sistema 
+de Gestão da Qualidade, seja  afetado negativamente, alcançando o cumprimento de 
+seu papel institucional e  social . 
+17.2. Elaboração  
+A elaboração de um d ocumento, segue o modelo estabelecido no POP -O-GVS PSS-
+001-Gerenciamento de Documentos no âm bito da Gerência de Vigilância Sanitária, 
+versão vigente.  
+A elaboração do Manual da Qualidade – MQ, cont ém informações sobre como a Visa 
+atende aos requisitos estabe lecidos, além da Política e Objetivos da Qualidade, 
+Identidade Estratégi ca e Cadeia de Valo r. A elaboração do Manual da Qualidade se faz 
+em capítulos, conforme apresentado no Sumário.  
+Os document os elaborados p ela GVS, possui cabeçalho e modelo de POP 
+padronizado, onde são estabelecidos a sequência de tópicos a serem incluídos  nos 
+POPs, itens im portantes na identificação, rastreabilidade e padronização dos 
+documentos.  
+A CGQ é responsável pela coor denação da elab oração, bem como pela manutenção e 
+disponibili zação dos Procedimentos e Manual da Qualidade.  
+17.3. Revisão / Alteraçõe s na Documentação d a Qualidade  
+A revisão periódica dos procedimentos, manuais e programas deve ser realizada a 
+cada 5 (cinc o) anos, ou sem pre que se fizerem necessárias alterações, a f im de 
+verificar a sua contínua adequação aos requisitos das normas de re ferência, bem como 
+ao processo de melhoria contínua. Os registros das revisões encontram -se no histórico. 
+Sendo de responsa bilidade da CGQ  e coordenações, a verificação periódica das d atas 
+de revisão e a manutenção dos procedimentos vigentes atualizados. A  revisão a pedido  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+65/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+pode ser realizada a qualquer momento, caso seja identificada necessidade. Qualquer 
+funcionário da GVS po derá fazer suge stões para melhoria ou alterações em POP’s ou 
+Manual da Qualidade, conforme procedimento “POP -O-GVS PSS-001–Gerenciamen to 
+de Documentos no  âmbito da GVS”, versão vigente.  
+O revisor deve ser o servidor que detém conhecimento sobre o procedimen to de 
+elaboraçã o de documentos e do processo de trabalho desc rito, não podendo ser o 
+elaborador ou o aprovador.  
+17.4. Aprovação  
+A Ger ente da GVS é respo nsável pela avaliação e aprovação dos POP’s e demais 
+documentos do Sistema de Gestão da Qualidade, obser vando se as ins truções escritas 
+são capazes de alcançar os ob jetivos definidos e sua aplicabilidade ou conflitos com as 
+normas legais  vigentes e com out ras áreas de atuação da GVS/Suvisa. A CGQ 
+encaminha eletronicamente o procedimento a ser aprovado, em fo rmato PDF, para  
+assinatura eletrônica.  
+17.5. Efetivação/ Vigê ncia 
+A data da vigência consta no cabeçalho de cada procedimento e nenhu m procedimento 
+tornar-se-á efetivo, sem que os membros abrangidos pelo documento, tenham sido 
+treinados.  
+17.6. Validade  
+Os procedimentos p ossuem validade de 05 (cinco anos), e esta inf ormação consta na 
+Lista Mestra de Controle de Documentos, no campo “Data  Revalidação”.  
+O PO P poderá ser revalidado, desde que não haja nenhuma alteração em seu 
+conteúdo. Neste caso, será alterada  a versão do pr ocedimento, assim como a validade, 
+que constar á na Lista Mestra de Controle de Documentos. O procedimento revalidado 
+constará no AVA -Suvisa-GO/Vigilância Sanitária, não sendo necessário desencadear 
+novo treinamento.  
+17.7. Distribuição  
+Para o  controle e dis ponibilização de cópias dos procedimentos, man uais e programas,  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+66/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+a Coordenação da Garantia da Qualidade manterá uma lis ta mestra de contro le de 
+documentos da qualidade, no âmbito da GVS. Estes documentos estão disponíveis no 
+AVA-Suvisa, a par tir de 2023.  
+17.8. Treinamento  
+O passo seguinte à aprovação d e um documento da qualidade, para torná -lo efetivo, é 
+o treinamento ou a utotreinamento e co mprovação de sua eficácia, para todos os 
+envolvidos na execução das atividades descritas. A GVS dispõe d o “POP -O-GVS -003 – 
+Treinamento em Procedimentos, Manual e Pro gramas”, versão vigente, que define o 
+fluxo de treinamento dos técnicos nas atividades da r otina de trabalho.  
+Após a aprovação do procedimento, a CGQ insere a versão aprovada no AVA -Suvisa, 
+no si te https://educ a.saude.go.gov.br, comunica aos servidores, vi a e-mail, sobre a 
+versão aprovada, para que se realize autotreinamento, antes da execução d a atividade, 
+podendo, alternativamente, serem ministrados por videoconferência ou 
+presencialmente.  
+Os tr einamentos são previstos em programas de qualificação de insp etores, cujo 
+conteúdo está disponível no AVA -Suvisa, sendo:  
+• PROG -GVS -001 – Programa de Qual ificação, Capacitação e Treinamento dos 
+Inspetores de Estabelecimentos Fabricantes de Medicamentos, Insu mos 
+Farmacêutic os e Produtos para Saúde, versão vigente , que fornece as diretrizes 
+para as ações de qualificação, capacitação e aperf eiçoamento dos insp etores da 
+GVS responsáveis pelas atividades de fiscalização relacionadas às Boas Práticas 
+de Fabricação de Medicamentos , Insumos Farmacêutico e Produtos para Saúde.  
+• PROG -GVS -CPESS -001-Diretrizes para qualificação e capacitação dos inspet ores 
+do Sistema Nac ional de Vigilância Sanitária em Boas Práticas no Ciclo do Sangue 
+e em Tecidos e Células para fins terap êuticos, versão  vigente. Provê as Diretrizes 
+para as ações de  qualificação, capacitação e avaliação dos inspetores da GVS, 
+responsáve is pelas atividades  de inspeção e fiscalização relacionadas às Boas 
+Práticas no Ciclo do Sangue e em Tecidos e Células.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+67/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+17.9. Obsolescênci a/ Recolhimento e Arquivo  
+Quando da efetivação  de um procedimento, os servidores da CGQ deverão substituir o 
+arquivo a tual pelo novo.  
+A versão anterior do procedimento disponibilizada no AVA -Suvisa, se tornará 
+indisponível.  
+No servidor de ar quivo da Suvisa , a versão anterior, do procedimento em format o 
+eletrônico, deve ser arquivada na pasta de documentos obsoletos de ace sso exclusivo 
+da CG Q, na pasta Y: \ANO \OBSOLETOS.  
+ 
+18. ANEXOS  
+Anexo I – Organograma da GVS/Suvisa;  
+Anexo II – Quadro de ser vidores da GVS/ Suvisa.  
+ 
+19. HISTÓRICO  
+Nº. da 
+Revisão  Item Alterações  
+00 N/A Emissão Inicial.  
+01 Todas as 
+páginas  Alteração do logo tipo do Estado.  
+Adequação conforme procedimentos harmonizados do SNVS.  
+Alteração da estrutura organizacional de SVISA  para SUVISA.  
+02 Todas as 
+páginas  Adequação conforme procedi mentos harmonizados do SNVS.  
+Alteração da estrutura organizacional da  GVSP.  
+03 Todas as  
+páginas  Alteração da estrutura organizacional da GVSP.  
+Alteração do logotipo ficando apenas a do Est ado de Goiás;  
+Exclusão de Anexos.  
+04 Todas as 
+páginas  Altera ção da estrutura organizacional da GVSP   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+68/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+05 Alteração das Responsabilid ades e Atribuições;  
+6.12 Alteração da redação, incluindo o fabricante;  
+10 Alteração do Organograma GVSP.  
+05 Todas as 
+páginas  Alteraçã o da estrutura organizacional da SUVISA e Junç ão da 
+Gerência de Vigilância Sanitária de Produtos (GVSP) com a 
+Gerência  de Vigilância Sani tária de Serviços de Saúde (GVSSS).  
+Alteração da Codificação de GVSP para GVS.  
+1.2 Inclusão do item Re ferências  
+1.3 Inclusão de Siglas  
+2.3 Inclusão da Política  da Qualidade  
+5 Alteração das responsabilidades e atribuições em decor rência da 
+junção da s duas gerências.  
+Adequação do texto devido a junção das atividades de GVSP e 
+da GVSSS para composição d a GVS;  
+Exclusão  da Coordenação –GVSP -VIGIPÓS;  
+Incorporação das  atividades de Vigilância pós -comercialização 
+pelas coordenações: CMIFMP S, CMIFCS.  
+6 Atribuições do fiscal sanitário  
+7 Inserção das atribuições do Inspetor de Boas Práticas de 
+Fabricação.  
+11 Alteração do organograma  
+Revisão do anexo ll.  
+06 Todas as  
+páginas  Adequação de acordo com a ABNT NBR ISO 900:20156  
+Alteração da si gla da Gerência  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Superintendência de Vigil ância em Saúde  
+Gerência de Vigilância Sanitária  
+Manual da Qualida de 
+Número:  
+MQ-GVS -001 Revisão:  
+06 Folha:  
+69/69 Vigência:  
+08/2023  
+Título : Manual da  Qualidade  
+ 
+20. APROVAÇÃO  
+Responsabilidade  Nome  Função  Assinatura  
+Elaboração  Aparecida 
+Gomes Santos 
+Lousa  CGQ   
+Elaboração  Márc ia Regina 
+Moura Dias  CGQ   
+Elaboraçã o Lucio da 
+Ressurreição 
+Santos  CGQ   
+Revisão  Guilherme 
+José Duarte  CGFMSS   
+Morgana 
+Souto de 
+Souza 
+Pedro sa CGAVS   
+Aprovação  Eliane 
+Rodrigues da 
+Cruz  GVS   
+Aprovação  Flúvia Pereira 
+Amor im Silva  Suvisa   
+ 

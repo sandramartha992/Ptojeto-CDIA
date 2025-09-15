@@ -1,0 +1,893 @@
+ 
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+1/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+1. INTRODUÇÃO  
+Este pr ocedimento dispõe sobre como elaborar um Relatório de Inspeção em 
+empresas  Fabricantes, Distribuidoras, Importadores e Armazenadoras de Produtos 
+para Saúde,  visando estabelecer e padronizar o seu conteúdo mínimo.  
+O relatório é o produt o de uma inspeç ão sanitária realizada com base no regulamento  
+técnico  que trata das boas práticas de fabricação, distribuição e ou armazenamento de 
+produtos  para saúde.  
+A inspeção é um dos instrumentos de fiscalização sanitária que permite aos inspetores  
+GVS/CFMPS  verificar in loco as condições  sanitárias , de boas práticas de fabricação, 
+distribuição e armazenamento e da conformidade  da legislação sanitária de um 
+estabelecimento.  
+ 
+2. OBJETIVO  
+Orientar sobre o correto preenchim ento do modelo do Relatório de Inspeção para 
+verificação  das Boas Práticas de Fabricação, Distribuição e Armazenamento de 
+Produtos  para Saúde, definir o procedimento de revisão do relatório por par técnico e 
+os prazos  para entrega aplicáveis a cad a documento integrante do processo de 
+inspeção.  
+ 
+3. ABRANGÊNCIA  
+Técnicos da GVS/CFMPS , responsáveis pelas atividades de inspeção em 
+estabelecimentos  de produtos para saúde. O procedimento se aplica a empresas 
+fabricantes,  localizadas em território nacional e interna cional e empresas 
+armazenadora s, distribuidoras  e importadoras, em território nacional.  
+Os prazos descritos neste procedimento não se aplicam quando da realização de  
+inspeção investigativa.  
+ 
+ 
+ 
+  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+2/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+4. REFERÊNCIAS  
+• Decreto nº. 8.077 /2013  – Regulamenta as condições para o funcionamento de 
+empresas sujeitas ao licenciamento sanitário, e o registro, controle e monitoramento, 
+no âmbito da vigilância sanitá ria, dos produtos de que  trata a Lei no 6.360, de 23 de 
+setembro de 1976, e dá outras providências;  
+• Lei Federal nº. 6.360 /1976. Dispõe sobre a Vigilância Sanitária a que ficam sujeitos 
+os Medicamentos, as Drogas, os Insumos Farmacêutic os e Correlatos, Cosméticos, 
+Saneantes e outr os Produtos, e dá outras Providências;  
+• Lei Estadual nº. 16.140 /2007. Dispõe sobre o Sistema Único de Saúde – SUS, as 
+condições para a promoção, proteção e recuperação da saúde, a organização, 
+regulament ação , fiscalização e o controle dos serviços correspon dentes e dá outras 
+providências;  
+• Lei 20.328/2018, que a ltera a Lei nº 16.140, de 02 de outubro de 2007, que dispõe 
+sobre o Sistema Úni co de Saúde – SUS, as condições para a promoção, proteção e 
+recupera ção da saúde, a organização, regulamentação, fiscaliza ção e o controle dos 
+serviços cor respondentes;  
+• Lei 22.456/2023, que a ltera a Lei nº 16.140, de 02 de outubro de 2007, que dispõe 
+sobre  o Sistema Único de Saúde – SUS, as condições para a promoção, prote ção e 
+recuperação da saúde, a organização, regulamenta ção, fiscalização e o controle do s 
+serviços correspondentes;  
+• Resolução RDC n° 665 /2022. Dispõe sobre as Boas Práticas de Fabricação de 
+Produtos Médicos e Produtos para Diagnóstico de Uso In Vitro;  
+• Resolução RDC nº 16 /2014. Dispõe sobre os Critérios para Pe ticionamento de 
+Autorização de Funcionamento (AFE) e Autorização Especial (AE) de Empresas;  
+• Resolução RDC n°687 /2022. Dispõe sobre os critérios para a concessão ou 
+renovação da Certifi cação de Boas Práticas de Fabricação de Dispositivos Médicos;  
+ 
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+3/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+• Resolução RDC  nº 497 /2021. Dispõe sobre os procedimentos administrativos para 
+concessão de Certificação de Boas Práticas de Fabricação e de C ertificação de Boas 
+Práticas  de Dis tribuição e/ou Armazenagem;  
+• Resolução RDC nº 67/2009. Dispõe sobre normas de tecnovigilânc ia aplicáveis aos 
+detentores de registro de produtos para saúde no Brasil;  
+• Resolução RDC nº 551/2021. Dispõe sobre a obrigatoriedad e de execução e 
+notificação de açõe s de campo por detentores de registro de produtos para a saúde no 
+Brasil;  
+• PI 040 -1, PIC/S Guidance on classification of GMP deficiencies, 1/01/2019;  
+• POP -O-SNVS -016 – Categorização de não conformidades, classificação de 
+estabelecimentos quanto ao cum priment o das boas práticas e determinação do risco 
+regulatório de estabelecimentos fabricantes de  produtos para saúde, Versão vigente;  
+• POP -O-SNVS -017 – Planejamento de Inspeções para Verificação das Boas Práticas 
+de Fabricação d e Produtos para Saúde com Ba se no R isco Sanitário Associado, versão 
+vigente;  
+• POP -O-SNVS -003 – Fluxo das Informações de Vigilâ ncia Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Produtos para Saúde, Medidas 
+Administrativas e Acompa nhamento de Ações, versão vi gente.  
+• POP -O-GVS -CFMPS -015 – Categorização de não conformidades e classificação de 
+estabeleciment os fabricantes de produtos para saúde quanto ao cumprimento das boas 
+práticas e determinação do risco regulatório, versão vigente.  
+• POP -O-GVS -CFMPS -016 – Planej amento de Inspeções para Verificação das Boas 
+Práticas de Fabricação de Produtos para a Saúde com  Base no Risco Sanitário 
+Associado, versão vigente.  
+• POP -O-GVS -CFMPS -013 – Fluxo das Informações de Vigilância Sanitária 
+Relacionado s aos Fabricantes Distribuid ores, e  Importadores de Produtos Para Saúde, 
+Medidas Administrativas e Acompanhamento de Ações, v ersão vigente.  
+  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+4/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+5. DEFINIÇÕES  
+Para melhor entendimento deste procedimento aplica -se a seguinte definição:  
+Boas Práticas: abrange um  conjunto de medidas que dev em ser adotadas a fim de 
+garantir a qualidade sanitária e a conformidade dos produtos com regulam entos 
+sanitários;  
+Certificado de Boas Práticas de Fabricação: Documento legal emitido pela Anvisa, 
+atestando que determinado estabe lecimento cumpre com os requ isitos técnicos de 
+Boas Práticas de Fabricação, dispostos na legislação em vigor, necessários a 
+comercialização do produto;  
+Condições Técnico -Operacionais (CTO): classificação aplicada em território nacional 
+aos estabelecimentos  ou linhas de produção em in ício de  atividades ou também às 
+linhas de produção já existentes quando da inclusão de linha de p rodução e/ou classe 
+de risco, que possuem capacidade técnica e operacional adequada à fabricação em 
+escala industrial de medicament os ou produtos para saúde;  
+Estabelecimento/linha(s) de produção classificado como “Cumpre as Boas  
+Práticas de Fabricação” : Estabelecimento/linha(s) de produção onde não foram  
+encontradas NC em relação às normas sanitárias.  
+Estabelecimento/linha(s) de produção cl assificado como “Cumpre as Boas  
+Práticas de Fabricação com Ação Corretiva”:  Estabelecimento/linha(s) de  produção 
+onde f oram encontradas NC em relação às normas sanitárias. Contudo,  tais NC foram 
+corrigidas de maneira adequada ou estão sendo gerenc iadas por  um plano de ação 
+aprovado pela autoridade sanitária, o qual abordou e controlou  os riscos de forma 
+eficiente.  
+Estabele cimentos/ linha(s) de produção classificado como “Não cumpre as  Boas 
+Práticas de Fabricação”:  Estabelecimento/lin ha(s) de produção onde foram  
+encontradas NC em relação às normas sanitárias e que tais NC não foram  corrigidas 
+de maneira adequada ou o plano d e ação apresentado não controla os riscos  de forma 
+eficiente. A depender do risco ocasiona a adoção de m edidas  preventivas por parte da  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+5/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+autoridade sanitária competente, e /ou indicação  desfavorável ao licenciamento 
+sanitário e certificação de boas práticas de fabricação.  
+Formulário de Comunicação de Não Conformidades: formulário contendo a lista das 
+não-conformidades detectadas du rante a inspeção e entregue ao fina l da inspeção.  
+Inspeção: verificação pelos órgãos de vigilância sanitária, competentes do SNVS , do 
+cumprimento das boas práticas em estabelecimentos fabricantes, distribuidoras, 
+importadoras ou armazenadores de produtos pa ra saúde;  
+Relatório de Inspe ção: documento formal elaborado pela equipe inspetora que 
+descreve as condições da empresa, verificad a durante a inspeção, frente as boas 
+práticas de fabricação;  
+Não Conformidade: deficiência ou desvio relativo a um requisito de  Boas Práticas, 
+identificado s duran te uma inspeção sanitária de um estabelecimento e formalizados no 
+Formulário de Comunicação de  Não Conformidades e Relatório de Inspeção. As não 
+conformidades são categorizadas como “Críticas”, “Maiores” ou “ Outras ”. 
+Relatório de Inspeção: document o forma l elaborado pela equipe inspetora que 
+descreve as condições da empresa verificada durante a ins peção frente às Boas 
+Práticas de Fabricação.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• AFE: Autorização de  Funcio namento de Empresa;  
+• Anvisa: Agência Nacional de Vigilância Sanitária;  
+• BPAD: Boas Práticas de Armazenamento e Distribuição;  
+• BPF: Boas Práticas de Fabricação;  
+• CFM PS: Coordenação de Fiscalização de Medicamentos e Produtos pa ra Saúde;  
+• CNPJ: Cadastro Nac ional d e Pessoa Jurídica;  
+• CTO: Condições Técnico Operacionais;  
+• DOU: Diário Oficial da União;  
+• GVS: Gerência de Vigilância Sanitária;   
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+6/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+• N/A: Não Aplicável;  
+• NC: Não Conf ormidade;  
+• POP: Procedimento Operacional Padrão;  
+• RDC: Resolução da Diretoria Colegiada;  
+• SNVS: Sistema Nacional de Vigilância Sanitária;  
+• SUVISA ST: Superint endência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador ; 
+• VISAS: Vigilâncias Sanitárias Estad uais, Municipais e do Distrito  Federa l; 
+• VISA Estadual: Órgão de Vigilância Sanitária Estadual;  
+• VISA Municipal: Órgão de Vigilância Sanitária Municipal.  
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade dos técnicos da 
+GVS/C FMPS, responsáveis pelas ativi dades d e inspeção em produtos para saúde.  
+ 
+8. PRINCIPAIS PASSOS  
+8.1. Da aplicabilidade dos Modelos de Relatório  
+8.1.1. Ane xo I – Modelo de Relatório de Inspeção Completo.  
+O Anexo I se aplica:  
+• Quando da primeira inspeção, para  uma determinada linha em que ocorra a 
+verificação sistemática da s Boas Práticas de Fabricaçã o;  
+• Quando da realização de inspeção para verificação de CTO , aplicando -se, neste 
+momento, apenas as disposições dadas pelo parágrafo único do Art. 20 , da RDC nº 
+497/2021, ou artigos pertinentes da RDC  nº 16/2014, conforme o caso ; outros campos 
+do Anexo I, podem ser utilizados a critério dos inspetores, conforme ne cessidades 
+determinadas durante a inspeção, não ficando estes restritos ao determinado no item 
+anterior . 
+• Quando se tratar de distribui ção, armazena mento  e import ação exclusiva  de  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+7/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+Produtos para Saúde . 
+8.1.2. Anexo II – Modelo de Relatóri o de Inspeção Simpli ficado.  
+O Anexo II se aplica:  
+• Quando  o estabelecimento tiver sido avaliado anteriormente, para a mesma linha em 
+modelo de relatório compatível com o Anexo I, independente de sua classificação 
+anterior.  
+• Como uma opção para novas linhas de produtos/ classe de risco  para saúde ou 
+inspeção de v erificação de linha após reforma da área, em que seja possível a 
+descrição das mudanças efetuadas no campo “alterações de maior relevância”, de 
+cada seção do modelo de relatório.  
+8.1.3. Anexo IV – Modelo de Relatório de Inspeção  Investigativa.  
+O Anexo IV s e aplica apenas quando da realização de inspeção investigativa. Qua ndo 
+da utilização deste anexo, os prazos descritos neste procedimento e as seções de  8.5 
+a 8.9 não se aplicam a esta inspeção.  
+8.1.4. Anexo V  - Modelo de  Relatór io de Inspeção para A utoriza ção de 
+Funcionamento  de Empresa ( AFE) . 
+O Anexo V  se aplica apenas na Autorização de Funcionamento da Empresa , para 
+liberação do Alvará Sa nitário , para início de produção . 
+O peticionamento da AFE , no caso de atividades r ealizada s com  produtos para saúde , 
+deve ser por est abelecimento, utilizando -se o Cadastro Nacional da Pe ssoa Jurídica 
+(CNPJ) do estabelecimento que irá realizar a atividade peticionada.  
+ 
+8.2. Formatação do Relatório de Inspeção  
+A formatação dos documentos  deve observar as orientações a seguir. A padronização 
+de fonte e p arágrafos deve ser realizada , conform e a Tabela  1. 
+ 
+Tabela  1 – Padronizaç ão de fonte e parágrafo dos relatórios de Inspeção da GVS.  
+Parâmetro  Padronização  
+Texto  Fonte: Arial   
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+8/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+Tamanho da fon te 10 
+Espaçamento entre linhas  1,5 
+Espaçamento entre parágrafos  0 pt (antes e depois)  
+ 
+A configuraçã o de layout da página e margens deve  seguir a Tabela  2: 
+ 
+Tabela  2 – Configuração de Página  
+ Parâmetro   Padronização  
+Margem Superior  2,5 cm  
+Margem esque rda 3 cm  
+Margem inferior  1,75 cm  
+Margem direita  1,5 cm  
+Medianiz  0 
+Posição da Medianiz  Esquerda  
+ 
+As páginas do Relatório deverão ser nu meradas iniciando pela capa utilizando o 
+formato ” Página X de Y ”. 
+ 
+Nota 1 : No rodapé do relatório deve constar apenas  a numeração das páginas 
+conforme modelo descrito abaixo, não devendo conter nenhuma informação de anex o 
+de procedimentos da GVS.  
+ 
+O modelo d e relatório contemplando a f ormatação acima, com  modelo de capa e o 
+conteúdo mínimo e o que deve conter em cada ite m (em vermelho e negrito), estará 
+disponível no AVA – SUVISA.  
+A forma tação dos relatórios de reinspeção  segue a mesma formatação acima, 
+deven do-se, após a descrição da i nspeção, destacar o item ‘ Reinspeção  em negrito e 
+itálico, seguido de dois pontos. O te xto de reinspeção (sem negrito, apenas itálico)  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+9/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+inicia -se na linha se guinte e deverá estar separado do texto de inspeção, por um 
+espaço.  
+Na ocorr ência de mais de uma re inspeção na mesma empresa, deve enumerar a partir 
+da segunda, seguido da palavra “Reins peção” e a data da ocorrência, em negrito e 
+itálico (arial 10), confo rme modelo abaixo:  
+2ª Reinspeção:  01/01/202 5 
+3ª Reinspeção – 03/03/202 5  
+ 
+Nota 2 : Nas inspeções com  participação de mais de um ente do SNVS, inserir na capa 
+do relatório a logo da outra instituição.  
+ 
+8.3. Instruções Gerais de Preenchimento  
+Todos os campos  do relatório de inspeção são nume rados e devem ser preenchidos de 
+acord o com as instruções constant es no Anexo I e II.  
+Ao elaborar o relatório, a equipe inspetora deve apagar as orientaç ões de 
+preenchimento constantes nos modelos proposto de relatórios de  inspeções.  
+Caso os inspetores jul guem importante contemplar outras info rmações, ou mesmo 
+outros com ponentes de BPF/BPDA que não estejam descritos no modelo, tais 
+informações podem ser ac rescentadas nos campos correspondentes ao assunto em 
+pauta.  
+Caso a in formação requerida pela instrução de preenchimento em determinado campo 
+não seja pertinente à empres a inspecionada, a numeração do item deve ser mantida e 
+o campo relacionado ao assunto d eve ser preenchido como “Não aplicável”.  
+No Anexo I, a cada requisito  avaliado, deve ser registrado no campo correspondente a 
+identificação d os documentos objeto de aval iação, contendo, no mínimo, o título, o 
+código, a versão/revisão, bem como as evidência s verificadas durante a inspeção.  
+Caso algum quadro do modelo simplif icado (Anexo II) não seja preenchi do, deverá ser 
+escrito “Não aplicável” . 
+Os itens do Anexo II são d ivididos, de maneira geral, em: documentos avaliados,  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+10/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+alterações de maior relevância e descrição das não conformidades. No campo de 
+documentos avaliados, de ve-se preencher a ordem em que os documentos foram 
+avaliados, o código d o documento, versão, seu tít ulo, data de emissão do documento. 
+No campo de descrição de alterações de maior relevân cia devem ser descritas as 
+alterações que foram realizadas nos docume ntos avaliados desde a última insp eção 
+realizada. Alterações rotineiras,  como a revisão e aperfeiçoa mento de procedimentos 
+não devem ser relatadas. O título e a versão dos documentos tamb ém devem ser 
+preenchidos nesse campo.  
+As não conformidades evidenciad as durante a inspeção devem ser de scritas e 
+categorizadas quanto ao risc o (críticas, maiores ou outras ) no Formulário de 
+Comunicação de Não Conformidades – Anexo III, com o intuito de que  sejam 
+adequadamente sanadas, com ações corretivas adotadas.  
+As não conformidades não devem ser classif icadas e categorizadas no relatório d e 
+inspeção (anexos l e ll). As evidências de não conformidades devem ser negritadas no 
+corpo do relatório de inspeçã o. 
+Cada não conformidade deve ser identificada com número sequencial  no Formulário de  
+Comunicação de Nã o Conformidades (Anexo III) no campo específico.  
+ 
+Nota 3: Nos casos em que as não conform idades evidenciem o descumprimento  
+sistêmico das normas de BPF o u sejam relacionadas a fraude, falsificação e 
+adulteração  de produtos, óbice às ações de vigilância san itária ou demais condutas de 
+má-fé, a  classificação final do estabelecimento deverá ser “Não cumpre as Boas 
+Práticas de  Fabricação”, sem necessidade de p reenchimento do Anexo III. Nestes 
+casos, as não  conformidades deverão ser classificadas e categorizadas  no corpo do 
+relatório de  inspeção e sumarizadas na conclusão do relatório.  
+ 
+Nota 4: Quando uma NC tiver  sido identificada previamente pelo estabelecimen to 
+inspecionado, como por exemplo, durante uma auditoria interna ou em registro prévio 
+de investigação de não conformidades, ou durante a inspeção, os inspetores podem   
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+11/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+descrever o fato no relatório de inspe ção, mas não devem considerar este como uma 
+não c onformidade, caso exista um plano de ação adequado e que inclua as ações 
+corretivas necessárias, com um  prazo adequado e racional para as não conformidades 
+identificadas.  
+ 
+No caso de inspeções de CTO para novos estabelecimentos ou estabelecimentos  
+interdit ados, preenchimento do Anexo III é opcional. Neste caso, as não conformidades  
+podem ser descritas e dev idamente tipificadas no corpo do relatório de inspeção. O  
+preenchimento do Anexo III permanece obrigatória apenas quando da inspeção para  
+CTO de novas li nhas produtivas/classes de risco em estabelecimentos já autorizados,  
+licenciados e em funcionamento.  
+Quando forem realizadas inspeções conjuntas en tre Anvisa e Visas, o formato do 
+relatório internalizado pelo estado deve ser utilizado.  
+Para estabel ecimento s que exercem  a atividade de distribuição de diferentes classes 
+de produtos (medicamentos, produtos par a saúde, insumo farmacêutico, etc.) é 
+facult ativo à Visa, a emissão de relatório de inspeção único. Neste caso, o relatório 
+deve cumprir c om as r ecomenda ções específi cas de cada procedimento para cada 
+conjunto de atividades, incluindo a forma como cada pro cedimento determina a 
+classificação final do  estabelecimento, não sendo permitida uma classificação única, 
+mas sim estratificada às ativid ades re gidas po r cada proced imento.  
+ 
+Nota 5 : Se a distribuidora tem o escopo para insumos farmacêuticos, medicamentos , 
+produtos para saúde , cosméticos  e alimentos,  o relatório de inspeç ão único deverá 
+contemplar os requisitos contidos no procedimento POP -O-GVS -006 (Elaboração  de 
+Relatório de Inspeção de  Importadora, Distribuidora, Armazenadora e/ou 
+Transportadora de Medi camentos) .  
+ 
+ 
+  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+12/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+8.4. Da Comu nicação das Nã o Conformidades.  
+O Formulário de Comunicação de N ão Conformidades (Anexo III) deve ser entregue ao  
+representante d a empresa inspecionada ao final da inspeção ou reinspeção de BPF.  
+Excepcionalmente, nas situações em que a equipe inspetora deno tar a necessidade  de 
+tempo adicional para a formula ção do Anexo III, este pode ser entregue em até 10 dias 
+úteis  após a inspeção . 
+Nos casos de CTO para novos estabelecimentos, ou em situações em que as NCs   
+evidenciem o descumpri ment o sistêmico das normas de BPF, ou quando as NCs 
+estejam  relacionadas a fraude, falsificação e/ou adulteração de produtos, nas situação 
+de óbice  às açõe s de vigilância sanitária e em todas as demais condutas de má -fé e/ou 
+nos casos  de estabelecimentos i nterditados, as NCs devem s er descritas, 
+categorizadas e entregues no relatório completo de inspeção (Anexo I), não sendo 
+necessário o envio de  Formulário de Comunicação de Não Conformidade (Anexo III).  
+ 
+8.5. Da apresentação do Plano de Ação por parte da e mpre sa inspecionada  
+A empre sa deve ap resenta r o plano de ação cor retiva em até 10 dias úteis  após o 
+recebimento do Anexo III.  
+O plano de ação deve estar em  consonância com o exigido pelo POP -O-SNVS -016/ 
+POP -O-GVS -CFMPS -015 ( Categorização de não conformidad es e  classificação de 
+estab elecimento s fabri cantes de produtos pa ra saúde quanto ao cumprimento das boas 
+práticas e determinação do risco regulatório, vers ão vigente), em  termos de ações 
+sanitárias p adronizadas.  
+Em casos de risco iminente à saúde, a equipe  inspetora pode solicitar q ue o plano  de 
+ação para eliminação do risco, seja apresentado durante a inspeção.  
+O plano de ação deve ser protocolado de acordo  com as disposições delimitadas pelas  
+GVS/CFMPS  quando da entrega do Anexo III.  
+No caso de inspeções de C TO para novos estabelec imentos ou int erditad os, em que a 
+empresa estiver classificada como “sem condições técnicas operacionais”, esta, após 
+adequar to das as não conformidades, deverá oficializar a GVS/CFMPS  para  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+13/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+planejamento de inspeção ou análise das  evidências de  adequa ção da s não 
+conformid ades detectadas. A análise documental das inspeções em CTO deve ser 
+realizada em até 30 dias úteis.  
+Quando uma nã o conformidades estiv er categorizada como crítica no Formulário de 
+Comunicação de Não Conformidades, a em presa deve rá apre sentar , obrigatoriame nte, 
+plano de ação corretiva e plano de contenção e mitigação dos riscos relacionados a 
+tais não conformidades, i ncluindo evidências d as correções imediatas realizadas.  
+ 
+8.6. Da avaliação do Plano de Ação  
+A avaliaç ão do plano de ação deve se r realizada pelas autoridades competentes que 
+participaram  da inspeção.  
+A equipe de inspeção deve avaliar se as medidas restriti vas estão em consonância 
+com o descrito em termos de ações sanitárias padronizadas no POP -O-SNVS -016/ 
+POP -O-GVS -CFM PS-015 (Categ orização de não  conformidades e classificação de 
+estabelecimentos fabricantes de produtos para saúde quanto ao cumprimento das b oas 
+práticas e deter minação do risco regulatório, versão vigente) .Esta avaliação, 
+juntamente com a to mada  de medidas necessárias  em caso de inação por  parte da 
+empresa, deve ser realizada em até 5 dias úteis . 
+Adicionalmente, devem ser avaliadas as demais c orreções e ações corretivas sem 
+ação  padroniz ada indicada, em termos de adequabilidade e mecanismo de  
+monitoramento,  previstos n o Anexo III.  Esta avaliação juntamente com a elaboração do 
+relatório tem prazo total de 15 dias úteis , a contar da entrega do pl ano de ação pela 
+empresa.  
+O pl ano de ação deve ser rejeitado pela autoridade competente , caso exista  
+discordâncias  em relação às  ações corretivas propostas pela empresa.   A autoridade 
+sanitária poderá solicitar apresentação de novo plano de ação pela  empre sa, quando 
+houver ne cessidade de pequenos ajustes no plano de ação proposto,  iniciando -se nova 
+contag em d os prazos a partir da d ata de recebimento desta  solicitação. Não será 
+solicitado novo plano de ação no caso de NC críticas cujas medidas  de  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+14/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+contenção/m itigação  do risco imediata não foram consideradas satisfatórias pela 
+equipe  inspeto ra. O segundo plan o de ação também não será solicitado caso a equipe  
+inspetora  julgue que o plano de ação corretivo proposto é insuficiente para correção 
+das não conform idades. 
+O pedido de novo plano de ação não deve adiar a tomada de medidas restritivas por 
+parte  GVS/CFMPS , no caso de não con formidades com ações sanitárias padronizadas,  
+cujo risco não tenha sido mitigado de forma adequada pela empresa.  
+Caso o se gundo plano d e ação seja julgado como insatisfatório,  a classificação  final do 
+estabelecimento deve s er “Não Cumpr e as Boas Práticas de Fabricação”.  
+Para as não conformidades sem ação sanitária padronizada, a data da inspeção de  
+monitoramen to ou avaliação documental no  Anexo III , deve ser ajustada de acordo com  
+o risco associado e a necessidade  da verificação da co nclusão da implementação das  
+ações corretivas.  
+A análise do plano de ação deve ser registrada nos campos específicos d o Anexo III e  
+pode ser realizada pelo in spetor líder ou pela equipe inspeto ra, conforme definição do  
+sistema de qualidade de cada ente do SNV S. 
+ 
+8.7. Das Inspeções de Monitoramento  
+As inspeções de monitoramento dos planos de ação apresentados, ou das não  
+conformidades em aberto com risco sanitár io considerado como relevante, devem  
+ocorrer de acordo com as datas definidas no Anexo III.  
+Quando da  inspeção, caso novas não c onformidades sejam identificadas, estas devem  
+receber tratamento por meio de novo Anexo III, independente do primeiro,  
+desencade ando novo ciclo de avaliação, de acordo com as regras deste procedimento.  
+Neste caso, a emissão de um  relatório resu mido (Anexo II) é facultada às Visas a 
+depender  do risco, complexidade e quantidade de não conformidades.  
+ 
+ 
+  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+15/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+8.8. Da composição final do relat ório de inspeção e do dossiê de inspeção.  
+Um relatório de inspeção será considerado completo para e ntrega à empresa quando  
+houver:  
+a) Anexo III preenchido de forma preliminar ao  final da inspeção;  
+b) Plano de ação apresentado pela empresa;  
+c) Potenciais t ermos resultantes de medidas administrativas restritivas aplicada por  
+inação da empresa em relação à s açõe s sanitárias padronizadas;  
+d) Anexo I ou II , deste proced imento devidamente preenchido;  
+e) Anexo III , deste procedimento preenchido na totalidade com a avaliação do plano de  
+ação . 
+O dossiê do processo de inspeção sanitária será considerado completo p ara ar quivo 
+pelo órgão sanitário competente quan do houver:  
+a) Evidência de preparação da inspeção como, por exemplo, Planejamento  e Agenda  
+da Inspeção;  
+b) Ane xo III preenchido de forma preliminar ao final da inspeção;  
+c) Plano de ação apresentado pela empr esa; 
+d) Potenciais termos resul tantes de medidas administrativas restritivas aplicada por  
+inação da empresa em relação às ações sanitárias padronizadas;  
+e) An exo I ou II , deste procedimento devidamente preenchido;  
+f) Anexo III , deste procedimento preenchid o na to talidade com a  avaliação do plano de 
+ação ; 
+g) Evidência da revisão pelo par técnico;  
+h) Anexos aplicáveis do POP -O-SNVS -017/POP -O-GVS -CFMPS -016(Planej amento de 
+Inspeções para Verificação das Boas Práticas de Fabricação de Produtos para a Saúde 
+com B ase no Risco Sanitário  Associado , versão  vigente ; 
+i) Comprovação de encaminhamento aos demais entes aplicáveis do SNVS.  
+j) Comprovação de recebimento do Rela tório de Inspeção  pela empresa.  
+Para as inspeções de CTO para novos estabelecimentos ou estabelecim entos  
+anteriormente  interditados, o conteúdo disposto nos blocos acima deve ser adaptado   
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+16/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+com a retirada dos documentos não aplicáveis (Anexo III e documento s deco rrentes  da 
+comunicação das não conformidades: Plano de ação e Avaliação do Plano de  Ação).  
+ 
+8.9. Do s Prazos Aplicáveis  
+A equipe inspetora deverá observar os prazos dispostos nos itens 8.4, 8.5 e 8.6, no 
+caso  de situações que demandem o envio de For mulário de Comunicaçã o de Não  
+Conformidades para a empresa inspecionada.  
+Em todas as situações em que não h aja envio de Formulário de Comunicação de Não 
+Conformidades , o relatório deve ser elaborado em 15 dias úteis e sua finalização e 
+envio  deste para a e mpresa não deve ultrapassar 10 dias úteis . 
+A figura abaixo apresenta a visão dos prazos aplicáveis ao proce dimento. As linhas  
+tracejadas representam os prazos adicionais quando o Anexo III é entregue após o 
+último  dia da inspeção, com prazo máximo d e 10 di as úteis para apresentação do plano 
+de ação.  
+ 
+
+ 
+ 
+Figura 1 - Prazos aplicáveis  ao procedimento.  
+ 
+9. ANEXO S 
+Anexo I – Mode lo do Relatório de In speção Completo . 
+Anexo II – Modelo de Relatório de Inspeção Simplificado .  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+17/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+Anexo III  – Formulário de Comu nicação de N ão Confor midades . 
+Anexo IV – Modelo de Relatório de Inspeção Investigativa.  
+Anexo V - Modelo de Rel atório de  Inspeção para A utorização de Funcionamento  de 
+Empresa ( AFE) .  
+ 
+10. HISTÓRI CO DE REVISÃO  
+Nº. da 
+Revisão  Item  Alteraçõ es 
+0 N/A Emissão Inicial  
+ 
+ 
+ 
+ 
+ 
+01  
+ 
+ 
+ 
+ 
+ 
+Todas as 
+páginas.  Alteração da estrutura organizacional. Desmembrame nto da 
+Coordenação de  Cosm éticos, Saneantes e Correlatos em 
+Coordenação de Fiscalização de Produt os para Saúde e 
+Coordenação d e Fiscalização de Cos méticos e Saneantes, 
+conforme Me morando nº. 233/GVSP/SUVISA/SES, datado de 
+16/12/2013.  
+Revisão geral do pr ocedimento para adequ ação     conforme 
+procedimento harmonizado do SNVS, POP -Q-SNVS -013, Revisão 0, 
+que e ntrou em vigência em 11/07/2013.  
+02 8.1 Inserção do item  
+ 
+ 
+ 
+ 
+ 
+03 2.2,  4, 5, 
+8.1, 8.1.2,  
+15 
+Anexo l   Revisão geral do procedimento p ara adequação conform e 
+procedi mento harmon izado do SNVS, POP -O-SNVS -013, Revisão 2, 
+que entrou em  vigênci a em 07/07/2016, com atualização da 
+Referê ncia;  
+Inclusão: POP -O-GVSP -CFPS  003 – Categorização de não 
+Conformidades e classificação de estabelecimentos  fabricantes de 
+produ tos para saúde quanto  ao cumprimento das boas práticas e 
+determinação do Ris co Regul atório, revisão 00, v igência em 
+08/2015, R DC39/2013 e RDC16/2014;   
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+18/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+Alteraçã o para exclusão do termo “Observações”;  
+Alteração das instruções de formataçã o, incluindo a descri ção de 
+não conformida des e a necessidade de informação sobre sua 
+categorizaç ão e Inc lusão no das orientaç ões quanto à descriçã o dos 
+documentos no relatório té cnico de inspeção;  
+Inclusão no item a orientação de descrição do cumprimento da não 
+conformidade c ategoriza da durante a  Inspeção : 
+Alteração Objetivo da inspeção, com retirada  da info rmação: “Pode 
+ser adi cionado ainda o motiv o da inspeção (por exemplo: conc essão 
+de licença sanitária e etc.).”  
+Adequação das instruções de preenchiment o para incluir a 
+informação qu anto às não conformidades e suas categorizações;  
+Alteração para exc lusão do s campos para registr o de observações e 
+não conformidades.  
+04 N/A 
+ 
+ 
+ 
+ 
+ 
+Todas as 
+páginas  Inclusão das empresas Importadoras.  
+Alteração da codificação d a Gerência – GVSP, pa ra GVSPSS , por 
+mudanç a da estrutura organizacional da SUVISA e junção das 
+Gerências Vigilância Sanitária de produtos e Gerênci a de Vigilância 
+Sanitária de Ser viços de Saúde e união da CFM e CFPS, formando 
+CFMPS. Revisão do POP -O-GVSP -CFPS-001, VER. 03, par a 
+adequaç ão conforme procedimento harmonizado do SNVS, POP -Q-
+SNVS -013, Revis ão 5, e mudança da codificaçã o para: POP -O-
+GVSPSS -CFMPS -014 
+ 
+ 
+4.1 Cabeça -
+lho Atual ização da sigla CFMPS para CMIFMPS.  
+Item 6  Exclusão de CANAIS.  
+Item 9  Exclusão de recursos nec essários.   
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+19/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+N/A Revisão sem impacto realizada no dia 12/03/2020  
+5 Todas as  
+páginas   Revisão da alteração  das siglas:  
+1. GVSPS S para GVS  
+2. CIMFPS para CFMPS.  
+Item 4  Referências:  
+ Atualização das legislações  
+Item 8.4.   Exclusão do item por estar contem plado no Anexo I.  
+ 
+6 Todas as 
+Páginas  Adequação do procedimento conforme PO P-O-SNVS -013, rev. 7, 
+para su bstituição do sistema  de classificação dos estabeleci mentos 
+de “estabelecimento em exigências”, “estabelecimento satisfatório” e 
+“estabelecimento insat isfatório ” para “est abelecimento classificado 
+em AOD”, “estabelecimento clas sificado  em AVI” e “estabelec imento 
+classificado e m SAI” . 
+7 8.1.4  
+ 
+8.1. Inclusão do item Autorização de Funcionamento  de Empresa ( AFE) . 
+Inclusão do texto . 
+8 Todas as 
+páginas   Alteração pa ra adequaçã o do POP -O-SNVS -013, revis ão 08, para 
+substituição do sistema  de classificação dos estabelecimentos  
+produtores e distribuidores de prod utos para saúde.  
+Alteração da codificação da SUVISA para SUVISAST.  
+Adequação dos prazos aplicáveis . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ESTADO DE GO IÁS 
+   Superintendênci a de V igilância Sanit ária, Ambiental e  Saúde do 
+Trabalh ador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP-O-GVS-CFMPS -014 Revisão:  
+ 08 Página : 
+20/20  Vigênc ia: 
+02/2025  
+Título : Elabo ração de R elató rio de Inspeção e m Fabricantes , Distribuidora e 
+Armazenadora  de Produtos para Saúde.  
+ 
+11. APROV AÇÃO 
+Respon sabilidade  Nome  Setor  Assinatura  
+Elaboração  Aparecida 
+Gomes dos 
+Santos Lou sa  
+ 
+ 
+CGQ   
+Revisão  Vibian Carvalho 
+dos Santos 
+Araújo CFMPS   
+Aprovação  Morgana Souto 
+de Souza 
+Pedrosa  GVS   
+ 
+ 
+ 
+ 
+ 
+  
+ GOVERNO DO ESTADO DE GOIÁS
+SECRETARIA DE ESTADO DA SAÚD
+FISCAL DE VIGILÂNCIA
+      GVSPSS/ SUVISA/SES/GO
+ 
+ GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚD E 
+DE VIGILÂNCIA  SANITÁRIA  
+SUVISA/SES/GO  Assinado de forma 
+digital por VIBIAN CARVALHO DOS SANTOS ARAUJO:01839927178 Dados: 2025.02.06 
+09:10:54 -03'00'
+ GOVERNO DO ESTADO DE GOI ÁS 
+SECRETARIA DE ESTADO DA SA ÚDE 
+GVS/SUVISA/SES/GO  
+ 
+Assinado de forma 
+digital por MORGANA 
+SOUTO DE SOUZA 
+PEDROSA:998086681
+00 Dados: 2025.02.07 
+16:40:16 -03'00'

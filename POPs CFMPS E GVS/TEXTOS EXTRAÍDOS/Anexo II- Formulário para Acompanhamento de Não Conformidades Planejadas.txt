@@ -1,0 +1,240 @@
+Anexo II – Formulário para Acompanhamento de Não Conformidade Planejadas - POP - O-
+GVSPSS -009, rev.02 – AN-II-0. 
+  
+ 
+ESTADO DE GOIÁS  ANEXO I I - FORMULÁRIO PARA 
+ACOMPANHAMENTO DE NÃO CONFORMIDADES 
+PLANEJADAS.  
+ 
+Formulário para Acompanhamento de Não Conformidades (NC)  
+Planejadas  
+Identificação do Formulário: xxx-aaaa -mm-dd 
+Data de abertura: dd/mm/aaaa  
+Responsável pela abertura:  
+(Informe neste campo o nome da pessoa responsável pela abertura 
+(preenchimento) do formulário de  acompanhamento de não conformidades 
+planejadas.  
+Atenção! O responsável pela abertura do formulário fica  encarregado de 
+acompanhar as tratativas dadas à não conformidade, ficando também 
+responsável por manter o  formulário devidamente atualizado à medida que 
+as ações previstas forem realizadas, acompanhando sua evolução  até o 
+encerramento.)  
+ 
+Não Conformidade  
+Área responsável:  
+(Informe a área responsável pelo processo de trabalho relacionado à não 
+conformidade identificada .) 
+A não conformidade está relacionada a algum outro formulário?  
+(Caso a não conformidade não esteja relacionada a formulários anteriores, 
+assinale “Não”. Caso a não  conformidade seja relacionada a algum 
+formulário de AC/NC anterior, assinale “Sim” e informe o número  do 
+formulário relacionado.)  
+ Não  Sim. Formulário nº : xxx-aaaa -mm-dd 
+Descrição da Não conformidade:  
+(Descreva a não conformidade planejada de forma factual, objetiva, precisa e 
+detalhada. Este campo deve  conter os fatos que justificam a abertura da 
+Anexo II – Formulário para Acompanhamento de Não Conformidade Planejadas - POP - O-
+GVSPSS -009, rev.02 – AN-II-0. 
+ ocorrência, incluindo todos os detalhes relacionados à não  conformidade 
+planejada – data de constatação da situação, documentos relacionados, 
+processos e  atividades afetados etc.):  
+A Não Conformidade planejada foi identificada em que contexto?  
+ Auditoria Interna  
+ Revisão Gerencial  
+ Auditoria Externa  
+ Atividade de Rotina  
+ Outros. Especifique: _____________________ _____________________  
+Responsável pela identificação da Não Conformidade Planejada:  
+_______________________________ _______________________________  
+(Informe neste campo o nome da pessoa responsável pela identificação da 
+não conformidade. No caso de  não conformidades decorrentes de auditorias, 
+deve ser indicado o nome do auditor líder.)  
+Investigação e Ações de Mitigação  
+ 
+Responsável designado para investigação:  _______ _________________  
+(Informe neste campo o nome da pessoa responsável pela investigação.)  
+Extensão / Relevância da não conformidade:  
+(Registre neste campo informações referentes à análise de risco e aos 
+resultados da avaliação da NC  planejada.)  
+Risco (ameaça) 1  
+(Registre neste campo informações referentes aos riscos (ameaças) 
+associados à NC planejada. Caso  haja mais de u m risco associado, estes 
+devem ser registrados em campos separados.)  
+Ação de Mitigação 1  
+(Registre neste campo as ações para mitigar o Risco (ameaça) 1 associado à 
+não conformidade planejada.  Caso haja mais de uma ação de mitigação, 
+estas devem ser registradas em campos separados.)  
+Responsável pela implementação da Ação de Mitigação 1: 
+__________________________  
+(Informe neste campo o nome da pessoa responsável pela implementação 
+da ação de mitigação 1.)  Anexo II – Formulário para Acompanhamento de Não Conformidade Planejadas - POP - O-
+GVSPSS -009, rev.02 – AN-II-0. 
+ Data prevista para implementação da ação de mitigação 1: dd/mm/aaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação de mitigação  proposta, como alterações de datas, ou alteração da 
+ação inicialmente prevista, com as devidas  justificativas .) 
+Risco (ameaça) 2  
+(Registre neste campo informações referentes ao segundo risco (ameaça) 
+associado à NC Planejada.  
+Caso o resultado da avaliação tenha apontado somente um risco associado, 
+mas o plano de ação prevej a a implementação de várias ações de mitigação, 
+preencha este campo com a referência ao risco já  registrado. Por exemplo: 
+“Vide risco associado descrito no Risco (ameaça) 1”.)  
+Ação de Mitigação 2  
+(Registre neste campo informações referentes à ação de mitigação 2 
+proposta.)  
+Responsável pela implementação da Ação de Mitigação 2: 
+__________________________  
+(Informe neste campo o nome da pessoa responsável pela implementação 
+da ação de mitigação 2.)  
+Data prevista para implementação da ação de mitigação 2 : dd/mm/aaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação de mitigaçãoproposta, como alterações de datas, ou alteração da 
+ação inicialmente prevista, com as devidas  justificativas .) 
+Risco (ameaça) 3  
+(Registre neste campo informações referentes ao terceiro risco (ameaça) 
+associado à NC Planejada. Caso  o resultado da avaliação tenha apontado 
+somente um ou dois riscos associados, mas o plano de ação  preveja a 
+implementação de várias ações de mitigação, p reencha este campo com a 
+referência ao risco já  registrado. Por exemplo: “Vide risco associado descrito 
+no Risco (ameaça) 1”.)  
+Ação de Mitigação 3  
+(Registre neste campo informações referentes à ação de mitigação 3 Anexo II – Formulário para Acompanhamento de Não Conformidade Planejadas - POP - O-
+GVSPSS -009, rev.02 – AN-II-0. 
+ proposta.)  
+Responsável pela implementaçã o da Ação de Mitigação 3: 
+__________________________  
+(Informe neste campo o nome da pessoa responsável pela implementação 
+da ação de mitigação 3. ) 
+Data prevista para implementação da ação de mitigação 3: dd/mm/aaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação de mitigação  proposta, como alterações de datas, ou alteração da 
+ação inicialmente prevista, com as devidas  justificativas .) 
+Risco (ameaça) 4  
+(Registre neste campo informações referentes ao quarto risco (ameaça) 
+associado à NC Planejada. Caso  o resultado da avaliação tenha apontado 
+somente um, dois ou três riscos associados, mas o plano de ação  preveja a 
+implementação de várias ações de mitigação, preencha este campo com a 
+referência ao risco já  registrado. Por exemplo: “Vide risco associado descrito 
+no Risco (ameaça) 1”.)  
+Ação de Mitigação 4  
+(Registre neste campo informações referentes à ação de mitigação 4 
+proposta.)  
+Responsável pela implementação da Ação de Mitigação 4: 
+__________________________  
+(Informe neste campo o nome da pessoa responsável pela implementação 
+da ação de mitigação 4.)  
+Data prevista para implementação d a ação de mitigação 4: dd/mm/aaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação de mitigação  proposta, como alterações de datas, ou alteração da 
+ação inicialmente prevista, com as devidasjustificativas .) 
+Risco (ameaça) 5  
+(Registre neste campo informações referentes ao quarto risco (ameaça) 
+associado à NC Planejada. Caso  o resultado da avaliação não tenha 
+apontado cinco riscos associados, mas o plano de ação preveja a  Anexo II – Formulário para Acompanhamento de Não Conformidade Planejadas - POP - O-
+GVSPSS -009, rev.02 – AN-II-0. 
+ implementação de várias ações de mitigação, preencha este campo com a 
+referência ao risco já registrado.  
+Por exemplo: “Vide risco associado descrito no Risco (ameaça) 1”.)  
+Ação de Mitigação 5  
+(Registre neste campo informações referentes à ação de mitigaçã o 5 
+proposta.)  
+Responsável pela implementação da Ação de Mitigação 5: 
+__________________________  
+(Informe neste campo o nome da pessoa responsável pela implementação 
+da ação de mitigação 5.)  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação de mitigaçãoproposta, como alterações de datas, ou alteração da 
+ação inicialmente prevista, com as devidasjustificativas .) 
+ 
+Duração da Não Conformidade Planejada  
+ 
+Reestabelecimento da situação de regularidade:  
+(Neste campo, deve -se justificar o período em que a não conformidade 
+planejada irá perdurar, até que a  situação de regularidade seja 
+reestabelecida.)  
+Data prevista para encerramento da NC Planejada: dd/mm/aaaa  
+(Informe a data em que a não conformidade planejada deve ser cessada.)  
+Observações:  
+(Registre neste campo qualquer informação relevante referente à NC 
+planejada, como alterações de datas  ou novas ocorrências que interfiram no 
+período de sua manutenção.)  
+ 
+Implementação das Ações de Mitigação  
+ 
+Evidência da implementação da Ação de Mitigação 1:  
+(Preencher com informações que evidenciem a implementação da Ação de 
+Mitigação 1, incluindo registrosrelevantes. Podem ser incluídos links, Anexo II – Formulário para Acompanhamento de Não Conformidade Planejadas - POP - O-
+GVSPSS -009, rev.02 – AN-II-0. 
+ referência a documentos da qualidade, dentre outros .) 
+Data de efetiva implementação da Ação de Mitigação 1: dd/mm/aaaa  
+(Informe a data em que a ação de mitigação foi efetivamente implementada .) 
+Evidência da implementação da Ação de Mitigação 2:  
+(Preencher com informações que evidenciem a implementação da Ação de 
+Mitigação 2, incluindo registrosrelevantes. Podem s er incluídos links, 
+referência a documentos da qualidade, dentre outros .) 
+Data de efetiva implementação da Ação de Mitigação 2: dd/mm/aaaa  
+(Informe a data em que a ação de Mitigação foi efetivamente implementada)  
+Evidência da implementação da Ação de Mitigação 3:  
+(Preencher com informações que evidenciem a implementação da Ação de 
+Mitigação 3, incluindo registrosrelevantes. Podem ser incluídos links, 
+referência a documentos da qualidade, dentre outros .) 
+Data de efetiva implementação da Ação de Mitigação 3: dd/mm/aaaa  
+(Informe a data em que a ação de Mitigação foi efetivamente implementada)  
+Evidência da implementação da Ação de Mitigação 4:  
+(Preencher com informações que evidenciem a implementação da Ação de 
+Mitigação 4, incluindo registros  relevantes. Podem ser incluídos links, 
+referência a documentos da qualidade, dentre outros  .) 
+Data de efetiva implementação da Ação de Mitigação 4: dd/mm /aaaa  
+(Informe a data em que a ação de Mitigação foi efetivamente implementada .) 
+Evidência da implementação da Ação de Mitigação 5:  
+(Preencher com informações que evidenciem a implementação da Ação de 
+Mitigação 5, incluindo registrosrelevantes. Podem ser incluídos links, 
+referência a documentos da qualidade, dentre outros .) 
+Data de efetiva implementação da Ação de Mitigação 5: dd/mm/aaaa  
+(Informe a data em que a ação de mitigação foi efetivamente implementada .) 
+ 
+Encerramento da Não Conformidade Planejada  
+ 
+Encerramento da Não Conformidade Planejada:  
+(Preencher com informações sobre o encerramento da Não Conformidade 
+Planejada. O responsável deve  avaliar e registrar se no curso da Anexo II – Formulário para Acompanhamento de Não Conformidade Planejadas - POP - O-
+GVSPSS -009, rev.02 – AN-II-0. 
+ manutenção da não conformidade planejada houve alguma intercorrência  
+que não havia sido previsto inicialmente. O campo pode ser utilizado para 
+registro de outras informações  relevantes .) 
+Data de encerramento da não confo rmidade planejada: dd/mm/aaaa  
+(Informe a data em que a não conformidade planejada foi finalizada .) 
+Responsável pelo encerramento da não conformidade planejada: 
+____________________  
+(Informe o nome da pessoa responsável.)  
+Situação da Não Conformidade  
+(A ser preenchido pelo setor responsável pelo monitoramento dos 
+Formulários para  Acompanhamento de Não Conformidades Planejadas .) 
+ 
+Assinale a situação atual da Não Conformidade:  
+ 
+Aberta (a área responsável iniciou a tratativa da não conformidade, 
+todavia as ações de mitigação  ainda não foram implementadas ou foram 
+implementadas parcialmente .) 
+Encerrada (as ações de mitigação foram integralmente implementadas e 
+a situação de regularidadefoi reestabelecida .) 
+Encerrada com abertura de novo formulário de ações corretivas (no 
+decorrer do processoforam identificadas intercorrências que motivaram 
+abertura de formulário de ações corretivas .) 
+Data de verificação d a situação: dd/mm/aaaa  
+(Deve ser registrada a data em que foi verificada a situação da não 
+conformidade. Nãohá necessidade dealteração da data sempre que o 
+formulário for verificado na rotina de monitoramento das ACs. A datasomente 
+deve ser alterada quando houver alteração na situação da Não 
+Conformidade (campo acima).  
+Observações:  
+(Deve ser registrada qualquer  informação relevante relacionada à não 
+conformidade planejada, comoorientações dadas à área responsável, 
+correções efetuadas no formulário, etc.)  
+ 

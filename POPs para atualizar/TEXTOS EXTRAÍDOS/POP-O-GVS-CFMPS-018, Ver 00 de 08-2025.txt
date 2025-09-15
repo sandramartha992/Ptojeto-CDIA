@@ -1,0 +1,721 @@
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+1/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+1. INTRODUÇÃO  
+A garantia da segurança, eficácia e qualidade de produtos sujeitos a controle sanitário é 
+uma preocupação constante dos serviços de vigilância sanitária.   
+De forma a aperfeiçoar o monitoramento da segurança, eficácia e qualidade de tais pro-
+dutos, tem -se tornado cada vez mais comum a aplicação de metodologias de avaliação 
+de risco na condução de inspeções.  
+Durante a inspeção em estabelecimentos importadores, distribuidores, armazenadores, 
+e/ou transportadores de medicamentos, os desvios às diretrizes das Bo as Práticas (BP) 
+são registrados pelo inspetor nos relatórios de inspeção.  
+A avaliação do risco e da quantidade de não conformidades identificadas em inspeção 
+devem ser consideradas como estratégia para harmonizar a classificação de estabeleci-
+mentos em “Cu mpre as Boas Práticas”, “Cumpre as Boas Práticas com Ação  
+Corretiva” e “Não Cumpre as Boas Práticas”.  
+Para fins de planejamento de inspeções, a categorização das não conformidades tam-
+bém permite o agrupamento de estabelecimentos de acordo com seus riscos r egulató-
+rios, ou seja, de acordo com grau de atendimento das Boas Práticas.  
+A atribuição de uma classificação “Não cumpre as Boas Práticas” pode acarretar a ado-
+ção de medidas administrativas, incluindo autuação e/ou a interdição total ou parcial do 
+estabele cimento, da atividade e de produtos ou mesmo o cancelamento da Licença Sa-
+nitária e/ou cassação da Autorização de Funcionamento de Empresa (AFE).  
+ 
+2. OBJETIVO  
+• Sistematizar o formato da descrição da não conformidade no relatório de inspeção.  
+• Sistematizar a cate gorização das não conformidades identificadas durante inspeções 
+sanitárias em estabelecimentos importadores, distribuidores, armazenadores, e/ou trans-
+portadores de medicamentos, de acordo com o risco envolvido.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+2/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• Uniformizar a atribuição das categorizações d e risco das não conformidades identifi-
+cadas em inspeções sanitárias.  
+• Criar uma sistemática de agrupamento de estabelecimentos de acordo com o grau de 
+cumprimento das BP para fins de planejamento de inspeções baseado em risco e para 
+a tomada de ação sanitár ia. 
+• Adotar as recomendações e os conceitos de BP e outros documentos relevantes, que 
+utilizam a metodologia de avaliação de risco como ferramenta para realização de inspe-
+ção. 
+ 
+3. ABRANGÊNCIA  
+Inspetores da GVS/SUVISAST, responsáveis pelas atividades de inspeção para verifica-
+ção do cumprimento das Boas Práticas de empresas Distribuidoras, Importadoras, Ar-
+mazenadoras e/ou Transportadoras de Alimentos, Cosméticos, Produtos de Higiene, 
+Perfumes e S aneantes, Medicamentos e Produtos para Saúde.  
+ 
+4. REFERÊNCIAS  
+• Lei Federal nº 6.360/1976. Dispõe sobre a Vigilância Sanitária a que ficam sujeitos os 
+Medicamentos, as Drogas, os Insumos Farmacêuticos e Correlatos, Cosméticos, Sane-
+antes e Outros Produtos, e dá outras Providências  
+• Decreto nº 8.077/2013. Regulamenta as condições para o funcionamento de empre-
+sas sujeitas ao licenciamento sanitário e o registro, controle e monitoramento, no âmbito 
+da Vigilância Sanitária, dos produtos de que trata a Lei nº 6.360 de 23 de setembro de 
+1976 e dá outras providências.  
+• Lei Estadual n° 16.140/2007. Dispõe sobre o Sistema Único de Saúde, as condições 
+para a promoção, proteção e recuperação da saúde, a organização, regulamentação, 
+fiscalização e o controle dos serviços corres pondentes e dá outras providências.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+3/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• Lei 20.328/2018, que altera a Lei nº 16.140, de 02 de outubro de 2007, que dispõe 
+sobre o Sistema Único de Saúde – SUS, as condições para a promoção, proteção e 
+recuperação da saúde, a organização, regulamentação, fiscal ização e o controle dos 
+serviços correspondentes;  
+• Lei 22.456/2023, que a ltera a Lei nº 16.140, de 02 de outubro de 2007, que dispõe 
+sobre o Sistema Único de Saúde – SUS, as condições para a promoção, proteção e 
+recuperação da saúde, a  organização, regulamentação, fiscalização e o controle dos 
+serviços correspondentes;  
+•  RDC nº 16/2014. Dispõe sobre os Critérios para Peticionamento de Autorização de 
+Funcionamento e Autorização Especial de Empresas.  
+• RDC nº 860/ 2024. Dispõe sobre alteraçã o da Resolução da Diretoria Colegiada - RDC 
+nº 16, de 01/04/2014.  
+• RDC nº 234/2018. Dispõe sobre a terceirização de etapas de produção, de análises 
+de controle de qualidade, de transporte e de armazenamento de medicamentos e produ-
+tos biológicos, e dá outras providências.  
+• RDC nº 268/2019: Dispõe sobre alteração da Resolução da Diretoria Colegiada - RDC 
+nº 234, de 21 de junho de 2018.  
+• RDC nº 430/2020. Dispõe sobre as Boas Práticas de Distribuição, Armazenagem e de 
+Transporte de Medicamentos.  
+• RDC nº 497/2 021. Dispõe sobre os procedimentos administrativos para concessão de 
+Certificação de Boas Práticas de Fabricação e de Certificação de Boas Práticas de Dis-
+tribuição e/ou Armazenagem.  
+• RDC nº 670/2022. Dispõe sobre os requisitos mínimos para garantir a qualid ade dos 
+medicamentos importados.  
+• RDC nº 669/2022. Dispõe sobre os requisitos mínimos para garantir a qualidade dos 
+produtos biológicos importados.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+4/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• RDC n° 653/2022. Altera a Resolução de Diretoria Colegiada - RDC nº 430, de 8 de 
+outubro de 2020.  
+• RDC nº 8 87/2024 – Dispõe sobre as boas práticas de distribuição, armazenagem, 
+transporte e dispensação de gases medicinais, e dá outras providências.  
+• Resolução RDC n° 665/2022. Dispõe sobre as Boas Práticas de Fabricação de Pro-
+dutos Médicos e Produtos para Diagnós tico de Uso In Vitro.  
+• Resolução RDC n°687/2022. Dispõe sobre os critérios para a concessão ou renova-
+ção da Certificação de Boas Práticas de Fabricação de Dispositivos Médicos.  
+• Resolução RDC nº 497/2021. Dispõe sobre os procedimentos administrativos para 
+concessão de Certificação de Boas Práticas de Fabricação e de Certificação de Boas 
+Práticas de Distribuição e/ou Armazenagem.  
+• Resolução RDC nº 67/2009. Dispõe sobre normas de tecnovigilância aplicáveis aos 
+detentores de registro de produtos para saúde no Bra sil.  
+• RDC nº 48/2013.  Aprova o Regulamento Técnico de Boas Práticas de Fabricação 
+para Produtos de Higiene Pessoal, Cosméticos e Perfumes, e dá outras providências.  
+• RDC nº 47/2013.  Aprova o Regulamento Técnico de Boas Práticas de Fabricação 
+para Produtos  Saneantes, e dá outras providências.  
+• Portaria SVS/MS nº 326/1997, regulamento Técnico Sobre as Condições Higiênico -
+Sanitárias e de Boas Práticas de Fabricação para Estabelecimentos 
+Produtores/Industrializadores de Alimentos;  
+• RDC/ANVISA nº 275/2002, dispõe sobre o Regulamento Técnico de Procedimentos 
+Operacionais Padronizados aplicados aos Estabelecimentos Produtores / 
+Industrializadores de Alimentos e a Lista de Verificação das Boas Práticas de Fabricação 
+em Estabelecimentos Produtores/Indu strializadores de Alimentos;  
+• RDC/ANVISA nº 243/2018, dispõe sobre os requisitos sanitários dos suplementos 
+alimentares;    
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+5/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• RDC/ANVISA nº 843/2024, que dispõe sobre a regularização de alimentos e embala-
+gens sob competência do Sistema Nacional de Vigilância Sa nitária (SNVS) destinados à 
+oferta no território nacional;  
+• RDC/ANVISA nº 655/2022, que dispõe sobre o recolhimento de alimentos e sua co-
+municação à Anvisa e aos consumidores . 
+• POP - O- SNVS -011. Elaboração de Relatório de Inspeção de Distribuidoras ou Impor-
+tadoras, Armazenadoras e Transportadoras de Medicamentos.  
+• POP -O-SNVS -032. Categorização de não conformidades e classificação de estabele-
+cimentos importadores, distribuidores, armazenadores e/ou transportadores de medica-
+mentos.  
+• POP -O-SNVS -031: Planejamento de inspeções em estabelecimentos, importadores, 
+distribuidores, armazenadores e/ou transportadores de medicamentos.  
+ 
+Nota 1: para consulta das normas vigentes consolidadas acessar o link:  
+http://antigo.anvisa.gov.br/legislacao#/  
+ 
+5. DEFINIÇÕES  
+Para melhor entendimento deste procedimento aplicam -se as seguintes definições:  
+Estabelecimento classificado como “Cumpre as Boas Práticas”: Estabelecimento 
+onde não foram encontradas NC em relação às normas sanitárias.  
+Estabelecimento classificado como “Cumpre as Boas Práticas com Ação Corre-
+tiva”: Estabelecimento onde foram encontrad as NC em relação às normas sanitárias. 
+Contudo, tais NC foram corrigidas de maneira adequada ou estão sendo gerenciadas 
+por um plano de ação aprovado pela autoridade sanitária, o qual abordou e controlou os 
+riscos de forma eficiente.  
+Estabelecimento classi ficado como “Não Cumpre as Boas Práticas”:  Estabeleci-
+mento onde foram encontradas NC em relação às normas sanitárias e que tais NC não 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+6/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+foram corrigidas de maneira adequada ou o plano de ação apresentado não controla os 
+riscos de forma eficiente. A depende r do risco ocasiona a adoção de medidas preventivas 
+por parte da autoridade sanitária competente, e/ou indicação desfavorável ao licencia-
+mento sanitário e certificação de boas práticas.  
+Fiscalização Sanitária: conjunto de ações para verificação do cumprimento das normas 
+sanitárias de proteção da saúde e gerenciamento do risco sanitário, exercido mediante 
+o poder de polícia administrativo na cadeia de produção, transporte, armazenamento, 
+importação, distribuição e comercialização de produtos e serviç os sujeitos à vigilância 
+sanitária;  
+Inspeção: conjunto de procedimentos técnicos e administrativos que visa a proteção da 
+saúde individual e coletiva, por meio da verificação in loco do cumprimento dos marcos 
+legal e regulatório sanitários relacionados às atividades desenvolvidas e às condições 
+sanitárias de estabelecimentos, processos e produtos. A inspeção permite a adoção de 
+medidas de orientação e correção de situações que possam causar danos à saúde da 
+população;  
+Licenciamento Sanitário : ato legal que permite o funcionamento de estabelecimentos, 
+constatada sua conformidade com requisitos legais e regulamentares;  
+Não Conformidade: deficiência ou desvio relativo às BP estabelecidas, identificado em 
+inspeção sanitária e documentada no relatório de inspeção . As não conformidades são 
+categorizadas como “Crítica”, “Maior” e “Outra”.  
+Não conformidade Crítica: Uma NC é considerada "Crítica" quando apresenta um risco 
+significativo de resultar em um produto prejudicial ao paciente. Uma NC Crítica também 
+ocorre qua ndo há evidência de fraude ou falsificação de produtos. Além disso, uma NC 
+Crítica pode ser composta por várias NC inter -relacionadas, que individualmente não 
+seriam consideradas críticas, mas juntas representam uma NC Crítica. Geralmente, uma 
+NC Crítica e stá associada a uma medida sanitária.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+7/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+Não Conformidade Maior: Trata -se de uma NC que não fora classificada como crítica, 
+mas resultou, ou pode resultar, em um produto não conforme com seu registro sanitário, 
+especificações e requisitos farmacopeicos. També m se aplica quando não garante a im-
+plementação efetiva das medidas de controle de BP exigidas, que são importantes para 
+os controles de rastreabilidade, integridade e qualidade dos produtos.  
+Além disso, pode consistir em várias NC Outras inter -relacionadas , que juntas podem  
+representar uma Não Conformidade Maior, devendo ser explicadas e relatadas dessa 
+forma.  
+Não Conformidade Outra: Trata -se de uma NC que não se enquadra nas categorias 
+Crítica ou Maior, mas aponta uma inconsistência em relação às Boas Prát icas. Uma NC 
+pode ser classificada como Outra quando não há informações suficientes para catego-
+rizá-la como Crítica ou Maior.  
+Produto Crítico : Trata -se de medicamentos termolábeis, biológicos, produtos estéreis 
+ou controlados pela Portaria nº 344, de 12 de  maio de 1998.  
+Revisor : Profissional que não participou da inspeção e que possui nível de qualificação, 
+capacitação e experiência equivalente ao (s) inspetor (es) que originou (aram) o relatório 
+de inspeção.  
+Relatório de Inspeção : documento formal elaborad o pela equipe inspetora que des-
+creve as condições do estabelecimento diante das Boas Práticas.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• AE: Autorização Especial;  
+• AFE: Autorização de Funcionamento de Empresa;  
+• Anvisa: Agência Nacional de Vigilância Sanitária;  
+• BP: Boas Práticas;  
+• BPF: Boas Práticas de Fabricação;  
+• BPDA: Boas Práticas de Distribuição e Armazenamento;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+8/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• CFMCS: Coordenação de Fiscalização e Monitoramento de Cosméticos e Saneantes;  
+• CFMPS: Coordenação de Fiscalização e Monitoramento de Medicamentos e Pro dutos 
+para Saúde;  
+• CFMA: Coordenação de Fiscalização e Monitoramento de Alimentos;  
+• CTO: Condição Técnico - Operacional;  
+• VISA: Vigilância Sanitária;  
+• GVS: Gerência de Vigilância Sanitária;  
+• NC: Não Conformidade;  
+• POP: Procedimento Operacional Padrão;  
+• SNVS: Sist ema Nacional de Vigilância Sanitária;  
+• SUVISAST: Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador.  
+• Visas: Vigilâncias Sanitárias Estaduais, Municipais.  
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade dos gestores e técnicos 
+das coordenações de inspeção da Gerência de Vigilância Sanitária, sendo elas: Coorde-
+nação de Fiscalização e Monitoramento, de Medicamentos e Produtos para Saúde - 
+CFMPS, C oordenação de Fiscalização e Monitoramento de Cosméticos e Saneantes - 
+CFMCS, Coordenação de Fiscalização e Monitoramento de Alimentos - CFMA e das 
+VISAS pactuadas do Estado de Goiás.  
+ 
+8. PRINCIPAIS PASSOS  
+8.1.  Avaliação de Risco Durante a Inspeção  
+A equipe de inspeção deve conduzir uma análise de potenciais riscos associados a cada 
+NC, de forma a avaliar os seus impactos para segurança, eficácia e qualidade dos me-
+dicamentos.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+9/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+8.2.  Descrevendo uma Não Conformidade (NC)  
+A descrição de uma NC deve ser composta por duas  partes:  
+1 - Descrição do requisito regulamentar descumprido e;  
+2 - Descrição detalhada da(s) evidência(s) associada(s).  
+A descrição do requisito regulamentar não cumprido deve ser objetiva, sem modificar o  
+texto original da norma e transcrevendo -o na form a negativa com remoção de partes não 
+relevantes ao contexto da NC.  
+A descrição da(s) evidência(s) relacionada(s) precisa abordar os fatos que comprovem  
+a existência da NC. Estes fatos podem referenciar registros, procedimentos, protocolos,  
+relatórios, dent re outros documentos, bem como a descrição de fatos presenciados pela 
+equipe inspetora.  
+A evidência, que representa a segunda parte da descrição da NC, deve contemplar:  
+ • Como a evidência foi coletada;  
+ • Quem: os produtos, sistemas, lotes, equipamentos o u áreas atingidas;  
+• O que: a descrição do fato encontrado.  
+ As NC devem ser subsidiadas com a descrição da evidência, a qual deve ser feita após 
+a descrição do requisito regulamentar, sendo que este deve ser negativado para conferir 
+sentido ao encontrado na evidência. Adicionalmente, a transcrição do requisito regula-
+mentar deve se restringir à parte objeto da infração.  
+Para facilitar o entendimento, o Quadro 1 e o Quadro 2, mostram exemplos fictícios:  
+Quadro 1: Etapas para a descrição de uma Não Conformidade  
+Para facilitar o entendimento, segue abaixo um exemplo fictício das 5 etapas para a descrição da NC  
+1ª Etapa  Encontre na norma aplicável ao estabe-
+lecimento o artigo infringido  para que 
+ocorra a tipificação. Não use mais que 
+um artigo para caracterizar um mesmo 
+descumprimento. Use apenas o artigo 
+que melhor se enquadrar à evidência  Art. 50 da RDC 430/2020. As condições de 
+armazenagem dos medicamentos devem 
+seguir as especificações do detentor do re-
+gistro.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+10/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+2°Etapa  Copie o artigo infringido para o relatório 
+de inspeção, em especial a parte que 
+caracteriza o descumprimento, negative 
+a mesma para dar a ideia do descumpri-
+mento, e cite o item descumprido ao final 
+do texto negativado.  O estabelecimento não mantém os produ tos 
+armazenados em temperaturas compatíveis 
+com as orientações dos fabricantes, des-
+cumprindo o  artigo 50 da RDC 430/2020.  
+3° Etapa  Anexe à evidência a não conformidade, 
+melhorando a descrição dela com da-
+dos, citando como ela foi evidenciada, 
+o que foi  evidenciado e quais produtos, 
+áreas ou pessoas a evidência envolve.  Durante a realização da inspeção no Arma-
+zém 1, onde são guardados produtos que 
+exigem condições de temperatura entre  15ºC 
+a 30ºC,  conforme estabelecido no POP  
+BFST -004, foram verificadas temp eraturas 
+acima da especificação, conforme verificado 
+no livro de registro BF -ST-004/F2, onde fo-
+ram observados valores de  temperatura 
+acima de 30ºC, para o dia 5/05/2024 (33ºC, 
+às 15h00), não sendo apontadas as ações 
+executadas, em função desta falha.  
+4° Etapa Classificação da Não conformidade  Não conformidade maior  
+ 
+Quando uma evidência de descumprimento abranger mais de um requisito de BP, devem 
+ser contabilizadas tantas NC para quantos forem os requisitos descumpridos. Entretanto, 
+devem ser contabilizadas como uma única NC quando ocorrer descumprimento de um 
+mesmo artigo ou item do instrumento legal aplicável em situações diferentes.  
+Quando uma NC for identificada previamente pelo estabelecimento inspecionado, como 
+por exemplo, durante uma au ditoria interna, os inspetores podem descrever o fato no 
+relatório de inspeção, mas devem abster -se de apontar tal fato como uma NC, desde 
+que: 
+• A NC identificada tenha sido devidamente registrada pelo estabelecimento inspecio-
+nado;  
+• Exista um plano de ação a dequado, que inclua as ações corretivas necessárias;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+11/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• O calendário definido para a adoção das ações corretivas planejadas seja respeitado 
+e seja consistente com o significado da NC e a natureza das ações planejadas; e  
+• O estabelecimento tenha um processo def inido para avaliar a efetividade das ações 
+corretivas adotadas.  
+ 
+Se houver evidência de que as etapas listadas acima não tenham sido atendidas ou não 
+tenham sido efetivas, então, uma NC deve ser descrita no relatório de inspeção.  
+ 
+8.3. Categorização de risco da NC  
+A categorização de risco da NC deve levar em conta o descumprimento das Boas Práti-
+cas, a natureza e a extensão da NC, além do risco associado ao medicamento. Os se-
+guintes princípios devem ser considerados para classificação:  
+• Não Conformidade Crítica:  Uma NC é considerada "Crítica" quando apresenta um 
+risco significativo de resultar em um produto prejudicial ao paciente. Uma NC Crítica 
+também ocorre quando há evidência de fraude ou falsificação de produtos. Além disso, 
+uma NC Crí tica pode ser composta por várias NC Maiores inter -relacionadas, que indivi-
+dualmente não seriam consideradas críticas, mas juntas representam uma NC Crítica. 
+Geralmente, uma NC Crítica está associada a uma medida sanitária.  
+• Não Conformidade Maior: Trata -se de uma NC que não fora classificada como crítica, 
+mas resultou, ou pode resultar, em um produto não conforme com seu registro sanitário, 
+especificações e requisitos farmacopeicos. Também se aplica quando não garante a im-
+plementação efetiva das medidas de controle de BP exigidas, que são importantes para 
+os controles de rastreabilidade, integridade e qualidade dos medicamentos. Além disso, 
+pode consistir em várias NC Outras inter -relacionadas, que juntas podem representar 
+uma Não Conformidade Maior, devendo  ser explicadas e relatadas dessa forma.  
+• Não Conformidade Outra: Trata -se de uma NC que não se enquadra nas categorias 
+Crítica ou Maior, mas aponta uma inconsistência em relação às Boas Práticas . Uma NC  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+12/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+pode ser classificada como Outra quando não há informações suficientes para catego-
+rizá-la como Crítica ou Maior.  
+O armazenamento, distribuição ou transporte de medicamentos, sem registro, notifica-
+ção ou cadastro é uma falha crítica, e deve ser considerada como de alto risco (NC crí-
+tica);  
+Devem ser cons ideradas como de alto risco a realização da atividade sem a devida AFE 
+e/ou AE, bem como a Licença Sanitária, exceto quando a renovação do licenciamento 
+estiver em trâmite (NC crítica);  
+Em situações como fraude ou adulteração de dados e de documentos, evid ência de des-
+vios generalizados, que afetam múltiplos produtos, estas NC devem ser classificadas 
+como Críticas;  
+A categorização das NCs deve considerar sua gravidade e as condições que conduzem 
+aos erros, bem como à capacidade do estabelecimento em detectar  possíveis desvios;  
+• O risco será atribuído de acordo com o número de ocorrências e com a natureza da 
+NC. Dessa forma, NC’s sistemáticas devem ser consideradas mais graves que as pon-
+tuais;  
+• NC’s Maiores que se apresentem de forma recorrente podem ser avaliad as como Crí-
+ticas, desde que isto seja devidamente justificado no texto do relatório;  
+• NCs Outras que se apresentam de forma recorrente podem ser avaliadas como maio-
+res, desde que isto seja devidamente justificado no texto do relatório;  
+Para facilitar a clas sificação das NCs identificadas durante uma inspeção sanitária, de-
+vem ser considerados os itens estabelecidos no Anexo I deste procedimento.  
+Nos casos omissos, a classificação deverá ser feita pela própria equipe inspetora, que 
+deve ser guiada pelas diret rizes apresentadas na figura 1.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+13/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+ 
+Figura 1: Fluxograma para a categorização das NCs identificadas em inspeções sanitárias, conforme risco 
+relacionado.  
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+14/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+8.4. Classificação do estabelecimento quanto ao cumprimento das BP em função 
+das NCs identificadas  
+Na conclusão do relatório de inspeção devem ser consideradas as classificações abaixo:  
+• Estabelecimento classificado como “Cumpre as Boas Práticas”: Estabelecimento 
+onde não foram encontradas NC em relação às normas sanitárias.  
+• Estabelecimento classificado como “Cumpre as Boas Práticas com Ação Corre-
+tiva”: Estabelecimento onde foram encontradas NC em relação às normas sanitárias . 
+Contudo, tais NC foram corrigidas de maneira adequada ou estão sendo  gerenciadas 
+por um plano de ação  aprovado pela autoridade sanitária, o qual abordou e controlou os 
+riscos de forma eficiente.  
+• Estabelecimentos classificado como “Não Cumpre as Boas Práticas”:  Estabele-
+cimento onde foram encontradas NC em relação às normas sanitárias e que tais NC  não 
+foram corrigidas de maneira adequada ou o plano de ação apresentado não controla os 
+riscos de forma eficiente. A depender do risco, ocasiona a adoção de medidas sanitárias, 
+e/ou indicação desfavorável ao licenciamento sanitário e certificação de boas práticas de 
+fabricação.  
+Devem ser tomadas as medidas administrativas cabíveis, incluindo a possibilidade de 
+reclassificação do estabelecimento, quando do descumprimento do cronograma  
+relacionado ao plano de ação apresentado para o tratamento de NCs, apontadas em 
+inspeção.  
+ 
+8.5. Agrupamento de estabelecimentos de acordo com o risco regulatório  
+A equipe de inspeção deverá classificar o risco regulatório do estabelecimento de acordo 
+com o grau de atendimento à legislação vigente de Boas Práticas.  
+A definição dos grupos  é apresentada abaixo:  
+• Grupo 1:  Na inspeção não foi identificada nenhuma não conformidade classificada  
+como maior ou crítica.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+15/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• Grupo 2:  Na inspeção foram identificadas até 5 não conformidades classificadas 
+como maiores e nenhuma crítica.  
+• Grupo 3:  Na inspeção foram identificadas mais de 5 não conformidades classificadas  
+como maiores ou no mínimo uma crítica.  
+Obs: Caso o estabelecimento seja classificado como “Não cumpre as Boas Práticas” na  
+inspeção de rotina, a classificação de grupos acima não se  aplica.  
+ 
+8.6 REGISTROS  
+A categorização de cada NC, deve ser descrita logo após a descrição da evidência, a 
+classificação e o enquadramento dos estabelecimentos,  previstos respectivamente nos 
+itens 8.3, 8.4 e 8.5 deste procedimento, devem ser  registrados n a parte “CONSIDERA-
+ÇÕES FINAIS / AVALIAÇÃO DE RISCOS” no  Relatório de Inspeção.  
+ 
+10. ANEXOS  
+Anexo I: Não conformidades (NC ’s) previamente categorizadas.  
+ 
+11. HISTÓRICO DE REVISÃO  
+Nº da Revisão  Item Alterações  
+00 N/A Emissão inicial  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -018 Revisão:  
+00 Página:  
+16/16 Vigência:  
+08/2025  
+Título : Categorização de Não Conformidades e Classificação de Estabelecimen-
+tos Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+12. APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+Elaboração   
+Aparecida Gomes 
+dos Santos Lousa   
+CGQ   
+Revisão  Érica Oliveira  
+Scudeller Pena  CFMPS   
+Aprovação  Morgana Souto de 
+Souza Pedrosa  GVS   
+ 

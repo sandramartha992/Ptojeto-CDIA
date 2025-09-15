@@ -1,0 +1,605 @@
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+7/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+paciente, operador ou terceiros envolvidos.  
+• Os produtos classificados como classe I e II recebem 1 ponto; 
+• Os produtos classificados como classe III recebem 2 pontos; 
+• Os produtos classificados como classe IV recebem 3 pontos.  
+ 
+CARACTERÍSTICA 2 
+A condição de estéril dos produtos fabricados. Tendo em vista as condições 
+específicas  exigidas  para  a  fabricação  de  produtos  estéreis,  no  que  se  refere  a  esta 
+característica, a avaliação da complexidade deve considerar a pontuação abaixo: 
+• O estabelecimento que fabrica produtos não estéreis recebe 1 ponto; 
+• O estabelecimento que fabrica produtos não estéreis a serem esterilizados no serviço 
+de saúde recebe 2 pontos;  
+• O estabelecimento que fabrica produtos estéreis recebe 3 pontos. 
+ 
+CARACTERÍSTICA 3 
+De  acordo  com  a  Resolução  RDC  nº  497/2021,  as  linhas  de  produção  de  produtos 
+para saúde são: Materiais, Equipamentos e Produtos para Diagnóstico in vitro. Assim, 
+ao se considerar quantas linhas de produção o estabelecimento possui, classifica-se a 
+complexidade do fabricante em:  
+• Fabricante de somente uma linha de produto/produção recebe 1 ponto;  
+• Fabricante de duas linhas de produto/produção recebe 2 pontos;  
+• Fabricante de três linhas de produto/produção recebe 3 pontos. 
+ 
+CARACTERÍSTICA 4 
+A diversidade de tecnologias está apresentada no Anexo I e deve ser quantificada no 
+estabelecimento.  Esta  avaliação  depende  de  cada  caso  e  deve  ser  contabilizada  da 
+seguinte forma:  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+8/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+• O estabelecimento que possui uma única tecnologia de fabricação recebe 1 ponto; 
+• O estabelecimento que possui de duas a quatro tecnologias recebe 2 pontos; 
+• O estabelecimento que possui cinco ou mais tecnologias recebe 3 pontos. 
+ 
+CARACTERÍSTICA 5 
+Fabricantes que são estabelecimentos terceiristas podem fabricar produtos para 
+outras empresas e desta forma podem lidar com situações em que há necessidade de 
+adaptação de suas práticas às recomendações de seus contratantes. Desta forma: 
+• Os  estabelecimentos  terceiristas  são  classificados  como  de  maior  complexidade  e 
+recebem 3 pontos; 
+• Os estabelecimentos que não atuam como terceiristas, podem manter seus próprios 
+padrões, e recebem 1 ponto. 
+Para esta característica não é aplicável pontuação intermediária (2 pontos). 
+ 
+CARACTERÍSTICA 6 
+O  estabelecimento  pode  não  utilizar  seu  parque  fabril  para  executar  todas  as  etapas 
+de fabricação de determinados produtos. Desta forma: 
+• O  estabelecimento  que  terceiriza  a  maior  parte  ou  a  totalidade  das  etapas  de 
+produção dos produtos fabricados recebe 1 ponto; 
+• O  estabelecimento  que  terceiriza  parte  das  etapas  de  produção  dos  produtos 
+fabricados recebe 2 pontos;  
+• O estabelecimento  que não terceiriza etapas de produção dos produtos fabricados 
+recebe 3 pontos. 
+   
+Ao  final,  cada  pontuação  obtida  para  os  parâmetros  avaliados  deve  ser  multiplicada 
+pelo  peso  atribuído  àquele  parâmetro,  que  reflete  a  relevância  de  cada  característica 
+para a complexidade do estabelecimento, conforme coluna B, do Anexo I.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+9/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+A soma do total de pontos da coluna complexidade revela a classificação do 
+estabelecimento conforme quadro abaixo. 
+ 
+Quadro 2- Resultado do risco intrínseco. 
+RESULTADO CLASSIFICAÇÃO DA COMPLEXIDADE 
+Entre 19 a 31 Baixa 
+Entre 32 a 44 Média 
+Entre 45 a 57 Alta 
+ 
+O risco intrínseco é determinado pela complexidade calculada no Anexo I, do 
+procedimento e representa o grau de desafio que o estabelecimento confere para o seu 
+sistema de qualidade, podendo ser baixo, médio ou alto. 
+ 
+8.3. Determinação do Risco Regulatório 
+O risco regulatório é uma estimativa para o nível de cumprimento das BPF, feita a partir 
+dos dados da última inspeção. 
+O número de não conformidades encontradas e a respectiva classificação de risco são 
+os  critérios  utilizados  para  a  obtenção  do  Risco  Regulatório,  cuja  categorização  deve 
+seguir o procedimento operacional padrão específico, conforme diretriz do SNVS. 
+A  determinação  do  risco  regulatório  deve  ser  registrada  na  parte  C,  do  anexo  III.  A 
+tabela presente na respectiva parte deve ser preenchida de acordo com o número e a 
+classificação  das  não  conformidades  encontradas  na  última  inspeção  para  verificação 
+de BPF. 
+A sistemática para o preenchimento é a seguinte: 
+• Estabelecimentos que não apresentaram, na última inspeção, nenhuma não 
+conformidade  classificada  como  maior  ou  crítica,  devem  ser  classificados  no  grupo  I, 
+que corresponde a um risco regulatório baixo; 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+10/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+• Estabelecimentos  que  apresentaram,  na  última  inspeção,  até  5  não  conformidades 
+classificadas  como  maiores,  devem  ser  classificados  no  grupo  II,  que  corresponde  a 
+um risco regulatório médio; 
+• Estabelecimentos que apresentaram, na última inspeção, mais de 5 não 
+conformidades  classificadas  como  maiores,  ou  no  mínimo  uma  crítica,  devem  ser 
+classificados no grupo III, que corresponde a um risco regulatório alto. 
+ 
+8.4. Determinação do Índice de Risco 
+O índice de risco é formado pela combinação do risco intrínseco, calculado no item 8.2, 
+com o risco regulatório, calculado no item 8.3. 
+A determinação do índice de risco do estabelecimento deve ser registrada na parte D, 
+do anexo III. 
+O  índice  de  risco  é  obtido  por  meio  do  cruzamento  da  linha  correspondente  ao  risco 
+regulatório  (grupo  I,  II  ou  III)  com  a  coluna  correspondente  ao  risco  intrínseco  (baixo, 
+médio ou alto), podendo apresentar os seguintes resultados: 
+• A, correspondente a um índice de risco baixo; 
+• B, correspondente a um índice de risco médio; 
+• C, correspondente a um índice de risco alto. 
+O  índice  de  risco  de  um  estabelecimento  é  influenciado  pelo  risco  intrínseco  e  pelo 
+risco regulatório, portanto, sua determinação deve ser atualizada: 
+• Quando forem introduzidas no estabelecimento mudanças que alterem a 
+complexidade atribuídas ao mesmo; 
+• Após cada nova inspeção para verificação das BPF efetuada no estabelecimento. 
+ 
+8.5. Determinação da Frequência de Inspeção Recomendada 
+A frequência de inspeção recomendada, conforme proposto na tabela abaixo, deve ser 
+registrada  na  parte  E,  do  anexo  III,  por  meio  do  índice  de  risco  do  estabelecimento 
+determinado no item 8.4. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+11/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  Quadro 3- Determinação da Frequência de Inspeção Recomendada. 
+ÍNDICE DE RISCO FREQUÊNCIA RECOMENDADA 
+A Frequência Reduzida (de 36 a 54 meses) 
+B Frequência Moderada (de 24 a 36 meses) 
+C Frequência Intensiva (≤ 24 meses) 
+ 
+Estabelecimentos com índice de risco igual a “A” devem ser inspecionados pelo menos 
+a cada 54 meses.  
+Estabelecimentos com índice de risco igual a “B” devem ser inspecionados pelo menos 
+a cada 36 meses. 
+Estabelecimentos com índice de risco igual a “C” devem ser inspecionados pelo menos 
+a cada 24 meses. 
+As diretrizes de frequência de inspeção apresentadas acima devem ser utilizadas pela 
+SUVISAST/GVS/CFMPS, quando do planejamento das inspeções.  
+A frequência de inspeção conferida ao estabelecimento com base nas diretrizes deste 
+procedimento é passível de atualização caso o índice de risco atribuído ao 
+estabelecimento  seja  alterado.  Portanto,  alterações  no  índice  de  risco  devem  ser 
+seguidas da revisão da frequência de inspeção conferida a um estabelecimento. 
+A VISA pode estabelecer uma periodicidade menor para as inspeções sanitárias. Neste 
+caso,  as  inspeções  podem  ter  seu  escopo  reduzido,  todavia  os  respectivos  relatórios 
+de  inspeção  devem  incluir  as  seguintes  informações:  alterações  no  estabelecimento 
+decorrentes  desde  a  última  inspeção,  inclusão  de  novas  linhas,  tecnologias  e  classes 
+de risco de produtos. 
+Caso  a  VISA  opte  pela  realização  de  inspeções  com  escopo  reduzido,  ao  longo  do 
+período  equivalente  à  frequência  de  inspeção  determinada  para  o  estabelecimento, 
+deve haver pelo menos uma inspeção completa que evidencie a avaliação de todos os 
+requisitos de BPF aplicáveis.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+12/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+8.6. Determinação do Escopo da Inspeção 
+Para a determinação do escopo a ser recomendado para a próxima inspeção deve ser 
+utilizada a parte F, do Anexo III, que deve ser preenchida pelos inspetores ao  final de 
+cada inspeção para verificação de  BPF. Esse registro deve ser revisado pelo superior 
+imediato antes de ser aplicado na próxima inspeção. 
+O escopo recomendado para a próxima inspeção pode ser influenciado pelos 
+resultados dos programas de monitoramento (análises fiscais), por dados dos sistemas 
+de notificação de queixas técnicas e eventos adversos, em especial o Notivisa, ou por 
+qualquer outro fator que possa indicar uma perda do estado de controle relacionada a 
+uma determinada parte do estabelecimento. 
+ 
+Exemplo:  
+Durante  a  inspeção  para  verificação  de  BPF  de  um  estabelecimento  fabricante  de 
+equipos e bombas de infusão, a equipe inspetora decide pelo preenchimento da parte 
+F,  do  anexo  III  com  a  recomendação  de  que  na  próxima  inspeção  seja  inspecionada 
+somente  a  área  produtiva  referente  aos  equipos.  Utiliza-se  como  base  para  esta 
+decisão não conformidades que foram encontradas na área de produção de equipos e 
+mudanças  que  se  encontram  planejadas  para  a  mesma,  em  detrimento  da  área  de 
+fabricação  de  bombas  de  infusão que  perpassou  a  inspeção  sem  não  conformidades. 
+Entretanto,  passando-se  alguns  meses  da  decisão,  o  monitoramento  dos  dados  do 
+Notivisa aponta queixas técnicas reincidentes para taxa de infusão incorreta de 
+medicamento e ausência de alarme relacionado às bombas de infusão da empresa. De 
+posse  desta  nova  informação,  os  responsáveis  do  órgão  local  de  vigilância  sanitária 
+pelo  planejamento  de  inspeções,  podem  alterar  o  escopo  inicialmente  planejado  na 
+parte  F,  do  anexo  III,  incluindo  a  necessidade  de  verificação  do  atendimento  aos 
+requisitos de investigação de reclamações, ações corretivas e gerenciamento de risco, 
+relacionada  às  bombas  de  infusão  fabricadas  pela  empresa.  Para  alterar  o  escopo, 
+basta  recuperarem  no  arquivo  a  ficha  do  estabelecimento  referente  ao  anexo  III, 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+13/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+refazendo na mesma as alterações devidas. Tem-se, portanto, um exemplo de 
+alteração do escopo de inspeção, motivado por dados de monitoramento do 
+comportamento dos produtos no mercado. 
+Os  gestores  do  planejamento  de  inspeções  dos  órgãos  de  vigilância  sanitária  devem 
+garantir  que  os  escopos  das  inspeções  sanitárias  sejam  determinados  com  base  nas 
+instruções  deste  procedimento,  podendo  inclusive  justificar  a  qualquer  momento,  as 
+decisões  adotadas  em  relação  ao  escopo  utilizando-se  das  informações  preenchidas 
+na parte F, do anexo III. 
+ 
+8.7. Determinação da Duração da Inspeção 
+O  Anexo  II  apresenta  as  durações  mínimas  recomendadas  para  as  inspeções  para 
+verificação  de BPF conforme os requisitos de BPF a serem inspecionados e  a 
+complexidade  do  estabelecimento.  A  elaboração  dos  relatórios  de  inspeção  não  é 
+englobada pelos períodos mínimos recomendados. 
+Sempre  que  necessário  pode-se  expandir  este  período,  pois  a  recomendação  é  dada 
+para o período mínimo. 
+Os gestores do planejamento de inspeção devem atentar para a possibilidade dada no 
+item  8.5  de  redução  do  escopo  da  inspeção.  Agindo  desta  forma,  e  respeitando-se  o 
+risco levantado, propicia-se a utilização dos recursos de inspeção mais eficientemente, 
+garantindo  a  cobertura  das  áreas  mais  críticas  ao  mesmo  tempo  em  que  se  reduzem 
+os dias necessários para a realização da inspeção. 
+ 
+8.8. Do Planejamento Anual de Inspeções 
+A SUVISAST/GVS/CFMPS deve, anualmente, preparar seu planejamento de inspeções 
+em fabricantes de produtos para saúde.  
+Os anexos I e III referentes a cada estabelecimento devem ser arquivados e mantidos 
+disponíveis para justificar o planejamento de inspeções. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+14/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+Os gestores do planejamento devem estabelecer períodos para revisão de seus planos 
+de  inspeção,  pois,  conforme  salientado  neste  procedimento,  os  fatores  determinantes 
+da frequência e do escopo da inspeção são em parte dinâmicos, e suas alterações ou 
+flutuações, devem ser analisadas quanto ao impacto nos planejamentos definidos. 
+ 
+9. ANEXOS 
+Anexo  I  -  Guia  para  avaliação  da  complexidade  de  estabelecimentos  fabricantes  de 
+produtos para a saúde. 
+Anexo  II  –  Duração  recomendada  para  inspeção  em  fabricantes  de  produtos  para 
+saúde. 
+Anexo III - Determinação da frequência, escopo e duração da inspeção. 
+ 
+12. HISTÓRICO DE REVISÃO 
+Nº. da 
+Revisão 
+Item Alterações 
+00 N/A Emissão Inicial 
+01 4 Atualização e correções 
+ 
+ 
+ 
+02 
+ 
+ 
+ 
+N/A 
+Alteração  da  codificação  da  Gerência  -  GVSP,  para  GVSPSS, 
+por  mudança  da  estrutura  organizacional  da  SUVISA  e  junção 
+das  Gerências  Vigilância  Sanitária  de  produtos  e  Gerência  de 
+Vigilância  Sanitária  de  Serviços  de  Saúde  e  união  da  CFM  e 
+CFPS formando a CFMPS. 
+Alteração do código do procedimento: POP-O-GVSP-CFPS-005, 
+para POP-O-GVSPSS- CFMPS-016. 
+ 
+03 
+Cabeçalho  Alteração da revisão e vigência; 
+9 Exclusão de recursos necessários; 
+10 Exclusão de Desvios e ações necessárias. 
+ Cabeçalho  Alteração do nome da Gerência de Vigilância Sanitária de 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+15/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+ 
+ 
+04 
+Produtos  e  Serviços  de  Saúde  para  Gerência  de  Vigilância 
+Sanitária e da codificação GVSPSS para GVS; 
+4 Atualização das Referências citadas; 
+8.5 Alteração da frequência mínima recomendada das inspeções de 
+18 para 24 meses. 
+ 9 Inclusão de recursos necessários; 
+ 10 Inclusão de Desvios e ações necessárias. 
+5 N/A Revisão para adequação a nova classificação dos 
+estabelecimentos. 
+Alteração da codificação da SUVISA para SUVISAST. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador 
+Gerência de Vigilância Sanitária 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVS-CFMPS-016 
+Revisão: 
+05 
+Página: 
+16/16 
+Vigência: 
+02/2025 
+Título: Planejamento de Inspeções para Verificação das Boas Práticas de 
+Fabricação de Produtos para a Saúde com Base no Risco Sanitário Associado. 
+  
+13. APROVAÇÃO 
+Responsabilidade Nome Setor Assinatura 
+ 
+ 
+     Elaboração 
+ 
+Aparecida Gomes 
+dos santos Lousa 
+ 
+CGQ 
+ 
+ 
+ 
+ 
+Revisão 
+ 
+ 
+ 
+Vibian Carvalho dos 
+Santos Araújo 
+ 
+ 
+CFMPS 
+ 
+ 
+ 
+Aprovação 
+ 
+ 
+Morgana Souto de 
+Souza Pedrosa 
+ 
+ 
+GVS 
+ 
+  
+ 
+ 
+  
+ GOVERNO DO ESTADO DE GOIÁS
+SECRETARIA DE ESTADO DA SAÚD
+FISCAL DE VIGILÂNCIA
+      GVSPSS/SUVISA/SES/GO
+ 
+ 
+GOVERNO DO ESTADO DE GOIÁS 
+SECRETARIA DE ESTADO DA SAÚDE 
+DE VIGILÂNCIA SANITÁRIA  
+SUVISA/SES/GO 
+Assinado de forma 
+digital por VIBIAN 
+CARVALHO DOS 
+SANTOS 
+ARAUJO:01839927
+178 
+Dados: 2025.02.06 
+09:12:20 -03’00’ 
+GOVERNO DO ESTADO DE GOIÁS 
+SECRETARIA DE ESTADO DA SAÚDE 
+GVS/SUVISA/SES/GO 
+ 
+Assinado de forma 
+digital por MORGANA 
+SOUTO 

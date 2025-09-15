@@ -1,0 +1,456 @@
+erência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+1/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+1. INTRODUÇÃO 
+A Inspeção Sanitária é um pré-requisito em diferentes processos da Vigilância 
+Sanitária. As informações obtidas nas inspeções subsidiam decisões em processos de 
+Licenciamento, Autorização de Funcionamento, Certificação em Boas Práticas, 
+Capacitação de Inspetores, dentre outros. 
+A  Gerência  de  Vigilância  Sanitária  de  Produtos  e  Serviços/GVSPSS,  Regionais  de 
+Saúde e VISA’s municipais são responsáveis pela execução das atividades de 
+inspeção  no  âmbito  do  Estado  de  Goiás.  Entretanto,  tais  órgãos  podem  trabalhar  de 
+forma  colaborativa,  inclusive  com  a  ANVISA,  requisitar  apoio  técnico  para  compor  as 
+equipes de inspeção, desencadeando as chamadas inspeções conjuntas.  
+ 
+2. OBJETIVO 
+Estabelecer    previamente    o  cronograma,  definir  a  equipe  de  inspeção  e  comunicar  
+aos inspetores  e às chefias  imediatas, quando  couber, das  inspeções  sanitárias 
+realizadas em estabelecimentos sujeitos a Vigilâncias Sanitária. 
+ 
+3. ABRANGÊNCIA 
+Técnicos  integrantes  da  GVSPSS  responsáveis  pelas  atividades  de  inspeção em 
+estabelecimentos sujeitos a Vigilância Sanitária. 
+ 
+4. REFERÊNCIAS 
+  RDC  nº  560/2021  -  Dispõe  sobre  a  organização  das  ações  de  vigilância  sanitária, 
+exercidas pela União, Estados, Distrito Federal e Municípios, relativas à Autorização de 
+Funcionamento,  Licenciamento,  Registro,  Certificação  de  Boas  Práticas,  Fiscalização, 
+Inspeção  e  Normatização,  no  âmbito  do  Sistema  Nacional  de  Vigilância  Sanitária  - 
+SNVS. 
+ Instrução  Normativa/  ANVISA  nº  32/  2019-  Dispõe  sobre  os  procedimentos,  fluxos, 
+ 
+ 
+ 
+  
+ESTADO DE GOIÁS   
+   
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+2/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+instrumentos e cronograma relativos ao cumprimento, pelos estados, Distrito Federal e 
+municípios,  dos  requisitos  para  delegação  da  inspeção  para  verificação  das  Boas 
+Práticas de Fabricação de fabricantes de insumos farmacêuticos ativos, produtos para 
+a saúde de classe de risco III e IV e medicamentos, exceto gases medicinais, para fins 
+de  emissão  da  Autorização  de  Funcionamento  e  do  Certificado  de  Boas  Práticas  de 
+Fabricação; 
+ Instrução Normativa/ ANVISA nº 118/2022 - Altera a Instrução Normativa nº 32, de 12 
+de abril de 2019, em observância ao Decreto nº 10.139, de 28 de novembro de 2019. 
+ 
+5. DEFINIÇÕES 
+Autorização de Funcionamento: ato legal que permite o funcionamento de empresas 
+ou  estabelecimentos,  instituições  e  órgãos  sujeitos  à  vigilância  sanitária,  mediante  o 
+cumprimento  de  requisitos  técnicos  e  administrativos  específicos  dos  marcos  legal  e 
+regulatório sanitários; 
+Certificação  de  Boas  práticas  de  Fabricação:  processo  que  objetiva  atestar  o 
+cumprimento das boas práticas estabelecidas em normas específicas, demonstrado por 
+meio de inspeção sanitária e outros mecanismos previstos nos marcos legal e 
+regulatório sanitários; 
+Cronograma: Documento utilizado pela coordenação para o planejamento das 
+inspeções sanitárias a serem realizadas ao longo do ano; 
+Comunicação  da  Equipe:  É  a  comunicação  realizada  pelo  Coordenador  da  área  ou 
+seu substituto, a equipe de fiscais, sobre a realização de uma inspeção. 
+Fiscalização  Sanitária: conjunto  de  ações  para  verificação  do  cumprimento  das 
+normas  sanitárias  de  proteção  da  saúde  e  gerenciamento  do  risco  sanitário,  exercido 
+mediante o poder de polícia administrativo na cadeia de produção, transporte, 
+armazenamento,  importação,  distribuição  e  comercialização  de  produtos  e  serviços 
+sujeitos à vigilância sanitária; 
+ 
+ 
+ 
+  
+ESTADO DE GOIÁS   
+   
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+3/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+Inspeção  Sanitária:  conjunto de  procedimentos  técnicos  e  administrativos  que  visa a 
+proteção da saúde individual e coletiva, por meio da verificação in loco do cumprimento 
+dos marcos legal e regulatório sanitários relacionados às atividades desenvolvidas e às 
+condições sanitárias de estabelecimentos, processos e produtos. A inspeção permite a 
+adoção de medidas de orientação e correção de situações que possam causar danos à 
+saúde da população; 
+Licenciamento sanitário: ato legal que permite o funcionamento de estabelecimentos, 
+constatada sua conformidade com requisitos legais e regulamentares. 
+ 
+6. SÍMBOLOS E ABREVIATURAS 
+  ANVISA: Agência Nacional de Vigilância Sanitária; 
+  CGQ: Coordenação da Garantia da Qualidade; 
+  CTO: Condição Técnico Operacional; 
+  CAPA: Coordenação de Avaliação de Projetos Arquitetônicos; 
+  CCR: Coordenação de Cadastro e Registro; 
+  CFMPS: Coordenação de Fiscalização e Monitoramento de Medicamentos e Produtos 
+para Saúde; 
+  CFMA: Coordenação de Fiscalização de Alimentos e Monitoramento de Alimentos; 
+  CFMCS: Coordenação de Fiscalização e Monitoramento de Cosméticos e Saneantes; 
+  CFCMPC:  Coordenação  de  Fiscalização  do  Comércio  de  Medicamentos  e  Produtos 
+Controlados; 
+  CFMSIS:  Coordenação de  Fiscalização  e  Monitoramento  de  Serviços de  Interesse  à 
+Saúde;  
+  CFMSS: Coordenação de Fiscalização e Monitoramento de Serviços de Saúde;  
+  CPESS: Coordenação de Programas Especiais em Serviços de Saúde; 
+  GVSPSS: Gerência de Vigilância Sanitária de Produtos e serviços de Saúde; 
+  SUVISA: Superintendência de Vigilância em Saúde; 
+ 
+ 
+ 
+  
+ESTADO DE GOIÁS   
+   
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+4/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+  VISA: Órgão de Vigilância Sanitária. 
+ 
+7. RESPONSABILIDADES 
+A correta aplicação deste procedimento é de responsabilidade dos técnicos da 
+Gerência  de  Vigilância  Sanitária  de  Produtos  e  Serviços  de  Saúde  (GVSPSS),  que 
+atuam na inspeção de estabelecimentos sujeitos a Vigilância Sanitária.  
+O cumprimento do cronograma de inspeção anual é de responsabilidade do 
+Coordenador  da  área,  cabendo  a  este  determinar  quais  são  as  necessidades  de 
+inspeção de sua área e definir o perfil dos inspetores necessários. 
+ 
+8. PRINCIPAIS PASSOS 
+8.1 Cronograma de Inspeções 
+O  cronograma  de  inspeções  para  verificação  de  Boas  Práticas  nos  estabelecimentos 
+sujeitos  a  Vigilância  Sanitária  deve  ser  elaborado  pelo  Coordenador  da  área  da 
+GVSPSS, para o período de um ano, após verificação da necessidade de inspeção aos 
+estabelecimentos, conforme  anexo I - Cronograma de Inspeção. 
+A  elaboração  do  cronograma  deve  considerar  os  relatórios  de  inspeções  anteriores; 
+solicitações de estabelecimentos no caso de novas áreas (CTO e aberturas); ampliação 
+de atividades; inspeção para verificação de boas práticas; inspeção de monitoramento 
+e inspeção investigativa. 
+As  inspeções  de  denúncias  devem  ser  tratadas  conforme  POP-GVSPSS-003-  Gestão 
+de Denúncias, versão vigente. 
+8.2 Definição e designação dos Inspetores 
+A definição da equipe inspetora é de responsabilidade dos coordenadores das áreas de 
+fiscalização,  escopo  deste  procedimento,  devendo  sempre  considerar  a  prioridade  de 
+inspeção e a complexidade do estabelecimento, bem como a qualificação e 
+treinamento do inspetor. A equipe deve ser composta no mínimo dois inspetores.  
+ 
+ 
+ 
+  
+ESTADO DE GOIÁS   
+   
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+5/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+A designação dos inspetores é efetuada, primeiramente, com os inspetores das áreas 
+de  fiscalização  da  GVSPSS  e,  quando  necessário,  solicitar  inspetores  lotados  em 
+outras  áreas,  ou  regionais,  ou  VISA’s  municipais.  Deve-se  priorizar  que,  em  todas  as 
+inspeções, haja pelo menos um inspetor da GVSPSS. Inspetores de outras 
+coordenações  da  GVSPSS  ou  de  VISA’s  municipais  não  devem  ser  escalados  sem 
+consulta prévia a sua chefia imediata. 
+Sempre que possível, fazer rodízio entre os inspetores das diferentes coordenações, a 
+fim de capacitar o maior número de pessoas para realização de inspeções em todas as 
+categorias de produtos sob responsabilidade da GVSPSS. 
+8.3. Comunicação aos Inspetores  
+Após a definição da equipe de inspeção, o coordenador da área ou seu substituto deve 
+fazer a  convocação via e-mail corporativo.  
+Os inspetores devem ser comunicados com antecedência mínima de 7( sete dias ) para 
+iniciar o planejamento da inspeção. 
+Uma  vez  comunicado,  o  inspetor  que  tiver  qualquer  impossibilidade  em  compor  a 
+equipe  de  inspeção  deverá  observar  o  POP-O-GVSPSS-014-  Conflito  de  Interesse, 
+versão vigente. 
+ A comunicação dos inspetores das regionais ou VISA’s municipais deverá ser realizada  
+via e-mail corporativo, com cópia para chefia imediata do inspetor e para a o gerente da  
+GVSPSS. 
+8.4.  Comunicação  aos  Coordenadores  de outras áreas da GVSPSS ou ANVISA e 
+VISAs 
+Após definição da equipe de inspeção, o Coordenador ou seu substituto deve 
+encaminhar   o  comunicado via  e-mail  coorporativo às  demais  Coordenações  da 
+GVSPSS,  onde  os  inspetores  designados  estão  lotados,  para  ciência  das  inspeções 
+com antecedência de 7 (sete) dias. 
+A  comunicação    à  ANVISA,  às  Regionais  de  Saúde  e  VISAs  municipais,  deverá  ser 
+ 
+ 
+ 
+  
+ESTADO DE GOIÁS   
+   
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+6/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+realizada via e-mail corporativo, ao chefe imediato, com cópia para o inspetor 
+designado, para realizar a inspeção.  Devem ser informados com antecedência mínima 
+de 15 (quinze) dias. 
+ 
+9. ANEXOS 
+Anexo I: Cronograma de Inspeções 
+ 
+10. HISTÓRICO DE REVISÕES 
+ Nº Revisão  Item Alterações 
+00 N/A Emissão Inicial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+01 
+N/A Cabeçalho 
+2. Exclusão das siglas: CFM e CFPS e adequação do texto. 
+3. Alteração  da  frase:  Técnicos  integrantes  da  GVSP/CFM/CFMPS 
+para: Técnicos integrantes da GVSP/CFMPS 
+4. 
+Alteração da referência: Procedimento Operacional Padrão SNVS 
+– Comunicação sobre as inspeções de Boas Práticas de 
+Fabricação, Distribuição e Armazenagem entre os níveis estadual, 
+distrital ou municipal – POP-O-SNVS-001, Revisão 0, 28/09/2011, 
+para: PROG: - Programa de Qualificação, Capacitação e 
+Treinamento dos Inspetores de Estabelecimentos, Fabricantes de 
+Medicamentos. 
+GT: - Grupo de Trabalho. 
+6. 
+Acréscimo das siglas: 
+SNVS: – Sistema Nacional de Vigilância Sanitária. 
+GT: - Grupo de Trabalho 
+PROG: - Programa de Qualificação, Capacitação e Treinamento 
+ 
+ 
+ 
+  
+ESTADO DE GOIÁS   
+   
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+7/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+dos Inspetores de Estabelecimentos, Fabricantes de 
+Medicamentos. 
+Exclusão das siglas: 
+CFM: Coordenação de Fiscalização de Medicamentos; 
+CFMCE: Coordenação  de  Fiscalização  de  Medicamentos  sob 
+Controle Especial; 
+7. Adequação do texto. 
+8.1 Substituição da palavra reinspeção por monitoramento. 
+ 8.2 Exclusão das siglas CFPS e VIGIPÓS e adequação do texto. 
+ 8.3 Exclusão da sigla CFPS e adequação do texto. 
+ 8.4 
+Exclusão  da  frase:  “conforme  descrito  no  ítem  8.2  do 
+Procedimento de  Condução de Inspeção, POP-O-GVSP-005. 
+Alteração  do  texto  para  adequação,  onde  estava  CFM  e  CFPS 
+mudou para: CFMPS.” 
+ 
+02 
+Título 
+Alteração do nome do POP de: Cronograma, Definição e 
+Comunicação  da  Equipe  de  Inspeção  de  produtos  sujeitos  a 
+Vigilância Sanitária, para: 
+Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária. 
+4  Atualização das legislações. 
+5 Inclusão das definições. 
+6 
+Atualização da nova nomenclatura das coordenações. 
+ CAPA: Coordenação de Avaliação de Projetos Arquitetônicos; 
+ CCR: Coordenação de Cadastro e Registro; 
+ CFMPS:  Coordenação  de  Fiscalização  e  Monitoramento  de 
+Medicamentos e Produtos para Saúde; 
+ 
+ 
+ 
+  
+ESTADO DE GOIÁS   
+   
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+8/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+ CFMA: Coordenação de Fiscalização de Alimentos e 
+Monitoramento de Alimentos; 
+ CFMCS:  Coordenação  de  Fiscalização  e  Monitoramento  de 
+Cosméticos e Saneantes; 
+ CFCMPC: Coordenação de Fiscalização do Comércio de 
+Medicamentos e Produtos Controlados; 
+  CFMSIS:  Coordenação  de  Fiscalização  e  Monitoramento  de 
+Serviços de Interesse à Saúde;  
+  CFMSS:  Coordenação  de  Fiscalização  e  Monitoramento  de 
+Serviços de Saúde;  
+  CPESS: Coordenação de Programas Especiais em Serviços de 
+Saúde; 
+8.4 
+Alteração  da  foma  de  comunicação  da  inspeção  ao  inspetor  de 
+formulário para email corporativo; 
+ Alteração  de  15  dias  para  07  o  prazo  para  comunicação  da 
+inspeção ao inspetor. 
+Anexos  
+Exclusão do Anexo ll – Comunicação da Inspeção ao inspetor; 
+Exclusão do Anexo III- Formulário para Justificativa de 
+Impossibilidade de Inspetor para Participar de Inspeções 
+Sanitárias. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ESTADO DE GOIÁS   
+   
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-GVSPSS-008 
+Revisão: 
+02 
+Página: 
+9/9 
+Vigência: 
+06/2022 
+Título: Cronograma, Definição e Comunicação da Equipe de Inspeção de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+11. APROVAÇÃO 
+Responsabilidade Nome Setor Assinatura 
+Elaboração Sander Antônio Pereira 
+da Silva CFMPS  
+Revisão Aparecida Gomes dos 
+Santos Lousa 
+CGQ 
+  
+Aprovação Eliane Rodrigues da 
+Cruz GVSPSS  
+  
+Assinado de forma 
+digital por 
+APARECIDA GOMES 
+DOS SANTOS 
+LOUSA:61304620182 
+Dados: 2022.06.21 
+16:07:25 -03’00’ 
+ 
+ 
+  
+ GOVERNO DO ESTADO DE GOIÁS
+SECRETARIA DE ESTADO DA SAÚD
+FISCAL DE VIGILÂNCIA
+      GVSPSS/SUVISA/SES/GO
+ 
+ 
+GOVERNO DO ESTADO DE GOIÁS 
+SECRETARIA DE ESTADO DA SAÚDE 
+DE VIGILÂNCIA SANITÁRIA  
+SUVISA/SES/GO 
+Assinado de forma 
+digital por SANDER 
+ANTONIO PEREIRA 
+DA 
+SILVA:87708426120 
+Dados: 2022.06.22 
+08:14:39 -03’00’ 
+GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚDE 
+GERENTE DE VIGILÂNCIA SANITÁRIA 
+GVSPSS/SUVISA/SES/GO  
+Assinado de forma 
+digital por ELIANE 
+RODRIGUES DA 
+CRUZ:78535182187 
+Dados: 2022.07.01 
+08:12:30 -03’00

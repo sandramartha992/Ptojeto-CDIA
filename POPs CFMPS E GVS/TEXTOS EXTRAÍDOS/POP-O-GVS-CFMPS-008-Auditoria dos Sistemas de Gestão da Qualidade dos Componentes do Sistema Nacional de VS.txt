@@ -1,0 +1,1289 @@
+ 
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+1/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+1. INTRODUÇÃO   
+As auditorias são uma ferramenta de gestão para o acompanhamento e verificação da 
+adoção eficaz de uma política de gestão da qualidade.  
+No âmbito do Sistema Nacional de Vigilância Sanitária (SNVS) cabe à Agência Nacional 
+de Vigilância Sanitária (Anvisa), conforme estabelecido na Lei Federal nº 9.782/1999, o 
+papel  de coordenar, monitorar e auditar os entes do SNVS.  
+Art. 7º Compete à Agência proceder à implementação e à execução do disposto 
+nos incisos II a VII do art. 2º desta Lei, devendo:  
+I - coordenar o Sistema Nacional de Vigilância Sanitária; (...)  
+XXI - monitorar e auditar os órgãos e entidades estaduais, distrital e municipais 
+que integram o Sistema Nacional de Vigilância Sanitária, incluindo -se os 
+laboratórios oficiais de controle de qualidade em saúde.  
+A Coordenação de Gestão da Qualidade do Processo de Inspeção Sanitária da Gerência 
+Geral de Inspeção e Fiscalização Sanitária da Anvisa (CGPIS/GGFIS/Anvisa) instituiu, 
+em 2014, um Programa de Auditorias Técnicas dos Componentes do SNVS, com o  
+objetivo de verificar o desenvolvimento dos Sistemas de Gestão da Qualidade (SGQ) 
+nos  órgãos de vigilância sanitária estaduais, distrital e municipais, visando o 
+melhoramento  contínuo de suas atividades no que se refere à inspeção sanitária de 
+fabricantes de  insumos farmacêuticos ativos (IFAs), medicamentos e produtos para 
+saúde.  
+A existência de um SGQ nos órgãos sanitários que executam ações de inspeção 
+sanitária, além de ser fundamental ao fortalecimento do SNVS, é hoje considerada como 
+critério de entrada  para países que queiram ser signatários de foros internacionais de 
+autoridades regulatórias.  
+O Programa foi aprovado internamente pela Diretoria Colegiada (Dicol) da Anvisa 
+(Reunião Ordinária 06/02/14) e externamente pelo GTVISA/GTVS/CIT em reunião 
+poste rior. Foram realizadas 47 auditorias, no total, entre 2014 a 2019, priorizando os 
+estados com os maiores parques fabris, bem como estados incluídos em indicadores do 
+Planejamento Estratégico da Anvisa, Ministério da Saúde e Contrato de Gestão.   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+2/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+Em 03/01/18  foi publicada , a Resolução da Diretoria Colegiada – RDC nº 207, revogada 
+em 30 de agosto de 2021 pela Resolução da Diretoria Colegiada – RDC nº 560, que 
+dispõ e sobre a  organização das ações de vigilância sanitária, exercidas pela União, 
+Estados, Distrito  Federal e Municípios, relativas à Autorização de Funcionamento, 
+Licenciamento, Registro, Certificação de Boas Práticas, Fiscalização, Inspeção e 
+Normatização, no  âmbito do SNVS, e estabeleceu, como premissa para essa 
+organização, que a  implementação do SGQ  é requisito estruturante para qualificação 
+das ações de vigilância  sanitária exercidas pela União, Estados, Distrito Federal e 
+Municípios (Art. 2º Inciso VI).  
+No tocante à Certificação de Boas Práticas, a RDC nº 560/2021  determinou, no § 2º do 
+Art. 13,  
+que a União pode delegar aos Estados, ao Distrito Federal e aos Municípios as  
+responsabilidades de verificação do cumprimento das boas práticas por fabricantes de  
+IFAs, medicamentos e produtos para a saúde de classe de risco III e IV, mediante  
+atendimento de requisitos relativos à implantação de SGQ nos órgãos de vigilância  
+sanitária, conforme regulamentação dada pela Instrução Normativa – IN nº 32, de 12 de  
+abril de 2019 , alterada pela IN 118/2022 .  
+Esta determina no  art., 3°, que no âmbito da União, cabe à Anvisa realizar as avaliações 
+do SGQ nos órgãos de vigilância sanitária estaduais e do Distrito Federal. No âmbito 
+estadual, cabe ao órgão de vigilância sanitária estadual, que possuir a atividade de 
+inspeção delegada, realizar,  no seu respectivo território, a avaliação do SGQ nos órgãos 
+de vigilância sanitária municipais. Caso, o Estado não tenha a competência delegada, a 
+Anvisa deve realizar a avaliação do SGQ nos órgãos de vigilância sanitária municipais 
+que possuem a competên cia pactuada.  
+Neste sentido, o estabelecimento de um procedimento de auditoria comum a todo o  
+SNVS possibilita a padronização da avaliação do SGQ, no sentido de dar cumprimento  
+ao disposto na RDC nº 560/2021  e IN nº 32/2019,  alterada pela IN 118/2021  com relação 
+à delegação da inspeção  para verificação das Boas Práticas de Fabricação (BPF) de 
+fabricantes de IFAs, produtos  para a saúde de classe de risco III e IV e medicamentos,  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+3/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+exceto gases medicinais, para  fins de emissão da Autorização de Funcionament o e do 
+Certificado de Boas Práticas de  Fabricação (CBPF).  
+Em 2021 foi publicada a RDC nº 560 /2021, na qual consolida as RDC ’s nº 207/2018 , 
+215/2018  e nº 259/2018  , sem alteração do mérito da RDC nº 207/2018 , e portanto não 
+houveram alterações no cumprimento das competências, atribuições e execução das 
+responsabilidades de cada ente do SNVS . 
+ 
+2. OBJETIVO  
+O objetivo deste procedimento é descrever como o processo de auditoria dos Sistemas 
+de Gestão da Qualidade dos Componentes do SNVS deve ser executado, no que se 
+refere à atividade de inspeção para verificação de BPF de fabricantes de IFAs, produtos 
+para a saúde de classe de risco III e IV e medicamentos, exceto gases medicinais, para 
+fins de emissão da Autorização de Funcionamento e do CBPF.  
+O resultado das auditorias deve subsidiar o processo de delegação dessa atividade de 
+inspeção, conforme estabelecido  pela RDC nº 560/2021 e IN nº 32/2019.  
+ 
+3. ABRANGÊNCIA  
+Este procedimento se aplica aos integrantes do SNVS  que possuem  competência 
+delegada para inspeção em estabelecimentos fabricantes de IFAs, produtos para a 
+saúde de classe de risco III e IV e medicam entos, exceto gases medicinais , bem como 
+as coordenações da GVS responsáveis pelas auditorias do SGQ, abrangendo os 
+técnicos da CGQ e CFMPS .  
+ 
+4. REFERÊNCIAS  
+• ABNT NBR ISO 19011:2018. Diretrizes para Auditoria de Sistemas de Gestão;  
+•ABNT NBR ISO 9000:2 015. Sistemas de Gestão da Qualidade – Fundamentos e 
+Vocabulário;  
+• ABNT NBR ISO 9001:2015. Sistemas de Gestão da Qualidade – Requisitos;  
+ 
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+4/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+• ABNT NBR ISO IEC 17025:2017. Requisitos gerais para a competência de laboratórios 
+de ensaio e calibração;  
+• Instrução Normativa nº 32, de 12 de abril de 2019. Dispõe sobre os procedimentos, 
+fluxos, instrumentos e cronograma relativos ao cumprimento, pelos estados, Distrito 
+Federal e municípios, dos requisitos para delegação da inspeção para verificação das 
+Boas Práticas de Fabricação de fabricantes de insumos farmacêuticos ativos, produtos 
+para a saúde de classe de risco III e IV e medicamentos, exceto gases medicinais , para 
+fins de emissão da Autorização de Funcionamento e do Certificado de  Boas Práticas de 
+Fabricação;  
+• Lei Federal nº 9.782, de 26 de janeiro de 1999. Define o Sistema Nacional de Vigilância  
+Sanitária, cria a Agência Nacional de Vigilância Sanitária, e dá outras providências ;  
+• PIC/S Assessment & Joint Reassessment Programme - Revised PIC/S Au dit Checklist 
+- PS/W 1/2005 (Rev. 2) - Annex - 20 October 2014;  
+• Política de Auditoria dos Componentes do Sistema Nacional de Vigilância Sanitária 
+aprovada  na Diretoria Colegiada - DICOL de 06/02/2014;  
+• Resolução RDC nº 11, de 16 de fevereiro de 2012. Dispõe sobre o funcionamento de 
+laboratórios  analíticos que realizam análises em produtos sujeitos à vigilância sanitária 
+e dá outras providências;  
+• RDC nº 560/2021.  Dispõe sobre a organização das ações de vigilância sanitária, 
+exercidas pela União, Est ados, Distrito Federal e Municípios, relativas à Autorização de 
+Funcionamento, Licenciamento, Registro, Certificação de Boas Práticas, Fiscalização, 
+Inspeção e Normatização, no âmbito do Sistema Nacional de Vigilância Sanitária – 
+SNVS ; 
+• Instrução  Normativa  nº 32/2019 , alterada pela IN 118/2022 .  Dispõe sobre os 
+procedimentos, fluxos, instrumentos e cronograma relativos ao cumprimento, pelos 
+estados, Distrito Federal e municípios, dos requisitos para delegação da inspeção para 
+verificação das Boas Pr áticas de Fabricação de fabricantes de insumos farmacêuticos 
+ativos, produtos para a saúde de classe de risco III e IV e medicamentos, exceto gases  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+5/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+medicinais, para fins de emissão da Autorização de Funcionamento e do Certificado de 
+Boas Práticas de Fabric ação ; 
+• RDC nº 928/2024.  Estabelece critérios, requisitos e procedimentos para o 
+funcionamento, a habilitação na Reblas  e o credenciamento de laboratórios analíticos 
+que realizam análises em produtos sujeitos ao regime de vigilância sanitária e dá outras 
+providências  
+ 
+5. DEFINIÇÕES  
+Para melhor entendimento deste procedimento aplicam -se as seguintes definições:  
+Ação corre tiva: ação tomada para eliminar a causa de uma não conformidade detectada 
+ou outra situação indesejável, de forma a prevenir sua recorrência;  
+Auditado : organização que é auditada;  
+Auditor : profissional que realiza uma auditoria;  
+Auditoria:  processo sistemático, independente e documentado para obter evidência 
+objetiva e avaliá -la objetivamente, para determinar a extensão na qual os critérios de 
+auditoria são atendidos;  
+Conformidade:  atend imento de um requisito ou critério;  
+Constatações de Auditoria : resultados da avaliação da evidência de auditoria coletada, 
+comparada com os critérios de auditoria. Indicam conformidade ou não conformidade;  
+Critérios de Auditoria : conjunto de requisitos us ados como referência com o qual a 
+evidência objetiva é comparada. Requisitos podem incluir políticas, procedimentos, 
+instruções de trabalho, re quisitos legais etc. ; 
+Equipe auditora : conjunto de auditores responsáveis por conduzir uma auditoria. As 
+auditori as geralmente devem ser realizadas por uma equipe de auditoria. Um auditor da 
+equipe é apontado como líder de equipe. A equipe de auditoria pode incluir auditores em 
+treinamento. Os observadores podem acompanhar a equipe de auditoria, mas não agem 
+como par te dela;  
+Evidência de Auditoria : registros, declarações, publicações, apresentação de fatos ou 
+outras informações pertinentes aos critérios de auditoria e verificáveis;   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+6/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+Evidência objetiva : dados que apoiam a existência ou a veracidade de alguma coisa. 
+Para o propósito de auditoria, a evidência objetiva geralmente consiste em registros, 
+declarações de um fato ou outra informação que seja pertinente para os critérios de 
+auditoria e verificável;  
+Inspeção Observada:  avaliação do modo como as inspeções são rea lizadas pelos 
+inspetores observados, para determinar a conformidade com métodos e práticas de 
+inspeção estabelecidos em procedimentos harmonizados no SNVS;  
+Inspetores Observados : inspetores do ente auditado que realizam uma inspeção 
+observada;  
+Não confor midade : não atendimento de um requisito ou critério;  
+Observador : pessoa que acompanha a equipe de auditoria, mas não atua como auditor;  
+Plano de auditoria : descrição das atividades e dos detalhes de uma auditoria.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• Anvisa: Agência Nacional de Vigilância Sanitária;  
+• ALVisa : Avaliação in loco  na Vigilância Sanitária ; 
+• ALL: Avaliação in loco  no Laboratório  
+• BPF: Boas Práticas de Fabricação;  
+• CBPF: Certificado de Boas Práticas de Fabricação;  
+• CGPIS: Coordenação de Gestão da Qualidade do Processo de Inspeção Sanitária;  
+• CGQ: Coordenação da Garantia da Qualidade  
+• GGFIS: Gerência Geral de Inspeção e Fiscalização Sanitária;   
+• GVS Gerência de Vigilância Sanitária;  
+• GT: Grupo de Trabalho;  
+• IFAs: Insumos Farmacêuticos Ativos;  
+• IN: Instrução Normativa;  
+• IO:  Inspeção Observada ; 
+• POP: Procedimento Operacional Padronizado;  
+• RDC: Resolução de Diretoria Colegiada;    
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+7/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+• RD: Revisão Documental ; 
+• SGQ: Sistema de Gestão da Qualidade;  
+• SNVS: Sistema Nacional de Vigilância Sanitária;  
+• SUVISAST: Superintendência de Vigilância Sanitária , Ambiental  e Saúde do 
+Trabalhador;  
+• Visa: Vigilância Sanitária.  
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade da Gerência de Vigilância 
+Sanitária/ Suvisast , para realização de auditoria do Sistema de Gestão da Qualidade nos 
+municípios pactuados, para inspeção das  Boas Práticas de Fabri cação de 
+medicamentos , produtos para a saúde de classe de risco III e IV, exceto gases 
+medicinais, para fins de emissão da Autorização de Funcionamento e do Certificado de 
+Boas Práticas de Fabricação . 
+As coordenações  da GVS/ Suvisast  responsáveis pela execução deste procedimento são 
+CGQ e CFMPS.   
+  
+8. PRINCIPAIS PASSOS  
+8.1. Periodicidade  
+As auditorias dos Sistemas de Gestão da Qualidade dos Componentes do SNVS devem 
+ocorrer, no máximo, em ciclos trienais, conforme IN nº 32/2019 , alte rada pela IN 
+118/2022 . Auditorias adicionais podem ser programadas em intervalos diferenciados, 
+quando necessário.  
+A CGPIS/GGFIS/Anvisa realiza as avaliações do Sistema de Gestão da Qualidade nos 
+órgãos de vigilância sanitária estaduais e do Distrito Federal. O primeiro ciclo de 
+avaliação nos Estados e DF corresponde ao triênio 2019 – 2021, conforme IN nº 32/2019. 
+Segundo ciclo de avaliação do SGQ nos estados, corresponde ao  triênio  2022 a 2024  e 
+assim subsequentemente .  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+8/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+O Estado  de Goiás  possui a atividade de inspeção delegada  para inspeção em 
+estabelecimentos fabricantes de produtos para a saúde de classe de risco III e IV e 
+medicamentos, exceto gases medicinais , e realiza avaliações d o Sistema de Gestão da 
+Qualidade nos órgãos de vigilância sanitária municipais pactuad os. O primeiro ciclo de 
+avaliação nos municípios corresponde ao triênio 2020 – 2022, conforme  IN nº 32/2019.  
+O segundo ciclo de avaliação do SGQ , nos municípios correspo nde aos anos de 2023 a 
+2025  e assim subsequentemente . 
+Caso o Estado não tenha a competência delegada, a CGPIS deve realizar a avaliação 
+do SGQ nos órgãos de vigilância sanitária municipais que possuem a competência 
+pactuada.  
+ 
+8.2. Áreas Auditadas  
+Deve ser avaliado o  Sistema de  Gestão da Qualidade  nas áreas envolvid as com o 
+processo de inspeção  para verificação de BPF de fabricantes de  medicamentos,  
+produtos para a saúde de classe de risco III e IV, exceto gases medicinais, para fins de 
+emissão da Autorização de Funcionamento e do CBPF. Na Suvisast a s áreas envolvida s 
+são a s coordenações da  Garantia da Qualidade ( CGQ)  e Coordenação de Fiscalização , 
+Monitoramento de Medicamentos e Produtos  para a saúde (CFMPS).   
+ 
+Nota  1: Os laboratórios oficiais também podem ser auditados, a fim de verificar sua 
+conformidade nos critérios de auditoria aplicáveis. Essa auditoria é de responsabilidade 
+da ANVISA.  
+ 
+8.3. Equipe de Auditoria  
+8.3.1. Atributos Pessoais do Auditor  
+Os seguintes atributos são desejáveis ao candidato a auditor do SNVS  e da 
+Suvisast /GVS :  
+I. Ético, ou seja, ser justo, verdadeiro, sincero, honesto e discreto;  
+II. Mentalidade aberta, ou seja, disposto a considerar pontos de vista alternativos ao seu;   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+9/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+III. Diplomático, ou seja, ser sensível ao lidar com as pessoas;  
+IV. Observador, ou seja, observar ativamente o ambiente físico e as atividades que o 
+cercam;  
+V. Perceptivo, ou seja, instintivamente consciente e capaz de entender as situações;  
+VI. Versátil, ou seja, capaz de se adaptar às diferentes situações;  
+VII. Tenaz, ou seja, persistente e capaz de atingir seus objetivos;  
+VIII. Decidido, ou seja, alcança conclusões oportunas baseada na análise e no raciocínio  
+lógico;  
+IX. Autoconfiante, o u seja, atua independentemente ao mesmo passo que se relacionada 
+eficazmente com os outros ; 
+X. Colaborativo, ou seja, interage eficazmente com outros, incluindo os membros da  
+equipe de auditoria e o pessoal do auditado.  
+ 
+8.3.2. Qualificação do Auditor  
+Para exercer a função de auditor do SNVS  e da Suvisast/ GVS , deve -se atender ao 
+requisito de qualificação de inspetor de Boas Práticas de Fabricação, no mínimo, em 
+uma das seguintes modalidades: Insumos Farmacêuticos, Medicam entos e Produtos 
+para Saúde, conforme PROG -GVS PSS-001, versão vigente.  
+A formação em um curso de nível superior diferente do estabelecido no PROG -GVS PSS-
+001, versão vigente,  não impede a atuação como auditor do SNVS  e da Suvisast /GVS . 
+Nesta situação, o ex ercício da função de auditor pode ser justificado por uma das 
+situações abaixo:  
+➢ O candidato a auditor possui formação específica na área de auditoria , com foco nos 
+preceitos da ISO 19011:2018;  
+➢ O candidato a auditor possui experiência profissional acu mulada superior a 8 anos 
+como inspetor do SNVS  e da Suvisast /GVS .  
+ 
+8.3.3. Capacitação do Auditor   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+10/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+8.3.3.1 – Auditor Responsável pela Avaliação in loco , na Visa  
+• Auditor Líder:  deve possuir formação específica na área de auditoria com foco nos 
+preceitos da ISO 19011:2018 e/ou na área de sistemas da qualidade, com foco na ISO 
+9001:2015. É admitido que o auditor líder possua a classificação de “inspetor em 
+treinamento”, de Boas Pr áticas de Fabricação, conforme PROG -GVS PSS-001, versão 
+vigente, desde que este tenha realizado pelo menos duas inspeções em alguma das 
+modalidades alvo da auditoria. Deve também possuir treinamentos nos Procedimentos 
+Operacionais Padronizados (POPs ) relevantes.  
+• Auditor:  deve possuir minimamente a classificação de “inspetor em treinamento”, de 
+Boas Práticas de Fabricação, conforme PROG -GVSP SS-001, versão vigente, desde que 
+este tenha realizado pelo menos duas inspeções em alguma das modalidades al vo da 
+auditoria. Deve também possuir treinamentos nos Procedimentos Operacionais 
+Padronizados (POPs) relevantes.  
+ 
+8.3.3.2 – Auditor Responsável pela Inspeção Observada  
+• Auditor líder : deve ser um inspetor líder na modalidade de produto alvo da inspeção  
+observada, conforme PROG -GVSP SS-001, versão vigente. Deve também possuir 
+treinamentos nos Procedimentos Operacionais Padronizados (POPs) relevantes.  
+• Auditor:  deve possuir minimamente a classificação de “inspetor em treinamento” na 
+modalidade alvo da inspeção observada, conforme PROG -GVSP SS-001, versão 
+vigente, desde que este tenha realizado pelo menos duas inspeções nesta modalidade. 
+Deve também possuir treina mentos nos Procedimentos Operacionais Padronizados 
+(POPs) relevantes.  
+ 
+8.3.3.3 – Auditor Responsável pela Avaliação in loco  no Laboratório Oficial  
+Avaliação in loco  no Laboratório  Oficial,  serão avaliados pela Anvisa, no que se refere 
+ao atendimento pelo s laboratórios, com base no panorama nacional dos laboratórios que 
+realizam análises fiscais de IFAs, produtos para a saúde de classe de risco III e IV e 
+medicamentos. Não cabe ndo a Suvisast /GVS esta atividade.   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+11/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+• Auditor líder : deve  possuir minimamente a classificação de “inspetor em treinamento ”, 
+conforme PROG -SNVS -001, versão vigente, desde que este tenha realizado  pelo menos 
+duas inspeções. Deve possuir capacitação em auditoria com foco na  Resolução RDC nº 
+11/2012 e/ou ISO 17025. É desejável que o auditor líder possua expertise  em inspeção 
+de laboratórios ou experiência prévia atuando em laboratórios, incluindo laboratórios de 
+indústria farmoquímica, farmacêutica ou de produtos para a saúde .  
+• Auditor:  Deve possuir capacitação em auditoria com foco na Resolução RDC nº 
+11/2012 e/ou ISO 17025. É desejável que o auditor líder possua expertise  em inspeção 
+de laboratórios ou experiência prévia atuando em laboratórios, incluindo laboratórios de 
+indústria farmoquímica, farmacêutica ou de produtos para a saúde.  
+ 
+8.3.4. Definição da Equipe de Auditoria  
+A equipe de auditoria deve ser composta por, no mínimo, dois auditores, sendo que um 
+membro da equipe deve ser definido como auditor líder. Os auditores devem atender aos 
+atributos e diretrizes de qualificação e capacitação definidas previamente.  
+É desejável que todas as atividades de auditoria (RD - Revisão Documental; ALVisa - 
+Avaliação  in loco  na Vigilância Sanitária; ALL - Avaliação in loco  no Laboratório; e IO - 
+Inspeção  Observada) sejam realizadas pela mesma equipe de auditoria. Todavia, caso  
+haja designação de auditores diferentes para as diversas atividades, o auditor líder 
+designado para a avaliação in loco  na Visa , deve ser responsável por todas as etapas 
+da auditoria previstas no item 8.6, ainda que não esteja presente em alguma atividade .  
+Neste caso, um auditor da equipe que estiver participando da atividade deve ser definido 
+como líder para aquela atividade específica, devendo reportar ao auditor líder todas as 
+informações relevantes relacionadas ao andamento da atividade de auditoria p ara a qual 
+foi designado.  
+As equipes de auditoria devem ser compostas de forma a assegurar que entre os 
+auditores haja pelo menos um “ inspetor” /” inspetor  em treinamento”, conforme PROG - 
+GVSPSS -001, versão vigente, habilitado para cada modalidade de prod uto alvo da 
+auditoria.   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+12/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+8.4. Critérios de Auditoria  
+Critérios de auditoria são utilizados como referência frente aos quais se determina a 
+conformidade e podem incluir políticas, procedimentos, instruções de trabalho, requisitos 
+legais, normas, regulamentos, requisitos do sistema de gestão, contratos, códigos de 
+conduta etc.  
+Os critérios para as auditorias dos Sistemas de Gestão da Qualidade dos Componentes 
+do SNVS foram estabelecidos no Anexo I , da IN nº 32/2019 e estão dispostos no Anexo 
+I, deste procedimento. Esses estão estratificados segundo o impacto na qualidade da 
+atividade de inspeção como críticos, muito importantes e importantes.  
+Os critérios de auditoria devem ser amplamente divulgados aos auditados e a auditoria 
+deve ser centrada na verificação de evidências objetivas que comprovam o atendimento 
+desses. Observações subjetivas devem sempre ser evitadas. Para avaliação de cada 
+critér io de auditoria, deve ser utilizado o Anexo II – “Como Avaliar os Critérios de 
+Auditoria”, que detalha o que deve ser verificado em cada critério. Este detalhamento 
+deve ser utilizado como instrumento norteador pela equipe de auditoria. Sempre que 
+pertinen te, a equipe poderá solicitar informações adicionais que estejam relacionadas à 
+verificação do atendimento ao critério avaliado.  
+A auditoria deve ser composta pelos seguintes métodos de avaliação, conforme definido 
+no Anexo I , para cada critério:  
+RD - Revisão Documental;  
+ALVisa - Avaliação in loco  na Vigilância Sanitária;  
+ALL - Avaliação in loco  no Laboratório; e  
+IO - Inspeção Observada.  
+Os critérios de auditoria devem ser verificados por produto: insumos farmacêuticos 
+ativos, produtos para a saúde de  classe de risco III e IV e medicamentos, exceto gases 
+medicinais .  
+Na verificação de atendimento aos critérios, deve ser atribuído um dos três possíveis 
+status: ATENDIDO, PARCIALMENTE ATENDIDO E NÃO ATENDIDO. Ressalta -se que 
+a classificação como “parcialm ente atendido” sinaliza que o órgão de vigilância auditado  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+13/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+tem desenvolvido ações no sentido de atender ao critério, entretanto, este será 
+computado  como “não atendido” no resultado da avaliação da Visa.  
+Os critérios de auditoria cujo método de avaliação esteja assinalado como ALL - 
+Avaliação  in loco  no Laboratório , serão avaliados pela Anvisa, no que se refere ao 
+atendimento  pelos laboratórios oficiais, com base no panorama nacional dos laboratórios 
+que realizam análises fiscais de IFAs, produtos para a saúde de classe de risco III e IV 
+e medicamentos.  
+A avaliação in loco  no laboratório oficial dos critérios aplicáveis será realizada pela 
+Anvisa, tendo como instrumento auxiliar ferramenta de avaliação esp ecífica elaborada 
+conjuntamente com a Gerência responsável pelos Laboratórios de Saúde Pública da 
+Anvisa .  
+ 
+8.5. Planejamento de Auditorias do SNVS  
+As auditorias dos Sistemas de Gestão da Qualidade dos Componentes do SNVS e na 
+Suvisast /GVS devem ocorrer, no máximo, em ciclos trienais. Para preparação do 
+cronograma de auditorias, deve ser estabelecida a demanda de auditorias (entes que 
+devem ser auditados) e definida a ordem de realização destas, com base em critérios de 
+priorização, por  exemplo: m aior número de estabelecimentos fabricantes no território; 
+menor percentual  de atendimento a critérios de auditoria; datas de cumprimento do Plano 
+de Ação frente  aos critérios não atendidos; cronograma de inspeções de fabricantes da 
+Visa, para  possibilitar  a realização de inspeção observada etc.  
+Realizado este levantamento e classificação inicial, deve ser estabelecido o quantitativo 
+de dias/auditor disponíveis para o ano, considerando que as auditorias devem ser 
+realizadas, preferencialmente, em 3 dias no  escritório da Visa, acrescido do período 
+necessário para realização de, no mínimo, uma inspeção observada para cada classe 
+de estabelecimento (fabricante de insumos farmacêuticos ativos/medicamentos/ 
+produtos para saúde) sob escopo de atuação da Visa. Se aplicável, deve ser incluído o 
+período necessário para realização de avaliação nos laboratórios oficiais.   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+14/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+Uma vez definidos os órgãos de vigilância sanitária a serem auditados e a disponibilidade 
+de auditores por ano, deve ser estabelecido o planejamento prévio anual de auditorias. 
+Deve -se proceder ao agendamento das respectivas auditorias, observando as diretrizes 
+abaixo:  
+I. Destinar 3 dias para auditoria dos sistemas de qualidade, dos processos 
+administrativos e dos registros de inspeção dos órgãos de v igilância sanitária;  
+II. Se aplicável, destinar 2 dias para avaliação in loco  dos laboratórios oficiais, a fim de 
+verificar  sua conformidade nos critérios de auditoria aplicáveis;  
+III. Solicitar o cronograma de inspeções da Visa para seleção do (s) estabe lecimento(s) 
+no(s) qual(is) será(ão) realizada(s) inspeção(ões) observada(s). A seleção do local para  
+realização  da inspeção observada deve ser feita a partir de estabelecimentos que 
+estejam programados para uma inspeção de rotina. O auditado deve fornecer  ao 
+responsável pelo agendamento da auditoria o cronograma de inspeção de rotina, em 
+formato eletrônico, incluindo nome e endereço do fabricante, inspetor(es) e datas, e as 
+inspeções  a serem observadas devem ser selecionadas dessa lista. Se necessário, o 
+auditado deve justificar porque uma inspeção selecionada para ser observada não está 
+disponível para ser auditada. Ambas as partes devem concordar com a escolha dos 
+estabelecimentos;  
+IV. Acordar os períodos planificados com os respectivos órgãos de vigilância sanitária.  
+As diretrizes apresentadas são aplicáveis , sobretudo  quando da primeira auditoria. 
+Auditorias posteriores podem ter a distribuição do tempo de trabalho alterada.  
+Deve-se consolidar o cronograma anual de auditorias com as datas acordadas com os 
+órgãos  de vigilância sanitária. Caso sejam necessárias alterações nas datas aprovadas, 
+por parte do órgão a ser auditado, estas devem ser solicitadas, por e -mail, ao órgão 
+audit or. Em se tratando de auditorias a serem realizadas pela Anvisa, a solicitação deve 
+ser enviada ao e -mail cgpis@anvisa.gov.br.  
+Alterações de datas demandadas pelo órgão auditor deve  ser formalizada aos órgãos 
+afetados , por e -mail.  
+  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+15/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+8.6. Etapas da Auditoria  
+As etapas relacionadas a seguir representam os passos da atividade de auditoria:  
+• Etapa 1 – Iniciando a auditoria;  
+• Etapa 2 – Preparação da auditoria;  
+• Etapa 3 – Condução da auditoria;  
+• Etapa 4 – Elaboração do Relatório Pr eliminar de Auditoria e Revisão por Par Técnico;  
+• Etapa 5 – Recebimento e análise do Plano de Ação da Visa auditada;  
+• Etapa 6 – Consolidação e entrega do Relatório de Auditoria Final;  
+• Etapa 7 – Conclusão da auditoria;  
+• Etapa 8 – Acompanhamento do Plano de Ação da Visa / Auditoria de Monitoramento  
+ 
+8.6.1. Etapa 1 - Iniciando a Auditoria  
+Convém que a responsabilidade por conduzir a auditoria mantenha -se com o auditor líder 
+da equipe de auditoria , designado até que a au ditoria seja concluída. Este deve 
+estabelecer  contato com o órgão de vigilância sanitária a ser auditado para:  
+a) confirmar o período de realização da auditoria;  
+b) confirmar canais de comunicação com os representantes do auditado;  
+c) confirmar a autori dade para conduzir a auditoria;  
+d) fornecer informação pertinente sobre os objetivos, escopo, critérios, métodos de 
+auditoria  e composição da equipe de auditoria;  
+e) solicitar, com antecedência mínima de 60 dias antes do início da auditoria, o envio dos  
+Anexos I e III preenchidos pelo auditado, com as respectivas evidências, para a  etapa 
+de Revisão Documental remota.  
+f) assegurar o recebimento da documentação prévia, a qual deve ser encaminhada pelo 
+auditado em formato eletrônico, no mínimo, 20 dias ante s do início da auditoria ;  
+g) determinar quaisquer arranjos específicos ao local para acesso, saúde e segurança , 
+confidencialidade ou outro;  
+h) acordar sobre a presença de auditores em treinamento, observadores, na auditoria;   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+16/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+Deve -se determinar a viabili dade da auditoria levando em consideração fatores como a 
+disponibilidade  de:  
+• cooperação adequada do auditado;  
+• tempo e recursos adequados para conduzir a auditoria;  
+• informação apropriada e suficiente para planejar e conduzir a auditoria. O auditor 
+líder deve realizar uma revisão inicial da documentação prévia encaminhada pelo 
+auditado , verificando se foi fornecida a documentação necessária.  
+Quando a auditoria não for viável, convém que seja proposta uma alternativa, em comum 
+acordo com o auditado.  
+Todos os documentos referentes à auditoria devem ser arquivados, conforme item 8.8 , 
+Controle da Documentação . 
+ 
+8.6.2. Etapa 2 - Preparação da Audi toria  
+A preparação da auditoria deve ocorrer, no mínimo, 15 dias antes da auditoria. A 
+documentação  prévia, encaminhada pelo órgão de vigilância sanitária a ser auditado, 
+deve ser analisada criticamente para:  
+- Reunir  informação para entender as operaçõe s do auditado e preparar as atividades  
+de auditoria  e documentos de trabalho de auditoria aplicáveis, por exemplo, sobre 
+processos  e funções;  
+- Estabelecer  uma visão geral da extensão da informação documentada para determinar 
+possível  conformidade com os critérios de auditoria e detectar possíveis áreas de 
+preocupação, como deficiências, omissões ou conflitos.  
+O auditor líder deve elaborar o Plano de Auditoria para Avaliação in loco  na Visa, 
+conforme Anexo IV, que devem ser revisados e aceitos  pelo audita do. O Plano de 
+Auditoria inclui : 
+✓ os objetivos e o escopo da auditoria;  
+✓ os requisitos da auditoria;  
+✓ a data e o local onde a auditoria deve ser conduzida;   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+17/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+✓  a identificação de unidades funcionais a serem auditadas;  
+✓  o tempo e a duração esperados para as atividades de auditoria, incluindo reuniões 
+com a gestão do auditado e reuniões da equipe de auditoria;  
+✓ a identificação, funções e responsabilidades dos auditores e quaisquer 
+acompanhantes ( se houver);  
+✓ os requisitos de confidencialidade.  
+A quantidade de detalhes fornecida será diferente entre auditoria inicial ou auditoria de 
+acompanhamento . O detalhe é ad aptado para se adequar ao tamanho e complexidade 
+do auditado.  
+O Plano de Auditoria deve ser encaminhado , por ofício , ao órgão de vigilância sanitária 
+a ser  auditado, no mínimo, 5 dias antes da auditoria. Caso haja alguma alteração no 
+Plano de  Auditoria qu e tenha impacto na auditoria, o auditor líder deve informar ao órgão 
+a ser auditado .  
+Convém que o auditor líder, em consulta à equipe de auditoria, atribua responsabilidade 
+a cada membro da equipe para auditar processos, atividades, funções ou locais 
+espe cíficos  e, conforme apropriado, autoridade para tomar decisão. As atribuições 
+devem  considerar a imparcialidade, objetividade, competência dos auditores e uso eficaz 
+de recursos. Mudanças nas designações de trabalhos podem ser feitas para garantir o 
+alcanc e dos objetivos da auditoria.  
+ 
+8.6.3. Etapa 3 - Condução da Auditoria  
+8.6.3.1 . Etapa 3.1 – Reunião de Abertura na Visa Auditada  
+Na data prevista para a auditoria, deve ser realizada a reunião de abertura com os 
+representantes  do órgão de vigilância sanitária auditado. Convém que a reunião seja 
+presidida pelo auditor líder e que registros de presença sejam mantidos.  
+Devem ser abord ados os seguintes itens, conforme apropriado:  
+✓ apresentação dos participantes;  
+✓ objetivos, escopo e critérios de auditoria;   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+18/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+✓ cronograma de auditoria e outros arranjos pertinentes com o auditado, como data e  
+hora de reuniões (de encerramento, intermediárias  entre a equipe auditora e a direção  
+do auditado ) e quaisquer mudanças necessárias;  
+✓ visão geral da maneira de conduzir as atividades de auditoria no órgão de vigilância  
+sanitária e as inspeções observadas nos estabelecimentos fabricantes;  
+✓ canais formais de comunicação entre a equipe auditora e o auditado, e quaisquer 
+recursos e instalações necessários à equipe de auditoria;  
+✓ confirmação de que o auditado deve ser mantido informado do progresso da auditoria  
+durante a auditoria;  
+✓ assuntos rel acionados à confidencialidade e segurança da informação;  
+✓ método de elaboração do relatório de auditoria (relatório preliminar com lista de 
+recomendações, recebimento e análise de Plano de Ação da Visa; relatório final de  
+auditoria).  
+ 
+8.6.3.2 . Etapa 3.2  - Coleta/ Verificação de Informações e Determinação de 
+Constatações e Conclusões  
+Finalizada a reunião de abertura, a auditoria deve ser conduzida com o objetivo de 
+verificar por meio de evidências objetivas, o cumprimento ou o não dos critérios de 
+auditoria estabelecidos no Anexo I. Para avaliação de cada critério de auditoria, deve se r 
+utilizado o Anexo II e as informações descritas no item 8.4, deste  procedimento.  
+Os critérios de auditoria devem ser verificados por produto: insumos farmacêuticos 
+ativos , produtos para a saúde de classe de risco III e IV e medicamentos, exceto gases 
+medicinais .  
+Métodos para coletar informação incluem, mas não estão limitados a:  
+- Entrevistas ;  
+- Observações  de atividades (como inspeções observadas), do ambiente de trabalho e 
+condições  circundantes;  
+- Análise  crítica de informação documentada. Convém que somente informação que 
+possa estar sujeita a algum grau de verificação seja  aceita como evidência de auditoria.  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+19/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+Onde o grau de verificação for baixo, convém que  o auditor use seu julgamento 
+profissional para determinar o grau de confiança que pode  ser depositado nela como 
+evidência. A evidência de auditoria que leve a constatações  de auditoria deve ser 
+registrada.  
+As evidências de auditoria devem ser avaliadas em relação aos critérios para determinar 
+as constatações de auditoria. As constatações de aud itoria podem indicar um dos três 
+possíveis status  para cada critério de auditoria: ATENDIDO, PARCIALMENTE 
+ATENDIDO  E NÃO ATENDIDO. Ressalta -se que a classificação como “parcialmente 
+atendido” sinaliza que o órgão de vigilância auditado tem desenvolvido açõ es no sentido  
+de atender ao critério, entretanto, este será computado como “não atendido” no resultado 
+da avaliação da Visa.  
+A informação coletada durante uma auditoria é inevitavelmente apenas uma amostra da 
+informação  disponível, uma vez que uma auditor ia é realizada durante um período 
+limitado  e com recursos limitados. Existe, portanto, um  elemento de incerteza inerente a 
+todas  as auditorias e os usuários do resultado das auditorias devem estar cientes dessa 
+incerteza .  
+A equipe de auditoria deve se reunir quando  necessário para analisar criticamente as 
+constatações de auditoria em estágios apropriados durante a auditoria e, em particular, 
+antes da reunião de encerramento com o auditado. Previamente a esta reunião, os 
+auditores  também devem acordar sobre as conclusões de auditoria, levando em conta a 
+incerteza  inerente ao processo de auditoria.  
+ 
+8.6.3.3 . Etapa 3.3  - Inspeção  Observada  
+Uma auditoria para determinar a conformidade dos métodos de inspeção é iniciada 
+principalmente  para avaliar o sistema usado pelo auditado nas inspeções de rotina. Os 
+membros  da equipe auditora devem respeitar o escopo de tal inspeção e o fato de que 
+também  é um evento regular para a empresa e para a Visa auditada e, na maioria dos 
+casos , faz parte de uma série de inspeções de rotina. Qualquer discordância importante,  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+20/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+portanto , deve ser discutida ou resolvida e registrada entre a equipe e não junto ao 
+estabelecimento  inspecionado.  
+A equipe de auditoria não deve incluir mais de 2 pessoas, devidamente qualificadas e 
+capacitadas , conforme item 8.3, e com expertise  em inspeção na modalidade do 
+estabelecimento alvo da inspeção observada (fabricante de insumos farmacêuticos 
+ativos /medicamentos/produtos para saúde). Outros auditores e observadores podem 
+estar  envolvidos para fins de treinamento, mas não devem exceder a 2.  
+O inspetor observado deve sempre planejar, liderar a inspeção e tomar todas as decisões 
+finais . 
+O auditado deve fazer acordos apropriados com os estabelecimentos, incluindo informá -
+los sobre o fato de se tratar de uma inspeção observada e a quantidade de p essoas que 
+estarão  presentes na inspeção. Os nomes do inspetor líder e todos os inspetores devem 
+ser fornecidos ao auditor líder.  
+Pelo menos uma semana antes da inspeção, o inspetor líder deve fornecer ao auditor  
+líder uma cópia dos documentos do estabele cimento que foram avaliados para a  
+preparação da inspeção, a agenda de inspeção, os registros de qualificação/ capacitação  
+dos inspetores membros da equipe e os procedimentos específicos da Visa para  
+preparação/condução de inspeção e atividades pós -inspeçã o, caso a Visa não tenha  
+internalizado integralmente os respectivos procedimentos harmonizados em âmbito  
+tripartite. A partir da agenda de inspeção, o auditor líder deve elaborar o Plano de 
+Auditoria , conforme anexo  V – “Modelo de Plano de Auditoria – Inspeção Observada”.   
+Uma reunião de pré -inspeção deve ser organizada entre os auditores e inspetores. Deve 
+ocorrer  imediatamente antes da inspeção para que o auditor líder explique à equipe 
+inspetora  os objetivos e papel dos auditores na inspeção observada. E spera -se que tal 
+reunião  não dure mais do que 30 minutos.  
+A equipe dos inspetores observados deve inspecionar de acordo com sua prática normal. 
+Para avaliação da inspeção observada, a equipe de auditoria deve considerar os critérios 
+do Anexo II , cujos mét odos de avaliação estejam assinalados como “IO: Inspeção  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+21/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+Observada ”. Deve ser avaliada a capacidade da equipe inspetora de realizar o processo 
+de inspeção conforme os procedimentos vigentes.  
+Os auditores devem evitar fazer qualquer comentário ou interferê ncia no processo de 
+inspeção .  
+Diariamente, no final do dia, a equipe de auditores pode se reunir com os inspetores 
+observados  para fazer perguntas relacionadas a observações feitas ou documentos 
+avaliados pelos inspetores observados. As questões devem est ar limitadas a 
+esclarecimentos que sejam essenciais à avaliação do andamento do processo de 
+inspeção, devendo a equipe de auditores evitar questionamentos que possam intervir no 
+curso  natural da inspeção. Todos os auditores devem obedecer aos requisitos le gais, 
+tais como , não divulgar qualquer informação proprietária e segredos comerciais obtidos 
+durante  a inspeção.  
+Fora do ambiente de inspeção as equipes de auditoria e de inspeção devem evitar 
+comentar  qualquer assunto relativo à inspeção observada, bem c omo, outros assuntos 
+relacionados que possam intervir no curso natural da inspeção em andamento.  
+Dois relatórios devem ser emitidos. Um relatório de inspeção (pelo auditado) e um 
+relatório de avaliação da inspeção (pelo auditor). A equipe de auditoria dev e evitar fazer 
+qualquer  comentário relativo à inspeção realizada antes do fechamento do relatório de 
+inspeção .  
+O relatório de inspeção deve ser escrito e emitido como uma inspeção ordinária pelo 
+auditado . O auditor não deve participar da redação deste rel atório. O relatório deve 
+mencionar  os membros da equipe de inspeção e de auditoria, com os seus respectivos 
+papéis  na inspeção observada.  Este relatório deve ser emitido dentro de 20 dias após o 
+último  dia da inspeção com uma cópia para o auditor líder.  
+O relatório de avaliação da inspeção é emitido pela equipe de auditoria e deve ser 
+elaborado conforme Anexo VI – “Modelo de Relatório de Avaliação da Inspeção 
+Observada ”. Este deve ser incluído no Relatório de Auditoria, conforme Anexo VII –
+“Modelo de Relat ório de Auditoria”. Caso o auditor líder responsável pela avaliação in 
+loco na Visa não faça parte da equipe de auditoria da inspeção observada, esta equipe  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+22/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+deve  encaminhar o relatório ao auditor líder, que ficará encarregado de incluir tais 
+informações  no Relatório de Auditoria.  
+Para a elaboração do relatório de avaliação da inspeção, conforme Anexo VI, devem ser 
+consideradas  todas as etapas da inspeção, desde a  preparação (documentos avaliados, 
+agenda de inspeção), condução da inspeção, relatório de inspeção e eventuais ações 
+decorrentes da inspeção. Qualquer comentário pessoal deve ser comunicado oralmente 
+pelo auditor ao auditado.  
+ 
+8.6.3.4 . Etapa 3.4 – Reunião  de Encerramento na Visa Auditada  
+Convém que seja realizada reunião de encerramento, ao final da auditoria no escritório 
+da Visa, para apresentar as constatações e conclusões de auditoria, de maneira a 
+garantir  que elas sejam claramente compreendidas e rec onhecidas pelo auditado.  
+A reunião deve ser presidida pelo líder da equipe de auditoria, com a participação da 
+direção  do auditado, e responsáveis pelas funções ou processos que foram auditados.  
+Quaisquer opiniões divergentes relativas às constatações ou  conclusões de auditoria 
+entre a equipe de auditoria e o auditado devem ser discutidas e, se possível, resolvidas. 
+Se não resolvidas, convém que seja registrado. Recomendações de oportunidades para 
+melhorias  podem ser apresentadas.  
+Quaisquer atividades pó s-auditoria relacionadas (envio do Relatório Preliminar de 
+Auditoria  com lista de recomendações, recebimento e análise de Plano de Ação da Visa, 
+envio do Relatório Final de Auditoria, Acompanhamento do Plano de Ação da Visa / 
+Auditoria  de Monitoramento) dev em ser informadas ao auditado.  
+ 
+8.6.4. Etapa 4 - Elaboração do Relatório Preliminar de Auditoria e Revisão por Par 
+Técnico  
+O Relatório Preliminar de Auditoria deve ser elaborado de acordo com as diretrizes de 
+conteúdo  e formato do Anexo VII – “Modelo de Re latório de Auditoria”. O auditor líder é 
+o responsável pela compilação final do Relatório Preliminar de Auditoria.   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+23/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+As informações verificadas durante a auditoria devem ser descritas de forma clara e 
+objetiva  no relatório, especificando o cumprimento ou nã o de cada critério analisado. 
+Observações subjetivas devem sempre ser evitadas.  
+Na conclusão geral do Relatório deve ser informado o percentual de critérios críticos, 
+muito importantes e importantes atendidos por produto: insumos farmacêuticos ativos, 
+medicamentos e produtos para a saúde de classe de risco III e IV. Deve ser dado parecer 
+conclusivo  da avaliação do sistema de gestão da qualidade do auditado por produto, 
+considerando os incisos I a III , do Art. 8º , da IN nº 32/2019 , alterada pela IN 118/2022 . O 
+parecer subsidiará o processo de delegação da inspeção para verificação das BPF de 
+fabricantes desses  produtos para fins de emissão da Autorização de Funcionamento e 
+do CBPF, conforme estabelecido  pela RDC nº 560/2021  e IN nº 32/2019 , alterada pela 
+IN 118/2022 .  
+Caso tenham sido identificadas não conformidades, deve ser emitida recomendação 
+para cada critério não atendido conforme Plano de Ação, estabelecido no Anexo VIII. 
+Neste caso, o parecer conclusivo da avaliação do sistema de gestão da qualidad e do 
+auditado  só poderá ser emitido após monitoramento da implementação do Plano de 
+Ação, que deve ser concluído até o final do ciclo trienal de avaliação.  
+O Relatório Preliminar de Auditoria deve ser submetido a uma revisão por par técnico 
+(auditor quali ficado e capacitado, conforme este procedimento, que não participou da 
+auditoria ), antes de sua entrega ao auditado, compreendendo a verificação dos 
+seguintes  aspectos:  
+• Conformidade do conteúdo e formato do Relatório com este procedimento;  
+• Apresentação clara do cumprimento ou não de cada critério e da(s) respectiva(s) 
+evidência(s) associada(s).  
+• Proposição de recomendações claras e objetivas para os critérios não atendidos.  
+Quaisquer oportunidades de melhoria encontradas pelo par técnic o devem ser 
+compartilhadas  com a equipe auditora.  
+O Relatório Preliminar de Auditoria, em PDF, e o Plano de Ação com as recomendações 
+do auditor, em Word, devem ser enviados por e -mail ao auditado, preferencialmente,  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+24/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+pelo auditor líder, em até 20 dias, co ntados a partir do último dia da Condução da 
+Auditoria  (incluindo a última inspeção observada).  
+O auditado deve ser instruído quanto ao preenchimento correto do Plano de Ação e prazo 
+de retorno ao auditor líder. Uma reunião presencial ou teleconferência p ode ser 
+agendada  para a entrega do relatório e explicação das recomendações, caso necessário.  
+ 
+8.6.5. Etapa 5 - Recebimento e Análise do Plano de Ação da Visa auditada  
+Ao receber o Relatório Preliminar e o Plano de Ação com recomendações da equipe de 
+audit oria, o ente auditado deve preencher, no Plano de Ação, os campos “Plano de Ação  
+Corretiva” e “Data Alvo” para todas as recomendações feitas em razão das não 
+conformidades  identificadas.  
+O auditado é totalmente responsável por determinar e iniciar qualque r ação corretiva 
+necessária  para lidar com a não -conformidade e a data alvo estabelecida para 
+cumprimento  das ações propostas não pode exceder o ciclo de avaliação corrente.  
+O Plano de Ação proposto deve ser enviado ao auditor líder no prazo de 20 dias, 
+contados a partir do recebimento desses documentos pelo auditado.  
+Caso não seja possível cumprir o prazo para apresentação do Plano de Ação, o auditado 
+pode  solicitar prorrogação de prazo, apresentando as justificativas para tal e a proposta 
+de nova data. A nova data proposta e as justificativas para a extensão devem ser 
+analisadas  pelo auditor.  
+A análise do Plano de Ação Proposto deve ser concluída pela equipe auditora no prazo 
+de 15 dias , após o recebimento do documento. A análise quanto às ações correti vas 
+propostas  deve ser registrada nos campos devidos do Anexo VIII – “Plano de Ação”. Esta 
+análise  deve centrar -se na viabilidade, pertinência e resolutividade da causa raiz.  
+ 
+8.6.6. Etapa 6 - Consolidação e Entrega do Relatório de Auditoria Final  
+O Plano de Ação analisado e revisado pelos auditores deve ser integrado ao Relatório 
+Preliminar  de Auditoria, formando o Relatório Final de Auditoria conforme Anexo VII –
+“Modelo de Relatório de Auditoria”.   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+25/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+Após a consolidação, a versão final do Relatório de Auditoria, em formato PDF, deve ser 
+assinada  digitalmente pelos auditores e aprovada pelo gestor da área responsável pela 
+auditoria.  
+Os documentos apresentados pelo auditado, como parte integrante de seu Plano de 
+Ação, devem ser adicionados como anexos  digitalizados na versão do Relatório final em 
+PDF.  
+O Relatório Final de Auditoria deve ser enviado por ofício ao gestor do órgão de vigilância 
+sanitária  auditado, no prazo de 15 dias após o recebimento do Plano de Ação do 
+auditado . 
+ 
+8.6.7. Etapa 7 – Conc lusão da Auditoria  
+A auditoria é concluída quando todas as atividades do Plano de Auditoria tiverem sido 
+concluídas, incluindo a distribuição do Relatório Final de Auditoria.  
+ 
+8.6.8. Etapa 8 - Acompanhamento do Plano de Ação da Visa / Auditoria de 
+Monitora mento  
+O cumprimento do Plano de Ação Proposto é de responsabilidade do ente auditado e 
+não pode exceder o ciclo de avaliação corrente. A implementação do Plano de Ação 
+pode ser verificada:  
+• por ações de acompanhamento remoto de notificações do auditado p ara as ações 
+concluídas;  
+• por uma auditoria de monitoramento.  
+A implementação das ações corretivas pode ser comunicada ao auditor líder por e -mail 
+ou ofício, acompanhados das evidências que demonstrem as ações implementadas. As 
+evidências devem ser anex adas ao Processo Administrativo da auditoria.  
+A implementação também pode ser verificada por uma auditoria de acompanhamento. 
+Qualquer auditoria de acompanhamento acordada será iniciada assim que as ações 
+corretivas forem implementadas.   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+26/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+As informações relativas à implementação do Plano de Ação devem ser descritas de 
+forma clara e objetiva no Relatório de Monitoramento, conforme Anexo IX – “Modelo de 
+Relatório de Monitoramento”, especificando o atendimento ou não da recomendação, 
+bem como,  o cumprimento ou não do critério de auditoria relacionado. Observações 
+subjetivas  devem sempre ser evitadas.  
+Na conclusão geral do Relatório de Monitoramento deve ser informado o percentual de 
+critérios  críticos, muito importantes e importantes atendidos  por produto, considerando 
+os 78 critérios de auditoria: insumos farmacêuticos ativos, medicamentos e produtos 
+para a  saúde, de classe de risco III e IV. Deve ser dado parecer conclusivo da avaliação 
+do sistema  de gestão da qualidade do auditado por produt o, considerando os incisos I a 
+III, do Art. 8º , da IN nº 32/2019. O parecer subsidiará o processo de delegação da 
+inspeção para  verificação das BPF de fabricantes desses produtos para fins de emissão 
+da Autorização  de Funcionamento e do CBPF, conforme esta belecido pela RDC nº 
+560/2021  e IN nº 32/2019.  
+O Relatório de Monitoramento deve ser submetido a revisão por par técnico, conforme 
+descrito  no item 8.6.4, e enviado por ofício ao gestor do órgão de vigilância sanitária 
+auditado . 
+ 
+8.7. Disponibilidade e Co nfidencialidade do Relatório de Auditoria  
+Os Relatórios de Auditoria podem ser disponibilizados a outros entes do SNVS mediante 
+demanda  formal e anuência do gestor do órgão de vigilância sanitária auditado. No 
+âmbito da Suvisast , a anuência deve ser do Gerente de Vigilância Sanitária -GVS .  
+Para organizações estrangeiras ou autoridades sanitárias de outros países, os relatórios 
+de auditor ia são classificados como confidenciais.  
+ 
+8.8. Controle da Documentação  
+Todos os documentos referentes à auditoria devem ser arquivados em um único 
+Processo  Administrativo por ente, observando -se a cronologia dos fatos e obedecendo - 
+se às regras de Instru ção Processual vigentes e deve ser mantido por tempo indefinido.   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+27/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+Para as auditorias a serem conduzidas pela  Coordenação da Garantia da Qualidade  – 
+CGQ , da Gerência de Vigilância Sanitária -GVS , da Superintendência de Vigilância 
+Sanitária -Suvisast , deve se r aberto Processo  Eletrônico no S ei!, para o ente auditado, 
+conforme instrução abaixo , e os processos devem ser incluídos no Bloco Interno da GVS  
+intitulado “ Auditorias SNVS”:  
+• Tipo de processo: Inspeção Sanitária: Auditoria;  
+• Especificação: Auditoria CGQ – identificação do ente auditado;  
+• Interessados: CGQ  e GVS ;  
+• Nível de Acesso: Restrito. Hipótese Legal: Documento Preparatório.  
+ 
+9. ANEXOS  
+Anexo I – Critérios de Auditoria;  
+Anexo II – Como Avaliar os Critérios de Auditoria; / 
+Anexo III – Formulário de Informação Referente aos Critérios de Avaliação do Sistema 
+de Gestão da Qualidade no SNVS;  
+Anexo IV – Modelo de Plano de Auditoria – Avaliação in loco na Visa;  
+Anexo V – Model o de Plano de Auditoria – Inspeção Observada;  
+Anexo VI – Modelo de Relatório de Avaliação da Inspeção Observada;  
+Anexo VII – Modelo de Relatório de Auditoria;  
+Anexo VIII – Plano de Ação;  
+Anexo IX – Modelo de Relatório de Monitoramento.  
+ 
+10.HISTÓRICO DE REVISÃO  
+Nº. da 
+Revisão  Item Alterações  
+00 N/A Emissão Inicial  
+ 
+01 Documento 
+inteiro  Atualização das siglas do POP   
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+28/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+9 Exclusão de Desvios e ações necessárias  
+N/A Atualização sem impacto realizada em 09/2020.  
+ 
+02 N/A  Atualização da sigla da Gerência de Vigilância Sanitária . 
+ N/A Atualização da Legislação  
+ N/A  Criação da Nota 1.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+1.9.  
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -008 Revisão:  
+02 Página:  
+29/29 Vigência:  
+01/2025 
+Título: Auditoria dos Sistemas de Gestão da Qualidade dos Componentes do 
+Sistema Nacional de Vigilância Sanitária . 
+ 
+ 
+11.  APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+Elaboração  Aparecida Gomes 
+dos Santos Lousa  CGQ   
+Revisão  Sander Antônio 
+Pereira da Silva  CFMPS   
+Aprovação   
+Morgana Souto de 
+Souza Pedrosa  GVS   
+ 
+ 
+ 
+ 
+  
+ GOVERNO DO ESTADO DE GOIÁS
+SECRETARIA DE ESTADO DA SAÚD
+FISCAL DE VIGILÂNCIA
+      GVSPSS/ SUVISA/SES/GO
+ 
+ GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚD E 
+DE VIGILÂNCIA  SANITÁRIA  
+SUVISA/SES/GO  Assinado de forma 
+digital por SANDER ANTONIO PEREIRA DA SILVA:87708426120 Dados: 2025.01.09 15:35:40 -03'00'

@@ -1,0 +1,1108 @@
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+1/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+1. INTRODUÇÃO  
+Os órgãos de vigilância sanitária são responsáveis pela coleta de amostras de produtos 
+submetidos ao regime de Vigilância Sanitária para diferentes finalidades: coleta de rotina; 
+coleta para atendimento de denúncias, coleta referente a programas específicos de 
+monitoramento.  
+A Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde – GVSPSS/SUVISA, 
+recebe , investiga denúncias e , também  executa programas de monitoramento da 
+qualidade de produtos (medicamentos alopátic os, medicamentos manipulados, 
+alimentos, cosméticos, saneantes, produtos para a saúde), comercializados/utilizados no 
+estado de Goiás. Com base nos resultados de monitoramento, são adotadas medidas 
+sanitárias adequadas, a produtos com desvio de qualidade, que se encontram no 
+mercado.  
+A análise fiscal constitui um relevante instrumento regulatório e fiscalizador quando: 
+subsidia ações de inspeção de indústria, quando, como consequência da mesma, são 
+levantadas suspeitas sobre o processo produtivo ou qualidad e das matérias -primas; 
+como parte de programas preestabelecidos de monitoramento da qualidade de produtos 
+disponíveis no mercado, selecionados pelo risco à saúde; é utilizada como subsídio 
+confirmatório ou explicativo de suspeitas levantadas pelo sistema d e saúde.  
+Para que possa realizar uma análise fiscal ou orientação  e liberar resultado confiável, 
+são necessários que os procedimentos pré -analíticos, ou seja, coleta, conservação e 
+transporte das amostras,  sejam realizados de acordo com as normas que visam  garantir 
+a qualidade e integridade das mesmas.  
+A escolha dos produtos a serem coletados é baseada em programas previamente 
+definidos e/ou na incidência de irregularidades (desvios) e é feita em parceria com o 
+Laboratório de Saúde Pública Dr. Giovanni Cysn eiros (LACEN -GO), VISAS (estaduais e 
+municipais) e Anvisa, sendo que as categorias de produtos são selecionadas com base 
+na análise de risco sanitário.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+2/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+A coleta dos demais produtos que não fazem parte dos programas, também poderão ser 
+realizadas para anál ise fiscal ou orientação em casos de denúncias, surtos de Doenças 
+Transmitidas por Alimentos (DTA), queixas técnicas, eventos adversos e outros.  
+ 
+2. OBJETIVO  
+Este procedimento tem como objetivo determinar as etapas que deverão ser seguidas 
+para a realiza ção de coleta dos diversos produtos elencados para análise fiscal ou, 
+orientação e fluxos relacionados a laudos insatisfatórios no âmbito do SNVS.  
+ 
+3. ABRANGÊNCIA  
+É aplicado aos técnicos integrantes das coordenações CFMPS, CFMCS e CFMA, 
+GVSPSS/SUVISA, responsáveis por atividades de coletas de produtos sujeitos a 
+vigilância sanitária.  
+ 
+4. REFERÊNCIAS  
+• Lei Estadual n° 16.140/2007. Dispõe sobre o Sistema Único de Saúde/SUS, as 
+condições para a promoção, proteção e recuperação da saúde, a organização, 
+regulamentação, fiscalização e o controle dos serviços correspondentes e dá outras 
+providências.  
+• Lei n° 6.437/1977. Configura infrações à legislação sanitária federal, estabelece as 
+sanções respectivas, e dá outras providências.  
+• Lei nº 6.360,  de 23 de setembro de 1976 – Dispõe sobre a vigilância sanitária a que 
+ficam sujeitos os medicamentos, as drogas, os insumos farmacêuticos e correlatos, 
+cosméticos, saneantes e outros produtos, e dá outras providências.  
+• Decreto Federal nº 8.077/2013, que regulamenta as condições para o funcionamento 
+de empresas sujeitas ao licenciamento sanitário, e o registro, controle e  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+3/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+monitoramento no âmbito da vigilância sanitária, dos produtos de que trata a Lei no 
+6.360, de 23 de s etembro de 1976, e dá outras providências.  
+•  Decreto -Lei nº 986/1969, que institui normas básicas sobre alimentos.  
+•  RDC nº 724/2022 – Dispõe sobre os padrões microbiológicos dos alimentos e sua 
+aplicação.  
+• Lei nº 5.991/1973 – Dispõe sobre o controle sanitár io do comércio de drogas, medica-
+mentos, insumos farmacêuticos e correlatos, e dá outras providências.  
+• Decreto nº 74.170/1974 – Regulamenta a Lei nº 5.991/1973, que dispõe sobre o con-
+trole sanitário do comércio de drogas, medicamentos, insumos farmacêutico s e corre-
+latos.  
+• Lei nº 8.080/1990 – Dispõe sobre as condições para a promoção, proteção e recupe-
+ração da saúde, a organização e o funcionamento dos serviços correspondentes e dá 
+outras providências.  
+• Lei nº 9.782/1999 – Define o Sistema Nacional de Vigilâ ncia Sanitária, cria a Agência 
+Nacional de Vigilância Sanitária, e dá outras providências.  
+•  Portaria de Consolidação nº 4/ 2017 – Consolidação das normas sobre os sistemas 
+e os subsistemas do Sistema Único de Saúde. Anexo II – Sistema Nacional de Labo-
+ratórios de Saúde Pública (SISLAB).  
+•  RDC nº 390/2020 – Estabelece critérios, requisitos e procedimentos para o funciona-
+mento, a habilitação na Reblas e o credenciamento de laboratórios analíticos que re-
+alizam análises em produtos sujeitos ao regime de vigilân cia sanitária e dá outras 
+providências.  
+•  RDC nº 512/2021 – Dispõe sobre as Boas Práticas para Laboratórios de Controle de 
+Qualidade.  
+• Guia nº 19/ANVISA – Guia para Coleta, Acondicionamento, Transporte, Recepção e 
+Destinação de Amostras para Análises Labor atoriais no Âmbito do Sistema Nacional 
+de Vigilância Sanitária.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+4/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+• Guia nº 25/ANVISA – Guia para elaboração de Relatório de Avaliação de Laboratórios 
+Analíticos.  
+• Guia nº 32/ANVISA – Guia para avaliação de conflito de interesse em laboratórios 
+analíticos cre denciados.  
+• Guia nº 56/ANVISA – Guia sobre fluxos e procedimentos relacionados a laudos de 
+análises fiscais insatisfatórios, no âmbito do SNVS.  
+• Manual de Coleta, Acondicionamento e Transporte de Amostras – Laboratório Central 
+de Saúde Pública – LACEN – GO, revisão 3, 2021.  
+ 
+5. DEFINIÇÕES  
+Para efeito deste procedimento aplicam -se as seguintes definições:  
+Amostra: É o conjunto amostral de um mesmo lote colhido para fins de análise.  Esta 
+poderá ser feita em triplicata ou amostra única.  
+Amostra Única : É a amostra colhida em uma única parte, quando a quantidade ou 
+natureza do produto não permitir a colheita em triplicata.  
+Amostra de Prova : É a parte da amostra em triplicata enviada ao laboratório, na qual  é 
+realizada a primeira análise em uma análise fiscal .  
+Análise Fiscal: É a análise efetuada nos produtos sujeitos à vigilância sanitária definidos 
+na Lei nº 6.360, de 23 de setembro de 1976, destinada a comprovar a sua conformidade 
+com a respectiva fórmula original, ou em alimentos apreendidos pela autoridad e 
+fiscalizadora competente e que servirá para verificar a sua conformidade com os 
+dispositivos do Decreto -lei nº 986, de 21 de outubro de 1969, e de seus Regulamentos.  
+Análise de Testemunho: É aquela efetuada na segunda amostra em poder do 
+Laboratório Ofic ial quando ocorrer divergência entre os resultados da análise fiscal inicial 
+e da análise de contraprova.  
+Análise de Orientação: As análises de orientação atualmente respondem a diretrizes, 
+explícitas ou não, referentes ao controle da qualidade de produtos  de saúde utilizados  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+5/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+por programas oficiais de saúde nos três níveis de execução do SUS. Este tipo de análise 
+não está previsto na atual legislação sanitária, ou seja, não tem valor jurídico, portanto 
+não demanda ações de instauração de processo administra tivo, porém, os resultados 
+insatisfatórios de análise de orientação deverão servir para início de investigação de risco 
+à saúde, desencadeando uma inspeção e/ou processo de análise fiscal, quando neces-
+sário. Esta deverá ser feita em amostra única dos produ tos, cuja natureza, dificulta ou 
+não permite a realização da coleta para análise fiscal imediata, sobre amostras encami-
+nhadas a VISA por denúncia de consumidores (queixas técnicas, eventos adversos ou 
+outros), em casos de embalagens violadas para atender a o Ministério Público, Promoto-
+ria, Polícia Militar e PROCON.  
+Desvio da Qualidade (DQ): É o afastamento dos parâmetros de qualidade 
+estabelecidos para um produto.  
+Detentor/Fiel Depositário: Pessoa física ou jurídica responsável pela guarda da 
+amostra para análise de contraprova, para assegurar o direito ao contraditório.  
+Doença Transmitida por Alimento (DTA):  Causada pela ingestão de um alimento con-
+taminado por um agente infeccioso específico, ou pela toxina por ele produzida, por meio 
+da transmissão d esse agente, ou de seu produto tóxico.  
+Eventos adversos: Quaisquer danos ao paciente relacionado ao uso de medicamentos  
+decorrente de utilização adequada, inadequada ou pela falta de acesso aos medicamen-
+tos necessários. Os eventos adversos a medicamentos  podem ser evitáveis quando es-
+tão associados ao erro de medicação, ou inevitáveis quando têm relação com reações 
+do organismo aos medicamentos  
+Laboratório Oficial:  Laboratório do Ministério da Saúde ou congênere da União, dos 
+Estados, do Distrito Federal ou dos Municípios, com competência delegada por 
+convênio, destinado à análise de produtos interesse a saúde.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+6/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+Medidas sanitárias por cautela: São as ações sanitárias que podem ser adotadas a 
+qualquer momento, durante o processo investigativo, com o objetivo de  proteger a 
+população de riscos sanitários iminentes.  
+Perícia de Contraprova: É aquela efetuada na amostra que ficou em poder do 
+detentor/local de coleta, nos casos de amostra em triplicata, quando ocorrer discordância 
+do resultado da análise fiscal. Esta análise será efetuada no laboratório oficial à repetição 
+exata da análise fiscal, na presença do perito e/ou representante legal da empresa e será 
+registrada em ata.  
+Perito : Profissional tecnicamente habilitado para realização ou acompanhamento da 
+análise laboratorial de produtos sujeitos a Vigilância Sanitária, habilitado e registrado em 
+Conselho Profissional.  
+Produto alterado ou deteriorado:  Produto que apresenta alteração e ou deterioração 
+física, química e ou organoléptica, em decorrência da ação de mic rorganismo e ou por 
+reações químicas ou físicas.  
+Produto perecível: Produto de rápida deterioração e que requer condição de 
+conservação para manutenção das características originais.  
+Queixa Técnica (QT): Qualquer notificação de suspeita de alteração/irregularidade de 
+um produto/empresa relacionada a aspectos técnicos ou legais, e que poderá ou não 
+causar danos  à saúde individual e coletiva.  
+Termo de Coleta de Amostra (TCA): Documento oficial lavrado pela autoridade 
+sanitária, no cumprimento de suas atribuições definidas em lei, que orienta a ação 
+laboratorial, especifica natureza, quantidade, nome, endereço e telefone, e/ou marca, 
+tipo, procedência, nome e endereço da empresa produtora e do detentor do pro duto 
+(local de coleta), conforme estabelecido em lei.  
+VISA fiscal (VISAF): Órgão de vigilância sanitária responsável pelo termo de coleta das 
+amostras e pela análise fiscal, e por consequência responsável por todo o rito da análise 
+fiscal em si. Nos casos em que a vigilância sanitária municipal é a responsável pela  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+7/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+coleta, a VISAF para todos os fins continuará sendo o órgão responsável pelo rito da 
+análise fiscal junto ao Laboratório de Saúde Pública; e  
+VISA apuração (VISAP): Órgão de vigilância sanitária estadual, responsável pelo local 
+de fabricação do produto objeto da análise fiscal, e por consequência responsável pelo 
+rito do processo administrativo sanitário ou pela delegação deste ao órgão municipal 
+devido.  
+ 
+6. SIMBOLOS E ABREVIATURAS  
+• Anvisa: Agência Nacional de Vigilância Sanitária;  
+• CFMPS: Coordenação de Fiscalização, Monitoramento de Medicamentos e Produtos 
+para Saúde;  
+• CFMCS: Coordenação de Fiscalização, Monitoramento de Cosméticos e Saneantes;  
+• CFMA: Coordenação de Fiscalização, Monitoramento  de Alimentos.  
+• DQ: Desvio de Qualidade;  
+• DTA: Doenças Transmitidas por Alimentos;  
+• FUNED: Fundação Ezequiel Dias;  
+• GVSPSS: Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde;  
+• INCQS: Instituto Nacional de Controle de Qualidade em Saúde;  
+• LACEN/GO:  Laboratório de Saúde Pública Dr. Giovanni Cysneiros;  
+• N/A: Não Aplicável;  
+• Notivisa: Sistema de Notificações de Vigilância Sanitária;  
+• QT: Queixa Técnica;  
+• RNLVISA: Rede Nacional de Laboratórios de Vigilância Sanitária;  
+• SEI: Sistema Eletrônico de Informação;  
+• Sinavisa: Sistema de Informação em Vigilância Sanitária;  
+• Suvisa : Superintendência de Vigilância em Saúde;  
+• SUS: Sistema Único de Saúde;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+8/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+• TCA: Termo de Coleta de Amostra;  
+• VISAF: VISA fiscal;  
+• VISAP: VISA apuração.  
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade da equipe técnica das 
+coordenações: CFMPS, CFMCS, CFMA da GVSPSS . 
+ 
+7.1 A VISAF representada pelas coordenações ( CFMPS, CFMCS e CFMA) da 
+GVSPSS , são responsáveis por:  
+a. Decidir de forma autônoma  e soberana com base em seus procedimentos e programas 
+existentes os produtos objetos da análise fiscal;  
+b. Organizar todas as coletas devidas de acordo com as obrigações legais e regulamen-
+tares existentes;  
+c. Encaminhar a Anvisa os documentos relacionados à análise fiscal de acordo com as 
+orientações deste documento (guia nº 56/Anvisa), através do Sei/Anvis a;  
+d. Adotar as medidas cautelares cabíveis em relação ao produto objeto da análise fiscal 
+quando este for de circulação restrita ao estado;  
+e. Cuidar da realização de todas as etapas cabíveis ao rito administrativo da análise 
+fiscal, de acordo com o exp osto neste POP (Guia nº. 51/Anvisa);  
+f. Realizar toda a comunicação e todo o fluxo de amostras junto ao Laboratório de Saúde 
+Pública, ou outro responsável pela análise fiscal nos termos da regulamentação vigente;  
+g. Realizar a inclusão dos Laudos de Anál ise Fiscal Insatisfatórios no Sistema Sinavisa, 
+se aplicável Notivisa e Sei! da Anvisa.  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+9/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+7.2 A ANVISA é responsável por:  
+a. Instruir e dar guarda no sistema Sei!, à documentação enviada de acordo com as 
+diretrizes de fluxo do Guia nº 56/Anvisa;  
+b. Dar visualização, independente de pedido, no Sistema S ei! ao processo em que ocorre 
+a guarda dos documentos relacionados à análise fiscal, onde VISAF e VISAP sejam in-
+teressados diretos;  
+c. Adotar as medidas cautelares cabíveis em nível nacional em relação ao produto o bjeto 
+da análise fiscal, levando em consideração a etapa em que se encontre e de acordo com 
+as obrigações legais e regulamentares;  
+d. Notificar a VISAP quanto à necessidade de abertura de investigação e de Processo 
+Administrativo Sanitário, para investigação e apuração da infração sanitária decorrente 
+do laudo de análise fiscal insatisfatório;  
+ 
+7.3 A VISAP representada pelas coordenações ( CFMPS, CFMCS e CFMA) da 
+GVSPSS, são responsáveis por:  
+a. Determinar junto ao responsável pelo local de fabri cação por meio de investigação, a 
+causa raiz dos desvios sanitários com potencial de ameaça à vida, dano permanente ou 
+temporário, e atuar na eliminação desta;  
+b. Instruir e dar fluxo aos Processos Administrativos Sanitários, decorrentes de laudos 
+de anál ises fiscais insatisfatórios, referentes a produtos fabricados em locais de fabrica-
+ção sob sua jurisdição sanitária;  
+c. Informar a Anvisa sobre os resultados dos Processos Administrativos Sanitários ins-
+taurados, de forma a finalizar as medidas cautelares adotadas no âmbito nacional;  
+d. Alimentar o Sinavisa, se aplicável Notivisa e Sei! da Anvisa, com os resultados da 
+investigação e do processo administrativo sanitário.  
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+10/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+8. PRINCIPAIS PASSOS  
+8.1 Orientações Gerais:  
+• A coleta de amostras para análise fiscal é de responsabilidade dos órgãos de 
+Vigilância Sanitária, e se fará sem a remuneração do comerciante ou produtor pelo 
+produto ou substância coletada.  
+• A coleta de amostra para fins de análise, deverá ser realizada mediante a lavratura de 
+Term o de Coleta de Amostra (TCA) e do Termo de Interdição do produto,  quando for 
+o caso, dividida em três invólucros, invioláveis, conservados adequadamente, de 
+forma a assegurar a sua autenticidade e características originais.  
+• Em produtos destinados ao uso ou  consumo humano, quando forem constatadas pelo 
+Fiscal de Vigilância Sanitária irregularidades ou falhas no acondicionamento ou 
+embalagem, armazenamento, transporte, rótulo, registro, prazo de validade, venda ou 
+exposição à venda que não atenderem às normas  legais regulamentares e demais 
+normas sanitárias, com evidências de deterioração ou alteração, de tal forma que se 
+justifique considerá -los, impróprios para o consumo, fica dispensada a coleta de 
+amostras, lavrando -se os autos respectivos.  
+• Sempre que hou ver flagrantes indícios de risco à saúde, a coleta de amostra para 
+análise fiscal deverá ser feita com interdição cautelar do lote ou partida encontrada.  
+• Não cabe realização de análises de contraprova para confirmar irregularidades 
+relacionadas a rotulagem , presença de materiais estranhos, inviolabilidade de 
+embalagens ou qualquer outra irregularidade que não guarde relação direta com a 
+fórmula ou especificação original do produto e que possa ser evidenciada visualmente 
+ou por registros fotográficos pela au toridade sanitária ou pelo laboratório analítico. 
+Nesses casos, a empresa notificada pela autoridade sanitária, discordando da 
+avaliação conclusiva, poderá requerer revisão, apresentando seus motivos no prazo 
+de 10 dias diretamente à autoridade sanitária, que a notificou da irregularidade.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+11/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+• Quando o resultado da análise fiscal da substância, produto, equipamento, utensílios, 
+embalagem são considerados impróprios para o consumo, serão obrigatórias a sua 
+apreensão e inutilização, bem como a interdição do estab elecimento, se necessária, 
+lavrando -se os autos respectivos.  
+• Os programas de monitoramento do mercado de produtos sujeitos à vigilância sanitá-
+ria, devem ser desenvolvidos envolvendo, a área de inspeção interessada e o labora-
+tório, utilizando os princípios de gestão de risco. No caso dos programas de monito-
+ramento de medicamentos, insumos farmacêuticos ativos e produtos para a saúde, 
+devem ser abrangidas as formas farmacêuticas de diferentes medicamentos e dife-
+rentes tipos de produtos para a saúde.  
+• Para as d emandas não programadas, o quantitativo de amostras, a data da apreensão 
+e o tipo de ensaio, serão definidos conforme o motivo da solicitação e a capacidade 
+analítica do laboratório, isto é, se o laboratório possui metodologia, equipamento e 
+insumos para a tender à solicitação.  
+• Orienta -se que a autoridade sanitária, sempre que possível, consulte o laboratório so-
+bre a possibilidade de atendimento da análise fiscal, anteriormente ao envio das 
+amostras. No entanto, podem ocorrer situações que demandem a entrega  das mes-
+mas diretamente no laboratório, sem aviso prévio, acompanhadas de documentação 
+e solicitação de análise.  
+• Nos casos em que o detentor do registro do produto, não estiver localizado em seu 
+território, a VISAF de posse do laudo insatisfatório da amost ra fiscal, deve comunicar 
+a Anvisa por meio do Sei!, conforme orientação descrita neste POP.  
+8.2. Planejamento da coleta de amostras  
+a) designar os técnicos devidamente qualificados para realizar a coleta;  
+b) selecionar o estabelecimento apropriado para realização da coleta de amostras. As 
+amostras podem ser coletadas no fabricante, distribuidor, almoxarifados públicos,  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+12/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+transportador, hospitais, drogarias, farmácias, hipermercados, mercearias, restaurantes, 
+comércios varejistas e atacadist as dentre outros, sujeitos a Vigilância Sanitária.  
+c) separar os materiais necessários para a realização da coleta:  
+• Termo de Coletas de Amostras: verifique se o número é suficiente para a quantidade 
+de amostras a serem colhidas.  
+• Invólucros: sacos plásticos  de primeiro uso, transparentes, de matérias primas não 
+recicladas, resistentes e de tamanhos adequados aos produtos que serão colhidos;  
+• Lacres: invioláveis, numerados aleatoriamente, de fácil identificação e leitura;  
+• Termômetros devidamente calibrados;  
+• Caixa Isotérmica: revestida com material plástico para fácil limpeza, em caso de 
+produto com temperatura controlada;  
+• Gelo reaproveitável: em quantidade suficiente para manter a temperatura do produto, 
+em caso de produto com temperatura controlada;  
+• Papel carb ono, caneta, carimbo da autoridade sanitária e a identificação do fiscal.  
+• Saco estéril para recolhimento de alimentos prontos para consumo ou sem 
+embalagem;  
+• Caixa de Papelão;  
+• Fita Adesiva;  
+• Identificação do Fiscal;  
+• Carimbo;  
+d) definir a quantidade de produto a ser coletado verificando as tabelas contidas no 
+Manual de Coleta de Amostras do LACEN/GO.  
+e) escolher o laboratório responsável pela análise fiscal, conforme dispõe a RDC nº 390, 
+de 26 de maio de 2020, em seu art. 28.  
+f) laboratórios que podem analisar as amostras  
+• laboratórios oficiais da RNLVISA, conforme dispõe a Portaria de Consolidação nº 
+4/2017/GM/MS, em seu Anexo I.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+13/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+• laboratórios públicos ou privados credenciados nos termos da RDC nº 390, de 26 de 
+maio de 2020.  
+Ressalta -se que para o escopo de alimentos, apenas laboratórios pertencentes ao poder 
+público podem ser credenciados, conforme disposto no art. 15, § 2º da RDC nº 390, de 
+26 de maio de 2020.  
+Na ausência de capacidade analítica dos laboratórios ofici ais e credenciados, a RDC nº 
+390, de 26 de maio de 2020, prevê, em seu art. 20, que os laboratórios dos fabricantes, 
+importadores, fracionadores, distribuidores e dos demais responsáveis pelos produtos 
+sujeitos à vigilância sanitária, podem excepcionalment e ser considerados credenciados 
+para a realização das análises fiscais em seus produtos que estejam sob suspeita, ob-
+servados os critérios de conflito de interesse, conforme o Guia nº 32/ANVISA.  
+g) Critérios para a escolha de laboratório credenciado, confor me previsto nos arts. 15, 
+16, 17, 18 e 28 da RDC nº 390, de 26 de maio de 2020:  
+• escopo para o qual o laboratório foi credenciado;  
+• área de jurisdição do laboratório;  
+• estabelecimento credenciado responsável pela análise que motivou a coleta de amostra fis cal, 
+se aplicável;  
+• prazo necessário para realização da análise;  
+• facilidade logística para o envio das amostras.  
+Além dos critérios acima listados, é necessário avaliar possíveis conflitos de interesse 
+para a realização de análises fiscais por laboratórios  credenciados, conforme prevê o 
+art. 29 da RDC nº390, de 26 de maio de 2020.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+14/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+ 
+Figura 1 – Análise fiscal de produtos sujeitos à vigilância sanitária.  
+ 
+8.3. Execução da Coleta de Amostra  
+a) o fiscal deve identificar -se ao responsável legal ou técnico do local onde o produto 
+será coletado, convidando -o para acompanhar os procedimentos;  
+b) separar o produto a ser coletado no estabelecimento e proceder à coleta das amostras 
+nas quantidades previstas e ou planejadas para a situação.  
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+15/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+c) no ato da coleta, caso  o (s) número (s) de lote do (s) produto (s) não esteja (m) 
+previamente definido(s), solicite à empresa lista contendo o estoque do produto ou 
+selecione o (s) lote (s) diretamente no local de armazenamento.  
+d) coletar amostra (s)do (s) produto (s) em tripl icata ou amostra única (fiscal ou 
+orientação). Para alimentos perecíveis, a análise fiscal será realizada em amostra única.  
+e) notificar o detentor ou fabricante do produto imediatamente após a coleta da análise 
+fiscal de amostra única, para entrar em cont ato com o LACEN/GO, em até 01 (um) dia 
+útil após  a notificação , para agendar data e hora para realização da análise, informando 
+sua qualificação e dados para contato.  
+f) lavre o Termo de Coleta de Amostra (TCA), de forma legível e sem rasuras com todos 
+os dados contidos na identificação do produto e do local de coleta. O TCA deve ser feito 
+em 3 (três) vias. Neste momento, os campos destinados aos números dos lacres e as 
+assinaturas não deverão ser preenchidos.  
+g) acondicionar as amostras em sacos plásticos, de forma organizada, tomando o 
+cuidado de deixar a identificação do produto coletado, visível à leitura pelo Laboratório 
+responsável pelas análises.  
+h) manter a embalagem secundária do produto inviolável, me smo que a quantidade 
+coletada seja superior à quantidade necessária para realizar análise.  
+i) no caso de frascos, acondicione -os de modo que fiquem na posição vertical, com 
+tampa para cima, para evitar vazamentos.  
+j) confirme se os produtos contidos nos tr ês sacos plásticos (no caso de amostra em 
+triplicata) ou no saco plástico único (no caso de amostra única) contenham o mesmo 
+número de lote e data de validade.  
+k) lacre os invólucros de maneira que não seja possível retirar as amostras sem o 
+rompimento do lacre ou do saco plástico;   
+l) anote os números dos lacres no Termo de Coleta de Amostra (TCA),   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+16/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+m) assine o TCA e colha a assinatura do responsável pelo estabelecimento. Caso o 
+responsável se recuse a assinar o TCA, solicite a assinatura de duas testemunha s. 
+n) a primeira via do TCA é do detentor/fiel depositário (estabelecimento no qual foi 
+realizada a coleta), a segunda via é do Laboratório responsável pela realização das 
+análises e a terceira via fica em poder da Vigilância Sanitária.  
+o) o saco (invólucr o) que possui o número de lacre de contraprova deverá permanecer 
+no estabelecimento, no qual o produto foi coletado, ficando o responsável como fiel 
+depositário da amostra, que servirá de contraprova, caso o resultado da primeira análise 
+seja insatisfatóri o.  
+p) oriente o detentor sobre a obrigatoriedade de guardar e conservar a amostra de 
+contraprova que permanecerá em seu poder. A amostra contraprova, que fica em poder 
+do estabelecimento, deverá se apresentar inviolável, conservada adequadamente de 
+forma a assegurar sua autenticidade e características originais do produto. Caso a 
+amostra em poder do detentor/local de coleta apresente indícios de alteração ou violação 
+do invólucro, não será realizado a perícia de contraprova, prevalecendo, nesta hipótese 
+o Laudo da Análise Fiscal inicial.  
+q) os dois outros invólucros devem ser encaminhados ao Laboratório Oficial com 
+segurança para a realização da análise fiscal inicial (primeira amostra) e análise 
+testemunho (segunda amostra), caso aplicável, juntam -se a seg unda e terceira vias do 
+TCA, observando os cuidados de conservação de cada produto. Se não houver 
+recomendação, armazenar e transportar em temperatura ambiente.  
+r) assegure que o Laboratório preencha corretamente o item 3 do TCA (Comprovante de 
+Entrega no Laboratório Central/ LACEN), nas respectivas vias do Termo de Coleta.  
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+17/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+ 
+Figura 2 – Apreensão de amostras em triplicata e amostra única.  
+ 
+Nota 1 : A coleta de amostra única fiscal deve ser realizada excepcionalmente, conforme 
+disposto no parágraf o 1º do artigo 232 da Lei Estadual nº16.140/07, se a quantidade ou 
+a natureza não permitir a coleta em triplicata. Esta análise, por sua natureza deve ser 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+18/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+feita na presença do detentor ou do representante legal da empresa que deve ser 
+notificado previament e pelo órgão sanitário para agendar a data de análise junto ao 
+LACEN/GO não cabendo, neste caso, perícia de contraprova. Caso o detentor do registro 
+não se apresentar no laboratório na data e hora agendadas, serão convocadas 2 (duas) 
+testemunhas, para pres enciar a realização da análise.  
+ 
+Nota 2 : Em relação as amostras termolábeis, a  temperatura de acondicionamento 
+destas, deverá ser verificada antes de se realizar a coleta. Caso estas não estejam em 
+temperaturas adequadas de acordo com a orientação do fabri cante, as amostras não 
+deverão ser coletadas.  
+ 
+9. ANÁLISE DE AMOSTRA EM TRIPLICATA  
+9.1. AMOSTRA DE PROVA  
+• É a parte da amostra na qual é realizada a primeira análise, em uma análise fiscal em 
+triplicata.  
+• Se o resultado for não condenatório (portanto, satisfatório), a infração não foi compro-
+vada. A autoridade sanitária competente lavrará despacho liberando o produto e deter-
+minando o arquivamento do processo, conforme dispõe o art. 28 da Lei nº 6.437/1977  e 
+art.235 Lei Estadual 16.140/2007.  
+• Se o resultad o for condenatório (portanto, insatisfatório), o suposto infrator, discor-
+dando do resultado condenatório da análise, poderá, em separado ou juntamente ao 
+pedido de defesa, requerer perícia de contraprova junto ao órgão de Visa competente, 
+no prazo de10 (de z) dias, a partir da ciência da notificação do resultado, apresentando a 
+amostra em seu poder e indicando seu próprio perito, conforme Decreto -lei nº 986/1969, 
+art. 34, § 1º e 2º; Lei nº 5.991/1973, art. 48, § 3º; Lei nº 6.437/1977, art. 27, § 4º, Lei 
+16.140/2007, art.233 e 234.  
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+19/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+9.2. PERÍCIA DE CONTRAPROVA  
+• A perícia de contraprova é o processo analítico realizado no caso de discordância do 
+resultado condenatório da análise fiscal por parte do suposto infrator. Esse processo 
+pode incluir dois exames pericia is, um na amostra de contraprova e outro na amostra 
+testemunho.  
+• A análise de contraprova será feita pelo mesmo laboratório que analisou a primeira 
+amostra condenatória (insatisfatória), utilizando -se para tanto da amostra contida no 
+invólucro de contraprov a, inviolada, e apresentada pelo suposto infrator no ato da 
+realização da análise .  
+• O órgão de Visa competente, de posse do laudo condenatório da análise fiscal, 
+notificará o suposto infrator, enviando -lhe o laudo analítico e comunicando sobre seu 
+direito de apresentar defesa escrita e/ou requerer perícia de contraprova  no prazo legal  
+de 10 dias.  
+• O suposto infrator ao requerer a perícia de contraprova deve explicar os motivos que 
+o levam a requerer a perícia de contraprova, apresentando, por exemplo, laudo s de 
+controle de qualidade de mesmo lote da amostra analisada inicialmente, realizados por 
+ocasião da liberação do produto para consumo e indique seu perito para acompanhar a 
+perícia de contraprova.  
+• A autoridade sanitária, de posse da defesa escrita e após a análise da pertinência da 
+realização da perícia de contraprova, repassa o pedido ao LACEN , juntamente com os 
+contatos da empresa, para o agendamento de data e hora para realização da análise.  O 
+LACEN entra em contato com o suposto infrator , e após  o agendamento informa à 
+SUVISA para conhecimento e liberação das amostras de contraprova, quando 
+necessário.  
+• A autoridade sanitária deve encaminhar ao laboratório:  
+– A defesa do suposto infrator constando  os motivos apresentados que  o levam a 
+requerer a perícia de contraprova;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+20/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+– Formalização  da possibilidade de realização da análise de testemunho, em ato 
+contínuo à perícia de contraprova, se necessário;  
+• A não indicação de perito pelo suposto infrator não impede a realização da perícia de 
+contraprova, caso tempestivamente requerida, porque se trata de faculdade processual. 
+O não comparecimento do perito indicado, pelo suposto infrator, no dia e hora marcados 
+para a realização da perícia de contraprova, igualmente não impede a continuidade da 
+mesma, desde que a amostra a ser periciada tenha sido entregue ao laboratório analítico, 
+diretamente ou por intermédio de preposto do suposto infrator, observado o que diz o § 
+6º, do art. 27, da Lei nº 6.437/1977 e § 2º do art.232 da Lei Estadual 16.140 /2007.  
+• A perícia de contraprova não será efetuada se houver indícios de violação da amostra 
+de contraprova e, nessa hipótese, prevalecerá como definitivo o laudo condenatório, 
+conforme art. 27, § 6º, da Lei nº 6.437/1977 e art.  233,§1º, da Lei Estadual 16 .140/2007.  
+• Não cabe realização de perícia de contraprova para confirmar irregularidades 
+exemplificadas no art. 30 da RDC nº 39/ 2020 e art.234 da Lei Estadual 16.140/2007.  
+ 
+9.2.1 Não requerida à perícia de contraprova  
+O suposto infrator perderá o direito à  perícia de contraprova. O laudo de análise 
+condenatório será considerado definitivo, conforme art. 34, da Lei nº 6.437/ 1977 e 
+art.234, da Lei Estadual 16.140/2007.  
+ 
+9.2.2. Ensaios e métodos a serem executados  
+Serão realizados na perícia de contraprova, os ensaios considerados insatisfatórios na 
+análise fiscal condenatória, sobre os quais o suposto infrator tenha apresentado 
+discordância justificada.  
+Será aplicado na perícia de contraprova o mesmo método de análise empregado na 
+análise fiscal condenatória  (amostra de prova), salvo se houver concordância dos peritos 
+quanto à adoção de outro método, conforme art. 27, § 7º, da Lei nº 6.43/1977.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+21/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+9.2.3.  Resultados da perícia de contraprova  
+Confirmado na perícia de contraprova o laudo condenatório inicial, este  será definitivo, 
+conforme disposto no art. 31 da Lei nº 6.437/1977. A Visa competente adotará as 
+medidas cabíveis.  
+Havendo discordância entre os resultados da análise fiscal condenatória e da perícia de 
+contraprova, ensejará ao suposto infrator requerer análise da amostra testemunho à 
+autoridade sanitária competente.  
+ 
+9.3. AMOSTRA TESTEMUNHO  
+Havendo discordância entre os resultados da análise fiscal condenatória e da perícia de 
+contraprova , novo exame pericial será realizado na segunda amostra em poder do 
+laboratório (amostra testemunho), conforme Decreto -lei nº 986/1969, art. 37, § 1º; Lei nº 
+5.991/1973, art. 51, § 1º; Lei nº 6.437/1977, art. 27, § 8º, Lei Estadual 16.140/2077, § 2º, 
+art.233.  
+ 
+Nota 3:  A análise de testemunho poderá ser realizada em ato contínuo à perícia de 
+contraprova, por determinação da autoridade/órgão sanitário.  
+ 
+Nota 4:  A presença de perito indicado pelo suposto infrator não é condição para a 
+realização da análise de testemunho.  
+ 
+9.3.1 Interesse público na análise de testemunho  
+Há o interesse público na realização da análise na amostra testemunho por parte da 
+autoridade/órgão sanitário fiscalizador, na medida em que é pressuposto da decisão final 
+a efetiva configuração da infraçã o sanitária. Caso, por alguma razão excepcional 
+(exemplo: vícios administrativos), a autoridade/órgão sanitário decida pela não 
+realização da análise de testemunho, é necessário motivar e justificar essa decisão.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+22/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+9.3.2. Resultados da análise de testemunho  
+• Confirmado o laudo condenatório inicial, este será definitivo, conforme art. 31 da Lei 
+nº 6.437/1977. A Visa competente adotará as medidas cabíveis.  
+• Não confirmado o laudo condenatório inicial, prevalece o resultado da análise de 
+testemunho. A autoridade sanitária competente lavrará despacho liberando o produto e 
+determinando o arquivamento do processo, conforme dispõe o art. 28 da Lei nº 6.437, 
+de 20 de agosto de 1977.  
+ 
+10. ANÁLISE DA AMOSTRA ÚNICA  
+É a análise efetu ada em amostra coletada em uma única parte, quando a quantidade ou 
+natureza do produto não permite a coleta em triplicata. A análise fiscal de amostra única, 
+deve ser feita na presença do detentor ou do representante legal da empresa e do perito 
+pela mesma  indicado, e, se estes não se apresentarem, devem ser convocadas duas 
+testemunhas para presenciar a análise, conforme dispõe o art. 27, § 1º e 2º, da Lei nº 
+6.437/ 1977 e art. 232, § 1º da Lei Estadual 16.140/2007. Neste tipo de análise não cabe 
+perícia de  contraprova.  
+ 
+10.1. Resultados  da análise de amostra única  
+Os resultados dos laudos da análise de amostra única serão definitivos.  
+ 
+10. AGENDAMENTO DA ANÁLISE FISCAL - AMOSTRA ÚNICA  
+O agendamento da análise fiscal de amostra única é de responsabilidade do suposto 
+infrator, que entrará em contato com laboratório para agendamento da data e hora da 
+análise, após a notificação da autoridade sanitária.  
+O prazo de 01 (um) dia útil estabelecido pela autoridade sanitária na notificação, deverá 
+ser cumprid o, sob pena do suposto infrator perder o direito da realização da análise fiscal 
+de amostra única.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+23/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+O laboratório após estabelecer data e horário para a realização da análise, junto ao 
+suposto infrator, comunica à autoridade sanitária responsável por meio de ofício, o 
+agendamento da análise fiscal de amostra única. Na impossibilidade de agendamento, 
+o laboratório comunica oficialmente a autoridade sanitária.  
+ 
+12. ELABORAÇÃO DA ATA DA PERÍCIA DE CONTRAPROVA, ANÁLISE 
+TESTEMUNHO E ANÁLISE FISCAL DE AMOSTRA ÚNICA  
+Será lavrada a ata circunstanciada da perícia de contraprova, análise testemunho e 
+análise fiscal de amostra única, sendo datada e assinada por todos os participantes, 
+conforme art. 27, § 5º, da Lei nº 6.437/1977, e emitida em número de vias necessárias 
+para garantir que todos os interessados recebam via, incluindo o laboratório e a 
+autoridade sanitária.  
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+24/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+ 
+Figura 3 – Análise fiscal de amostra em triplicata e amostra única.  
+ 
+13. ENCAMINHAMENTO DO LAUDO À AUTORIDADE SANITÁRIA  
+Concluída a análise fiscal, o  laboratório remeterá o laudo analítico à autoridade sanitária 
+competente, acompanhado da respectiva ata e provas documentais de irregularidades 
+evidenciadas visualmente (exemplos: registros fotográficos), se aplicável.  
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+25/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+14. NOTIFICAÇÃO DO RESULTADO DO LAU DO ANALÍTICO AO RESPONSÁVEL 
+PELO PRODUTO  
+Compete à autoridade sanitária requisitante, notificar o resultado analítico ao 
+responsável pelo produto e avaliar a necessidade de notificar outros entes diretamente 
+envolvidos com o produto.  
+A autoridade sanitária requisitante da análise fiscal deve verificar as informações 
+descritas no laudo analítico, quando do seu recebimento e entre em contato com o 
+laboratório, caso seja necessário algum esclarecimento ou correção.  
+A autoridade sanitária , de posse do laudo analítico com resultado satisfatório, 
+comunicará imediatamente o resultado ao responsável pelo produto apreendido, assim 
+como a todos os órgãos do SNVS que foram notificados do procedimento, para a 
+liberação das amostras, caso tenham si do interditadas preventivamente e, inclusive, para 
+o levantamento de qualquer outra ação preventiva que, porventura, haja sido executada, 
+se o resultado do laudo analítico esgota o problema em pauta.  
+A autoridade sanitária, de posse do laudo analítico com  resultado insatisfatório, 
+comunicará imediatamente o resultado ao responsável pelo produto apreendido, com a 
+finalidade de permitir os procedimentos de defesa previstos em Lei, e observará os fluxos 
+e procedimentos relacionados a laudos de análise insatis fatórios no âmbito do SNVS.  
+A autoridade sanitária competente procederá com as medidas cabíveis de acordo com a 
+conclusão do laudo analítico.  
+ 
+15. ANEXOS  
+• Anexo I – Manual de Coleta, Acondicionamento e Transporte de Amostras – 
+Laboratório Central de Saúde Pública – LACEN -GO, 2021.  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+26/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+16. HISTÓRICO DE REVISÕES  
+Nº da 
+Revisão  Item Alterações  
+00 N/A Emissão Inicial  
+01 Todas as 
+páginas   
+Alteração do cabeçalho POP -CMQMF - 003. 
+02 Todas as 
+páginas  Alteração do nome do POP -CMQMF -003 - revisão 01 -Procedimento 
+para Coleta de Amostras de Medicamentos para Análise Fiscal para 
+POP -GVSP -004 e todo o conteúdo a fim de obter um procedimento 
+único a ser utilizado pela GVSP.  
+03 Todas as 
+páginas  Revisão geral do procedimento harmonizado com o POP 
+Gerenciamento de documentos.  
+04 1ª e 
+última 
+página  Revalidação do procedimento, conforme previsto no POP --GVSP -
+001. 
+05 Item 4  Inclusão da RDC nº12, 02/01/2001, Regulamento Técnico sobre 
+padrões microbiológicos para alimentos  
+Inclusão do Decreto 8.077/201 3. 
+Item 5  Inclusão da definição Amostra, Amostra Fiscal em Amostra Única, 
+Detentor/Fiel Depositário, Doença Transmitida por Alimento (DTA), 
+Evento adverso, Termo de Coleta de Amostra (TCA), Perito, Produto 
+Alterado ou Deteriorado, Produto Perecível . 
+Item 6  Alteração da Coordenação de Monitoramento da Qualidade para 
+VIGIPÓS . 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+27/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+Item 7  Inclusão do texto do item 7 no item 8 . 
+Item 8  Separação do item em três subitens,8.1. Orientações Gerais; 8.2. 
+Planejamento da Coleta de Amostras e 8.3. Execução da Coleta de 
+Amostra apenas reorganizando o texto sem mudança de conteúdo.  
+5.1 Item 3  Inclusão no item abrangência as coordenações CMIFMPS, CMIFCS 
+e CMIFA.  
+Item 6  Inclusão no item símbolos e abreviaturas as siglas GVSPSS, 
+CMIFMPS, CMIFCS e CMIFA.  
+Item 7  Inclusão no item responsabilidades as coordenações CMIFMPS, 
+CMIFCS e CMIFA.  
+N/A Revisão sem impacto realizada em 12/2019.  
+6 Todas as 
+páginas  Documento inteiro, atualização com o Guia nº 51/Anvisa.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -004 Revisão:  
+06 Página:  
+28/28 Vigência:  
+03/2023 
+Título : Coleta de Amostras de Produtos para Análise Fiscal/Orientação  
+ 
+17.  APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+Elaboração  Aparecida Gomes dos 
+Santos Lousa  CGQ   
+Revisão  Cynthia Moraes Leite  CFMA   
+Shamon  Henrique 
+Feitosa de Souza  CFMPS   
+Aprovação  Eliane Rodrigues da 
+Cruz  
+ GVSPSS  
+  
+ 

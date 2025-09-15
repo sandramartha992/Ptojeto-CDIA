@@ -1,0 +1,725 @@
+ 
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+1/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+1. INTRODUÇÃO  
+O Sistema Eletrônico de Informações ( Sei!) é um sistema de gestão de  processos e 
+documentos eletrônicos , e tem como principais características  o abandono do uso de 
+papel como suporte físico para documentos institucionais , assim como  o compart ilhamento 
+do conhecimento com atualização e comunicação de novos  eventos em tempo real.  
+O Sei!  é uma ferramenta que permite a produção, edição,  assinatura e trâmite de 
+docum entos dentro do próprio sistema. No Sei! os processos e documentos são 
+disponibili zados virtualmente, permitindo ação simultânea de várias unidades em um 
+mesmo processo , reduzindo o tempo de realização  das atividades.   
+Dentre as f acilidades do S ei! destaca -se a portabilidade ( pode ser acessado por meio dos  
+principais navegadores do merc ado); o acesso remoto  por diversos tipos de  equipamentos  
+(microcomputadores, notebooks , tablets  e smartphones  de vários sistemas operacionais ); 
+acesso externos aos usuários ; controle de nível de acesso ; tramitação em múltiplas 
+unidades ; funcionalidades esp ecíficas  (como controle de prazos, ouvidoria,  estatísticas da 
+unidade, tempo do processo, base de  conhecimento, pesquisa em todo teor, 
+acompanhamento  especial, modelos de documentos, textos padrão,  sobrestamento de 
+processos, assinatura em bloco, organizaç ão de processos em bloco, acesso externo,  e 
+etc.); dentre outras.  
+Ao utilizar o sistema informatizado,  a Coordenação da Garantia da Qualidade visa  
+melhorar  os processos de trabalho, quer seja no armazenamento, distribuição, 
+gerenciamento dos documentos da qualidade . 
+  
+2. OBJETIVO  
+Orientar e padronizar ações  no Sei!  para ciência de procedimentos, acesso a avaliação e 
+inserção  de documentos no currículo . 
+ 
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+2/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+3. ABRANGÊNCIA  
+Técnicos integrantes da Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+(GVSP SS) da Superintendência de Vigilância em Saúde (SUVISA ). 
+ 
+4. REFERÊNCIAS  
+Sei!:  Sistema Eletrônico de  Informações  - Manual do Usuário , Versão 2.5.1 . 
+  
+5. DEFINIÇÕES  
+• Currículo Lattes : é um currículo elaborado nos padrões da Plataforma Lattes , gerida 
+pelo CNPq (Conselho Nacional de Desenvolvimento Científico e Tecnológico). O 
+Curriculum Lattes  se tornou um padrão nacional no registro do percurso acadêmico de 
+estud antes e pesquisadores do Brasil;  
+• Documentos da Qualidade:  os documentos da qualidade obtêm in formações que 
+monitora todo o processo do estabelecimento, bem como a forma que de ve ser 
+executada cada operação (M anual da Qualidade e Procedimento Operacional Padrão 
+são exem plos de documentos da qualidade);  
+• Procedimentos: diretrizes para a realização de  uma determinada atividade ou processo, 
+que existem sob a forma de um documento formal e controlado de acordo com as 
+instruções de um procedimento de gerenciamento de documentos.  
+• Sei!: é um sistema de gestão de processos e documentos arquivísticos eletrôni cos, com 
+interface amigável e prática s inovadoras de trabalho;  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• CGQ: Coordenação da Garantia da Qualidade;  
+• CMFMPS: Coordenação de Monitoramento, Fiscalização de Medicamentos e Produtos 
+para Saúde;  
+• GVSPSS: Gerência de Vigilância S anitária de Produtos e serviços de Saúde ;   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+3/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+• POP: Procedimento Operacional Padrão;  
+• Sei!: Sistema Eletrônico de Informações ; 
+• SUVISA: Superintendência de Vigilância em Saúde.  
+ 
+7. RESPONSABILIDADES  
+Os técnicos integrantes da GVSPSS  são responsáveis por darem ci ência no processo e 
+nos documentos integrantes do processo, baixar a avaliação do treinamento (quando 
+couber), respond ê-las e enviar ao email da CGQ. Os técnicos integrantes da GVSPSS  
+também são responsáveis por inserir o currículo e mantê -los atualizados no Sei!.  
+ 
+8. PRINCIPAIS PASSOS  
+8.1. Instruções gerais  para acessar o Sei!  
+Acessar o endereço www.sei.go.gov.br  e efetuar o login : 
+ 
+ 
+8.2. Instruções gerais para abertura do processo no Sei! referente a Procedimento  
+Operacional Padrão e  inserção de documentos pela CGQ . 
+ 
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+4/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+A tela abaixo será exibida  após executar os passos do item 8.1.  O técnico integrante da 
+CGQ responsável pela abertura do processo no Sei ! deve escolher a opção da lista (lado 
+esquerdo) “Iniciar Process o”: 
+ 
+ 
+A tela abaixo será exibida. Em seguida escolha a opção  “Outros”:  
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+5/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+Para finalizar a criação de um processo no Sei! referente a POP , os campos da página 
+abaixo  devem ser preenchidos da seguinte forma:   
+- “Tipo do Processo”: deve ser escolhida a opçã o “Outros” para inserir POP ;  
+-“Especificação”: deve ser digitado o tipo de Documento da Qualidade a ser 
+treinado, por exemplo, “Procedimento Operacional Padrão”;  
+-“Classificação por Assuntos”: deve ser escolhida a opção “Gestão pela Qualidade”;  
+- “Interes sados”: deve ser localizado o(s) setor(s) que devem receber o treinamento 
+do documento da qualidade;  
+- “Observações desta Unidade”: é um campo opcional;  
+- “Nível de Acesso”: deve ser escolhida a opção “Público”.  
+Após preencher corretamente os campos acima,  clique em “Salvar”.  
+ 
+ 
+Uma nova página abrirá, e um número de processo será gerado, conforme mostrado 
+abaixo. Clique no ícone 
+  “Incluir Documento” .  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+6/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+Abrirá uma nova página denominada “Gerar Documento”. No campo “Escolha o Tipo do 
+Documento”, selecione a opção “Externo”.  
+ 
+ 
+Em seguida, será necessário “Registrar Documento Externo” . Os campos da página 
+exibida devem ser preenchidos da seguinte forma:  
+- “Tipo do Documento”: deve ser escolhida a opção “Instrução Técnica” (no caso de 
+estar anexando um POP), ou “Anexo”, ou “Avaliação da Eficácia da Capacitação”, 
+ou “Certificado”, ou qualquer outro documento que o responsável queira inserir, em 
+seguida preencher  a Data de Aprovação do Documento da Qualidade  no campo 
+“Data do Documento”;   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+7/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+- “Número/Nome na Árvore ”: inserir a numeração do POP (POP -XXX-YYY, no caso 
+de Instrução Técnica), ou o número do “Anexo”, ou o nome do servidor ao qual o 
+“Certificado” é direcionado;  
+- “Formato”: deve ser escolhida a opção “Digitalizado nesta Unidade” no caso de 
+POP (ou qualquer  outro documento digitalizado), ou “Nato -digital” quando o 
+documento é elaborado no computador e em seguida inserido no Sei!;  
+- “Tipo de conferência”  (Esse campo só aparecerá se for selecionada,  no tópico 
+anterior, a opção “Digitalizado nesta Unidade”) : selecionar a opção “Documento 
+original”;  
+- “Remetente”: assinalar a “Coordenação que está abrindo o processo”;  
+- “Interessados”: deve ser localizado o(s) setor(s) que devem receber o treinamento 
+do documento da qualidade;  
+- “Classificação por Assuntos”: deve  ser escolhida a opção “Gestão pela 
+Qualidade”;  
+- “Observações desta Unidade”: é um campo opcional;  
+- “Nível de Acesso”: deve ser escolhida a opção “Público”.  
+Posteriormente o usuário da CGQ deve anexar o Documento da Qualidade e clicar em 
+“Confirmar Dados ”. 
+ 
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+8/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+NOTA 1:  No Processo referente a um Procedimento Operacional Padrão devem conter os 
+seguintes documentos: POP, Anexo (quando houver), Avaliação (quando necessário) e 
+Certificado de cada servidor treinado (quando houver). Se pertinente, poderá ser ai nda 
+anexado outros documentos, como: justificativa de ausência de treinamentos e etc.  
+ 
+8.3. Instruções gerais  para ciência dos colaboradores da GVSPSS no processo  
+referente à Procedimento Operacional Padrão  inserido  no Sei!  
+Todos os colaboradores da GVSPSS  ao receberem um processo referente a Documentos 
+da Qualidade devem dar ciência 
+  no processo e em todos os documentos referentes ao 
+processo, conforme mostrado abaixo.  
+Os servidores da GVSPSS ao receberem um processo referente a Documentos da 
+Qualidade de vem acessar o endereço www.sei.go.gov.br  e efetuar o login  (item 8.1) . Após 
+ 
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+9/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+efetuar o login  a tela abaixo abrirá. Para acessar o  processo no Sei! insira o número  do 
+processo no campo destacado, e clique o botão enter. 
+ 
+A página com o processo se abrirá, conforme demostrado abaixo. O servidor da GVSPSS 
+deve proceder ao treinamento conforme descrito no “POP -O-GVSPSS -003 – Treinamento 
+em Procedimentos, Manual e Programas , versão vigente ”.  
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+10/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+Após a leitura de todos o s arquivos o servidor deve dar ciência no processo e nos 
+Documentos da Qualidade anexados. Para isso, o processo deve ser selecionado e 
+posteriormente deve -se clicar no ícone 
+  “Ciência”, localizado na barra superior da tela 
+do Sei! . Esta operação deve ser  repetida para cada documento anexado.  
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+11/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+Nota  2: Caso tenha um arquivo de “Avaliação da Eficácia da Capacitação”,  o colaborador 
+deve baixar o arquivo, respondê -lo e enviar para a CGQ por email. O responsável na CGQ 
+verificará a “Avalia ção da Eficácia da Ca pacitação” de cada servidor treinado e emitirá um 
+certificado, que será anexado no mesmo processo do Sei! , conforme descrito no item 8.2.  
+ 
+8.3. Instruções gerais para abertura do processo no Sei! referente ao currículo do 
+servidor da GVSPSS pela CGQ  
+O cola borador responsável da CGQ deve abrir um processo no Sei! para o currículo do 
+servidor da GVSPSS e enviar para a área deste. Para isso, o colaborador da C GQ deve 
+acessar o endereço www.sei.go.gov.br  e efetuar o login (item 8.1). Após efetuar o login  a 
+tela abaixo abrirá.  
+O técnico integrante da CGQ responsável pela abertura do processo no Sei ! deve escolher 
+a opção da lista (lado esquerdo) “Iniciar Processo”:  
+ 
+ 
+A tela abaixo será exibida. Em seguida escolha a opção  “Memorando”:  
+ 
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+12/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+Para finalizar a criação de um processo no Sei! refe rente ao c urrículo do servidor, os 
+campos da página exibida devem ser preenchidos da seguinte forma:   
+- “Tipo do Processo”: “Memorando”;  
+- “Especificação”: deve ser digitado o t ipo de Doc umento da Qualidade (“Currículo ”); 
+- “Classificação por Assuntos”: deve ser escolhida a opção “Gestão pela 
+Qualidade”;  
+- “Interessados”: deve ser localizado o(s) setor(s) que devem receber o documento 
+da qualidade;  
+- “Observações desta Unidade”: é um campo  opcional;  
+- “Nível de Acesso”: deve ser escolhida a opção “Público”.  
+Após preencher corretamente os campos acima, clique em “Salvar”.  
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+13/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+Uma nova página abrirá, e um número de processo será gerado, conforme mostrado 
+abaixo. Clique no ícone 
+  “Incluir Doc umento”.  
+ 
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+14/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+Abrirá uma nova página denominada “Gerar Documento”. No campo “Escolha o Tipo do 
+Documento”, selecione a opção “Memorando”.  
+ 
+Em seguida, será necessário “ Gerar Documento ”. Os campos da página exibida devem 
+ser preenchidos da seguinte forma:  
+- “Texto Inicial”: assinale a opção “Nenhum”;  
+- “Descrição”: insira a informação “ Currículo (Nome do Servidor da GVSPSS) ” 
+- “Destinatários ”: deve ser localizado o(s) setor(s) que devem receber o documento 
+da qualidade  
+- “Classificação por Assuntos”: deve ser  escolhida a opção “Gestão pela 
+Qualidade”;  
+- “Observações desta Unidade”: é um campo opcional;  
+- “Nível de Acesso”: deve ser escolhida a opção “Público”.  
+Posteriormente o usuário da CGQ deve clicar em “Confirmar Dados”.   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+15/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+Em seguida, será necessário “ editar” o “Memorando ”. Os campos da página exibida 
+devem ser preenchidos da seguinte forma:  
+- Data: preencher a data do documento;  
+- Assunto: Currículo  (Nome do Servidor da GVSPSS) ; 
+- Pronome de Tratamento: Senhor(a) Servidor(a)  
+- Corpo do texto: O usuário da  CGQ deve orientar o servidor da GVSPSS a incluir 
+os documentos a serem anexados no processo.  
+Posteriormente o usuário da CGQ deve clicar em “Salvar”.   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+16/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+Em seguida o “M emorando ” será salvo no processo e abrirá a seguinte página:   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+17/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+8.4. Instruções gerais para inserção de documentos no processo Sei ! referente ao 
+currículo  pelo servidor da GVSPSS . 
+O servidor deverá anexar no seu processo os seguintes documentos, devidamente 
+identificados, respeitando a sequência: currículo ou link do Currículo Lattes; certif icados de  
+escolaridade (incluído pós -graduação em ordem cronológica, quando houver), cursos  
+específicos de formação de inspetores mod. A, B, C, D, E, F ou G (quando houver); cursos  
+de capacitação continuada em ordem cronológica  (quando houver). Além disso,  os 
+inspetores  que exercem atividades na CMFMPS , que precisam satisfazer ao PROG - 
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+18/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+GVSPSS -001 - Programa de Qualificação, Capacitação e Treinamento dos Inspetores de 
+Estabelecimentos Fabricantes de Medicamentos, Insumos Farmacêuticos e Produtos para 
+Saúde. ), versão vigente”,  devem  ainda, anexar as  avaliações de inspetor em treinamento 
+no seu processo Sei! referente ao currículo.  
+ 
+Nota 3:  O servidor  que optar por inserir o Currículo Lattes , não deve inserir outro formato 
+de currículo. Para inserção do Currícul o Lattes ver item 8.4.1.  
+ 
+O servidor da GVSPSS ao receber um processo referente a currículo deve acessar o 
+endereço www.sei.go.gov.br  e efetuar o login  (item 8.1).  Após efetuar o login  a tela abaixo 
+abrirá. Para acessar o  processo no Sei! insira o número  do processo no campo 
+destacado, e clique o botão enter : 
+ 
+ 
+A página com o processo se abrirá, conforme demostrado abaixo. O servidor da GVSPSS 
+deve ler o memorando e em seguida inserir os documentos solicitados. Para inserir 
+ 
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+19/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+documentos no processo do  currículo , o servidor da GVSPSS  deve clicar no processo 
+aberto pela CGQ (item 8.3) e em seguida no  ícone 
+  “Incluir Documento”.  
+ 
+Abrirá uma nova página denominada “Gerar Documento”. No campo “Escolha o Tipo do 
+Documento ”, selecione a opção “Externo”.  
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+20/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+Em seguida, será necessário “Registrar Documento Externo” . Os campos da página 
+exibida devem ser preenchidos da seguinte forma:  
+- “Tipo do Documento”: Escolher o tipo de documento a ser inserido ( Currículo, 
+Certificado, De claração, etc.);  
+- “Data Documento”: Inserir a data na qual o documento esta sendo inserido.  
+- “Número/Nome na Árvore”: inseri r o nome do documento desejado ( apenas com 
+as primeiras letras maiúsculas ), incluir quando couber,  a quantidade de horas do 
+curso e o ano da realização do mesmo , por exemplo: Nome do Certificado -3H-
+2020 ; 
+- “Formato”: deve ser escolhida a opção “Digitalizado nesta Unidade” no caso de 
+documento digitalizado, ou “Nato -digital” quando o documento é elaborado no 
+computador e em seguida in serido no Sei!; ; 
+- “Tipo de conferência”  (Esse campo só aparecerá se for selecionada, no tópico 
+anterior, a opção  “Digitalizado nesta Unidade”) : selecionar a opção “Documento 
+original”;  
+- “Remetente”: assinalar a “Coordenação que está anexando o documento” ; 
+- “Interessados”: Coordenação de Garantia da Qualidade;  
+- “Classificação por Assuntos”: deve ser escolhida a opção “Gestão pela 
+Qualidade”;  
+- “Observações desta Unidade”: é um campo opcional;  
+- “Nível de Acesso”: deve ser escolhida a opção “Público”.  
+Posteriormente o usuário da GVSPSS deve anexar o Documento da Qualidade e clicar em 
+“Confirmar Dados”.   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+21/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+A página abaixo será exibida. Verifique se o documento foi anexado corretamente.   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+22/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+8.4.1. Instrução geral para inserção do Currículo Lattes pelo o servi dor da GVSPSS . 
+Para inserir o Currículo Lattes , o servidor deverá colocar o link em um P arecer T écnico em 
+resposta ao memorando. Para isso, o  servidor da GVSPSS  deve clicar no ícone 
+  “Incluir 
+Documento”.   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+23/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+Abrirá uma nova página denominada “Gerar Documen to”. No campo “Escolha o Tipo do 
+Documento”, selecione a opção “Parecer”.  
+ 
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+24/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+Em seguida, será necessário “ Gerar Documento ”. Os campos da página exibida devem 
+ser preenchidos da seguinte forma:  
+- “Texto Inicial”: assinale a opção “Nenhum”;  
+- “Descrição”: in sira a informação “ Currículo (Nome do Servidor da GVSPSS) ” 
+- “Interessados”: Coordenação de Garantia da Qualidade;  
+- “Classificação por Assuntos”: deve ser escolhida a opção “Gestão pela 
+Qualidade”;  
+- “Observações desta Unidade”: é um campo opcional;  
+- “Nível de Acesso”: deve ser escolhida a opção “Público”.  
+Posteriormente o usuário da GVSPSS  deve clicar em “ Confirmar Dados ”. 
+ 
+Em seguida, será necessário “ editar” o “Parecer” . Os campos da página exibida devem ser 
+preenchidos da seguinte forma:   
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+25/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+- Assunto: C urrículo  (Nome do Servidor da GVSPSS) ; 
+- Pronome de Tratamento: Senhor(a) Servidor(a)  
+- Corpo do texto:   
+Segue o link do Curriculo Lattes: http://lattes.cnpq.br/xxxxxxxxxxxxxxxx  
+ 
+Posteriormente o usuá rio da GVSPSS  deve clicar em “Salvar”.  
+ 
+Em seguida o “Parecer”  será salvo no processo e abrirá a seguinte página:  
+ 
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+26/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+ 
+ 
+09. ANEXOS  
+Não aplicável.  
+ 
+10. HISTÓRICO DE REVISÃO  
+Nº. da Revisão  Item Alterações  
+00 N/A Emissão Inicial.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+            ESTADO DE GOIÁS    
+   Super intendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVSPSS -002 Revisão:  
+00 Página:  
+27/27 Vigência:  
+07/2020  
+Título : Acesso ao S ei! para Documentos da Qualidade.  
+ 
+12. APROVAÇÃO  
+Resp onsabilidade  Nome  Setor  Assinatura  Data  
+Elaboração  Marília Nunes do N. Lima  
+Aparecida Gomes dos S. 
+Lousa  CGQ  
+ 
+CGQ    
+Conferência  Márcia Regina M. Dias  CGQ    
+Aprovação  Eliane Rodrigues da Cruz  GVSPSS    
+ 

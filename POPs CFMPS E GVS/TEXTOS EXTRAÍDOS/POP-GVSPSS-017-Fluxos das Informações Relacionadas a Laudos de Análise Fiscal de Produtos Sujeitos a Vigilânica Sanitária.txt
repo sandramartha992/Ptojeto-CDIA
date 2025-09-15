@@ -1,0 +1,1196 @@
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+1/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+1. INTRODUÇÃO  
+A Lei nº 9.782, de 26 de janeiro de 1999, cria a Agência Nacional de Vigilância Sanitária 
+(Anvisa) e define o Sistema Nacional de Vigilância Sanitária (SNVS). Conforme Art. 1º 
+da referida Lei, o SNVS compreende um conjunto de ações capaz de eliminar, diminuir 
+ou prevenir riscos à saúde e de intervir nos problemas sanitários decorrentes do meio 
+ambiente, da produção e circulação de bens e da prestação de serviços de interesse da 
+saúde. Essas ações são executadas por instituições da Administração Pública direta e 
+indireta da União, dos Estados, do Distrito Federal e dos Municípios, que exerçam 
+atividades de regulação, normatização, controle e fiscalização na área de vigilância 
+sanitária.  
+Dessa forma, compete aos órgãos  de vigilância sanitária a realização de procedimentos 
+de fiscalização e monitoramento dos produtos sujeitos ao regime de vigilância sanitária, 
+incluindo avaliação de qualidade. Quando a avaliação da qualidade demandar análises 
+laboratoriais, estas devem s er executadas por laboratórios oficiais, instituídos no âmbito 
+da União, dos Estados, do Distrito Federal ou dos Municípios, ou por laboratórios 
+públicos ou privados, credenciados para tal fim.  
+A realização de análises fiscais requer procedimentos seguros e rastreáveis durante todo 
+o processo, que se inicia com a coleta de amostras pelos órgãos de vigilância sanitária 
+municipal, estadual, distrital ou federal e culmina na emissão dos laudos por laboratórios 
+oficiais da Rede Nacional de Laboratórios de Vigil ância Sanitária (RNLVISA) ou 
+laboratórios credenciados nos termos da RDC nº 390/2020. Tais resultados laboratoriais 
+subsidiam a tomada de decisão pelo SNVS, que pode incluir ações sanitárias.  
+Os órgãos de vigilância sanitária são responsáveis pela coleta d e amostras de produtos 
+submetidos ao regime de vigilância sanitária para diferentes finalidades: coleta de rotina; 
+coleta para atendimento de denúncias, coleta referente a programas específicos de mo-
+nitoramento.   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+2/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+Os procedimentos para coleta devem seguir as  regulamentações e guias vigentes na 
+Anvisa e LACENS.  
+Há circunstâncias em que o órgão de vigilância sanitária de determinada unidade da 
+federação, coleta amostras para análise, cujo fabricante se localiza em outra unidade da 
+federação. Desta forma, este P OP tem como foco principal a harmonização dos 
+procedimentos para atuação dos órgãos de vigilância sanitária neste contexto, no âmbito 
+do SNVS.  
+ 
+2. OBJETIVO  
+Este POP estabelece fluxos e responsabilidades referentes à comunicação no SNVS, 
+adoção de medidas c autelares em nível nacional, investigação das causas raízes do 
+desvio e instauração do Processo Administrativo Sanitário.  
+ 
+3. ABRANGÊNCIA  
+É aplicado aos técnicos integrantes das coordenações CFMPS, CFMCS e CFMA, 
+GVSPSS/SUVISA , responsáveis por cumprir com o procedimento de Fluxos de 
+informações relacionadas a laudos de análises fiscais insatisfatórios, no âmbito do SNVS . 
+  
+4. REFERÊNCIAS  
+• Lei Estadual n° 16.140/ 2007, que dispõe sobre o Sistema Único de Saúde – SUS, as 
+condições para a promoção, proteção e recuperação da saúde, a organização, 
+regulamentação, fiscalização e o controle dos serviços correspondentes e dá outras 
+providências.  
+•  Lei n° 6437/1977, que configura infrações à legislação sanitária federal, estabelece as 
+sanções resp ectivas, e dá outras providências.   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+3/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+•  Decreto Federal nº 8.077/ 2013, que regulamenta as condições para o funcionamento 
+de empresas sujeitas ao licenciamento sanitário, e o registro, controle e monitoramento 
+no âmbito da vigilância sanitária, dos produtos de  que trata a Lei no 6.360, de 23 de 
+setembro de 1976, e dá outras providências.  
+• Lei nº 6.360/1976, que dispõe sobre a vigilância sanitária a que ficam sujeitos os me-
+dicamentos, as drogas, os insumos farmacêuticos e correlatos, cosméticos, saneantes e 
+outro s produtos, e dá outras providências.  
+• Decreto Federal nº 8.077/2013, que regulamenta as condições para o funcionamento 
+de empresas sujeitas ao licenciamento sanitário, e o registro, controle e monitoramento 
+no âmbito da vigilância sanitária, dos produtos d e que trata a Lei no 6.360, de 23 de 
+setembro de 1976, e dá outras providências.  
+• Decreto Lei Federal 986/1969, que institui normas básicas sobre alimentos.  
+• RDC Nº331/2019, Regulamento Técnico sobre padrões microbiológicos para alimen-
+tos. 
+• Lei nº 5.991/1973 – Dispõe sobre o controle sanitário do comércio de drogas, medica-
+mentos, insumos farmacêuticos e correlatos, e dá outras providências.  
+• Decreto nº 74.170/1974 – Regulamenta a Lei nº 5.991/1973, que dispõe sobre o con-
+trole sanitário do comércio de  drogas, medicamentos, insumos farmacêuticos e correla-
+tos. 
+• Lei nº 8.080/1990 – Dispõe sobre as condições para a promoção, proteção e recupe-
+ração da saúde, a organização e o funcionamento dos serviços correspondentes e dá 
+outras providências.  
+• Lei nº 9.782/1 999 – Define o Sistema Nacional de Vigilância Sanitária, cria a Agência 
+Nacional de Vigilância Sanitária, e dá outras providências.   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+4/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+•  Portaria de Consolidação nº 4/2017 – Consolidação das normas sobre os sistemas e 
+os subsistemas do Sistema Único de Saúde. Anexo II – Sistema Nacional de Laborató-
+rios de Saúde Pública (SISLAB). 166  
+• RDC nº 390/2020 – Estabelece critérios, requisitos e procedimentos para o funciona-
+mento, a habilitação na Reblas e o credenciamento de laboratórios analíticos que reali-
+zam análises em produtos sujeitos ao regime de vigilância sanitária e dá outras provi-
+dências.  
+•  RDC nº 512/ 2021 – Dispõe sobre as Boas Práticas para Laboratórios de Controle de 
+Qualidade.  
+• Guia nº 19/ANVISA – Guia para Coleta, Acondicionamento, Transporte, Recepção e 
+Destinação de Amostras para Análises Laboratoriais no Âmbito do Sistema Nacional de 
+Vigilância Sanitária.  
+• Guia nº 25/ANVISA – Guia para elaboração de Relatório de Avaliação de Laboratórios 
+Analíticos.  
+• Guia nº 32/ANVISA – Guia para avaliação de conflito de in teresse em laboratórios 
+analíticos credenciados.  
+• Guia nº 56/ANVISA – Guia sobre fluxos e procedimentos relacionados a laudos de 
+análises fiscais insatisfatórios no âmbito do SNVS.  
+ 
+5. DEFINIÇÕES  
+Amostra: É o conjunto amostral de um mesmo lote colhido para fins de análise. Esta 
+poderá ser feita em triplicata ou amostra única.  
+Amostra única: É a amostra colhida em uma única parte, quando a quantidade ou na-
+tureza do produto não permitir a colheita em triplicata.  
+Análise Fiscal: É a análise efetuad a nos produtos sujeitos à vigilância sanitária definidos 
+na Lei nº 6.360, de 23 de setembro de 1976, destinada a comprovar a sua conformidade  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+5/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+com a respectiva fórmula original, ou em alimentos apreendidos pela autoridade fiscali-
+zadora competente e que serv irá para verificar a sua conformidade com os dispositivos 
+do Decreto -lei nº 986, de 21 de outubro de 1969, e de seus Regulamentos.  
+Análise de Testemunho: É aquela efetuada na segunda amostra em poder do Labora-
+tório Oficial quando ocorrer divergência entre os resultados da análise fiscal inicial e da 
+análise de contraprova.  
+Análise de Orientação: As análises de orientação atualmente respondem a diretrizes, 
+explícitas ou não, referentes ao controle da qualidade de produtos de saúde utilizados 
+por programas of iciais de saúde nos três níveis de execução do SUS. Este tipo de análise 
+não é previsto na atual legislação sanitária, ou seja, não tem valor jurídico, portanto não 
+demanda ações de instauração de processo administrativo, porém, os resultados insa-
+tisfatóri os de análise de orientação deverão servir para início de investigação de risco à 
+saúde, desencadeando uma inspeção e/ou processo de análise fiscal, quando necessá-
+rio. Esta deverá ser feita em amostra única dos produtos, cuja natureza, dificulta ou não 
+permite a realização da coleta para análise fiscal imediata, sobre amostras encaminha-
+das a VISA por denúncia de consumidores (queixas técnicas, eventos adversos ou ou-
+tros), em casos de embalagens violadas para atender ao Ministério Público, Promotoria, 
+Políci a Militar e PROCON.  
+Desvio da Qualidade (DQ): É o afastamento dos parâmetros de qualidade estabeleci-
+dos para um produto.  
+Detentor/Fiel Depositário:  Pessoa física ou jurídica responsável pela guarda da amos-
+tra para análise de contraprova, para assegurar o direito ao contraditório.  
+Doença Transmitida por Alimento (DTA): Causada pela ingestão de um alimento con-
+taminado por um agente infeccioso específico, ou pela toxina por ele produzida, por meio 
+da transmissão desse agente, ou de seu produto tóx ico.  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+6/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+Eventos adversos: Quaisquer danos ao paciente relacionado ao uso de medicamentos 
+decorrente de utilização adequada, inadequada ou pela falta de acesso aos medicamen-
+tos necessários. Os eventos adversos a medicamentos  podem ser evitáveis quando es-
+tão as sociados ao erro de medicação, ou inevitáveis quando têm relação com reações 
+do organismo aos medicamentos  
+Laboratório Oficial: Laboratório do Ministério da Saúde ou congênere da União, dos 
+Estados, do Distrito Federal ou dos Municípios, com competência de legada por convê-
+nio, destinado à análise de produtos interesse a saúde.  
+Medidas sanitárias por cautela: São as ações sanitárias que podem ser adotadas a 
+qualquer momento, durante o processo investigativo, com o objetivo de proteger a popu-
+lação de riscos sa nitários iminentes.  
+Perícia de Contraprova: É aquela efetuada na amostra que ficou em poder do deten-
+tor/local de coleta, nos casos de amostra em triplicata, quando ocorrer discordância do 
+resultado da análise fiscal. Esta análise será efetuada no laboratór io oficial à repetição 
+exata da análise fiscal, na presença do perito e/ou representante legal da empresa e será 
+registrada em ata.  
+Perito: Profissional tecnicamente habilitado para realização ou acompanhamento da 
+análise laboratorial de produtos sujeitos a Vigilância Sanitária, habilitado e registrado em 
+Conselho Profissional.  
+Produto alterado ou deteriorado: Produto que apresenta alteração e ou deterioração 
+física, química e ou organoléptica, em decorrência da ação de microrganismo e ou por 
+reações químic as ou físicas.  
+Produto perecível: Produto de rápida deterioração e que requer condição de conserva-
+ção para manutenção das características originais.   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+7/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+Queixa Técnica (QT): Qualquer notificação de suspeita de alteração/irregularidade de 
+um produto/empresa rel acionada a aspectos técnicos ou legais, e que poderá ou não 
+causar dano à saúde individual e coletiva.  
+Termo de Coleta de Amostra (TCA): Documento oficial lavrado pela autoridade sanitá-
+ria, no cumprimento de suas atribuições definidas em lei, que orienta a  ação laboratorial, 
+especifica natureza, quantidade, nome, endereço e telefone, e/ou marca, tipo, procedên-
+cia, nome e endereço da empresa produtora e do detentor do produto (local de coleta), 
+conforme estabelecido em lei.  
+VISA fiscal (VISAF):  Órgão de vigi lância sanitária responsável pelo termo de coleta das 
+amostras e pela análise fiscal, e por consequência responsável por todo o rito da análise 
+fiscal em si. Nos casos em que a vigilância sanitária municipal é a responsável pela co-
+leta, a VISAF para todos os fins continuará sendo o órgão responsável pelo rito da aná-
+lise fiscal junto ao Laboratório de Saúde Pública; e  
+VISA apuração (VISAP):  Órgão de vigilância sanitária estadual, responsável pelo local 
+de fabricação do produto objeto da análise fiscal, e por  consequência responsável pelo 
+rito do processo administrativo sanitário ou pela delegação deste ao órgão municipal 
+devido.  
+Medidas sanitárias: São as ações sanitárias que podem ser adotadas a qualquer mo-
+mento, durante o processo investigativo ou processo administrativo sanitário, com o ob-
+jetivo de proteger a população de riscos sanitários iminentes.  
+Laudos de Análise Fiscal (amostra em triplicata): O Laudo de Análise Fiscal proveni-
+ente de coleta em triplicata, ou seja, são coletadas amostras do produto a s er analisado 
+(os quantitativos dos produtos constam no anexo I do POP - GVSPSS -004), divididos em 
+três invólucros diferentes. Com as mesmas quantidades e podem ser realizadas três 
+análises. A primeira análise dá origem ao Laudo de Análise Fiscal. Se o resul tado for 
+insatisfatório, a empresa poderá requerer uma segunda análise, denominada análise de  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+8/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+contraprova, e se não houver essa solicitação o resultado da primeira análise torna -se 
+definitivo. Sendo a segunda análise insatisfatória, o resultado do primeiro  Laudo analítico 
+é confirmado. Neste caso são adotadas as medidas sanitárias cabíveis, conforme legis-
+lação. Entretanto, sendo o resultado do segundo Laudo (análise de contraprova) satisfa-
+tório, deverá ser feita uma terceira análise (análise testemunho) sen do o resultado do 
+mesmo considerado definitivo.  
+Laudo de Análise Fiscal (amostra única): O Laudo de análise fiscal de amostra única 
+é proveniente da coleta de uma única amostra do produto a ser analisado, sendo o re-
+sultado da mesma considerado definitivo. Deve ser executada em produtos cuja natureza 
+ou finalidade da análise, não permita a realização de análise em triplicata.  
+Laudo de Orientação: O Laudo de análise de orientação é proveniente da coleta de 
+uma única amostra do produto a ser analisado, sendo q ue o seu resultado não determina, 
+em princípio, a execução de ações previstas pelo Sistema de Vigilância Sanitária, porém, 
+os resultados insatisfatórios de análise de orientação deverão servir para início de inves-
+tigação de risco à saúde, desencadeando uma  inspeção e/ou processo de análise fiscal, 
+quando necessário.  
+Risco Sanitário: É a probabilidade que os produtos e serviços têm de causar efeitos 
+prejudiciais à saúde das pessoas e da coletividade.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• Anvisa: Agência Nacional de Vigilância Sanitária;  
+• DOE: Diário Oficial do Estado;  
+• DTA: Doença Transmitida por Alimento;  
+• DQ: Desvio da Qualidade;  
+• LACEN/GO: Laboratório de Saúde Pública “Dr. Giovanni Cysneiros”;  
+• Procon: Órgão Público de Proteção ao Consumidor;   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+9/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+• QT: Queixa Técnica;  
+• Sinavisa: Sistema de Informação em Vigilância Sanitária;  
+• Suvisa: Superintendência de Vigilância em Saúde;  
+• SES: Secretaria Estadual da Saúde;  
+• SUS: Sistema Único de Saúde;  
+• GVSPSS: Gerência de Vigilância Sanitária de Produtos e Serviços de Saú de; 
+• CFMPS: Coordenação de Fiscalização, Monitoramento de Medicamentos e 
+Produtos para Saúde;  
+• CFMCS: Coordenação de Fiscalização, Monitoramento de Cosméticos e 
+Saneantes;  
+• CFMA: Coordenação de Fiscalização, Monitoramento de Alimentos.  
+• VISAS: Vigilâncias Sani tárias Municipais;  
+• TNRA: Termo de Notificação de Regularidade de Amostra;  
+• TNIRA: Termo de Notificação de Irregularidade de Amostra;  
+• VISAF: VISA fiscal;  
+• VISAP: VISA apuração.  
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+7. RESPONSABILIDADES  
+A correta aplicação  deste procedimento é de responsabilidade da equipe técnica das 
+coordenações: CFMPS, CFMCS, CFMA da GVSPSS . 
+ 
+7.1. A VISAF representada pelas coordenações ( CFMPS, CFMCS e CFMA) da 
+GVSPSS  é responsável por:  
+a. Decidir de forma autônoma e soberana, com base em seus procedimentos e progra-
+mas existentes, os produtos objetos da análise fiscal;   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+10/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+b. Organizar todas as coletas , de acordo com as obrigações legais e regulamentares 
+existentes;  
+c. Encaminhar a Anvisa os documentos relacionados à análise fiscal de a cordo com as 
+orientações deste documento e guia nº 56/Anvisa, através do Sei/Anvisa;  
+d. Adotar as medidas cautelares cabíveis em relação ao produto objeto da análise fiscal, 
+quando este for de circulação restrita ao estado;  
+e. Cuidar da realização de todas  as etapas cabíveis ao rito administrativo da análise 
+fiscal, de acordo com o exposto no Guia nº. 51/Anvisa;  
+f. Realizar toda a comunicação e todo o fluxo de amostras junto ao Laboratório de Saúde 
+Pública, ou outro responsável pela análise fiscal, nos termos da regulamentação vigente;  
+g. Realizar a inclusão dos Laudos de Análise Fiscal Insatisfatórios no Sistema Sinavisa, 
+se aplicável Notivisa e Sei! da Anvisa.  
+  
+7.2. A ANVISA é responsável por:  
+a. Instruir e dar guarda no Sistema Sei! à documentação en viada de acordo com as di-
+retrizes de fluxo do Guia nº 56/Anvisa;  
+b. Dar visualização, independente de pedido, no Sistema Sei! ao processo em que ocorre 
+a guarda dos documentos relacionados à análise fiscal, onde VISAF e VISAP sejam in-
+teressados diretos;  
+c. Adotar as medidas cautelares cabíveis em nível nacional, em relação ao produto objeto 
+da análise fiscal, levando em consideração a etapa em que se encontre e de acordo com 
+as obrigações legais e regulamentares;  
+d. Notificar a VISAP, quanto à necessidade d e abertura de investigação e de Processo 
+Administrativo Sanitário para investigação e apuração da infração sanitária decorrente 
+do laudo de análise fiscal insatisfatório.   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+11/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+7.3. A VISAP representada pelas coordenações ( CFMPS, CFMCS e CFMA) da 
+GVSPSS,  são res ponsáveis por:  
+a. Determinar junto ao responsável pelo local de fabricação, por meio de investigação, a 
+causa raiz dos desvios sanitários com potencial de ameaça à vida, dano permanente ou 
+temporário, e atuar na eliminação desta;  
+b. Instruir e dar fluxo ao s Processos Administrativos Sanitários, decorrentes de laudos 
+de análises fiscais insatisfatórios, referentes a produtos fabricados em locais de fabrica-
+ção sob sua jurisdição sanitária;  
+c. Informar a Anvisa sobre os resultados dos Processos Administrativos  Sanitários ins-
+taurados, de forma a finalizar as medidas cautelares adotadas no âmbito nacional;  
+d. Alimentar o Sinavisa, Notivisa, Sei! da Anvisa, com os resultados da investigação e do 
+processo administrativo sanitário.  
+ 
+8. PRINCIPAIS PASSOS  
+8.1. Recebim ento do Laudo de Análise  
+Os Laudos de Análise podem ser: Laudos de Análise Fiscal (amostra em triplicata), 
+Laudo de Análise Fiscal (amostra única) e Laudo de Orientação.  
+Ao receber o Laudo de Análise, seja este de resultado Satisfatório ou Insatisfatório, a 
+coordenação da GVSPSS,  deverá cadastrá -lo no Sinavisa. Depois de cadastrado, o 
+sistema Sinavisa emitirá o TNRA (Termo de Notificação de Regularidade de Amostra) 
+para laudos satisfatórios e o TNIA (Termo de Notificação de Irregularidade de  Amostra) 
+para laudos insatisfatórios, para o local de coleta (em caso de coletas realizadas pela 
+Suvisa) e para Fabricante, em duas vias. A primeira via é destinada ao notificado, e a 
+segunda via destinada ao processo ou arquivo da referida coordenação da  GVSPSS.  
+Em todas as vias será anexada uma cópia do Laudo de Análise.  
+  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+12/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+8.1.1. Laudos de Análise Satisfatórios:  
+Os fluxos descritos a seguir deverão ser feitos para amostras em triplicata e/ou amostra 
+única.  
+• Laudos Satisfatórios de Produtores localizados no Estado de Goiás,  sendo a 
+empresa sob a responsabilidade da Suvisa/GO, a conduta descrita a seguir deve ser 
+tomada:  
+➢ O local onde a amostra foi coletada deverá tomar ciência do TNRA (local de 
+coleta), o qual informa o resultado do Laudo, o núm ero do Termo de Coleta e o 
+número do lacre da amostra de contraprova, que se encontra sobre sua guarda e 
+que poderá ser liberada.  
+• Os laudos satisfatórios de produtores localizados em outros Estados, 
+opcionalmente deverá ser encaminhada, via Ofício, a cópia  do Laudo de análise, à 
+Vigilância Sanitária local para ciência desta.  
+➢ A coordenação que realizou a coleta, deverá anexar uma cópia do Laudo de 
+Análise ao Termo de Coleta e/ou ao Ofício enviado à Vigilância Sanitária local, e 
+os documentos serão arquivados . 
+ 
+8.1.2. Laudos de Análise Insatisfatórios:  
+Ao receber um Laudo de Análise Fiscal Insatisfatório do LACEN/GO, as coordenações 
+responsáveis da GVSPSS,  deverão verificar se o mesmo se refere a um produto de 
+empresa localizada em Goiás ou em outro estado.  
+• Laudos de Análise Insatisfatórios de Produtores localizados no Estado de Goiás, 
+sendo a empresa sob a responsabilidade da Suvisa/GO , esta deverá ser notificada e 
+receber o TNIA (Termo de Notificação de Irregularidade da Amostra) e cópia do Laudo 
+de Análise I nsatisfatório. O referido TNIA deverá conter a informação do prazo legal para  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+13/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+realização de perícia de contraprova, sendo a mesma de interesse da empresa, 
+conforme estabelecido na Lei Estadual 16.140/2007.  
+O local onde a amostra foi coletada também deverá ser notificado, informando o 
+resultado do Laudo, e a amostra de contraprova que se encontra sobre sua guarda 
+poderá ser liberada para fins de realização de análise de perícia de contraprova junto ao 
+LACEN/GO, mediante um Termo de Liberação de Amostra, expe dido pela Suvisa e 
+apresentado ao local de coleta por parte da empresa fabricante, devendo a mesma ser 
+orientada de que o lacre e a embalagem da amostra de contraprova não poderão ser 
+violados.  
+• Laudos de Análise Insatisfatórios de Produtores localizados em  outros Estados. 
+Quando se tratar de produto fabricado por empresa de outros Estados/Municípios, deve 
+ser aberto um processo no Sei/Anvisa. A VISAF deve inserir no processo Sei/Anvisa uma 
+cópia do Laudo Insatisfatório da análise da amostra fiscal. A Anvisa  se responsabiliza em 
+comunicar Vigilância Sanitária, onde a empresa fabricante está localizada para 
+conhecimento e providências.  
+ 
+8.2. Do envio de Laudos Insatisfatórios a Anvisa  
+•  O envio a Anvisa de laudos de análises fiscais insatisfatórios pode ocorrer de duas 
+formas, que se diferenciam pela temporalidade em relação ao término do rito administra-
+tivo relacionado à análise fiscal.  
+• A forma 1  é destinada às situações em que o risco sanitário relacionado ao resultado 
+obtido na análise fiscal, não implica ameaça a vida, dano permanente ou temporário ao 
+usuário do produto. Ao término de todas as etapas e obrigações legais e regulamentares 
+relacionadas à análise fiscal, e restando comprovado o cometimento de infração sanitária 
+por parte do detentor/ responsável pelo produto, a VISAF deve, nos casos em que o sítio  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+14/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+fabril do produto se localize em outra unidade da federação, encaminhar o processo re-
+lacionado à análise fiscal à Anvisa, através do Sei/Anvisa. Na forma 1 , para que o envi o 
+ocorra, todas as etapas cabíveis por exigência legal ou regulamentar à análise fiscal 
+devem ter sido previamente findadas e esgotadas pela VISAF.  
+•  A forma 2  é destinada às situações em que o risco sanitário relacionado ao resultado 
+da análise fiscal, pod e implicar em ameaça a vida, dano permanente ou temporário, e a 
+circulação do produto não seja restrita à unidade da federação onde o resultado da aná-
+lise fiscal foi obtido. O envio antes do término do rito administrativo relacionado à análise 
+fiscal motiv a-se por:  
+1 – Necessidade de adoção de medidas cautelares em nível nacional e;  
+2 – Necessidade de investigação do desvio no sítio produtor, visando evitar que novos 
+produtos com o mesmo problema cheguem ao mercado e prevenir a ocorrência de futu-
+ros problem as pela eliminação da causa raiz.  
+• De posse do Laudo insatisfatório, a VISAF deve comunicar a Anvisa pelo Sei! Caso o 
+detentor do registro do produto esteja localizado em outro território. Compete a Anvisa 
+comunicar a VISAP do estado.  
+ 
+8.3. Do fluxo de docu mentos entre VISAF, Anvisa e VISAP  
+A guarda dos documentos relacionados à análise fiscal deve ser realizada em meio pe-
+rene que garanta a inviolabilidade e autenticidade destes e forneça trilha de auditoria 
+quanto ao envio, arquivo ou deleções realizadas. P or este motivo, todo o fluxo de docu-
+mentos descrito neste POP entre as autoridades citadas, se dará no Sistema Eletrônico 
+de Informações da Anvisa – Sei/Anvisa, por meio do peticionamento eletrônico nas suas 
+modalidades “novo” ou “intercorrente”.  
+Para que o peticionamento eletrônico no Sistema Sei Anvisa seja possível entre as partes, 
+VISAF e VISAP precisam providenciar o cadastro das autoridades sanitárias, que farão  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+15/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+a transmissão e troca de informações referentes aos laudos de análises fiscais insatisfa-
+tórios, junto à Anvisa, como “Usuário Externo”.  
+As diretrizes de cadastro como “Usuário Externo” no sistema Sei Anvisa estão no link:  
+https://sei.anvisa.gov.br/sei/controlador_externo.php?acao=usuario_externo_avisar_ca-
+dastro&id_orgao_acesso_externo=0  
+ 
+8.4. Da remessa de processos de análise fiscal pela Forma 1  
+O canal de encaminhamento à Anvisa harmonizado neste documento será o Sei/Anvisa, 
+adotando -se as diretrizes de protocolo presentes no Quadro 1.  
+ 
+Quadro 1 – Diretrizes de protocolo no sistema SEI/Anvisa de processos de análise fiscal com confirmação da infração     
+sanitária  
+Categoria de Peticionamento  Selecionar Peticionamento Novo  
+Tipo de Processo  Selecionar Investigação: Dossiê  
+Especificação  Codificar como VISA/UF/Tipo de 
+Produto/Data do término  
+Onde UF representa a sigla do estado do 
+órgão que envia o processo  
+Onde Tipo de Produto po de assumir 
+Medicamentos, Insumos, Alimentos, 
+Produtos para Saúde, Cosméticos ou 
+Saneantes.  
+Onde Data do término é a data de encer-
+ramento do processo de análise fiscal  
+Interessado  Selecionar Investigação: Pessoa Jurídica.  
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+16/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+Informar dados da empresa responsável 
+pelo produto.  
+Documento Principal  Fazer Upload do Processo relacionado à 
+análise fiscal que culminou na confirmação 
+da infração sanitária em PDF  
+Tipo de Documento  Selecionar Processo  
+Nível de Acesso  Selecionar Restrito com justificativa Docu-
+mento Preparatório  
+Formato  Selecionar Digitalizado  
+ 
+O processo relacionado à análise fiscal precisa estar completo e findado pela VISAF. 
+Minimamente, os seguintes documentos precisam constar no envio realizado pelo Sei:  
+• Laudo da análise fiscal insatisfatória;  
+• Termo de Coleta;  
+• Notificação encaminhada ao detentor/ responsável pelo produto quanto ao interesse 
+na análise da contraprova ou em encaminhar recurso;  
+• Dados que evidenciem o recebimento da notificação;  
+• Análise da contraprova e respectiva ATA; Análise da defesa apresentada em recurso 
+ou; 
+• Comprovante da não manifestação do detentor/ responsável pelo produto;  
+• Análise da amostra de testemunho caso tenha sido necessária;  
+• Ata, memorando ou ofício que verse sobre a finalização do proce sso de análise fis-
+cal e confirmação da infração sanitária.  
+A Anvisa quando do recebimento do processo relacionado à análise fiscal no Sistema 
+Sei/Anvisa, por meio de sua unidade de protocolo, tramitará o processo para a unidade 
+responsável da Gerência -Gera l de Inspeção e fiscalização Sanitária (GGFIS), de acordo  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+17/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+com o tipo de produto, sendo Coordenação de Inspeção e Fiscalização Sanitária de Me-
+dicamentos (COIME); Coordenação de Inspeção e Fiscalização Sanitária de Insumos 
+Farmacêuticos (COINS); Coordenação de Inspeção e Fiscalização Sanitária de Produtos 
+para a Saúde (PROD); Coordenação de Inspeção e Fiscalização Sanitária de Cosméti-
+cos e Saneantes (COISC) ou; Coordenação de Inspeção e Fiscalização Sanitária de Ali-
+mentos (COALI).  
+O técnico designado pela coo rdenação providenciará o envio de Ofício, via e -mail no 
+sistema Sei/Anvisa, à VISAP responsável pelo sítio fabril.  
+O ofício trará como anexo os documentos relacionados pela VISAF, informando a VISAP 
+dos achados relacionados à infração sanitária.  
+A VISAP ao  final da análise da documentação, encaminhará as ações derivadas via 
+Sei/Anvisa. Minimamente requer -se o envio do Auto de Infração ou de Ofício justificando 
+a não emissão deste.  
+ 
+O encaminhamento desta documentação será realizado de acordo com as diretriz es do 
+Quadro 2.  
+Quadro 2 – Diretrizes de protocolo no sistema SEI/Anvisa da resposta da VISAP quanto ao processo da análise fiscal  
+Categoria de Peticionamento  Selecionar Peticionamento Intercorrente.  
+Número do Processo  Informar os números do Processo no qual foi 
+realizado o envio dos documentos pela An-
+visa à VISAP  
+Documento  Fazer Upload do Auto de Infração ou Ofício 
+justificando a não abertura deste.  
+Tipo de Documento  Selecionar Auto ou Ofício  
+Complemento do Documento  Informar Auto de Infra ção ou Ofício de Justi-
+ficativa   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+18/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+Nível de Acesso  Selecionar Restrito com justificativa Docu-
+mento Preparatório  
+Formato  Selecionar Digitalizado  
+ 
+8.5. Da remessa de processos de análise fiscal pela Forma 2  
+8.5.1. Do fluxo do laudo de análise fiscal insatisfatório na VISAF  
+A partir do recebimento do laudo de análise insatisfatório que se enquadre na Forma 2, 
+a VISAF, dentro de 3 (três) dias úteis do conhecimento do laudo, encaminhará o laudo à 
+Anvisa.  
+O encaminhamento no prazo disposto é fundamental p ara que o risco sanitário, inerente 
+aos processos relacionados à forma 2, possa ser corretamente neutralizado por medidas 
+cautelares em nível nacional pela Anvisa.  
+O encaminhamento à Anvisa será realizado via Sei/Anvisa, adotando -se as diretrizes de 
+protoc olo presentes no Quadro 3. O passo a passo acerca da geração do Processo no 
+sistema Sei/Anvisa, está descrito no Peticionamento de Processo Novo ou quanto ao 
+peticionamento intercorrente são dadas no Manual do Usuário Externo Sei/Anvisa, link: 
+https://www.gov.br/anvisa/pt -br/sistemas/sei . 
+ 
+Quadro 3 – Diretrizes de protocolo no sistema SEI/Anvisa para Laudos de análise fiscal insatisfatório referente à amostra 
+de prova  
+Categoria de Peticionamento  Selecionar Peticionamento Novo  
+Tipo de Processo  Selecionar Investigação: Dossiê  
+Especificação  Codificar como VISA/UF/Tipo de 
+Produto/Data do Laudo  
+Onde UF representa a sigla do estado do 
+órgão que envia o Laudo  
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+19/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+Onde Tipo de Produto pode assumir 
+Medicamentos, Insumos, Alimentos, 
+Produtos para Saúde, Cosméticos ou 
+Saneantes.  
+Onde Data do Laudo é a data de assina-
+tura do Laudo pelo Laboratório Emissor  
+Interessado  Selecionar Investigação: Pessoa Jurídica.  
+Informar dados da empresa responsável 
+pelo produto.  
+Documento Principal  Fazer Upload do Laudo de Análise Fiscal 
+Insatisfatório referente à amostra de prova 
+Original Digitalizado em PDF  
+Tipo de Documento  Selecionar Laudo  
+Nível de Acesso  Selecionar Restrito com justificativa Docu-
+mento Preparatório  
+Formato  Selecionar Digitalizado  
+Documentos Complementares  Fazer Upload do Termo de Coleta Original 
+Digitalizado em PDF  
+Tipo de Documento  Selecionar Termo  
+Nível de Acesso  Selecionar Restrito com justificativa Docu-
+mento Preparatório  
+Formato  Selecionar Digitalizado  
+ 
+Em que pese o encaminhamento à Anvisa do Laudo de Análise Fiscal insatisfatório e do 
+seu respectivo Termo de Coleta, a VISAF continua como órgão responsável por todas as 
+etapas inerentes ao rito administrativo da análise fiscal.   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+20/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+A notificação do detentor/ responsável pelo produto quanto ao interesse em realizar a 
+análise da contraprova ou em apresentar recurso será realizada tão logo quanto possí-
+vel. 
+A notificação realizada,  será transmitida à Anv isa por peticionamento intercorrente de 
+acordo com as instruções do Quadro 4.  
+ 
+Quadro 4 – Diretrizes de protocolo no sistema SEI/Anvisa para as notificações de interesse na análise da contraprova ou 
+na apresentação de recurso  
+Categoria de Peticionamento  Selecionar Peticionamento Intercorrente.  
+Número do Processo  Informar os números do Processo no qual 
+foi realizado o protocolo do Laudo da 
+Análise Fiscal Insatisfatório.  
+Documento  Fazer Upload da Notificação enviada.  
+Tipo de Documento  Selecionar Notificação.  
+Complemento do Documento  Informar Notificação  
+Nível de Acesso  Selecionar Restrito com justificativa 
+Documento Preparatório  
+Formato  Selecionar Digitalizado  
+ 
+Em determinadas situações a VISAF será o órgão responsável pelo sítio fabril, por estar 
+este localizado na sua unidade da federação. Nestes casos, o envio à Anvisa ocorre tão 
+somente para a tomada de medidas cautelares em nível nacional.  
+Caso o Laudo de Análise Fiscal insatisfatório se torne definitivo, seja por ausênc ia de 
+resposta por parte do detentor/ responsável pelo produto, seja pela manifestação do não 
+interesse deste na realização da contraprova, ou seja, pelo indeferimento do recurso  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+21/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+apresentado, a VISAF comunicará a Anvisa do fato por meio de Ofício, no proce sso em 
+curso, por meio de Peticionamento Intercorrente.  
+As diretrizes de protocolo para este peticionamento intercorrente estão presentes no 
+Quadro 5.  
+Quadro 5 – Diretrizes de protocolo no sistema SEI/Anvisa para Ofícios contendo a informação de alteração do Laudo 
+Condenatório para Definitivo por decurso de prazo ou por manifestação de não interesse  
+Categoria de Peticionamento  Selecionar Peticionamento Intercorrente.  
+Número do Processo  Informar os números do Processo no qual 
+foi realizado o protocolo do La udo da 
+Análise Fiscal.  
+Documento  Fazer Upload do Ofício que traz a 
+informação quanto a alteração do laudo de 
+análise fiscal insatisfatório referente à 
+amostra de prova para definitivo.  
+Tipo de Documento  Selecionar Ofício  
+Complemento do Documento  Informar Ofício – Laudo Definitivo  
+Nível de Acesso  Selecionar Restrito com justificativa 
+Documento Preparatório  
+Formato  Selecionar Digitalizado  
+ 
+8.6. Do fluxo do laudo de análise fiscal insatisfatório na Anvisa  
+A Anvisa quando do recebimento do laudo de análise fiscal no Sistema Sei/Anvisa, por 
+meio de sua unidade de protocolo, tramitará o processo para a unidade responsável da 
+Gerência -Geral de Inspeção e fiscalização Sanitária (GGFIS), de acordo com o tipo de 
+produto, sendo Coord enação de Inspeção e Fiscalização Sanitária de Medicamentos 
+(COIME); Coordenação de Inspeção e Fiscalização Sanitária de Insumos Farmacêuticos 
+(COINS); Coordenação de Inspeção e Fiscalização Sanitária de Produtos para a Saúde  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+22/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+(PROD); Coordenação de Inspeçã o e Fiscalização Sanitária de Cosméticos e Saneantes 
+(COISC) ou; Coordenação de Inspeção e Fiscalização Sanitária de Alimentos (COALI).  
+A partir da data de tramitação, a unidade detentora do processo, dentro de 3 (três) dias 
+úteis, garantirá que o Especial ista designado como responsável pelo processo no sis-
+tema Sei/Anvisa, realize:  
+a) Encaminhamento à VISAP por e -mail no sistema SEI/Anvisa, do Laudo da Análise 
+fiscal e do Termo de Coleta;  
+b) Encaminhamento à VISAP de Ofício, concedendo acesso irrestrito ao processo para 
+os usuários externos cadastrados pelo órgão;  
+c) Delimitação, por Despacho Interno no Processo, de acordo com os procedimentos 
+internos, das Medidas Cautelares apropriadas ao produto objeto do laudo condenatório.  
+No decorrer do processo, caso o Laudo de Análise Fiscal insatisfatório referente à amos-
+tra de prova se torne definitivo, a unidade responsável Gerência -Geral de Inspeção e 
+fiscalização Sanitária , ao tomar conhecimento do Peticionamento Intercorrente da VI-
+SAF, garantirá que o Especialis ta designado como responsável pelo processo no sistema 
+Sei/Anvisa, realize:  
+a) Encaminhamento à VISAP por e -mail no sistema Sei/Anvisa, da cópia do Ofício envi-
+ado pela VISAF;  
+b) Delimitação, por Despacho Interno no Processo, de acordo com os procedimentos 
+internos, das Medidas Cautelares apropriadas ao produto objeto do laudo definitivo.  
+ 
+8.7. Do fluxo do laudo de análise fiscal insatisfatório na VISAP  
+A VISAP quando do recebimento da documentação relativa ao laudo da análise fiscal 
+manifestar -se-á no proce sso, por meio de Peticionamento Intercorrente, quanto ao início 
+ou não da investigação sanitária. As diretrizes para o envio no Sei/Anvisa da manifesta-
+ção seguem no Quadro 6.   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+23/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+A determinação do início da investigação sanitária pela VISAP levará em considera ção 
+a chance de que outros produtos com o mesmo risco sanitário estejam sendo produzidos 
+e disponibilizados à população e a iminência do dano potencial causado por estes pro-
+dutos. Em suma, uma decisão quanto à necessidade de neutralização imediata da causa  
+raiz, ou quanto ao aguardo da confirmação do desvio nos casos de menor criticidade, 
+pode ser tomada.  
+A justificativa pela não realização imediata da investigação sanitária constará na mani-
+festação supramencionada.  
+ 
+Quadro 6 – Diretrizes de protocolo no sistema SEI/Anvisa para a manifestação quanto à investigação sanitária  
+Categoria de Peticionamento  Selecionar Peticionamento Intercorrente.  
+Número do Processo  Informar os números do Processo no qual 
+foi realizado o protocolo do Laudo da Aná-
+lise Fiscal Insatisfatório.  
+Documento  Fazer Upload da Manifestação quanto à in-
+vestigação sanitária.  
+Tipo de Documento  Selecionar Ofício ou Memorando ou Des-
+pacho.  
+Complemento do Documento  Informar Manifestação quanto à investiga-
+ção Sanitária  
+Nível de  Acesso  Selecionar Restrito com justificativa Docu-
+mento Preparatório  
+Formato  Selecionar Digitalizado  
+  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+24/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+No decorrer do processo, caso o Laudo de Análise Fiscal insatisfatório referente à amos-
+tra de prova se torne definitivo, a VISAP dará curso à instauração do Processo Adminis-
+trativo Sanitário, manifestando -se no processo, por meio de peticionamento intercorrente 
+de acordo com as instruções do Quadro 2.  
+ 
+8.8. Do fluxo do laudo da análise da amostra de contraprova na VISAF  
+A partir do recebimento do laudo analítico referente à análise da amostra de contraprova 
+a VISAF, dentro de 5 (cinco) dias úteis do conhecimento do laudo, encaminhará o laudo 
+à Anvisa, conjuntamente com a ATA elaborada pelo laboratório durante a análise.  
+O encaminhame nto à Anvisa será realizado via Sei/ Anvisa, adotando -se as diretrizes de 
+protocolo presentes no Quadro 7.  
+ 
+Quadro 7 – Diretrizes de protocolo no sistema SEI/Anvisa para Laudos da análise fiscal da amostra de contraprova  
+Categoria de Peticionamento  Selecion ar Peticionamento Intercorrente.  
+Número do Processo  Informar os números do Processo no qual 
+foi realizado o protocolo do Laudo da Aná-
+lise Fiscal referente à amostra de prova re-
+ferente à mesma análise fiscal  
+Documento  Fazer Upload do Laudo da análise fiscal da 
+amostra de contraprova, da respectiva ATA 
+da análise e do Ofício com a previsão da 
+realização da análise de testemunho.  
+Tipo de Documento  Selecionar Laudo  
+Complemento do Documento  Informar Ofício – Laudo da análise fiscal 
+da amostra de contraprova   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+25/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+Nível de Acesso  Selecionar Restrito com justificativa Docu-
+mento Preparatório  
+Formato  Selecionar Digitalizado  
+ 
+Nos casos em que o resultado da análise de contraprova discorde do laudo da análise 
+fiscal condenatória, a VISAF e LACEN/GO devem providenciar a execução da análise 
+de testemunho, sendo a sua não realização possível, apenas quando devidamente mo-
+tivada no interesse e na preservação da saúde pública. Em casos excepcionais, como 
+aqueles vinculados a vícios claros na execução da an álise fiscal, uma contraprova satis-
+fatória pode desvincular a necessidade de execução da análise de testemunho.  
+Nos casos em que o resultado da análise de contraprova concorde com o laudo da aná-
+lise fiscal condenatória, permanece como um direito do autuado  a manifestação pela 
+necessidade de realização da análise de testemunho.  
+A previsão da realização da análise de testemunho, no caso descrito nos parágrafos 
+anteriores, será comunicada à Anvisa por meio de Ofício, conjunto ao Laudo encami-
+nhado de acordo com  as disposições do Quadro 7, permitindo à Anvisa, quando da lei-
+tura do laudo da análise de contraprova discordante do laudo da análise fiscal condena-
+tória inicial, concluir quanto à previsão de realização da análise de testemunho.  
+ 
+8.9. Do fluxo do laudo da análise da amostra de contraprova na Anvisa  
+A Anvisa, quando do recebimento do laudo analítico referente à análise da amostra de 
+contraprova no Sistema Sei/Anvisa, garantirá por meio da unidade responsável da Ge-
+rência -Geral de Inspeção e fiscaliza ção Sanitária , de acordo com o tipo de produto, den-
+tro de 5 (cinco) dias úteis, que o Especialista designado como responsável pelo processo 
+no sistema Sei/Anvisa, realize:  
+I. Análise de Contraprova concordante com o Laudo da Análise Fiscal:   
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+26/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+a) Encaminhamen to à VISAP, por meio de e -mail no sistema Sei/Anvisa, da cópia do 
+Laudo Analítico referente à análise de contraprova, da Ata e de Ofício requisitando a 
+instauração do Processo Administrativo Sanitário, em face da confirmação da infração 
+sanitária, nos caso s em que a análise de testemunho não for solicitada pelo autuado ou 
+para arquivo e aguardo nos casos em que esta for solicitada;  
+b) Delimitação, por Despacho Interno no Processo, de acordo com os procedimentos 
+internos, das Medidas Cautelares apropriadas a o produto objeto em face da confirmação 
+do desvio no produto nos casos em que a análise de testemunho não for solicitada ou 
+arquivo e aguardo no caso em que esta for solicitada.  
+ 
+II. Análise de Contraprova discordante do Laudo da Análise fiscal  
+a) Encaminhamento à VISAP por e -mail no sistema Sei/Anvisa, da cópia do Laudo Ana-
+lítico referente à análise de contraprova, da Ata e de Ofício com a previsão ou não de 
+realização da análise de testemunho, em caso de contraprova discordante com a análise 
+inicial; 
+b) Revogação de medidas cautelares apenas nos casos em que a VISAF conclua pela 
+não realização da amostra de testemunho pela existência de vícios na análise fiscal que 
+justifiquem a aceitação tácita do resultado da análise de contraprova.  
+ 
+8.10. Do flu xo do laudo da análise da amostra de contraprova na VISAP  
+A VISAP quando do recebimento do laudo da análise de contraprova que seja concor-
+dante com o laudo da análise fiscal, assumirá a confirmação da infração sanitária . 
+A instauração do processo administrativo sanitário, caso ap licável ao momento, será co-
+municada via Sei/Anvisa, de acordo com as diretrizes do Quadro 2.  
+Nos casos em que o laudo analítico referente à análise fiscal da amostra de contraprova 
+seja discordante do laudo da análise fiscal da amostra de prova inicial e a  VISAF tenha  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+27/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+se manifestado pela não realização da análise de testemunho, a VISAP, de acordo com 
+as justificativas postas pela VISAF para a não realização da análise de testemunho, ar-
+quivará o processo.  
+ 
+8.11. Do fluxo do laudo da análise fiscal da amostra  de testemunho  
+O laudo analítico referente a análise de testemunho seguirá fluxo similar ao da análise 
+de contraprova.  
+O envio deste laudo à Anvisa pela VISAF será realizado por peticionamento intercorrente 
+no processo do laudo da análise fiscal, sendo os parâmetros do peticionamento descritos 
+no Quadro 8.  
+ 
+Quadro 8 – Diretrizes de protocolo no sistema SEI/Anvisa para Laudos Analíticos da Amostra de Testemunho  
+Categoria de Peticionamento  Selecionar Peticionamento Intercorrente.  
+Número do Processo  Informar os números do Processo no qual 
+foi realizado o protocolo do laudo da aná-
+lise fiscal da amostra de prova referente ao 
+mesmo rito fiscal.  
+Documento  Fazer Upload do Laudo Analítico da Aná-
+lise Fiscal da Amostra de Testemunho  
+Tipo de Documento  Seleci onar Laudo  
+Complemento do Documento  Informar Ofício – Laudo da Análise de Tes-
+temunho  
+Nível de Acesso  Selecionar Restrito com justificativa Docu-
+mento Preparatório  
+Formato  Selecionar Digitalizado  
+  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+28/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+Quando do seu recebimento, a Anvisa adotará ações similares às descritas para o laudo 
+analítico referente à análise de contraprova, mantendo -se a obrigatoriedade de serem 
+realizadas dentro de 3 (três) dias úteis.  
+A VISAP, de acordo com os resultados da análise de testemunho, decidirá pelo arquiva-
+mento do procedimento ou pela instauração do Processo Administrativo Sanitário. Am-
+bos casos com a comunicação devida no processo Sei/Anvisa de acordo com as instru-
+ções do Quadro 2.  
+ 
+Nota 3:  Quando o Laudo de Análise for de produto fabricado por empresa localizada e m 
+municípios com ações sanitárias pactuadas, a coordenação da GVSPSS que recebeu a 
+demanda deverá encaminhar uma cópia do laudo para a vigilância sanitária Municipal, 
+onde a empresa está localizada e acompanhar as ações desenvolvidas pela mesma, 
+através da  abertura de Processo SEI da SES.  
+ 
+9. ANEXOS  
+Anexo I – Fluxo das Informações do Laudo de Análise Fiscal.  
+ 
+10. HISTÓRICO DE REVISÕES  
+Nº de 
+Revisão  Item Alterações  
+00 Todas  Emissão inicial do documento  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária de Produtos e Serviços de 
+Saúde  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP - GVSPSS -017 Revisão:  
+00 Página:  
+29/29 Vigência:  
+03/2023  
+Título : Fluxos das Informações Relacionadas a Laudos de Análise Fiscal de 
+Produtos Sujeitos a Vigilância Sanitária.  
+ 
+ 
+ 
+11. APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+Elaboração  Aparecida Gomes 
+dos Santos Lousa  CGQ   
+Revisão  Cynthia Moraes 
+Leite  CFMA   
+Shamon Henrique 
+Feitosa de Souza  CFMPS   
+Aprovação  Eliane Rodrigues 
+da Cruz  
+ GVSPSS  
+  
+ 

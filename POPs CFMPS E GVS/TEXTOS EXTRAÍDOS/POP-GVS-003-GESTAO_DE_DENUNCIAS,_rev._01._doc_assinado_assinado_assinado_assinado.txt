@@ -1,0 +1,598 @@
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         1 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+1. INTRODUÇÃO  
+A Ouvidoria está prevista na  Constituição Federal , artigo 37 [...], § 3º, inciso I  “A lei 
+disciplinará as formas de participação do usuário na administração pública direta e 
+indireta, regulando especialmente: as reclamações relativas à prestação dos serviços 
+públicos em geral, asseguradas a manutenção de serviços de atendimento ao usuário e 
+a avaliação periódica, externa e interna, da qualidade dos serviços.”   
+Na prática , o órgão que possibilita ao cidadão a apresentação de manifestações  relativas 
+à prestação de serviços públicos em geral, tais como pedidos de informação, elogios, 
+sugestões, denúncias e outras solicitações.  
+Denunciar é um direito do cidadão garantido pela Lei 13.460, de 26 de junho de 2017 e 
+decreto nº 10.466, de 14 de ma io de 2024 , que assegura o direito a manifestações 
+perante a Administração Pública. A denúncia leva ao conhecimento da autoridade 
+competente um fato contrário à lei, à ordem pública ou a algum regulamento, e é 
+suscetível de punição.  
+A manifestação poderá ser feita por meio eletrônico, correspondência convencional, 
+telefone ou verbalmente à Ouvidoria  da Suvisa  ou à Ouvidoria  da Secretaria de Estado 
+da Saúde, respeitada a legislação específica de sigilo e proteção de dados.  
+A identificação do requerente é  uma informação pessoal protegida , com restrição de 
+acesso nos termos da Lei nº 12.527, de 18 de novembro de 2011. Assim, as 
+manifestações de denúncias/reclamações, têm caráter sigiloso, sendo resguardada a 
+identificação do usuário.  
+Decreto nº 10.466/2024, consta em seu art. 22 que : “Quando as Ouvidorias não puderem 
+responder prontamente às manifestações recebidas, deverão elaborar resposta prelimi-
+nar em 5 (cinco) dias no máximo, comunicar o recebimento e informar sobre o trâmite 
+para a apresent ação da resposta conclusiva ” e ainda no art. 23 “A resposta conclusiva 
+deve ser apresentada em 20 (vinte) dias no máximo, prazo prorrogável por mais 10 (dez) 
+dias mediante justificativa ”. 
+ 
+ 
+  
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         2 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+2. OBJETIVO  
+Este procedimento tem o objetivo de gerenciar as denúncias encaminhadas à Gerência 
+de Vigilância Sanitária  – GVS, pela Coordenação de Sistema de Registro e Comunicação 
+– CSRC, e desta forma, prestar um atendimento adequado às manifestações do usuário, 
+realizando as investigações necessárias , obedecendo prazos  e com o devido retorno ao 
+denunciante.  
+ 
+3. ABRANGÊNCIA  
+Este procedimento abrange todas as Coordenações da Gerência de Vigilância Sanitária.  
+ 
+4. REFERÊNCIAS  
+• Lei Federal 13.460 / 2017 . Dispõe sobre participação, proteção e defesa dos direitos 
+do usuário dos serviços públicos da administração pública;  
+• Lei Federal  nº 12.527 /2011 . Regula o acesso a informações previsto no inciso XXXIII 
+do art. 5 º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal; 
+altera a Lei nº 8.112, de 11 de dezembro de 1990; revoga a Lei nº 11.111, de 5 de mai o 
+de 2005, e dispositivos da Lei nº 8.159, de 8 de janeiro de 1991; e dá outras providências;  
+• Lei Federal  n°8.078 /1990 . Dispõe sobre a proteção do consumidor e dá outras 
+providências;  
+• Lei Estadual n° 18.025 /2013 . Dispõe sobre o acesso a informações e a aplicação da 
+Lei federal nº 12.527, de 18 de novembro de 2011, no âmbito do Estado de Goiás, institui 
+o serviço de informação ao cidadão e dá outras providências ; 
+• Lei Estadual nº 16.140/ 2007 - Dispõe sobre o Sistema Único de Saúde, as condições 
+para a promoção, proteção e recuperação da saúde, a organização, regulamentação, 
+fiscalização e o controle dos serviços correspondentes e dá outras providências;  
+• Lei nº 22.456/20 23 – Altera a Lei nº 16.140, de 02 de outubro de 2007, que dispõe 
+sobre o Sistema Único de Saúde – SUS, as condições para a promoção, proteção e 
+recuperação da saúde, a organização, regulamentação, fiscalização e o controle dos 
+serviços correspondentes;   
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         3 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+• Decreto estadual n º 10.466/2024 . Dispõe sobre a atividade e a estrutura de ouvidoria 
+no Poder Executivo do Estado de Goiás.  
+• Anvisa, Gerenciamento dos Riscos da Qualidade - GUIA Nº 62/2023 – versão 1, de 
+19/07//2023.  
+ 
+5. DEFINIÇÕES   
+Agente Público:  quem exerce cargo, emprego ou função pública, de natureza civil ou 
+militar, ainda que transitoriamente ou sem remuneração;  
+Alto Risco Sanitário : quando a probabilidade de que o uso ou a exposição a um produto 
+ou serviço possa causar um evento danoso com r isco iminente à saúde, acarretando 
+morte, ameaça à vida ou danos permanentes  ou temporários  à saúde humana ou ao 
+meio ambiente;  
+Autorização de Funcionamento de Empresa (AFE): ato de competência da Agência 
+Nacional de Vigilância Sanitária, contendo autoriza ção para o funcionamento de empre-
+sas ou estabelecimentos, instituições e órgãos, concedido mediante o cumprimento dos 
+requisitos técnicos e administrativos constantes desta Resolução;  
+Autoria e Materialidade  da denúncia : entende -se por justa causa a presença de um 
+substrato probatório mínimo capaz de justificar o desencadeamento do exercício da pre-
+tensão acusatória, ou seja:  indícios  razoáveis de  autoria  e prova da  materialidade  de um 
+fato típico e ilícito, que legitimem a possibilidade de incidência do direito de punir do 
+Estado; já os vestígios materiais do delito são seus elementos sensíveis aferíveis pelos 
+peritos oficiais;  
+Baixo Risco Sanitário:  quando é a baixa probabilidade de que o uso ou a exposição a 
+um produto ou serviço possa causar consequ ências adversas à saúde e ao meio ambi-
+ente; 
+Decisão Administrativa Final:  ato administrativo por meio do qual o órgão ou a entidade 
+se expressa  sobre determinada manifestação, oferecendo ao usuário a devida resposta 
+ou o pertinente esclarecimento;  
+Denúncia:  comunicação da prática de ato ilícito, cuja solução dependa da atuação de 
+órgãos apuratórios competentes;   
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         4 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+Elogio : demonstração, reconheciment o ou satisfação referente à execução de determi-
+nada política ou serviço público oferecido ou atendimento recebido;  
+Evento Adverso:  são efeitos não intencionais e não desejáveis que podem ocorrer du-
+rante o uso de produtos sob vigilância sanitária agravando a saúde do usuário ou paci-
+ente.  
+Identificação:  qualquer elemento de informação que permita a individualização de pes-
+soa física ou jurídica;  
+Manifestações:  reclamações, denúncias, sugestões, elogios e demais pronunciamentos 
+de usuários que tenham como obje to a prestação de serviços públicos e a conduta de 
+agentes públicos na prestação e fiscalização de tais serviços;  
+Médio Risco Sanitário:  quando a probabilidade de que o uso ou a exposição a um pro-
+duto ou serviço possa causar um evento danoso com agravo tem porário ou reversível à 
+saúde ou ao meio ambiente, caso haja tratamento adequado;  
+Procedimento Apuratório :  é o processo  ordenamento de atos para a solução de uma 
+controvérsia . 
+Notivisa : sistema da Anvisa que permite comunicar a ocorrência de eventos, problemas 
+ou situações associadas a produtos e serviços , exceto medicamentos e vacinas . Podem 
+ser notificados para a Anvisa eventos adversos e  queixas técnicas sobre  produtos 
+e serviços relacionados à vigilânc ia sanitária. A sua notificação ajuda a Agência a  tomar 
+medidas de proteção e promoção à sua saúde.   
+Vigimed:  sistema disponibilizado pela Anvisa para que cidadãos, profissionais de saúde, 
+detentores de registro de medicamentos e patrocinadores de estudos possam reportar 
+suspeitas de eventos adversos relacionados a medicamentos e vacinas.  
+Ouvidoria:  instância de pa rticipação e controle social responsável pelo tratamento das 
+manifestações relativas às políticas e aos serviços públicos prestados sob qualquer 
+forma ou regime, com vistas à avaliação da efetividade e ao aprimoramento da gestão 
+pública;  
+Política Pública:  conjunto de programas, ações e atividades desenvolvidos pelo Estado, 
+direta ou indiretamente, com a participação de entes públicos ou privados, com vistas a  
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         5 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+assegurar determinado direito de cidadania, de forma difusa ou para determinado seg-
+mento social, cu ltural, étnico ou econômico;  
+Queixa técnica:  qualquer suspeita de alteração/irregularidade de um produto/empresa, 
+ou seja, qualquer afastamento dos parâmetros de qualidade exigidos para a comerciali-
+zação e/ou aprovação no processo de registro do produto e,  também, as alterações na 
+função durante as atividades rotineiras de uso do produto;  
+Reclamação:  demonstração de insatisfação relativamente à determinada política ou ser-
+viço público ou produto sujeito a Vigilância Sanitária;  
+Risco:  É a combinação da probabilidade de ocorrência do dano e a gravidade desse 
+dano.  
+Risco Sanitário:  é a propriedade que tem uma atividade, serviço ou substância, de pro-
+duzir efeitos nocivos ou prejudiciais à saúde humana;  
+Sugestão:  proposição de ideia ou formulação de proposta de aprimoramento de políticas 
+e serviços públicos;  
+Solicitação:  requerimento de adoção de providência por parte da Administração;  
+Serviços Públicos:  atividades exercidas pela Administração pública direta ou in direta 
+ou por particular, mediante concessão, permissão, autorização ou qualquer outra forma 
+de delegação por ato administrativo, contrato ou ajuste de parceria;  
+Usuário/Cidadão: pessoa física ou jurídica que se beneficia ou utiliza, efetiva ou poten-
+cialme nte, de serviço público.  
+ 
+6. SIGLAS  
+• AFE: Autorização de Funcionamento de Empresa;  
+• ANVISA : Agência Nacional de Vigilância Sanitária;  
+• CFMA: Coordenação de Fiscalização e Monitoramento de Alimentos;  
+• CFMCS: Coordenação de Fiscalização e Monitoramento de Cosmétic os e Saneantes;  
+• CFMPS: Coordenação Fiscalização e Monitoramento de Medicamentos e Produtos 
+para Saúde;   
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         6 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+• CFCMPC: Coordenação de Fiscalização do Comércio de Medicamentos e Produtos 
+Controlados;  
+• CGQ: Coordenação da Garantia da Qualidade;  
+• CGE: Controladoria Geral do Estado  
+• CESPCISS: Coordenação Estadual de Segurança do Paciente e Controle de Infecção 
+em Serviços de Saúde;  
+• CFMSIS: Coordenação de Fiscalização e Monitoramento de Serviços de Interesse à 
+Saúde;  
+• CFMSS: Coordenação de Fiscalização e Monitoramento de Serviços de Saúde;  
+• CPESS: Coordenação de Programas Especiais em Serviços de Saúde;  
+• CSRC: Coordenação de Sistema de Registro e Comunicação;  
+• CGAD: Coordenação de Gestão Administrativa e Documental;  
+• CGAVS: Coordenação Geral de Apoio às Ações de Vigilância Sanitária;  
+• CGFMSS: Coordenação Geral de Fiscalização e Monitoramento de Serviços de 
+Saúde;  
+• GVS: Gerência de Vigilância Sanitária;  
+• ILPI: Instituição de Longa Permanência para Idosos;  
+• MP: Ministério Público;  
+• NOTIVISA:  Sistema Nacional de Notificações para a Vigilância Sanitária  notificar 
+queixas técnicas e eventos adversos relacionados a produtos e serviços, exceto 
+medicamentos e vacinas ;  
+• POP: Procedimento Operacional Padrão;  
+• QT: Queixa Técnica;  
+• Sei!: Sistema Eletrônico de Informaç ões; 
+• SNVS: Sistema Nacional de Vigilância Sanitária;  
+• SUVISA: Superintendência de Vigilância em Saúde;  
+• VIGIMED: Sistema da Anvisa para notificar eventos adversos relacionados a 
+medicamentos e vacinas;  
+• VISAS: Vigilâncias Sanitárias Esta duais, Municipais e do Distrito Federal.   
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         7 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+7. RESPONSABILIDADES  
+São responsáveis pelo cumprimento deste procedimento os servidores da Gerência de 
+Vigilância Sanitária – GVS.  
+ 
+8. PRINCIPAIS PASSO S 
+As manifestações  feitas na Ouvidoria da Suvisa , podem ser da seguinte forma:  
+a) Elogio: demonstração de reconhecimento ou de satisfação sobre os serviços presta-
+dos ou atendimento recebido ; 
+b) Dúvidas: Dúvidas referente  aos serviços realizados pela  Vigilância Sanitária;  
+c) Sugestão: Apresentação de proposta de aprimoramento d os serviços realizados pela 
+SUVISA;  
+d) Solicitação: Pedido de adoção de providências por parte da Suvisa;  
+e) Reclamação: Demonstração de Insatisfação relativa à prestação de serviços públicos 
+ou a conduta de servidores;  
+f) Denúncia: Relato de irregularidades ou ato ilícito cuja solução dependa da atuação da 
+Suvisa.  
+Todas as manifestações que chegam na Suvisa  são relevantes e tratadas individual-
+mente. As demandas que requerem ações de fiscalização e provid ências adequadas são 
+as denúncias  e reclamações referentes a produtos e serviços, que podem ca usar danos 
+reversíveis ou irreversíveis à saúde da população  ou ainda, não é capaz de causar danos 
+ao usuário.   
+Os procedimentos administrativos relativos à análise das manifestações observarão os 
+princípios da eficiência e da celeridade, visando a sua efetiva resolu ção.  
+O fluxo de atendimento das demandas, compreende:  
+1. Registro : O atendimento da Ouvidoria /Suvisa  começa com o registro da manifestação 
+pelo cidadão através de um dos canais de contato disponíveis  e a emissão de comprovante 
+de recebimento da manifestação,  exceto anônimas.  
+2. Análise:  Após o recebimento da manifestação, a Ouvidoria /Suvisa , que  analisa pedido , 
+abre processo no Sei!, elabora despacho, anexa a demanda  recebida e encaminha à 
+GVS .   
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         8 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+3. Providências : Nesta etapa são feitas todas as tratativas internas tais como: apuração 
+dos fatos, avaliação e definição da(s) conduta(s) a ser realizada pela área técnica (inspe-
+ção investigativa, coleta, interdição, etc).  
+4. Resposta:  A resposta final ao cidadão é dada pela  Ouvidoria, utilizando um dos contatos 
+fornecidos durante a abertura da solicitação. Demandas do Ministério Público são  analisa-
+das e respondidas diretamente ao órgão dentro dos prazos solicitados . As demandas 
+encaminhadas por instituições como a Anvisa, Visas, Conselhos Profissionais, são ana-
+lisadas e respondidas pela área técnica responsável diretamente ao órgão demandante.  
+8.1. Recebimento das Manifestações  
+A Suvisa  possui canal de diálogo, aber to com o consumidor/cidadão, em que é possível 
+apresentar manifestações sobre serviços disponíveis à população, que é a Ouvidoria da 
+Superintendência de Vigilância em Saúde – Disque Denúncia, cuja atividade é de 
+responsabilidade da CSRC.  
+Ouvidoria/ Suvisa  é um serviço aberto  ao público  para escutar solicitações , denúncias , 
+reclamações , sugestões, e também elogios referentes aos diversos serviços disponíveis 
+à população.  
+A manifestação , referente a matéria de atuação de qualquer uma das gerências que 
+compõem  a Superintendência de Vigilância Sanitária, Ambiental e de Saúde do 
+Trabalhador , em especial  da Vigilância Sanitária , pode ser feita, via web, por e -mail, 
+telefone, pessoalmente ou por correspondência. Também são recebidas denúncias 
+anônimas, as quais seguem o mesmo rito das que possuem identificação.  
+Contatos da Ouvidoria/ SUVISA:  
+Telefone: 150 / 08006490124 / 62 -3201 -9294  
+e-mail: denuncia.suvisa@goias.gov.br  
+Correspondência e Manifestação Presencial: Av. 136, qd. F – 44, Lts. 22 e24, Edif. César 
+Sebba -Setor Sul. CEP: 74093 -250-Goiânia/GO.  
+ 
+As demandas de ouvidoria são recebidas pela CSRC,  a qual abre  processo no Sei!, 
+elabora despacho, anexa a manifestação do cidadão  recebida e encaminha à GVS.   
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         9 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+Quando a manifestação se der de forma anônima, o manifestante que promoveu a 
+comunicação não receber á protocolo e o processamento ficará condicionado à 
+existência de indícios mínimos de autoria e materialidade acerca do assunto nela 
+versado. Caso não seja possível a colheita de elementos mínimos que ensejem o 
+processamento da comunicação anônima, ela ser á arquivada.  
+ 
+Nota 1 : As denúncias recebidas serão tratadas somente se contiverem elementos 
+mínimos de autoria e materialidade acerca do assunto nelas versado.  
+ 
+Nota 2:  As demandas do Ministério Público deverão ser analisadas e respondidas 
+diretamente ao órgão  dentro do s prazos solicitados.  
+ 
+Nota 3: Quando a GVS recebe ofícios encaminhados  por Ó rgãos Públicos (Ministério da 
+Agricultura, Delegacia Consumidor, PROCON, SNVS) e se tratarem de denúncias, estas 
+são encaminhadas a Ouvidoria/SUVISA/CSRC, para iniciar o registro no Sei! e 
+encaminhar a GVS.  
+ 
+8.2. Análise  das Denúncias na GVS  
+A GVS  ao receb er as denúncias, verifica se possuem elementos mínimos de autoria e 
+materialidade para ser investigado, tais como:  
+• Descrição da Manifestação ( reclamação, denúncia, sugestão, elogio, queixa técnica 
+ou outro);  
+• Nome e endereço do estabelecimento (Fábrica / Ind ústria , Distribuidora, 
+Transportadora, Importadora, Farmácia, Drogaria, Hospital, Clínica, Laboratório, Creche, 
+Academia, ILPI, Restaurante, Padaria, Açougue, etc.), quando couber;  
+• Nome e número do lote do produto (medicamento, alimento, cosmético, saneant e, 
+produto para saúde); quando couber.   
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         10 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+Nota 4 : Todas as denúncias  referentes a  Queixas Técnicas (QT) , de medicamentos  e 
+produtos para saúde  devem ser registradas no sistema Notivisa, pela área técnica 
+responsável, para viabilizar a investigação pelo SNVS.  
+ 
+8.3. Apuração das Denúncias na GVS  
+• A GVS recebe as denúncias na CGAD;  
+• À CGAD cabe a inserção dessas demandas em planilha on -line de nominada 
+consolidado de denúncias,  controle específico, mantida em ambiente virtual e de acesso 
+comum aos servidores da gerência.  
+https://docs.google.com/spreadsheets/d/1fn 2_rhvhN9__UfqX1QTgycGaqO6zAA2r252b
+PKCppyw/edit?usp=sharing  
+• Na área técnica, o coordenador define o técnico responsável (Ponto Focal) para a 
+classificação de risco, preenchimento e acompanhamento das demandas na planilha de 
+controle de denúncias da GVS, mantida em ambiente virtual e de acesso comum à 
+Gerência  e aos coordenadores/subcoordenadores.  
+• Os técnicos das áreas, também inserem informações nos campos destinados à 
+“Classificação de Risco”, ao “Status da Demanda”, “Previsão de Conclusão” e  
+“Observaçõ es das Coordenações” (opcional).  
+• Na área técnica, as demandas são avaliadas com subsequente definição das condu-
+tas para apuração (inspeção investigativa, coleta, avaliação do histórico do estabeleci-
+mento, ou do produto, etc.).  
+• As demandas que forem geradas  pela Ouvidoria da Controladoria Geral do Estado, ao 
+chegarem à área técnica, deverão ser analisadas e prontamente respondidas mesmo 
+que parcialmente, no prazo de 10 (dez) dias, por meio de despacho, com a informação 
+referente a classificação de risco da d emanda , bem como a de previsão de sua conclu-
+são.  
+• As denúncias de alto risco relacionadas a medicamentos que demandem ações 
+sanitárias a nível nacional devem ser comunicadas a Anvisa em até 72 horas da 
+confirmação do fato, por meio de Alerta Rápido. A resp onsabilidade da apuração das QT  
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         11 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+consideradas de alto risco é da Anvisa, podendo esta envolver os demais entes do 
+SNVS, quando julgar necessário.  
+1. Os processos Sei!  que contenham demanda de ouvidoria deverão permanecer aber-
+tos nas áreas técnicas até que resposta final seja encaminhada ao demandante (se for 
+o caso) e à GVS para a sua baixa . Na unidade Sei!  da GVS, esta permanecerá sendo 
+acompanhada por meio da ferram enta de “Acompanhamento Especial/Denúncia”, dis-
+ponibilizada pelo Sei! até o momento de sua finalização na unidade com encaminha-
+mento devido e conclusão.  
+8.4. Classificação das Denúncias Quanto ao Risco à Saúde  
+Na área técnica, os responsáveis pelo preenchi mento da planilha  on-line consolidado de 
+denúncias , de acesso comum à Gerência, aos coordenadores/subcoordenadores, 
+recepcionam o processo no Sei! referente à denúncia , analisa , classifica o risco  e 
+preenche a mesma.  
+O risco da denúncia é classificado conforme os exemplos da Tabela  1. 
+ 
+ Tabela 1. Classificação de Risco das Denúncias  
+Identificação da Manifestação da Denúncia  Análise do Risco  
+ (Severidade x  
+Probabilidade)  Atendimento da 
+denúncia pela GVS  
+Fraude, falsificação, adulteração ou contaminação de 
+produtos medicamentos, cosméticos, saneantes, 
+alimentos e/ou produtos para saúde  Risco alto  30 dias  
+Maus tratos a usuários/pacientes de serviços de 
+interesse a saúde (ex. ILPI, comunidade terapêutica)  Risco alto  30 dias  
+Desvio de qualidade de alto risco (medicamentos, 
+cosméticos, saneantes e/ou produtos para saúde)  Risco alto  30 dias  
+Empresa atuando no mercado de forma irregular sem 
+AFE, ou Alvará Sanitário, ou seja, sem documentação 
+legal Risco alto  30 dias  
+Reuso de material médico -hospitalar descartável  Risco alto  30 dias  
+Temperatura de acondicionamento de produtos Risco alto  30 dias   
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         12 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+inadequada  
+Prazo de validade expirado  Risco alto  30 dias  
+Especificação técnica não atende aos requisitos legais  Risco alto  30 dias  
+Embalagens e rótulos danificados ou ilegíveis  Risco médio  60 dias  
+Falta de higiene  Risco médio  60 dias  
+Falta de EPI  Risco médio  60 dias  
+Instalações prediais inadequadas  Risco médio  60 dias  
+Sistema de ar e água inadequado  Risco médio  60 dias  
+Evidência ou relatos de contaminação de produtos por 
+materiais estranhos  Risco médio  60 dias  
+Serviços de Saúde com precários recursos necessários 
+para atendimento (produtos de higiene na recepção, 
+EPI para os médicos etc.) Risco médio  60 dias  
+Equipamentos de Serviços de Saúde para uso 
+diagnóstico degradado, ausente, sem manutenção  Risco médio  60 dias  
+Profissionais de saúde insuficientes para realizar 
+atendimento em Serviços de Saúde  Risco médio  60 dias  
+Unidade Hospitalar não fornece alimentação adequada 
+ao paciente  Risco baixo  180 dias  
+Iluminação e ventilação inadequadas  Risco baixo  180 dias  
+Documentação vencida  Risco baixo  180 dias  
+Ausência de Responsável técnico  Risco baixo  180 dias  
+Transporte irregular de Produtos Sujeitos a Vigilância 
+Sanitária  Risco baixo  180 dias  
+Estabelecimento não realiza tratamento de efluentes  Risco baixo  180 dias  
+Evidência de falta de produtos na embalagem  Risco baixo  180 dias  
+ 
+Após a classificação do risc o, são definidas as condutas para apuração  (inspeção 
+investigativa, coleta, avaliação do histórico do estabelecimento ou do produto , etc.).  
+ 
+ 
+  
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         13 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+8.5. Conclusão da Denúncia  
+• Após a conclusão da investigação da denúncia pelas coordenações, os fatos apurados 
+devem ser documentados no Sei!  
+• No caso de expedição de termos fiscais, durante a apuração dos fatos, novo  processo 
+SEI, deverá ser instaurado para apuração devida, este novo processo gerado deverá 
+estar relacionado ao processo origem da denúncia .  
+• As respostas de  Demandas protocoladas pelo cidadão, devem ser encaminhadas a 
+CSRC, para que esta respond a ao denunciante (pessoa física).  
+• Demandas institucionais (MP, Anvisa, outras VISA’s, etc.) devem ser respondidas pela 
+área técnica, por meio de Ofício , diretamente ao demandante; na sequência o processo 
+Sei! deverá ser remetido à GVS, via despacho, com sugestão do desfecho da demanda 
+e possibilitar a sua baixa nos controles da gerência e da ouvidoria.  
+ 
+8.6. Resposta ao Cidadão  
+A resposta final ao cidadão é dada pela Ouvidoria da SUVISA, utilizando um dos contatos 
+fornecidos durante a abertura da solicitação.  
+ 
+ 9. ANEXOS  
+Anexo l – Árvore decisória do fluxo de denúncias.  
+ 
+10. HISTÓRICO DE REVISÃO  
+Nº. da Revisão  Item Alterações  
+00 NA Emissão Inicial  
+01 Todas as Páginas  Atualização da rotina de atividades na GVS.  
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -003 Revisão:  
+01 Página:  
+         14 de 14 
+ Vigência:  
+11/2024  
+Título : Gestão de Denúncias  
+ 
+11. APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+ 
+Elaboração  Aparecida 
+Gomes dos 
+Santos Lousa  CGQ   
+ 
+Revisão   
+Andreia Silva de 
+Oliveira  
+  
+CGAD   
+ 
+Aprovação  Morgana Souto 
+de Souza 
+Pedrosa   
+GVS   
+ 

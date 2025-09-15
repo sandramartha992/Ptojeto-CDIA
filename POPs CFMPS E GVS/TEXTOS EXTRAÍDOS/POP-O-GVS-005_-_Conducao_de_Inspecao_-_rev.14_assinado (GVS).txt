@@ -1,0 +1,1141 @@
+ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+1/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+1. INTRODUÇÃO  
+Este procedimento estabelece as ações para condução de inspeção sanitária em 
+empresas fabricantes de medicamentos, insumos farmacêuticos, produtos para saúde, 
+produtos de higiene pessoal, cosméticos, perfumes e saneantes, Importadora, 
+Distribuidora, Armazenadora e/ou Transportadora de Produtos Sujeitos à Vigilância 
+Sanitária . 
+A ins peção é um dos instrumentos de fiscalização sanitária que permite aos inspetores 
+da GVS verificar as condições sanitárias, de boas práticas de fabricação e da 
+conformidade da legislação sanitária de um estabelecimento fabril.  
+ 
+2. OBJETIVO  
+Orientar a conduç ão de inspeção sanitária por meio do estabelecimento de diretrizes 
+para:  
+• Composição e postura da equipe inspetora;  
+• Planejamento da inspeção;  
+• Condução da inspeção;  
+• Elaboração do relatório de inspeção;  
+• Revisão do relatório de inspeção por par técnico;  
+• Entrega do relatório.  
+ 
+3. ABRANGÊNCIA  
+Integrantes da GVS responsáveis por atividades de inspeção em estabelecimentos 
+fabricantes de medicamentos, insumos farmacêuticos, produtos para saúde, produtos 
+de higiene pessoal, cosméticos, perfumes e sanea ntes, Importadora, Distribuidora, 
+Armazenadora e/ou Transportadora de Produtos Sujeitos à Vigilância Sanitária.  
+ 
+4. REFERÊNCIAS  
+• EUROPEAN MEDICINES AGENCY, Quality Systems Framework for GMP 
+Inspectorates. Londres, ano 2007;   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+2/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+• HEALTH CANADA, Compliance and Enforcement Policy (POL -001),  Canada, Ano 
+2005;  
+• Lei nº 6.360/1976. Dispõe sobre a vigilância sanitária a que ficam sujeitos os 
+medicamentos, as drogas, os insumos farmacêuticos e correlatos, cosméticos, 
+saneantes e outros produtos, e dá outr as providências;  
+• Lei nº 6.437/1977. Configura infrações à legislação sanitária federal, estabelece as 
+sanções respectivas e dá outras providências;  
+• NBR ISO 19011 – Diretrizes para auditoria de sistemas de gestão - Ano 2018;  
+• Organização Mundial da Saúde – Provisional guidelines on the inspection of 
+pharmaceutical manufactures in: WHO Expert Committee on Specifications for 
+Pharmaceutical Preparations. Thirty -second report. Geneva, World Health Organization, 
+1992, Annex 2 (WHO Technical Report Series, No.823) , Ano 1992;  
+• Organização Mundial da Saúde – WHO Technical Report Series, nº.902, Annex 8, 
+Thirty -sixth report. Geneva, World Health Organization , Ano 2002;  
+• Organização Mundial da Saúde, Quality Assurance of Pharmaceuticals. A 
+compendium of guidelines and rel ated materials. Good manufacturing practices and 
+inspection , Volume 2, 2ª edição, Genebra, 2007. Disponível em: 
+http://www.who.int/medicine s/areas/quality_safety/quality_assurance/QualityAssurance
+PharmVol2.pdf , Ano 2007;  
+• Pharmaceutical Inspection Co -Operation Scheme, PI002 -3 -Recommendation on 
+Quality System Requirements For Pharmaceutical Inspectorates . Ano 2007;  
+• POP -O-SNVS -001– Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos, versão vigente;  
+• POP -O-SNVS -003 – Fluxo das Informações de Vigilância Sanitária Relacionadas 
+aos Fabricantes, Distribuidores e Importadores de Produt os Para Saúde, Medidas 
+Administrativas e Acompanhamento de Ações, versão vigente;   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+3/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+• POP -O-SNVS -014 – Categorização de não conformidades, classificação de 
+estabelecimentos quanto ao cumprimento das boas práticas e determinação do risco 
+regulatório, versão vigente;  
+• POP -O-SNVS -015 – Planejamento de Inspeções para Verificação das Boas Práticas 
+de Fabricação de Medicamentos e Insumos Farmacêuticos com Base no Risco 
+Sanitário Associado, versão vigente;  
+• POP -O-SNVS -016 – Categorização de Não Co nformidades e Classificação de 
+Estabelecimentos Fabricantes de Produtos para Saúde, quanto ao cumprimento das 
+Boas Práticas e Determinação do Risco Regulatório –Versão vigente;  
+• POP -O-SNVS -017 – Planejamento de Inspeções Baseadas no Risco, versão 
+vigente;  
+• POP-O-SNVS -023 – Fluxo das Informações de Vigilância Sanitária Relacionadas 
+aos Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações, versão vigente;  
+• POP -O-SNVS -024 – Elaboração  de Relatório de Inspeção em Empresas 
+Fabricantes de Produtos de Higiene Pessoal, Cosméticos, Perfumes e Saneantes;  
+• POP -O-GVS -CFMPS -001 – Elaboração de Relatório de Inspeção em Fabricantes de 
+Medicamentos e Insumos Farmacêuticos, versão vigente;  
+• POP -O-GVS -CFMPS – 010 – Categorização de não conformidades, classificação de 
+estabelecimentos quanto ao cumprimento das boas práticas e determinação do risco 
+regulatório;  
+• POP -O-GVSPSS -CFMPS -011 – Planejamento de Inspeções para Verificação das 
+Boas Práticas de Fabric ação de Medicamentos e Insumos Farmacêuticos com Base no 
+Risco Sanitário, versão vigente;  
+• POP -O-GVS -CFMPS -012 – Fluxo das Informações de Vigilância Sanitária 
+Relacionados aos Fabricantes Distribuidores, e Importadores de Medicamentos e 
+Insumos Farmacêutico s, Medidas Administrativas e Acompanhamento de Ações, 
+versão vigente;   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+4/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+• POP -O-GVS -CFMPS -013 – Fluxo das Informações de Vigilância Sanitária 
+Relacionados aos Fabricantes Distribuidores, e Importadores de Produtos Para Saúde, 
+Medidas Administrativas e Acompanh amento de Ações, versão vigente;  
+• POP -O-GVS -CFMPS – 014 – Elaboração de Relatório de Inspeção em Fabricantes, 
+Importadoras, Distribuidoras e Armazenadoras de Produtos para Saúde, versão 
+vigente;  
+• POP -O-GVS -CFMPS -015 – Categorização de não conformidades e cla ssificação de 
+estabelecimentos fabricantes de produtos para saúde quanto ao cumprimento das boas 
+práticas e determinação do risco regulatório, versão vigente;  
+• POP -O-GVS -CFMPS -016 – Planejamento de Inspeções para Verificação das Boas 
+Práticas de Fabricação  de Produtos para a Saúde com Base no Risco Sanitário 
+Associado;  
+• POP -O-GVSPSS -006 – Elaboração de Relatório de Inspeção de Importadora, 
+Distribuidora, Armazenadora e/ou Transportadora de produtos sujeitos a Vigilância 
+Sanitária, versão vigente;  
+• POP -O-GVSP SS-CMIFCS -001 – Elaboração de Relatório de Inspeção em 
+Empresas Fabricantes de Cosméticos e Saneantes, versão vigente.  
+ 
+5. DEFINIÇÕES  
+Para efeito deste procedimento aplicam -se as seguintes definições:  
+• Ajuda de Memória (Aide -Memoire):  Documento de ajuda de memória elaborado 
+pelo Pharmaceutical InspectionCo -operation Scheme  (PIC/s) sobre temas específicos, 
+traduzido para o português, que auxilia o inspetor no preparo e durante a inspeção de 
+medicamentos e insumos para saúde;  
+Atuação como Observador: servidor do SNVS que atende aos critérios de 
+qualificação e treinamento teórico, que atua apenas observando a equipe inspetora de 
+forma a familiarizar -se com o processo de inspeção;   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+5/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Boas Práticas : abrange um conjunto de medidas que  devem ser adotadas a fim de 
+garantir a qualidade sanitária e a conformidade dos produtos com regulamentos 
+técnicos;  
+Inspeção : verificação do cumprimento das boas práticas em estabelecimentos de 
+produtos sujeitos à Vigilância Sanitária;  
+Inspeção Investigat iva: ação realizada com foco na avaliação de uma ou mais 
+queixas técnicas recebidas, com objetivo de obter indícios ou provas que confirmem ou 
+descartem suspeitas de irregularidades de produtos, de modo a embasar a adoção de 
+medidas sanitárias cabíveis;  
+Inspeção Remota:  inspeção realizada de forma não presencial por parte da equipe 
+inspetora, ou por toda equipe inspetora, em estabelecimentos sujeitos à fiscalização 
+sanitária. Esta inspeção pode ser conjunta com diferentes entes da vigilância sanitária 
+ou re alizada somente por um dos entes. A participação remota pode envolver a 
+participação nas reuniões com a empresa, análise de documentos, visita virtual às 
+dependências da empresa, bem como a elaboração de forma conjunta do relatório de 
+inspeção;  
+Inspetor: classificação dada ao servidor do GVS/CFMPS que atende aos critérios de 
+qualificação e capacitação (treinamento teórico e treinamento prático) definidas no 
+PROG -GVS -001, versão vigente (aplicável a medicamentos, insumos farmacêuticos e 
+produtos para a saúde ); 
+Inspetor em Treinamento: classificação dada ao servidor da GVS/CFMPS que atende 
+aos critérios de qualificação e treinamento teórico definidas no PROG -GVS -001, 
+podendo atuar como observador ou participar ativamente da inspeção, conforme 
+critérios definid os no PROG -GVS -001, versão vigente (aplicável a medicamentos e 
+insumos farmacêuticos e produtos para a saúde);  
+Inspetor em Treinamento Pré -Existente:  servidor da GVS/CFMPS que atendia aos 
+critérios de qualificação e capacitação, definidas na revisão 03 do PROG -GVS -001, 
+quando da vigência da revisão 04, entretanto, não realizou minimamente o número de  
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+6/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+inspeções no biênio de 2017 e 2018 definidas no quadro 7, do PROG -GVS -001 
+(aplicável a medicamentos e insumos farmacêuticos e produtos para a saúde);  
+Inspetor Líder: inspetor designado conforme item 6.2.1.2.3, do  PROG -GVS -001, 
+versão vigente, com competências definidas neste procedimento (aplicável a 
+medicamentos e insumos farmacêuticos ativos e produtos para a saúde);  
+Par Técnico: profissional que não participo u da inspeção e que possui nível de 
+qualificação, capacitação e experiência equivalente ao (s) inspetor (es) que originou 
+(aram) o relatório de inspeção e que atenda às diretrizes do PROG -GVS -001, versão 
+vigente. É aceitável que o par técnico seja um inspe tor em treinamento desde que 
+possua pelo menos dois anos de experiência na realização de inspeções;  
+Revisor: profissional que não participou da inspeção e que possui nível de 
+qualificação, capacitação e experiência equivalente ao (s) inspetor (es) que orig inou 
+(aram) o relatório de inspeção.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• Anvisa: Agência Nacional de Vigilância Sanitária;  
+• BPF:  Boas Práticas de Fabricação;  
+• CBPF: Certificado de Boas Práticas de Fabricação;  
+• CTO: Condição Técnico Operacional;  
+• BPDA:  Boas Práticas de Distribuição e Armazenagem;  
+• POP: Procedimento Operacional Padrão;  
+• RI: Relatório de Inspeção;  
+• Visas: Vigilâncias Sanitárias Estaduais, Municipais e do Distrito Federal;  
+• SNVS: Sistema Nacional de Vigilância Sanitária;  
+• Sei!: Sistema Eletrôni co de Informação;  
+• GVS: Gerência de Vigilância Sanitária;  
+• CFMPS: Coordenação de Fiscalização e Monitoramento de Medicamentos e 
+Produtos para Saúde;   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+7/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+• CFMCS: Coordenação de Fiscalização e Monitoramento de Cosméticos e 
+Saneantes.  
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade da Gerência de 
+Vigilância Sanitária (GVS),  da Coordenação de Fiscalização e Monitoramento de 
+Medicamentos e Produtos para Saúde (CFMPS) e da Coordenação de Fiscalização e 
+Monito ramento de Cosméticos e Saneantes (CFMCS).  
+ 
+8. PRINCIPAIS PASSOS  
+8.1. Composição e Postura da Equipe Inspetora  
+8.1.1. Composição  
+Para inspeção de estabelecimentos fabricantes de produtos de higiene pessoal, 
+cosméticos, perfumes e saneantes e para importado ra, distribuidora, armazenadora 
+e/ou transportadora de produtos sujeitos à vigilância sanitária , a equipe inspeto ra deve 
+ser constituída por, no mínimo, dois inspetores.  
+Para inspeção de estabelecimentos fabricantes de produtos para saúde, a equipe 
+inspeto ra deve ser constituída por, no mínimo, dois inspetores, que devem atender às 
+diretrizes de qualificação e capacitação definidas no PROG -GVS -001, versão vigente.  
+Para estabelecimentos fabricantes de medicamentos e insumos farmacêuticos, onde 
+há definição d e líder, inspetor e inspetor em treinamento, a equipe inspetora deve ser 
+composta no mínimo por:  
+a) Um inspetor líder habilitado na referida modalidade e um “inspetor” ou “inspetor em 
+treinamento”;  
+b) Um inspetor líder e um “inspetor” habilitado na referid a modalidade.  
+Ressalta -se que o inspetor líder, nas inspeções de medicamentos deve ser “inspetor” 
+em, pelo menos, uma modalidade de inspeção prevista no PROG -GVS -001, versão 
+vigente (exceto Modalidade G – Produtos para Saúde), mas não necessariamente na 
+modalidade, alvo de inspeção.   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+8/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Na ausência imprevista de um dos integrantes da equipe ou qualquer outro incidente 
+que venha a prejudicar a realização da inspeção, os inspetores devem contatar seus 
+superiores para definição das ações a serem tomadas.  
+A inspeçã o sanitária é dividida em etapas de (i) planejamento, (ii) condução, (iii) 
+elaboração e (iv) entrega do relatório de inspeção. Estes processos de trabalho devem 
+ser salvaguardados de parcialidade, pressão comercial, financeira ou de qualquer outra 
+natureza . 
+8.1.2. Postura  
+A postura profissional é uma das características inerentes de um inspetor. Durante a 
+inspeção, o inspetor deve evitar comentários inadequados, perguntas fora de hora ou 
+mesmo fora do contexto. A postura arrogante e prepotente é inaceitável.  
+É essencial vestir -se adequadamente e manter um bom relacionamento interpessoal 
+com a equipe de inspeção, com os representantes da empresa inspecionada e demais 
+participantes da inspeção.  
+É necessário que os inspetores demonstrem comportamento profissional d urante o 
+desempenho das atividades de inspeção. Tal comportamento profissional inclui ser:  
+• Ético: ser justo, verdadeiro, sincero, honesto e discreto;  
+• Receptivo: estar disposto a considerar ideias ou pontos de vista alternativos;  
+• Diplomático: ser sensível a o lidar com pessoas;  
+• Observador: observar ativamente o ambiente físico e as atividades;  
+• Perceptivo: estar consciente e ser capaz de entender situações;  
+• Versátil: ser capaz de prontamente se adaptar a diferentes situações;  
+• Tenaz: ser persistente focado em a lcançar objetivos;  
+• Decisivo: ser capaz de alcançar conclusões em tempo hábil com base em raciocínio 
+lógico e análise;  
+• Autoconfiante: ser capaz de agir e funcionar independentemente enquanto interage 
+eficazmente com os outros;   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+9/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+• Capaz de Agir com Firmeza: ser  capaz de atuar responsavelmente e eticamente, 
+mesmo que estas ações possam não ser sempre populares e possam algumas 
+vezes resultar em desacordo ou confrontação;  
+• Aberto a Melhorias: ser disposto a aprender com situações;  
+• Culturalmente sensível: ser observ ador e respeitoso com a cultura do inspecionado;  
+• Colaborativo: interagir eficazmente com os outros, incluindo os membros da equipe 
+de inspeção e o pessoal do inspecionado.  
+Em inspeção com participação de mais de um ente do SNVS, a comunicação entre os 
+inspetores deve fluir claramente e todos os pontos devem ser discutidos em conjunto e 
+de forma reservada. As ações a serem adotadas por cada ente, devem ficar claras ao 
+término da inspeção.  
+8.1.1 . Competência  
+O inspetor líder deve ter as seguintes competências : 
+a) Planejar a inspeção, atribuindo, mediante supervisão, tarefas pertinentes ao 
+planejamento e realização da própria inspeção, de acordo com a competência 
+específica dos membros individuais da equipe inspetora;  
+b) Discutir questões estratégicas com a emp resa inspecionada para que se avaliem 
+riscos e oportunidades;  
+c) Promover o relacionamento de trabalho colaborativo entre os membros da equipe 
+inspetora;  
+d) Gerenciar o processo de inspeção, incluindo:  
+• Fazer uso eficaz dos recursos durante a inspeção;  
+• Gerenciar a incerteza de alcançar objetivos de inspeção;  
+• Proteger a saúde e segurança dos membros da equipe de auditoria durante a 
+auditoria, incluindo assegurar conformidade dos inspetores com os arranjos pertinentes 
+de saúde e segurança;  
+• Orient ar os membros da equipe inspetora;  
+• Fornecer direção e orientação para inspetores em treinamento;   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+10/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+• Prevenir e resolver conflitos e problemas que possam ocorrer durante a inspeção, 
+incluindo aqueles na equipe inspetora, se necessário.  
+e) Representar a equipe inspetora nas comunicações com as pessoas que gerenciam 
+as inspeções, empresas inspecionadas, incluindo as empresas solicitantes das 
+inspeções;  
+f) Liderar a equipe inspetora para alcançar as conclusões da inspeção;  
+g) Gerenciar a preparação do relatório de  inspeção, considerando as contribuições dos 
+demais membros da equipe.  
+É esperado que o líder da equipe inspetora, atribua responsabilidade a cada membro 
+da equipe, inclusive inspetores em treinamento, para inspecionar processos, 
+atividades, funções ou loc ais específicos e, conforme apropriado, autoridade para 
+tomar decisão. Para as atribuições de responsabilidades e funções entre os inspetores, 
+deve ser levado em conta: imparcialidade, objetividade e competência dos inspetores, 
+além do uso eficaz dos recur sos. 
+8.2. Planejamento da Inspeção  
+O planejamento da inspeção deve incluir:  
+• Verificação da situação dos requerimentos legais do fabricante, tais como: licença, 
+autorização de funcionamento e regularização dos produtos;  
+• Verificação do foco da inspeção suger ido na inspeção anterior, conforme “parte F do 
+Anexo III – Determinação do escopo e duração recomendados para a próxima 
+inspeção” dos procedimentos POP -O-SNVS -015/ POP -O-GVSPSS -CFMPS -011 
+(Planejamento de Inspeções para Verificação das Boas Práticas de Fabr icação de 
+Medicamentos e Insumos Farmacêuticos com Base no Risco Sanitário, versão vigente)   
+e POP -O-SNVS -017 / POP -O-GVSPSS -CFMPS -016 (Planejamento de Inspeções para 
+Verificação das Boas Práticas de Fabricação de Produtos para a Saúde com Base no 
+Risco Sa nitário Associado, versão vigente), quando couber . 
+• Verificação do histórico das inspeções anteriores;  
+• Verificação das notificações no Notivisa (Anexo VIII);   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+11/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+• Verificação de ações de campo (recolhimentos), Ações de Fiscalização (RE de 
+medidas preventivas e c autelares) e outros dados de pós -comercialização.  
+Deve ser realizado um levantamento de conhecimentos específicos a respeito do 
+produto, do processo produtivo e da tecnologia empregada nas etapas de produção, 
+armazenagem e distribuição.  
+Em casos de inspeçã o investigativa, o planejamento deve ser adequado aos tópicos 
+que demandaram a inspeção.  
+Antecipadamente, a equipe inspetora pode solicitar documentos para a preparação da 
+inspeção, tais como o arquivo mestre da planta e/ou procedimentos.  
+A equipe inspetora pode utilizar os anexos referentes aos respectivos “Modelo de 
+Registro de Planejamento de Inspeção”, para registro  do processo de planejamento da 
+inspeção, arquivando -o de forma apropriada. O planejamento deve levar em conta o 
+prazo conc edido para a realização da inspeção, considerando o número de linhas, 
+produtos, tamanho da empresa, entre outros.  
+8.2.1. Agenda de Inspeção  
+Com base as informações obtidas, a equipe inspetora deve elaborar uma agenda de 
+inspeção para a condução da inspeção  com todas as etapas, fluxos e procedimentos 
+que serão verificados durante a inspeção. Ela deve indicar as datas e os horários de 
+início e término das atividades com os devidos intervalos e respeitando o período de 
+funcionamento da empresa.  
+A agenda é um r ecurso de orientação para a programação da inspeção, podendo ser 
+elaborada com base nos modelos constantes nos Anexos II, III, IV, V, VI e IX,  deve ser 
+enviada à empresa em até uma semana de antecedência, exceto nas inspeções inves-
+tigativas.  
+A disposição d os itens na agenda, fica a critério da equipe inspetora, uma vez que a 
+organização está sujeita a variáveis como o tempo, objetivo da inspeção, organização 
+da empresa, entre outros.   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+12/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+8.3. Condução da Inspeção  
+A reunião inicial deve ser realizada com a empre sa para apresentar da equipe 
+inspetora,  o motivo da inspeção, a programação do trabalho e outras informações 
+pertinentes.  
+O Responsável Técnico deve ser requisitado para acompanhamento da inspeção, mas 
+sua presença não é imprescindível.  
+A inspeção deve oco rrer descrevendo todos os possíveis riscos associados às etapas 
+de armazenamento, produção, embalagem, controle de qualidade e outras, conforme 
+exigido nos requerimentos de BPF e outras legislações sanitárias. Recomenda -se que 
+a inspeção siga o fluxo dos p rocessos sob avaliação, verificando os critérios e toda 
+documentação conforme consta nas normas vigentes.  
+Para medicamentos e insumos farmacêuticos, recomenda -se o uso das ajudas de 
+memória, aprovados pelo PIC/s, disponíveis no Sistema Ava Visa.  
+No decorre r da inspeção, a agenda planejada pode ser alterada conforme a 
+necessidade, dinâmica e fatos novos que ocorram. Por exemplo, ao notar 
+compartilhamento de áreas de produção com substâncias altamente 
+potentes/sensibilizantes, a equipe pode flexibilizar a age nda e dedicando tempo extra 
+para a avaliação do tema.  
+Reuniões diárias com a empresa devem ser realizadas no intuito de informar as Ncs 
+encontradas e para que a empresa esteja ciente do andamento da inspeção. A equipe 
+inspetora pode dar comunicar uma NC à empresa em dia posterior, caso seja 
+necessária discussão e avaliação prévia entre os inspetores antes da comunicação. 
+Estas situações devem ser informadas à empresa tão logo a equipe inspetora tenha 
+concluído a situação como uma NC.  
+Deve ser realizada reun ião final com a empresa informando sobre a entrega do 
+relatório de inspeção, deve ser relatado o conjunto das NC encontradas e, caso a 
+equipe julgar pertinente, podem ser relatadas as observações e recomendações, bem 
+como, os possíveis resultados de classi ficação da empresa.   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+13/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Para inspeções de fabricantes de medicamentos e insumos farmacêuticos, os 
+mecanismos de comunicação formal relacionada a NC detectadas devem seguir o 
+disposto no POP -SNVS -001 / POP -O-GVS -CFMPS -001, Elaboração de Relatório de 
+Inspeção em  Fabricantes de Medicamentos e Insumos Farmacêuticos, versão vigente, 
+no item “Da comunicação das não conformidades”.  
+Para inspeções de fabricantes de produtos de higiene pessoal, cosméticos, perfumes e 
+saneantes, os mecanismos de comunicação formal relaci onada a NC detectadas 
+devem seguir o disposto no  POP -O-GVSPSS -CMIFCS -001 – Elaboração de Relatório 
+de Inspeção em Empresas Fabricantes de Cosméticos e Saneantes, versão vigente.  
+Para inspeções de  Importadora, Distribuidora, Armazenadora e/ou Transportadora de 
+Produtos Sujeitos à Vigilância Sanitária, os mecanismos de comunicação formal relaci-
+onada a NC detectadas devem seguir o disposto no POP -O-GVSPSS -006- Elaboração 
+de Relatório de Inspeção de I mportadora, Distribuidora, Armazenadora e/ou Transpor-
+tadora de Produtos Sujeitos à Vigilância Sanitária, versão vigente, item “Descrevendo 
+uma Não Conformidade”.  
+Entretanto, a correta condução da inspeção exige que um resumo das não 
+conformidades encontrad as seja minimamente apresentado, verbalmente, à empresa 
+no último dia da inspeção, para que a empresa tenha possibilidade de compreender o   
+contexto das não conformidades e dirimir quaisquer dúvidas com a equipe inspetora.  
+ 
+8.4. Elaboração do Relatório de  Inspeção  
+Todas as informações verificadas durante a inspeção devem ser descritas de forma 
+clara e objetiva no relatório, conforme procedimentos específicos de elaboração de 
+relatório de inspeção, harmonizados em âmbito tripartite.  
+As não conformidades dev em ser descritas conforme procedimentos de categorização 
+de não conformidades vigentes na GVS.  
+Para medicamentos e insumos farmacêuticos e produtos para Saúde, o relatório deve 
+conter a avaliação conclusiva do plano de ação apresentado pela empresa, caso 
+aplicável.   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+14/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Os relatórios de inspeções serão tramitados e assinados na forma eletrônica e entregue a 
+empresa também, na forma eletrônica. A empresa assina o relatório de inspeção 
+digitalmente e devolve as coordenações para arquivamento. A assinatura da empr esa 
+pode ser física e digitalizada no relatório de Inspeção.  
+Para cosméticos e saneantes as assinaturas do relatório de inspeção podem ser na forma 
+eletrônica ou manual, bem como a assinatura de recebimento da empresa.  
+As Coordenações organizam e arquiva o dossiê de inspeção na forma eletrônica 
+(digitalizados) e arquivam em pastas específicas, onde consta os seguintes documentos:  
+• Relatórios de Inspeção de fabricantes de medicamentos e insumos farmacêuticos e 
+produtos para Saúde, devidamente assinad o e anexos, se houver;  
+• Convocação da Equipe Inspetora;  
+• E-mail de comunicação da inspeção à empresa, exceto cosméticos e saneantes;  
+• Agenda de Inspeção;  
+• Termos Fiscais emitidos;  
+• Cronograma de adequação, quando for o caso.  
+ 
+8.5. Comunicação a Empresa  
+A legislação/regulamentação que será utilizada na inspeção e deve ser informada para 
+a empresa no momento da comunicação da inspeção, via e -mail, quando couber.  
+ 
+Exemplo 1:  Modelo de e-mail para fabricantes de medicamentos/ insumos 
+farmacêuticos:  
+“Em atendim ento ao cronograma de inspeção, informamos a empresa XX, que a 
+inspeção para fins de verificação de Boas práticas de Fabricação, na linha XX, ocorrerá 
+no período __ / __ /____ a __ / __ /____, sendo imprescindível que toda a 
+documentação pertinente esteja disponível, conforme RDC 658/2022 e suas Instruções 
+Normativas e outras legislações pertinentes.”  
+ 
+  
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+15/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Exemplo 2:  Modelo de e-mail para produtos para saúde:  
+“Em atendimento ao cronograma de inspeção, informamos a empresa XX, que a 
+inspeção para fins de verifi cação de Boas práticas de Fabricação, na linha XX, ocorrerá 
+no período __ / __ /____ a __ / __ /____, sendo imprescindível que toda a 
+documentação pertinente esteja disponível, conforme RDC 665/2022 e outras 
+legislações pertinentes.”  
+ 
+Exemplo 3: Inspeção Sanitária para Importadoras, Distribuidoras, Armazenadoras e/ou 
+Transportadoras:  
+“Em atendimento ao cronograma de inspeção, informamos a empresa XX, que a 
+inspeção para fins de verificação de Boas práticas de Distribuição Armazenamento e 
+Transporte, ocorrerá no período __ / __ /____ a __ / __ /____, sendo imprescindível 
+que toda a documentação pertinente esteja disponível, conforme RDC e outras 
+legislações pertinentes.”  
+ 
+Exemplo 4:  Modelo de e-mail para Inspeção Remota  
+“Em atendimento ao  cronograma de inspeção, informamos a empresa XX, que a 
+inspeção para fins de verificação de Boas práticas de Fabricação, na linha XX, ocorrerá 
+no período __ / __ /____ a __ / __ /____, sendo imprescindível que toda a 
+documentação pertinente esteja disponí vel, conforme RDC e outras legislações 
+pertinentes.”  
+“A inspeção remota ocorrerá da seguinte forma: A equipe de inspeção solicitará por 
+meio de e -mail as documentações necessárias para a inspeção. Com esta informação 
+a empresa deverá enviar virtualmente o s documentos solicitados, os documentos que 
+possuem assinatura deverão ser enviados assinados e datados pelos responsáveis, 
+para o e -mail da coordenação de fiscalização ou de outra forma virtual que a empresa 
+ache mais fácil. Após o envio da documentação, a equipe irá analisá -la e qualquer 
+dúvida ou necessidade de novos documentos será comunicado à empresa por e -mail 
+para que a mesma providencie os esclarecimentos. Esta forma de inspeção é  
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+16/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+necessá ria devido ao cenário pandêmico que estamos vivendo no momento, para a 
+segurança tanto da equipe de inspeção  quanto a equipe que será inspecionada”.  
+ 
+8.6. Revisão do Relatório de Inspeção por Par Técnico/ Revisor  
+Os relatórios de inspeções elaborados pelas  Coordenações da GVS, antes de sua 
+entrega às empresas inspecionadas, devem ser submetidos a uma revisão.  
+Os relatórios da CFMPS serão submetidos a revisão por par técnico e os relatórios da 
+CFMCS e outras coordenações serão submetidos a uma revisão técnic a, realizada por 
+um inspetor que não participou da inspeção.  
+A revisão do par técnico/ revisor compreende a verificação dos seguintes aspectos:  
+• Conformidade do conteúdo e formato do relatório com os procedimentos 
+harmonizados e internalizados de elaboraçã o dos relatórios de inspeção;  
+• Descrição das não conformidades por meio da citação do artigo descumprido e da(s) 
+respectiva(s) evidência(s) associada(s);  
+• Categorização das não conformidades identificadas de acordo com as diretrizes dos 
+procedimentos vigentes na GVS, quando couber;  
+• Avaliação das ações adotadas pelo estabelecimento, se elas são suficientes para 
+mitigar o risco das não conformidades à saúde da população;  
+• Avaliações da classificação adotada pela equipe inspetora, se está em concordância 
+com o procedimento vigente na GVS;  
+• Avaliação da correta instrução dos dados do relatório de inspeção que serão  
+utilizados para determinação do índice de risco do estabelecimento, conforme 
+procedimentos vigentes na GVS, quando for o caso.  
+Quais quer oportunidades de melhoria encontradas pelo par técnico/revisor devem ser 
+compartilhadas com a equipe inspetora e comunicadas de acordo com os trâmites 
+estabelecidos na GVS para o alcance da principal finalidade da revisão por par técnico/ 
+revisor. O desenvolvimento profissional dos inspetores envolvidos e a harmonização 
+dos relatórios emitidos, deve ser o foco desta medida.   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+17/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Salvo por descumprimento de procedimentos, por categorizações equivocadas de não 
+conformidades e/ou por problemas de ordem técnica  comprovada, a conclusão do 
+relatório será decisiva para a liberação dos documentos sanitários cabíveis. Após a 
+revisão pelo par técnico/revisor, se não houver consenso entre o revisor e a equipe de 
+inspeção, pode ser  realizada uma reunião entre a gestão e  a equipe inspetora com a 
+finalidade de intermediação e conclusão do relatório.  
+A GVS instituirá mecanismos para compilar estes dados para a identificação de 
+tendências.  
+Quando a inspeção for conjunta entre estado e ANVISA, a revisão por par 
+técnico/reviso r será realizada pelo estado, excetuando -se os casos em que o estado 
+não possua a competência delegada para a realização da inspeção, conforme IN 
+nº32/2019, alterada pela IN n°118/ 2022. Para  insumos farmacêuticos ativos, incluindo 
+biológicos, a revisão por  par técnico se dará pela ANVISA.  
+Para inspeções conjuntas entre estado e município, a responsabilidade pela revisão 
+por par técnico/ revisor, deve ser acordada caso a caso, levando em consideração a 
+qualificação, capacitação e experiência requerida para o par técnico/revisor.  
+Deve ser realizada comunicação adequada entre o par técnico/revisor e os inspetores 
+para correção dos itens apontados pelos revisores.  
+O prazo para revisão pelo par técnico/revisor, consolidação pela equipe e notificaç ão 
+do término à empresa é de 10 dias úteis a partir da data de entrega do relatório para o 
+par técnico/ revisor.  
+ 
+8.6. Entrega do Relatório  
+O relatório deve ser entregue à empresa, somente após a revisão do par 
+técnico/revisor, conforme prazos estabelecid os nos procedimentos específicos vigentes 
+na GVS. O recebimento do relatório deve ser registrado.  
+Para as inspeções com participação de mais de um ente do SNVS, cada ente 
+participante deverá receber uma via do relatório.   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+18/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Assim que finalizado e entregue à e mpresa,  o relatório de inspeção deve  seguir 
+procedimentos específicos da GVS para fluxo das informações de Visa relacionadas 
+aos fabricantes de medicamentos, insumos farmacêuticos, produtos para saúde, 
+produtos de higiene pessoal, cosméticos, perfumes e s aneantes.  
+O fiscal sanitário poderá a qualquer momento emitir documentos fiscais (Termos de 
+Notificação -TN e Intimação -TI, Auto de Infração -AI, Auto de Imposição de Penalidade -
+AIP), pertinentes as Não Conformidades – NC’s detectadas durante a inspeção, ou  na 
+entrega do relatório final de inspeção. O início do Processo Administrativo Sanitário -
+PAS, se dá com a lavratura do Auto de Infração pela equipe fiscal.  
+Após a ciência do autuado no documento fiscal, o mesmo é encaminhado a 
+Coordenação de Processo Adm inistrativo Sanitário da Suvisa, o qual é inserido no 
+Sinavisa/SEI -Sistema Eletrônico de Informação e recebe um número de processo.  
+ 
+9. ANEXOS  
+Anexo I: Modelo de Agenda para Inspeções em Fabricantes de Medicamentos 
+(Consulta).  
+Anexo II: Modelo de Agenda para Inspeções em Fabricantes de Medicamentos.  
+Anexo III: Modelo de Agenda para Inspeções em Fabricantes de Produtos para a 
+Saúde.  
+Anexo IV: Modelo de Agenda para Inspeções em Fabricantes de Insumos 
+Farmacêuticos.  
+Anexo V: Modelo de Registro de Plan ejamento de Inspeção para Empresas 
+Fabricantes de Medicamentos e Insumos Farmacêuticos.  
+Anexo VI: Modelo de Agenda para Inspeções em Fabricantes de Produtos de Higiene 
+Pessoal, Cosméticos, Perfumes e Saneantes.  
+Anexo VII – Modelo de Registro de Planejament o de Inspeção para Empresas 
+Fabricantes de Produtos para Saúde.  
+Anexo VIII: Orientações para o Gerenciamento do Notivisa  (Medicamentos , Produtos  
+para Saúde e Cosméticos e Saneantes).   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+19/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Anexo IX: Modelo de Agenda para inspeções em Distribuidoras, Importadoras  e 
+Transportadoras de Produtos sujeitos a Vigilância Sanitária.  
+Anexo X: Instruções para Condução de Inspeção Remota.  
+ 
+10. HISTÓRICO DE REVISÃO  
+Nº da 
+Revisão  Item Alterações  
+0 N/A Emissão Inicial.  
+1 N/A Inclusão de Insumos Farmacêuticos e Produtos para 
+Saúde.  
+Revisão geral do procedimento.  
+2 2 Alteração do objetivo, incluindo o estabelecimento de 
+diretrizes para diferentes atividades como meio de se 
+atingir o objetivo.  
+3 Inclusão do nome de cada categoria de produto.  
+5 Inclusão da definição de par técnico.  
+8.2 Inclusão de diretrizes quanto ao planejamento da inspeção 
+em consonância com os procedimentos de planejamento 
+com base no risco sanitário.  
+8.3/ 8.4  Inclusão de registro e instrução processual dos documentos 
+e exclusão da r ealização de reunião prévia.  
+8.5 Adequação das diretrizes de descrição de não 
+conformidades aos procedimentos vigentes no sistema.  
+Inclusão de diretrizes quanto à revisão dos relatórios de 
+inspeção por par técnico.  
+Deslocamento do item 8.5 para 8.6. 
+3 N/A Formatação de texto.  
+4 4 Atualização das Referências.   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+20/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+8.1 Inclusão da figura do inspetor líder e do observador.  
+8.3 Gerenciamento da agenda de inspeção, inclusão da etapa 
+de entrega do formulário de comunicação de não 
+conformidades e estabelecimento de prazos para resposta.  
+8.4 Estabelecimento do prazo de entrega do relatório.  
+8.5 Revisão por par técnico e entrega de relatório.  
+05 7 Inclusão de Nota 1  
+6 2 Alteração do objetivo, incluindo o estabelecimento de 
+diretrizes para diferentes atividades como meio de se atingir 
+o objetivo.  
+3 Inclusão do nome de cada categoria de produto.  
+5 Inclusão da definição de par técnico.  
+8.2 Inclusão de diretrizes quanto ao planejamento da inspeção 
+em consonância com os procedimentos de planejamento 
+com base no risco sanitário.  
+Inclusão de registro e instrução processual dos documentos 
+e exclusão da realização de reunião prévia.  
+8.3 e 8.4  Adequação das diretrizes de descrição de não 
+conformidades aos procedimentos vigentes no sistema e 
+diretrizes de impressão do relatório de inspeção.  
+ Inclusão de diretrizes quanto à revisão dos relatórios de 
+inspeção por par técnico.  
+Criação de novo item 8.5 e deslocamento do item 8.5 para 
+8.6 
+8.6 Alteração do prazo de entrega do relatório de inspeção, 
+inserção do envio pelo Sistema CANAIS dos termos fiscais 
+emitidos.  
+7 8.4 Alteração do endereço eletrônico de arquivo dos relatórios  
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+21/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+de inspeção, com inclusão da avaliação de risco.  
+Inclusão de Nota  
+8.5 
+ 
+ 
+11 Inclusão do texto constando o fluxo de revisão do relatório 
+de inspeção por “Par Técnico”.  
+Inclusão do anexo V.  
+8 Todas as 
+páginas  Formatação do texto, correções ortográficas e  de arquivos.  
+4 Atualização das referências.  
+Todas as 
+páginas  Atualização de Símbolos e Abreviaturas.  
+8.2 Alteração do texto com inclusão do “informe prévio” e” 
+inspetor líder”.  
+8.4 Atualização do endereço eletrônico de arquivo dos 
+relatórios de inspeção e atualização do arquivo “Dossiês de 
+Inspeção”.  
+11 Inclusão de anexo VI: “Checklist” para montagem do 
+“dossiê de inspeção” e atualização do anexo V.  
+9  Alteração da codificação da Gerência - GVSP, para GVS, 
+por mudança da estrutura organizacional da SUVISA e 
+junção das Gerências Vigilância Sanitária de Produtos -
+GVSP e Gerência de Vigilância Sanitária de Serviços de 
+Saúde – GVSSS e união da Coordenação de Fiscalização 
+de Medicamentos -CFM e Coordenação de Fiscalização de 
+Produtos para Saúde -CFPS formando a Coordenação de 
+Monitoramento, Investigação, Fiscalização de 
+medicamentos e Produtos para Saúde -CMIFMPS.  
+10 
+ 5 Inclusão da definição de Ajuda de Memória.  
+8.2 Incluídas instruções para verificação das notificações do  
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+22/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+ 
+ 
+ Notivisa na preparação da Inspeção.  
+8.3 Inclusão da recomendação de consulta às ajudas de 
+memória.  
+Anexo IV  Inclusão do item 4 – escopo da inspeção.  
+11 Cabeçalho  Exclusão da sigla CMIFMPS do código do procedimento, 
+devido à ampliação da abrangência do procedimento para a 
+CMIFCS.  
+1 Introdução: incluída a referência às inspeções remotas.  
+3 Abrangência: ampliação para produtos de higiene pessoal, 
+cosméticos, perfumes e saneantes.  
+4 Referências: inclusão da referência ao POP -O-SNVS -024 
+(relatório de cosméticos e saneantes).  
+5 Incluídas as definições de Inspeção Investigativa e 
+Inspeção Remota.  
+6 Incluída a sigla: CMIFCS: Coordenação de Monitoramento, 
+Investigação e Fiscalização de Cosméticos e Saneantes.  
+7 Responsabilidades: incluída a atividade de fiscalização da 
+CMIFCS.  
+8.2 Inclusão de orientação para estabelecimentos de 
+cosméticos e saneantes . 
+8.3 Incluídas as orientações de verificação das notificações no 
+Notivisa.  
+8.4 Documentos que compõem o dossiê de inspeção da 
+CMIFCSe local de armazenamento dos arquivos.  
+Documentos que compõem o dossiê de inspeção para 
+Importadoras, Distribuidoras, Armazenadoras e/ou 
+Transportadoras.  
+Inserção do exemplo 5 Modelo de e-mail para Inspeção  
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+23/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Remota.  
+8.5 Incluídas as especificações de quais categorias de produtos 
+devem ter os relatórios revisados por par técnico, não foi 
+incluso cosméticos e saneantes nesse momento.  
+Anexo V  Incluído novo anexo com Modelo de Agenda de Inspeção 
+para Cosméticos e Saneantes  
+Anexo Vl  Incluído novo anexo com orientações para condução de 
+inspeções remotas.  
+ Anexo Vll  Avaliação da Inspeção pelo Inspe tor. 
+9 Inclusão da Nota 3,para que ao final da inspeção o inspetor 
+deve responder ao formulário  do FormSus referente a 
+Avaliação da inspeção pelo inspetor no link:  
+http://formsus.datasus.gov.br/site/formulario.php?id_aplicac
+ao=58800 . 
+12 8.3 Incluídas as orientações para a realização de breves 
+reuniões diárias com a empresa para a comunicação das 
+não conformidades encontradas.  
+Substituição das orientações sobre o preenchimento do 
+Anexo III do POP -O-GVS -001, por apenas referência ao 
+POP.  
+Anexo IV  
+ Ampliada a abrangência para Produtos para a Saúde com a 
+referência aos POP’s.  
+Anexo VII  Incluído novo anexo sobre o gerenciamento do Notivisa 
+para Medicamentos e Produtos para a Saúde.  
+Anexo VII  Excluído Formulário FormSus: Avaliação da Inspeção pelo 
+Inspetor  
+13 Todas as 
+páginas  Alteração da sigla da GVSPSS -Gerência de Vigilância 
+Sanitária de Produtos e Serviços de Saúde para GVS - 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+24/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+Gerência de Vigilância Sanitária  
+Item 8.2  Acréscimo da informação:  
+“Deve ser registrado no Planejamento da Reinspeção a 
+verificação do cumprimento de não conformidades 
+pendentes específicas apontadas no último relatório de 
+inspeção.”  
+Alteração do texto:  
+ “A equipe inspetora pode solicitar à empresa, antes ou 
+após a inspeçã o e através do Informe prévio, documentos 
+para a preparação da inspeção, tais como certificados, 
+licenças e/ou procedimentos.”  
+Para: “A equipe inspetora pode solicitar à empresa, antes da 
+inspeção e através do Informe prévio, documentos para a 
+preparação da inspeção, tais como certificados, licenças 
+e/ou procedimentos.  
+A equipe inspetora pode solicitar também, se necessário, 
+após a inspeção, que a empresa preste informações e/ou 
+apresente documentos que complementem o relatório de 
+inspeção.”  
+  
+Item 8.4.3  
+ 
+ Atualização da legislação RDC 301/2019 para RDC 
+658/2022.  
+Atualização da legislação RDC 16/2013 para RDC 
+665/2022.  
+14  
+ 
+ 
+Item 5 e 8.6  
+ 
+ 
+ 
+Anexos  Alteração de Par Técnico e prazo para entrega de  
+Relatório.  
+Inclusão da Revisão Técnica, realizada por um inspetor da 
+CFMCS.  
+Inclusão de cabeçalhos   
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -005 Revisão: 
+14 Página:
+25/25 Vigência:  
+06/2024  
+Título: Condução de Inspeção  
+ 
+ 
+ 
+11.  APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+ 
+ 
+Elaboração   
+Márcia Regina de 
+Moura Dias   
+ 
+CGQ   
+ 
+ 
+Revisão  
+  
+Aparecida Gomes 
+dos Santos Lousa  
+  
+ 
+CGQ   
+ 
+Aprovação   
+Eliane Rodrigues 
+da Cruz   
+GVS   
+ 

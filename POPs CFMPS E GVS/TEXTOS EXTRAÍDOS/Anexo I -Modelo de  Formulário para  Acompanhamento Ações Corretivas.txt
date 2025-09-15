@@ -1,0 +1,256 @@
+ 
+Anexo I - Modelo de Formulário de Ações Corretivas - Gerenciamento de Não Conformidades e 
+Ações Corretivas - POP - O-GVSPSS -009, rev.02 – AN-I-0. 
+  
+ 
+ESTADO DE GOIÁS  ANEXO I – MODELO DE FORMULÁRIO PARA 
+ACOMPANHAMENTO DE AÇÕES CORRETIVAS.  
+ 
+Identificação do Formulário: xxx-aaaa -mm-dd 
+Data de abertura: dd/mm/aaaa  
+Responsável pela abertura: (Informe neste campo o nome da pessoa 
+responsável pela abertura (preenchimento) do formulário de ações corretivas.  
+Atenção! O responsável pela abertura do formulário fica encarregado de 
+acompanhar as tratativas dadas à não conformidade, ficando também 
+responsável por manter o formulário devidamente atualizado à medida que 
+as ações previstas forem realizadas, acompanhando sua evolução até a 
+conclusão da não conformidade.)  
+Não Conformidade  
+Área responsável:  
+(Informe a área responsável pelo processo de trabalho relacionado à não 
+conformidade identificada) . 
+A não conformidade está relacionada a algum outro formulário?  
+(Caso a não conformidade não esteja relacionada a formulários de ACs 
+anteriores, assinale “Não”. Caso a não conformidade seja relacionada a 
+algum formulário de AC anterior, assinale “Sim” e informe o número do 
+formulário relacionado.)  
+ Não  Sim. Formulário nº xxx-aaaa -mm-dd 
+Tipo de Não Conformidade:  
+Comprometimento a integridade de dados  
+Descumprimento recorrente de procedimento  
+Ausência de Procedimento  
+Outras falhas sistêmicas do SGQ  
+Atrasos ou falhas recorrentes em ações administrativas  
+ 
+Anexo I - Modelo de Formulário de Ações Corretivas - Gerenciamento de Não Conformidades e 
+Ações Corretivas - POP - O-GVSPSS -009, rev.02 – AN-I-0. 
+ Descumprimento de l egislação  
+Descumprimento de metas institucionais  
+Descumprimento de acordos internacionais  
+Outros. Especifique: ________________________________________  
+Descrição da Não Conformidad e: 
+(Descreva a não conformidade de forma factual, objetiva, precisa e detalhada. Este campo 
+deve conter os fatos que justificam a abertura da ocorrência, incluindo todos os detalhes 
+relacionados à não conformidade identificada – data de constatação, situaç ão/atividade em 
+que foi identificada, documentos relacionados, processos afetados, etc.)  
+A Não Conformidade foi identificada em que contexto?  
+Auditoria Interna  
+Revisão Gerencial  
+Auditoria Externa  
+Atividades de Rotina  
+Outros. Especifique: _________ _______________________________  
+Responsável pela identificação da Não Conformidade:  _______________  
+(Informe neste campo o nome da pessoa responsável pela identificação da 
+não conformidade. No caso de não conformidades decorrentes de auditorias, 
+deve ser indicado o nome do auditor líder.)  
+ 
+Investigação e Ação Corretiva  
+ 
+Responsável designado para investigação:  _______ _________________  
+(Informe neste campo o nome da pessoa responsável pela investigação.)  
+Extensão / Relevância da não conformidade:  
+(Registre neste campo informações referentes à análise de risco e aos 
+resultados da investigação,incluindo análise de tendência, consequências, 
+áreas afetadas, etc.)  
+Causa 1  
+(Registre neste campo informações referentes à causa da não conformidade, 
+obtida como resultado da  investigação. Caso haja mais de uma causa, estas 
+devem ser registradas em campos separados .) 
+Ação Corretiva 1  
+(Registre neste campo o detalhamento da ação corretiva proposta para  
+Anexo I - Modelo de Formulário de Ações Corretivas - Gerenciamento de Não Conformidades e 
+Ações Corretivas - POP - O-GVSPSS -009, rev.02 – AN-I-0. 
+ endereçar a Causa 1 da não  conformidade. Caso haja mais de uma ação, 
+estas devem ser registradas em campos separados .) 
+Ação Corretiva 1  
+(Registre neste campo o detalhamento da ação corre tiva proposta para 
+endereçar a Causa 1 da não  conformidade. Caso haja mais de uma ação, 
+estas devem ser registradas em campos separados .) 
+Data prevista para conclusão da ação corretiva 1: dd/mm/aaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação corretiva proposta,  como alterações de datas, ou alteração da ação 
+inicialmente prevista, com as devidas justificativas .) 
+Causa 2  
+(Registre neste campo informações referentes à causa 2 da não 
+conformidade, obtida como resultado da  investigação. Caso o resultado da 
+investigação tenha apontado somente uma causa raiz, mas o plano de  ação 
+preveja a implementação de várias ações corretivas, preencha este campo 
+com a referência à causa  já registrada.  Por exemplo: “Vide Causa 1”.)  
+Ação Corretiva 2  
+(Registre neste campo informações referentes à ação corretiva 2 proposta.)  
+Responsável pela implementação da Ação Corretiva 
+2:________________  
+(Informe neste campo o nome da pessoa responsável pela implemen tação 
+da ação corretiva 2.)  
+Data prevista para conclusão da ação corretiva 2: dd/mm/aaaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação corretiva proposta,como alterações de datas, ou alteração da ação 
+inicialmente prevista, com as devidas justificativas .) 
+Causa 3  
+(Registre neste campo informações referentes à causa 3 da não 
+conformidade, obtida como resultado da  investigação. Caso o resultado da 
+investigação tenha apontado somente uma causa raiz, mas o  plano de  ação 
+preveja a implementação de várias ações corretivas, preencha este campo  
+Anexo I - Modelo de Formulário de Ações Corretivas - Gerenciamento de Não Conformidades e 
+Ações Corretivas - POP - O-GVSPSS -009, rev.02 – AN-I-0. 
+ com a referência à causa  já registrada. Por exemplo: “Vide Causa 1”.)  
+Ação Corretiva 3  
+(Registre neste campo informações referentes à ação corretiva 3 proposta.)  
+Respo nsável pela implementação da Ação Corretiva 
+3:________________  
+(Informe neste campo o nome da pessoa responsável pela implementação 
+da ação corretiva 3.)  
+Data prevista para conclusão da ação corretiva 3: dd/mm/aaaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação corretiva proposta,  como alterações de datas, ou alteração da ação 
+inicialmente prevista, com as devidas justificativas .) 
+Causa 4  
+(Registre neste campo informações referentes à causa 4 da não 
+conform idade, obtida como resultado da  investigação. Caso o resultado da 
+investigação tenha apontado somente uma causa raiz, mas o plano deação 
+preveja a implementação de várias ações corretivas, preencha este campo 
+com a referência à causa  já registrada. Por exe mplo: “Vide Causa 1”.)  
+Ação Corretiva 4  
+(Registre neste campo informações referentes à ação corretiva 4 proposta.)  
+Responsável pela implementação da Ação Corretiva 
+4:________________  
+(Informe neste campo o nome da pessoa responsável pela implementação 
+da ação corretiva 4.)  
+Data prevista para conclusão da ação corretiva 4: dd/mm/aaaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação corretiva proposta,  como alterações de datas, ou alteração da ação  
+inicialmente prevista, com as devidas justificativas .) 
+(Registre neste campo informações referentes à causa 5 da não 
+conformidade, obtida como resultado da  investigação. Caso o resultado da 
+investigação tenha apontado somente uma causa raiz, mas o plano de  ação 
+preveja a implementação de várias ações corretivas, preencha este campo  
+Anexo I - Modelo de Formulário de Ações Corretivas - Gerenciamento de Não Conformidades e 
+Ações Corretivas - POP - O-GVSPSS -009, rev.02 – AN-I-0. 
+ com a referência à causajá registrada. Por exemplo: “Vide Causa 1”.)  
+Responsável pela implementação da Ação Corretiva 
+5:________________  
+(Informe neste campo o nome da p essoa responsável pela implementação 
+da ação corretiva 5.)  
+Data prevista para conclusão da ação corretiva 5 :dd/mm/aaaa  
+Observações:  
+(Registre neste campo qualquer informação relevante ao acompanhamento 
+da ação corretiva proposta,  como alterações de datas, ou alteração da ação 
+inicialmente prevista, com as devidas justificativas .) 
+ 
+Verificação da efetividade das ações corretivas propostas  
+ 
+Método de verificação da efetividade das Ações Corretivas:  
+(Preencher com informações sobre o rac ional adotado para a verificação da 
+efetividade das ações a serem  implementadas, incluindo informações como 
+período de tempo, documentos, processos e evidências a  serem 
+consideradas para tal avaliação. Lembre -se que a verificação da efetividade 
+não é simplesmente  checar se a ação corretiva foi implementada, mas sim 
+demonstrar que as ações corretivas implementadas  foram eficazes no 
+sentido de evitar a recorrência de não conformidades similares à não 
+conformidade que  originou a abertura do formulário. A área pode propor, por 
+exemplo, uma verificação de 100% dos  processos X ou da atividade Y, por 
+um período determinado, a fim de verificar se o problema foi sanado  de 
+forma efetiva.)  
+Data prevista para verificação da efetividade: dd/mm/aaaa  
+(Informe a data prevista para verificação da efetividade das ações corretivas 
+implementadas. Esta data  deve levar em conta o tempo necessário para 
+implementação de todas as ações corretivas previstas no  formulário, somado 
+ao tempo adicional necessário à produção das devid as evidências para 
+verificação daefetividade.)  
+Observações:  
+(Registre neste campo qualquer informação relevante ao método de  
+Anexo I - Modelo de Formulário de Ações Corretivas - Gerenciamento de Não Conformidades e 
+Ações Corretivas - POP - O-GVSPSS -009, rev.02 – AN-I-0. 
+ verificação da efetividade, como  alterações de datas ou alteração do método 
+proposto, com as devidas justificativas .) 
+ 
+Implementação das Ações Corretivas  
+Evidência da implementação da Ação Corretiva 1:  
+(Preencher com informações que evidenciem a implementação da Ação 
+Corretiva 1, incluindo registros  relevantes. Podem ser incluídos links, 
+referência a documentos da qualida de, dentre outros .) 
+Data de efetiva implementação da Ação Corretiva 1: dd/mm/aaaa  
+(Informe a data em que a ação corretiva foi efetivamente implementada .) 
+Evidência da implementação da Ação Corretiva 2:  
+(Preencher com informações que evidenciem a implementação da Ação 
+Corretiva 2, incluindo registrosrelevantes. Podem ser incluídos links, 
+referência a documentos da qualidade, dentre outros .) 
+Data de efetiva implementação da Ação Corretiva 2: dd/mm/aaaa  
+(Informe a data em que a ação corretiva foi ef etivamente implementada .) 
+Evidência da implementação da Ação Corretiva 3:  
+(Preencher com informações que evidenciem a implementação da Ação 
+Corretiva 3, incluindo registros  relevantes. Podem ser incluídos links, 
+referência a documentos da qualidade, dentre outros .) 
+Data de efetiva implementação da Ação Corretiva 3: dd/mm/aaaa  
+(Informe a data em que a ação corretiva foi efetivamente implementada .) 
+Evidência da implementação da Ação Corretiva 4:  
+(Preencher com informações que evidenciem a i mplementação da Ação 
+Corretiva 4, incluindo registros  relevantes. Podem ser incluídos links, 
+referência a documentos da qualidade, dentre outros .) 
+Data de efetiva implementação da Ação Corretiva 4: dd/mm/aaaa  
+(Informe a data em que a ação corretiva foi efetivamente implementada .) 
+Evidência da implementação da Ação Corretiva 5:  
+(Preencher com informações que evidenciem a implementação da Ação 
+Corretiva 5, incluindo registros  relevantes. Podem ser incluídos links, 
+referência a documentos da qualidade, dentre outros .) 
+Data de efetiva implementação da Ação Corretiva 5: dd/mm/aaaa   
+Anexo I - Modelo de Formulário de Ações Corretivas - Gerenciamento de Não Conformidades e 
+Ações Corretivas - POP - O-GVSPSS -009, rev.02 – AN-I-0. 
+ (Informe a data em que a ação corretiva foi efetivamente implementada .) 
+ 
+Verificação da efetividade das ações corretivas propostas  
+ 
+Verificação da efetividade das ações corretivas pela área responsável:  
+(Preencher com informações detalhadas sobre a verificação da efetividade, 
+incluindo informações como  período de tempo, documentos, processos e 
+evidências coletadas  para tal avaliação, bem como a avaliação da área 
+responsável quanto à efetividade das ações. Caso o método de verificação 
+tenha sido  alterado em relação ao inicialmente previsto, incluir o racional 
+para tal alteração.)  
+Data de verificação da efetividade: dd/mm/aaaa  
+(Informe a data em q ue a verificação da efetividade foi realizada .) 
+Responsável pela verificação da efetividade: ____ ___________________  
+(Informe o nome da pessoa responsável pela verificação da efetividade.)  
+Situação da Não Conformidade  
+(A ser preenchido pelo setor responsável pelo monitoramento dos 
+Formulários para  Acompanhamento de Ações Corretivas .) 
+Assinale a situação atual da Não Conformidade:  
+Aberta (a área responsável iniciou a tratativa da não conformidade, 
+todavia as ações corretivas ainda  não foram implementadas ou foram 
+implementadas parcialmente .) 
+Aguardando verificação da efetividade (a área responsável concluiu 
+satisfatoriamente a  implementação das ações corretivas propostas, todavia, 
+ainda não finalizou a avaliação da efetividade .) 
+Encerrada (as ações corretivas foram integralmente implementadas e a 
+verificação da efetividade foi  feita pela área técnica, demonstrando a 
+efetividade das ações propostas .) 
+Encerrada com abertura de novo formulário de ações corretivas (a 
+verificação da  efetividade indicou a recorrência da mesma não conformidade 
+ou ocorrência de nova não conformidade  associada à original .) 
+Data de verificação da situação: dd/mm/aaaa  
+(Deve ser registrada a data em que foi verificada a situação da não  
+Anexo I - Modelo de Formulário de Ações Corretivas - Gerenciamento de Não Conformidades e 
+Ações Corretivas - POP - O-GVSPSS -009, rev.02 – AN-I-0. 
+ conformidade. Não há necessidade de  alteração da data sempre que o 
+formulário for verificado na rotina de monitoramento das ACs. A data  
+somente deve ser alterada quando houver alteração na situação da Não 
+Conformidade (campo acima .). 
+Observações:  
+(Deve ser registrada qualquer informação relevante relacionada à não 
+conformidade, como orientações  dadas à área r esponsável pela AC, 
+correções efetuadas no formulário, etc.)  
+  

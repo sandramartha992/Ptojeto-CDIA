@@ -1,0 +1,1607 @@
+           LEI DE ACESSO
+À INFORMAÇÃOMinistério da T ransparência e Controladoria-Geral da União
+plicação da
+3ª Ediçãona Administração Pública Federal
+MINISTÉRIO DA
+TRANSPARÊNCIA E
+CONTROLADORIA-GERAL DA UNIÃOWagner de Campos Rosário
+Ministro Interino da T ransparência e Controladoria-Geral da União
+José Marcelo Castro de Carvalho
+Secretário-Executivo Substituto do Ministério da T ransparência eControladoria-Geral da União
+Antônio Carlos Bezerra Leonel
+Secretário Federal de Controle Interno
+Gilberto Waller Junior
+Ouvidor-Geral da União
+Antônio Carlos Vasconcellos Nóbrega
+Corregedor-Geral da União
+Cláudia T aya
+Secretária de T ransparência e Prevenção da CorrupçãoÉrica Bezerra Queiroz RibeiroCGRAI/OGUCoordenação Técnica do Material “ Acesso à Informação”
+COLABORADORES
+Augusto César Feitosa Pinto FerreiraCristiana Martinello da CostaDanton Brito de Santana LopesDarilene Pereira de Oliveira RomeroFernanda Maria Pereira MendesHeloísa Vieira CurvelloÍcaro da Silva T eixeiraJorge André Ferreira Fontelles de LimaLuíza Galiazzi SchneiderMaíra Luísa Milani de LimaMarcio Camargo Cunha FilhoMarcos Gerhardt LindenmayerMônica Bulhões e SilvaRafael Antonio Dal-RossoSilvana Antunes Neves de AraújoVítor César Silva XavierMINISTÉRIO DA TRANSPARÊNCIA E
+CONTROLADORIA-GERAL DA UNIÃO
+SAS, Quadra 01, Bloco A, Edifício Darcy Ribeiro
+70070-905 – Brasília-DF
+cguouvidor@cgu.gov.br
+Brasília, 2017.Sumário
+Apresentação 7
+Capítulo I 
+O direito de Acesso a Informação no Brasil: Contexto, conceitos, abrangência                              
+e operacionalização 9
+Abrangência subjetiva da LAI 10
+Abrangência objetiva da LAI 10
+Direito de acesso : como exercê-lo? Transparência ativa e passiva 13
+Dados Abertos 16
+O que é um pedido de acesso à informação? 19
+O que não é pedido de acesso? 21
+Prazos e procedimentos para acesso à informação 22
+Linguagem Cidadã 25
+Pedidos de acesso à informação não respondidos : Reclamação e Reclamação Infrutífera 26
+Recursos 27
+O cumprimento de decisões da CGU 32
+Inovação Recursal 36
+Informação Inexistente 37
+Pedido Genérico 38Pedido desarrazoado 40
+Pedido desproporcional 40
+Pedidos que exigem trabalhos adicionais de análise, interpretação ou consolidação de dados e informações, ou 
+serviço de produção ou tratamento de dados que não seja de competência do órgão ou entidade 43
+Solicitantes Frequentes 45
+Canais específicos de atendimento ao cidadão 47
+Capítulo II 
+Publicidade e Restrições 49
+Procedimentos para proteção da informação 50
+Proteção da Informação Pessoal 51
+Restrições de Acesso por Determinação Legal 56
+Sigilo bancário 57
+Sigilo fiscal 58
+Segredo de justiça 58
+Segredo industrial 60
+Segredo decorrente de direitos autorais 60
+Sigilo empresarial 62
+Sigilo das Sociedades Anônimas 63
+Sigilo decorrente de risco à competitividade e à governança empresarial 65
+Restrição Especial - Documento Preparatório 67
+Informação necessária à tutela judicial ou administrativa de direitos fundamentais 68
+Informações Classificadas Quais informações podem ser classificadas? 71Por quanto tempo as informações classificadas estão protegidas? 73
+Quais autoridades podem classificar? 74
+Quais são os procedimentos para a classificação de informações? 76
+Tratamento de informação classificada 79
+Desclassificação e reclassificação 80
+Comissão Permanente de Avaliação de Documentos Sigilosos (CPADS) 82
+Publicação do rol de documentos classificados e desclassificado na internet 83
+Classificação da informação durante o curso do processo de pedido de acesso à informação 85
+Referências 877Apresentação
+A Lei de Acesso à Informação (LAI), nº 12.527 de 18 de novembro de 2011, entrou em 
+vigor em 16 de maio de 2012, quando também foi promulgado o Decreto nº 7.724/2012, 
+que a regulamentou no âmbito do Poder Executivo Federal. Desde então, cidadãos e en-
+tidades têm feito, com base no interesse público ou particular, diversos pedidos de acesso a informações produzidas e custodiadas pelos órgãos e entidades da Administração Pública 
+federal direta e indireta. Até agora são quase 550 mil pedidos feitos e mais de 95% respon-
+didos, em um tempo médio de 16 dias. 
+O Ministério da T ransparência e Controladoria-Geral da União (CGU) é o órgão responsável 
+pelo monitoramento da aplicação da LAI no âmbito da administração pública federal, pelo treinamento de agentes públicos no desenvolvimento de boas práticas de transparência, pelo 
+fomento à cultura de transparência e à conscientização do direito fundamental de acesso à 
+informação. A CGU também é a instância recursal responsável por avaliar as negativas de acesso à informação, conforme prescrito no art. 16 da LAI. 
+O objetivo desta publicação é demonstrar as bases normativas, conceituais e operacionais 
+que o Ministério tem utilizado na aplicação da LAI em suas decisões, a fim de oferecer subsí -
+dios aos cidadãos e à administração pública em geral para a realização consciente e eficiente 
+de atos relacionados à essa área. Nesta 3ª edição, revisamos e atualizamos entendimentos, 
+de forma a contribuir para a implementação da Lei de Acesso à Informação por meio da disseminação de conhecimento.8Com este material, esperamos que você, cidadão, sinta-se mais consciente e seguro para fazer 
+seus pedidos de acesso à informação, e que, você, servidor, realize seu trabalho com a certeza 
+de estar colaborando com a consolidação de um direito fundamental em nossa sociedade e com 
+o aprimoramento dos serviços públicos no Brasil.CAPÍTULO I
+O direito de Acesso a 
+Informação no Brasil
+Contexto, conceitos, abrangência e operacionalização10Abrangência subjetiva da LAI
+A LAI é, como regra, uma lei nacional, ou seja, deve ser observada por todos os entes da federa-
+ção brasileira –  União, Estados, Distrito Federal e Municípios. Isso significa que os órgãos públicos 
+integrantes da administração direta e indireta dos Poderes Executivo, Legislativo – incluindo os 
+T ribunais de Contas – e Judiciário, além do Ministério Público e Defensorias Públicas, devem obedecer à LAI e estabelecer suas regulamentações próprias, observando o disposto na lei. 
+As entidades da administração indireta – autarquias, fundações públicas, empresas públicas, so -
+ciedades de economia mista e outras instituições controladas direta ou indiretamente pela União, 
+pelos Estados, Distrito Federal e Municípios – também estão submetidas à LAI, conforme dispos -
+to no art. 1º, I e II da LAI e no art. 5º do Decreto nº 7.724/2012.
+As entidades privadas sem fins lucrativos (organizações não governamentais – ONGs, por exem-
+plo) que recebam, para a realização de ações de interesse público, recursos públicos diretamente 
+do orçamento ou mediante subvenções sociais, contrato de gestão, termo de parceria, convê -
+nios, acordo, ajuste ou outros instrumentos congêneres, submetem-se à LAI no que se refere 
+à parcela de recursos públicos recebidos e à sua destinação. No âmbito do Poder Executivo 
+Federal, os pedidos de informação deverão ser apresentados diretamente aos órgãos e entidades responsáveis pelo repasse dos recursos, nos termos do art. 64 do Decreto nº 7.724/2012.
+Abrangência objetiva da LAI
+A Constituição Federal de 1988 reconheceu o direito de acesso à informação em seu art. 5º, inciso XXXIII:
+Todos têm direito a receber dos órgãos públicos informações de seu interesse particular, ou de 
+interesse coletivo ou geral, que serão prestadas no prazo da lei, sob pena de responsabilidade, 
+ressalvadas aquelas cujo sigilo seja imprescindível à segurança da sociedade e do Estado.11A LAI, ao regulamentar tal dispositivo, indicou, em seu art. 7º, de forma exemplificativa, o que é 
+possível de se obter a partir de um pedido de acesso. Essa lista pode e deve ser ampliada diante 
+de novas demandas por transparência, ou seja, não é uma lista exaustiva:
+Art. 7º O acesso à informação de que trata esta Lei compreende, entre outros, os direitos de obter:
+- orientação sobre os procedimentos para a consecução de acesso, bem como sobre o local 
+onde poderá ser encontrada ou obtida a informação almejada;
+- informação contida em registros ou documentos, produzidos ou acumulados por seus órgãos 
+ou entidades, recolhidos ou não a arquivos públicos;
+- informação produzida ou custodiada por pessoa física ou entidade privada decorrente de 
+qualquer vínculo com seus órgãos ou entidades, mesmo que esse vínculo já tenha cessado;
+- informação primária, íntegra, autêntica e atualizada;
+- informação sobre atividades exercidas pelos órgãos e entidades, inclusive as relativas à sua 
+política, organização e serviços;
+- informação pertinente à administração do patrimônio público, utilização de recursos públi -
+cos, licitação, contratos administrativos; e- informação relativa:
+a) à implementação, acompanhamento e resultados dos programas, projetos e ações 
+dos órgãos e entidades públicas, bem como metas e indicadores propostos;
+b) ao resultado de inspeções, auditorias, prestações e tomadas de contas realizadas 
+pelos órgãos de controle interno e externo, incluindo prestações de contas relativas a 
+exercícios anteriores.
+O direito de acesso à informação deve ser compreendido em sentido amplo, prevendo tanto 
+o acesso a informações que dizem respeito à gestão pública como também a informações de 
+particulares, inclusive de terceiros. Conforme acima, a Constituição Federal, ao prever o direito 12de acesso à informação como direito fundamental, não excluiu as informações de interesse par -
+ticular. Isto é, o direito de acesso compreende também informações de interesse pessoal, para 
+além do interesse coletivo.
+Além disso, podem ser solicitadas informações produzidas pela própria Administração e também 
+aquelas produzidas por terceiros, mas acumuladas pela Administração. Informação acumulada é 
+aquela que está sob a posse de uma determinada instituição pública, muito embora não necessa-
+riamente tenha sido produzida pela Administração.   
+De qualquer forma, sejam informações produzidas pelo órgão ou por terceiros, de interesse parti -
+cular ou coletivo, existem aquelas que podem ser disponibilizadas sem nenhuma restrição e outras que devem ser protegidas por seu caráter sigiloso ou por se tratar de informações pessoais sensíveis.
+Assim, quando, em um mesmo suporte (documento ou banco de dados), coexistirem tanto informações sem restrição de acesso quanto informações protegidas por alguma hipótese de 
+sigilo, será assegurado ao cidadão o direito de conhecer as primeiras, seja a partir da entrega do 
+documento com a ocultação (tarja) das informações sigilosas, seja a partir da elaboração de um novo documento que as descreva (extrato ou certidão).
+Percebe-se, portanto, que a LAI, ao estabelecer a publicidade como regra e o sigilo como exce-
+ção, forneceu aos cidadãos um instrumento poderoso para um conhecimento mais profundo das atividades da Administração Pública. Hoje é o governo quem tem o ônus de provar que deter -
+minada informação não pode ser concedida, uma vez que, em regra, as informações acumuladas pela Administração podem ser solicitadas e disponibilizadas via Lei de Acesso à Informação.Custódia: Responsabilidade jurídica de guarda e proteção de arquivos, independentemente de vínculo de propriedade. 
+(BRASIL. Dicionário brasileiro de terminologia arquivística. Rio de Janeiro: Arquivo Nacional, 2005, p. 62).13Direito de acesso: como exercê-lo? 
+Transparência ativa e passiva
+A T ransparência Ativa é entendida como aquela em que há disponibilização da informação de 
+maneira espontânea (proativa). É o que ocorre, por exemplo, com a divulgação de informações 
+na Internet, de modo que qualquer cidadão possa acessá-las diretamente.
+T anto a Lei nº 12.527/11 como seu Decreto Regulamentador nº 7.724/12, preveem um rol de 
+informações que necessariamente devem estar em transparência ativa, sendo elas:
+• estrutura organizacional, competências, legislação aplicável, principais cargos e seus ocu -
+pantes, endereço e telefones das unidades, horários de atendimento ao público;
+• programas, projetos, ações, obras e atividades, com indicação da unidade responsável, 
+principais metas e resultados e, quando existentes, indicadores de resultado e impacto;
+• repasses ou transferências de recursos financeiros;
+• execução orçamentária e financeira detalhada;
+• licitações realizadas e em andamento, com editais, anexos e resultados, além dos con-
+tratos firmados e notas de empenho emitidas;
+• remuneração e subsídio recebidos por ocupante de cargo, posto, graduação, função e em -
+prego público, incluindo auxílios, ajudas de custo, jetons e quaisquer outras vantagens pecuni -
+árias, bem como proventos de aposentadoria e pensões daqueles que estiverem na ativa, de 
+maneira individualizada, conforme ato do Ministério do Planejamento, Orçamento e Gestão;
+• respostas a perguntas mais frequentes da sociedade; (Redação dada pelo Decreto nº 
+8.408, de 2015)
+• contato da autoridade de monitoramento, designada nos termos do art. 40 da Lei nº 
+12.527, de 2011, e telefone e correio eletrônico do Serviço de Informações ao Cidadão - 
+SIC; e (Redação dada pelo Decreto nº 8.408, de 2015)14• programas financiados pelo Fundo de Amparo ao T rabalhador - FAT . (Incluído pelo De-
+creto nº 8.408, de 2015).
+Essa lista não é exaustiva, ou seja, outras informações além dessas também podem ser disponibi -
+lizadas na Internet. Sobre o assunto, sugere-se fortemente a leitura do “Guia de Publicação Ativa 
+nos sítios eletrônicos dos órgãos e entidades do Poder Executivo Federal”, disponível em: http://
+www.acessoainformacao.gov.br.
+Municípios com até 10.000 habitantes não são obrigados a cumprir esse dispositivo em sua 
+totalidade, sendo suficiente a divulgação de informações relativas à execução orçamentária e 
+financeira, conforme a Lei de Responsabilidade Fiscal. Entidades privadas sem fins lucrativos que 
+receberem recursos da União também devem dar publicidade a algumas informações, por meio de seus próprios sítios na Internet e em sua sede
+1. São elas:
+• Cópia do estatuto social atualizado da entidade;
+• Relação nominal atualizada dos dirigentes da entidade; e
+• Cópia integral do instrumento realizado com o Poder Público (convênio, contrato, ter -
+mo de parceria, etc.), e seus respectivos aditivos e relatórios finais de prestação de contas.
+Essa documentação deve ser publicada desde a celebração do instrumento, sendo atualizada 
+periodicamente e ficando obrigatoriamente disponível até 180 dias após a entrega da prestação 
+final de contas. No caso de entidades que não disponham de meios para realizar essa divulgação na internet, pode haver dispensa, por decisão do órgão ou entidade ao qual ela está vinculada, 
+mediante expressa justificativa da entidade. 
+1 Artigo 63 do Decreto nº 7.724/2012.Se algumas das informações previstas no rol definido na Lei já estiverem disponíveis em outro site, é preciso repeti-la no 
+site do órgão/entidade? Não. A Lei prevê que pode ser utilizada ferramenta de redirecionamento de página na internet, 
+quando as informações estiverem disponíveis em outros sítios governamentais. É o que acontece, por exemplo, com infor -
+mações que já estejam no Portal da Transparência.15A T ransparência Passiva, por outro lado, depende de uma solicitação do cidadão. Ela ocorre, por -
+tanto, por meio dos pedidos de acesso à informação. Desse modo, o órgão ou entidade deve se 
+mobilizar no sentido de oferecer uma resposta à demanda, como veremos a seguir.
+Quando uma informação está em transparência ativa, mas, mesmo assim, é objeto de pedido 
+de acesso, é recomendável que o órgão/entidade oriente o cidadão sobre como acessá-la por 
+meio da internet. Essa prática tem dois objetivos: apresentar ao cidadão uma forma de obter as 
+informações sem a necessidade de abertura de pedidos de acesso; e segundo, tornar mais ágeis os procedimentos para atendimento a pedidos de acesso a informações.
+Apesar de ser recomendável indicar a transparência ativa nos casos em que couber, é importante 
+frisar que, nesses casos, o órgão/entidade deve orientar, com precisão, onde se encontra essa informação. Respostas como “a informação se encontra no Diário Oficial da União” ou “no site 
+do órgão” não devem ser adotadas, uma vez que impõem uma dificuldade que acaba por obsta-
+culizar o acesso à informação. Na maioria das vezes, o cidadão comum não consegue encontrá-la por conta própria. Logo, é recomendável indicar o link específico no qual essa informação se 
+encontra ou, ainda, um passo-a-passo sobre como localizá-la.Na Suécia, não existem obrigações específicas de publicação proativa; na prática, no entanto, a maioria dos órgãos 
+públicos disponibiliza diversas informações, sobretudo em seus sítios. Na Inglaterra, é comum divulgarem-se principal-
+mente informações sobre a estrutura e as atividades desenvolvidas, embora também não exista uma lista das informações 
+que cada órgão público tem a obrigação de publicar. No Brasil, no âmbito do Poder Executivo Federal, fixou-se um rol enumerativo sobre o que deve ser divulgado (art. 7º, §3º do Decreto 7.724/2012). Ao lado de tal lista, está o dever geral 
+de publicação de quaisquer informações de interesse coletivo ou geral. Nos EUA, existe também prescrição em lei sobre 
+o que deve ser colocado em transparência ativa, como, por exemplo, o dever de publicar uma sinopse das funções gerais e a descrição de todos os formulários e documentos produzidos. Além disso, o Departamento de Justiça recomendou que 
+documentos solicitados ao menos três vezes sejam disponibilizados eletronicamente.16Outra prática muito recomendável, e que já vem sendo observada com frequência, é a disponi -
+bilização de informações na internet com base nos pedidos de acesso que são apresentados. A 
+reiteração de pedidos de acesso sobre os mesmos temas indica que aquela é uma informação de 
+grande interesse para a sociedade em geral. É, portanto, interessante que esse tipo de solicitação seja colocado em transparência ativa, até mesmo para reduzir a entrada de pedidos de acesso à 
+informação, tornando mais ágil e efetiva a atuação dos SICs. Isso atende ao inciso II do art. 3º da 
+Lei, abaixo transcrito:
+Art. 3º Os procedimentos previstos nesta Lei destinam-se a assegurar o direito fundamental 
+de acesso à informação e devem ser executados em conformidade com os princípios básicos 
+da administração pública e com as seguintes diretrizes:
+(...)
+II - divulgação de informações de interesse público, independentemente de solicitações;
+Dados Abertos
+O Decreto nº 8.777/2016 estabeleceu a Política de Dados Abertos do Poder Executivo Federal. 
+T al dispositivo não apenas reforçou as diretrizes da LAI, como também trouxe novas obrigações 
+de transparência ativa, apresentando os seguintes princípios e diretrizes:
+• observância da publicidade das bases de dados como preceito geral e do sigilo como exceção;
+• garantia de acesso irrestrito às bases de dados, as quais devem ser legíveis por máquina 
+e estar disponíveis em formato aberto;
+• descrição das bases de dados, com informação suficiente para a compreensão de even-
+tuais ressalvas quanto à sua qualidade e integridade;• permissão irrestrita de reuso das bases de dados publicadas em formato aberto;17• completude e interoperabilidade das bases de dados, as quais devem ser disponibiliza -
+das em sua forma primária, com o maior grau de granularidade possível, ou referenciar as 
+bases primárias, quando disponibilizadas de forma agregada;
+• atualização periódica, de forma a garantir a perenidade dos dados, a padronização de 
+estruturas de informação e o valor dos dados à sociedade e atender às necessidades de 
+seus usuários; e
+• designação clara de responsável pela publicação, atualização, evolução e manutenção 
+de cada base de dado aberta, incluída a prestação de assistência quanto ao uso de dados.
+Em seu anexo, por exemplo, o Decreto nº 8.777/2016 estabeleceu dados de interesse público 
+cuja divulgação deveria ser priorizada pela administração em até 180 dias da data de publicação 
+do normativo. T ambém estabeleceu que as entidades da administração pública federal direta, 
+autárquica e fundacional devem elaborar Planos de Dados Abertos (no prazo de sessenta dias), com o objetivo de implementar e promover a abertura de dados de cada órgão:
+Art. 5º A gestão da Política de Dados Abertos do Poder Executivo federal será coordenada 
+pelo Ministério do Planejamento, Orçamento e Gestão, por meio da Infraestrutura Nacional 
+de Dados Abertos - INDA.
+§ 1º A INDA contará com mecanismo de governança multiparticipativa, transparente, cola-
+borativa e democrática, com caráter gerencial e normativo, na forma de regulamento.
+§ 2º A implementação da Política de Dados Abertos ocorrerá por meio da execução de Plano 
+de Dados Abertos no âmbito de cada órgão ou entidade da administração pública federal, 
+direta, autárquica e fundacional, o qual deverá dispor, no mínimo, sobre os seguintes tópicos:
+I - criação e manutenção de inventários e catálogos corporativos de dados;
+II - mecanismos transparentes de priorização na abertura de bases de dados, os quais obe-
+decerão os critérios estabelecidos pela INDA e considerarão o potencial de utilização e reuti-
+lização dos dados tanto pelo Governo quanto pela sociedade civil;18III - cronograma relacionado aos procedimentos de abertura das bases de dados, sua atuali -
+zação e sua melhoria;
+IV - especificação clara sobre os papéis e responsabilidades das unidades do órgão ou en-
+tidade da administração pública federal relacionados com a publicação, a atualização, a 
+evolução e a manutenção das bases de dados;
+V - criação de processos para o engajamento de cidadãos, com o objetivo de facilitar e 
+priorizar a abertura da dados, esclarecer dúvidas de interpretação na utilização e corrigir 
+problemas nos dados já disponibilizados; e
+VI - demais mecanismos para a promoção, o fomento e o uso eficiente e efetivo das bases de 
+dados pela sociedade e pelo Governo.
+O Decreto nº 8.777/2016 também previu que os pedidos de abertura de dados seguem os 
+mesmos ritos e procedimentos estabelecidos pela LAI e pelo Decreto nº 7.724/2012 para os 
+pedidos de acesso à informação.
+Dessa forma, o Decreto nº 8.777/2016 vem reforçar o disposto na LAI, ao criar novas obrigações 
+de transparência ativa e de abertura de bancos de dados. Esse normativo contribui para o avanço 
+da transparência, uma vez que, atualmente, nem todas as bases de dados podem ser acessadas 
+pela população, em virtude de informações sigilosas lá contidas. Enquanto esses bancos de dados não são disponibilizados e/ou devidamente triados, em face de pedidos que envolvam bancos de 
+dados, é importante verificar a eventual incidência de sigilos legais e/ou de restrições de acesso, 
+bem como avaliar se a possibilidade de extração e os custos envolvidos nessa operação são viáveis. Quanto mais dados e informações a população tiver a seu dispor, mais correlações e avaliações 
+do governo poderão ser realizadas de forma qualitativa, ou seja, mais e melhor controle social.19O que é um pedido de acesso à informação?
+Pedido de acesso à informação é uma demanda direcionada aos órgãos e entidades da adminis -
+tração pública, sejam sujeitos de direito público ou privado, realizada por qualquer pessoa, física 
+ou jurídica (como empresas e associações civis, por exemplo), que tenha por objeto um dado ou 
+informação. A própria lei indica, no art. 4º, o que é informação:
+Art. 4º Para os efeitos desta Lei, considera-se:
+I - informação: dados, processados ou não, que podem ser utilizados para produção e trans-
+missão de conhecimento, contidos em qualquer meio, suporte ou formato;
+CUNHA FILHO e XAVIER (2014:134), por sua vez, apresentam o conceito de “dados”: “Dado 
+é qualquer elemento identificado em sua forma bruta que, por si só, não conduz a uma com-
+preensão de determinado fato ou situação”. A informação é um dado contextualizado, capaz de 
+transmitir conhecimento sobre um assunto.
+No mesmo sentido, o Decreto nº 8.777, de 11 de maio de 2016, que instituiu a Política de Da-
+dos Abertos do Poder Executivo Federal, apresenta as seguintes definições:
+Art. 2º  Para os fins deste Decreto, entende-se por:
+I - dado - sequência de símbolos ou valores, representados em qualquer meio, produzidos 
+como resultado de um processo natural ou artificial;
+II - dado acessível ao público - qualquer dado gerado ou acumulado pelo Governo que não esteja sob sigilo ou sob restrição de acesso nos termos da Lei nº 12.527, de 18 de novembro de 2011;
+III - dados abertos - dados acessíveis ao público, representados em meio digital, estruturados em formato aberto, processáveis por máquina, referenciados na internet e disponibilizados 
+sob licença aberta que permita sua livre utilização, consumo ou cruzamento, limitando-se a 
+creditar a autoria ou a fonte.20O acesso a informações públicas é assegurado mediante a criação de serviços de informações 
+ao cidadão, nos órgãos e entidades do poder público, em local com condições apropriadas para 
+o recebimento dos pedidos e para orientação das pessoas quanto ao acesso. Na Administração 
+Pública Federal, foram criados os SICs (Serviços de Informação ao Cidadão), unidades físicas de atendimento, e o e-SIC, sistema eletrônico. Em 19 de maio de 2015, o governo federal definiu o 
+e-SIC como sistema central de pedidos de informação do Executivo federal, por meio da Portaria 
+Interministerial nº 1.254.
+Em termos práticos, para apresentar pedido de acesso, o cidadão deve, preferencialmente, utili -
+zar o sistema e-SIC, disponível para os órgãos e entidades da Administração Federal no site www.
+acessoainformacao.gov.br. Nele, preencherá um formulário padrão, cujas informações obriga-
+tórias são a indicação do nome completo, de documento de identificação válido e de endereço 
+físico ou eletrônico. Vencida essa etapa, o cidadão poderá apresentar quantos pedidos de acesso desejar, havendo campo para que possa descrever a informação que pretende receber, sendo 
+necessário indicar o órgão que, supostamente, a detém.
+O pedido deve ser descrito de um modo compreensível, que permita a recuperação da informa-
+ção solicitada. O pedido também deve ser específico, permitindo que o servidor do órgão ou 
+entidade, que tenha familiaridade com o objeto do pedido, possa recuperá-lo de maneira célere 
+e precisa. Além de específico, o pedido deve ser razoável e proporcional, conceitos que serão desenvolvidos em tópico específico desta publicação. E, por fim, a informação deve existir para 
+que seja exigível, conforme veremos adiante.
+Um aspecto muito importante da LAI é a vedação de quaisquer exigências relativas aos motivos determinantes da solici-
+tação de informações de interesse público, registrada no parágrafo 3º do artigo 10 dessa Lei e reforçada no artigo 14 do 
+Decreto nº 7.724/2012. Isto significa que o cidadão não precisa explicar a razão do seu pedido ou dizer o que fará com a 
+informação. Pedir é seu direito, não importa o porquê. Simples assim!21O que não é pedido de acesso?
+Os servidores responsáveis por processar os pedidos de acesso à informação muitas vezes se 
+deparam com manifestações que não têm por objetivo o acesso à informação propriamente dito. 
+No sistema e-SIC, não há limitação naquilo que o cidadão pode escrever em sua solicitação. 
+Assim, é relativamente comum que sejam protocoladas manifestações de ouvidoria alheias ao acesso à informação, como denúncias, reclamações, solicitações de providências administrativas 
+e consultas jurídicas.
+Caso o servidor responsável pelo SIC verifique, no pedido de acesso, elementos de denúncia ou 
+reclamação, deve orientar o cidadão a realizá-la na instância correta ou reencaminhar o pedido 
+para a ouvidoria do órgão ou entidade. No entanto, deverá garantir o acesso à informação solici-
+tada, caso o pedido não represente, inteiramente, reclamação e/ou denúncia. 
+Na Administração Pública Federal, muitas ouvidorias centralizam, na página www.ouvidorias.gov.
+br, o recebimento de denúncias, reclamações e outras manifestações. T ambém é possível apre-
+sentá-las mediante procedimentos particulares a cada ouvidoria, disponíveis nas respectivas pági-nas dos órgãos e entidades. O sistema e-OUV , disponível no site mencionado, permite fácil inte-
+ração e registro de manifestações de ouvidoria.DENÚNCIA: comunicação de prática de ato ilícito cuja solução dependa da atuação de órgão de controle interno ou 
+EXTERNO
+RECLAMAÇÃO: demonstração de insatisfação relativa a serviço público.
+CONSULTA: situação na qual o cidadão deseja receber do Poder Público um pronunciamento sobre uma condição hipoté -
+tica ou concreta.22As consultas tratam de situações muito específicas, não necessariamente já avaliadas pela Adminis -
+tração, em que por vezes estão em conflito legislações concomitantes. Atualmente, consultas não 
+são aceitas como pedidos de acesso à informação quando o órgão não tenha realizado a análise 
+de um caso semelhante e sobre ele produzido um documento, por exemplo, um parecer. Nesse caso, pode-se solicitar acesso ao documento, o que não configura consulta, mas, sim, verdadeiro 
+pedido de acesso. Exemplificando:
+“Sou funcionário de uma empresa pública. Caso eu seja promovido e, em decorrência da 
+promoção, transferido para outro estado, minha esposa, que também é servidora pública 
+federal, tem direito à remoção para o mesmo estado?”
+Veja que o cidadão apresentou ao órgão uma consulta jurídica. Sua pergunta apresenta caracte-
+rísticas que demandam estudo e análise quanto aos entendimentos acerca do tema: ele, empre-
+gado público, concorrerá a uma promoção e, como consequência dela, poderá ser removido. A 
+remoção em decorrência de uma promoção a qual o interessado se inscreveu voluntariamente é considerada remoção de ofício? Sua esposa poderia ser removida ou seria redistribuída? Qual o 
+entendimento atual da Administração Pública Federal sobre o assunto? Enfim, a resposta a essas 
+questões pressupõe a elaboração de um documento específico, com os elementos próprios à 
+situação apresentada pelo cidadão. Caso exista um parecer jurídico que tenha analisado situação 
+semelhante no passado, este documento pode ser entregue como resposta ao pedido. Mas, se não existir, a Administração não está obrigada a produzir um parecer.
+Prazos e procedimentos para acesso à informação
+Os procedimentos para acesso à informação estão descritos nos artigos 10 a 14 da LAI. No en-tanto, no art. 5º há importante determinação para sua efetividade:
+Art. 5º É dever do Estado garantir o direito de acesso à informação, que será franqueada, mediante 
+procedimentos objetivos e ágeis, de forma transparente, clara e em linguagem de fácil compreensão.23Realizado o pedido de acesso, o órgão ou entidade que o recebeu deve conceder imediatamen -
+te a informação disponível. Caso isso não seja possível deverá, em prazo não superior a 20 dias 
+(prorrogável por mais 10 dias, desde que justificado para o requerente):
+a) Comunicar ao cidadão a data, local e modo para que ele realize a consulta, efetue a 
+reprodução de documentos ou obtenha a certidão na qual conste a informação solicitada;
+b) Indicar por que razão o pedido não pode ser, total ou parcialmente, atendido;
+c) Comunicar ao cidadão que não possui a informação e indicar, se for do seu conhecimen -
+to, o órgão ou a entidade que a detém, ou, ainda, remeter o requerimento a esse órgão 
+ou entidade, cientificando o interessado da remessa de seu pedido de informação.
+O órgão deve oferecer meios para que o próprio cidadão possa pesquisar a informação de que necessitar, sem, contudo, descuidar-se da informação. Isso significa que, caso o cidadão solicite diversas informações que estão dispersas em uma série de documentos, cabe à Administração 
+disponibilizar os documentos para que ele realize sua pesquisa, zelando pela sua integridade.
+Ainda sobre a disponibilização de documentos e informações, caso estes estejam em transpa -
+rência ativa, ou seja, caso estejam disponíveis ao público, em formato impresso ou eletrônico, 
+devem ser informados ao cidadão, por escrito, o lugar e a forma pela qual se poderá consultar, 
+obter ou reproduzir os referidos documentos ou informações. Esta indicação desonera o órgão da obrigação do fornecimento direto da informação, salvo se o solicitante declarar não dispor de 
+meios para realizar por si mesmo tais procedimentos.
+Esta hipótese pode ser exemplificada em duas situações:
+• Quando a informação estiver disponível em biblioteca física do órgão, aberta ao público 
+em geral; ou• Quando o órgão demandado indica o link específico no qual a informação pode ser 
+acessada ou a data e a página da publicação, tratando-se de diários ou outros meios de 
+comunicações oficiais.24Importante destacar que o serviço de busca e fornecimento da informação é gratuito, exceto no que 
+se refere aos custos para a reprodução de documentos. É boa prática não debitar do cidadão os custos 
+de menor monta - por exemplo, para cópia de poucas páginas de um documento ou processo.
+Sempre que o pedido não for totalmente atendido, por tratar-se de informação com restrição de 
+acesso, o cidadão deve ser informado sobre a possibilidade de recurso, os prazos e as condições 
+para sua interposição. T ambém deve ser indicada a autoridade responsável pela apreciação do 
+recurso. T ais informações devem explicitamente constar da resposta inicial ao pedido e, caso in-terpostos, das respostas aos recursos, uma vez que tornam transparentes os procedimentos de 
+solicitação de revisão das respostas.
+É direito do cidadão obter o inteiro teor da decisão que negou seu pedido de acesso, por certi-
+dão ou cópia. Sua disponibilização no sistema e-SIC tem status de resposta oficial, dispensando 
+solenidades, uma vez que os atos administrativos em geral devam se pautar pela celeridade, 
+informalidade e eficiência.Em uma perspectiva comparada, diferentemente do Brasil, a Irlanda estabeleceu em 2003 valores fixos para o exercício 
+do direito de acesso. Assim, cobram-se 15 euros para pedidos; 75 euros para recursos internos; 150 euros para recursos 
+direcionados ao Comissário de Informação (Ombudsman). No Reino Unido, cobra-se a partir de determinado limite. As-
+sim, regulamentos em 2004 determinaram o limite no patamar de £600 (R$ 2850) para o governo central e Parlamento e £450 (R$ 2137) para o setor público em geral. No cálculo dos custos, o tempo dedicado à determinação da posse ou não 
+das informações e o tempo dedicado à localização, recuperação e extração das informações poderão ser cobrados à taxa de 
+£25/hora (R$118,75). Quando os custos excederem o limite, o órgão público fica desobrigado de fornecer as informações. No entanto, ainda assim poderá fornecê-las e cobrar todos os custos citados acima para calcular o limite, bem como os 
+custos de reprodução e comunicação das informações ao postulante. Nota-se que no Reino Unido incluem-se nos custos 
+o serviço de busca da informação; em nosso país a cobrança é feita em cima do valor da cópia e da postagem, ficando a análise dos custos de busca no âmbito da verificação ou não de ocorrência de demanda desproporcional (art. 13, II do 
+Decreto 7.724/2012).25Linguagem Cidadã
+A linguagem utilizada nas respostas aos pedidos de acesso a informações deve buscar ao máximo 
+a aproximação entre a Administração Pública e o cidadão. Para isso, é importante que a infor -
+mação oferecida pelo emissor seja clara e concisa, de maneira a possibilitar a compreensão da mensagem de forma significativa pelo receptor.
+A Instrução Normativa nº 1/2014 da OGU prevê definição abrangente de linguagem cidadã, que 
+merece transcrição:
+Art. 4º, Parágrafo único. Por linguagem cidadã entende-se aquela que, além de simples, cla-
+ra, concisa e objetiva, considera o contexto sociocultural do interessado, de forma a facilitar 
+a comunicação e o mútuo entendimento.
+É oportuno esclarecer que essa tem sido a orientação geral ao setor público em matéria de aten-
+dimento ao cidadão. O Decreto nº 6.932, de 11/08/2009, afirma:
+Art. 1º Os órgãos e entidades do Poder Executivo Federal observarão as seguintes diretrizes 
+nas relações entre si e com o cidadão: [...]
+VII - utilização de linguagem simples e compreensível, evitando o uso de siglas, jargões e 
+estrangeirismos; [...]
+A Portaria Interministerial nº 140, de 16/03/2006 também determina que “as informações serão di -
+vulgadas na forma extensiva e decodificada, com a utilização de linguagem simples e objetiva” (art. 18).
+Assim, procure utilizar frases em discurso direto sempre que possível. Adicionalmente, busque 
+transformar a linguagem tecnicista – não raro encontrada nas informações geradas pelo setor pú -
+blico – em linguagem dialógica, objetiva e compreensível ao público em geral. A disseminação clara e acessível de informações empodera o cidadão e possibilita sua atuação efetiva no controle social!26Pedidos de acesso à informação não respondidos: 
+Reclamação e Reclamação Infrutífera
+A CGU deve realizar o monitoramento da LAI no que se refere aos seus prazos e procedimen-
+tos. A fim de tornar esse monitoramento efetivo, o Decreto nº 7.724/2012 disciplinou a chama-
+da Reclamação Infrutífera. Mas antes de conhecê-la, vamos ver o que vem a ser a “Reclamação”. 
+É importante diferenciar a Reclamação aqui estudada da reclamação vista na Seção “O que não é um pedido de informação”. Aquele tipo de manifestação de ouvidoria diz respeito ao conceito 
+mais comum de reclamação, isto é, expressão de insatisfação com determinado serviço. 
+A Reclamação de que estamos tratando agora se refere a um procedimento especificamente 
+criado pelo Decreto nº 7.724/2012 para o Poder Executivo Federal. Quando o órgão ou entida-
+de não responde a um pedido de acesso à informação no prazo regulamentar, o cidadão pode 
+apresentar uma Reclamação, no prazo de 10 dias, à autoridade de monitoramento da LAI, que deverá se manifestar no prazo de 5 dias.Prezado Senhor, este SIC participa que sua 
+pretensão não será recepcionada por conter 
+inegável inovação em sede de foro recursal. 
+Para o atendimento deste novo pleito, faz-se 
+imprescindível a interposição por meio do 
+sistema eletrônico apropriado.Prezado Cidadão, seu recurso não poderá ser 
+atendido por conter questões não tratadas no 
+pedido inicial. Sugerimos que faça nova 
+solicitação no Sistema Eletrônico do Serviço de 
+Informações ao Cidadão (e-SIC).
+AUTORIDADE DE MONITORAMENTO: Prevista no art. 40 da LAI, é a autoridade designada, no âmbito de cada órgão ou 
+entidade, para monitorar a implementação da LAI e recomendar as medidas necessárias ao seu fiel cumprimento.27Caso esta reclamação não tenha resultado, ou seja, caso o órgão/entidade continue a se omitir 
+quanto ao seu dever de responder ao pedido de acesso, pode o cidadão recorrer à CGU (recla -
+mação infrutífera). Neste caso, ao constatar que a omissão persiste, a CGU determina ao órgão/entidade que apresente uma resposta ao pedido. Cumpre destacar que a decisão da CGU de aco
+-
+lhimento das reclamações infrutíferas determina a apresentação de resposta ao pedido inicial, e não a entrega da informação solicitada, pois não é possível, diante da omissão, avaliar eventuais funda
+-
+mentos para negativa de acesso (sigilo legal, classificação da informação, informações pessoais, etc.).
+Recursos
+Os procedimentos e prazos para interposição e resposta a recursos estão previstos nos artigos 15 a 20 da LAI. Caso o pedido de acesso seja negado, pode o cidadão recorrer, no prazo de 10 dias 
+a contar da sua ciência. O recurso é dirigido à autoridade hierarquicamente superior do servidor 
+responsável pela elaboração da resposta inicial. Este recurso deve ser analisado no prazo de 5 dias.PEDIDO DE ACESSO > Prazo de resposta: 20 + 10 dias > Omissão > Prazo para reclamar para autoridade de monito -
+ramento:  10 dias > RECLAMAÇÃO > Prazo para o órgão sanar a omissão: 5 dias > Caso a omissão persista, o cidadão 
+tem o prazo de 10 dias para reclamar à CGU > CGU determina que seja oferecida uma resposta.28É facultado ao cidadão, no âmbito do Poder Executivo Federal, apresentar um segundo recurso. 
+T rata-se de mais uma possibilidade de recurso que ocorre no âmbito do próprio órgão ou enti-
+dade que recebeu o pedido e o negou. Este recurso é dirigido à autoridade máxima do órgão/
+entidade e os prazos são os mesmos: 10 dias para que o cidadão recorra e 5 dias para que a autoridade máxima o decida.
+Em seguida, caso a autoridade máxima tenha mantido a negativa de acesso, caberá recurso à 
+CGU, assim descrito pela LAI e pelo Decreto nº 7.724/2012:
+LAI
+Art. 16. Negado o acesso a informação pelos órgãos ou entidades do Poder Executivo Federal, 
+o requerente poderá recorrer à Controladoria-Geral da União, que deliberará no prazo de 5 (cinco) dias se:
+- o acesso à informação não classificada como sigilosa for negado;
+- a decisão de negativa de acesso à informação total ou parcialmente classificada como sigi-
+losa não indicar a autoridade classificadora ou a hierarquicamente superior a quem possa ser 
+dirigido pedido de acesso ou desclassificação;
+- os procedimentos de classificação de informação sigilosa estabelecidos nesta Lei não tiverem 
+sido observados; eRecurso à
+CMRIRecurso à
+CGURecurso àautoridademáxima
+Pedidode acessoRecurso àautoridade
+hierárquica29- estiverem sendo descumpridos prazos ou outros procedimentos previstos nesta Lei.
+§ 1º O recurso previsto neste artigo somente poderá ser dirigido à Controladoria-Geral da 
+União depois de submetido à apreciação de pelo menos uma autoridade hierarquicamente superior àquela que exarou a decisão impugnada, que deliberará no prazo de 5 (cinco) dias.
+§ 2º Verificada a procedência das razões do recurso, a Controladoria-Geral da União deter -
+minará ao órgão ou entidade que adote as providências necessárias para dar cumprimento 
+ao disposto nesta Lei.
+§ 3º Negado o acesso à informação pela Controladoria-Geral da União, poderá ser interposto 
+recurso à Comissão Mista de Reavaliação de Informações, a que se refere o art. 35.
+DECRETO Nº 7.724/2012
+Art. 23. Desprovido o recurso de que trata o parágrafo único do art. 21 ou infrutífera a recla-
+mação de que trata o art. 22, poderá o requerente apresentar recurso no prazo de dez dias, 
+contado da ciência da decisão, à Controladoria-Geral da União, que deverá se manifestar no 
+prazo de cinco dias, contado do recebimento do recurso.
+§ 1º A Controladoria-Geral da União poderá determinar que o órgão ou entidade preste 
+esclarecimentos.
+§ 2º Provido o recurso, a Controladoria-Geral da União fixará prazo para o cumprimento da 
+decisão pelo órgão ou entidade.
+Art. 24. No caso de negativa de acesso à informação, ou às razões da negativa do acesso de que 
+trata o caput do art. 21, desprovido o recurso pela Controladoria-Geral da União, o requerente 
+poderá apresentar, no prazo de dez dias, contado da ciência da decisão, recurso à Comissão 
+Mista de Reavaliação de Informações, observados os procedimentos previstos no Capítulo VI.
+Em síntese, cabe à CGU avaliar as razões apresentadas pelo órgão/entidade e verificar se essas 
+justificativas estão de acordo com as possibilidades previstas em lei. Como discutido em tópico 
+anterior, deve-se observar o Princípio da Máxima Divulgação quando da análise dos pedidos, 30inclusive nas instâncias recursais. Uma negativa de acesso é uma exceção que será avaliada pela 
+CGU por ocasião da análise do recurso de terceira instância. 
+Em recursos de menor complexidade, a CGU pode emitir sua decisão em 5 dias. Entretanto, 
+o Decreto nº 7.724/2012 facultou à CGU a possibilidade de solicitar esclarecimentos adicionais aos órgãos/entidades recorridos. Nessas situações, a Lei do Processo Administrativo Federal
+2 é 
+aplicada, adotando-se o prazo de 30 dias após o recebimento dos esclarecimentos adicionais 
+considerados satisfatórios para decidir o recurso.
+A CGU pode tomar os seguintes tipos de decisão, após receber um recurso de acesso à informação:
+• Provimento – Determina que a informação seja fornecida.
+• Provimento parcial – Determina que parte da informação seja fornecida.
+• Desprovimento – A CGU entende que as razões da negativa são adequadas, nos ter -
+mos legais.
+• Não conhecimento – O recurso sequer é conhecido por não tratar de pedido de aces-
+so à informação (denúncia, reclamação ou consulta, por exemplo), ou por não atender a 
+alguma exigência básica que possibilite a análise pela CGU, como, por exemplo, ter sido 
+apresentado no prazo.
+• Perda de objeto – São os casos em que a informação é fornecida espontaneamente pelo 
+próprio recorrido antes de a CGU decidir o recurso.
+• Perda parcial de objeto – São os casos em que parte da informação é fornecida espon-
+taneamente pelo próprio recorrido antes de a CGU decidir o recurso.• Acolhimento – Diante da omissão reiterada, determina que o órgão preste uma respos-
+ta ao cidadão.
+2  Lei nº 9.784/1999.31Provimento
+Determina que 
+a informação 
+seja fornecida.Provimento
+parcialDesprovimento
+Determina que 
+apenas parte da 
+informação seja 
+fornecida.A CGU entende que as 
+razões da negativa são 
+adequadas, nos termos 
+legais.
+Não
+conhecimento
+O recurso sequer é conhecido por não 
+tratar de pedido de acesso à informação 
+(denúncia, reclamação ou consulta, por 
+exemplo) ou por não atender a alguma 
+exigência básica que possibilite a 
+análise pela CGU, como ter sido 
+apresentado fora do prazo.Perda de 
+objeto
+São os casos em que a 
+informação é fornecida pelo 
+próprio recorrido antes de 
+a CGU decidir o recurso.Os cinco tipos de decisão
+1
+4 52 3
+Quando a negativa de acesso não encontra amparo legal, a CGU propõe a chamada perda de 
+objeto do recurso, uma espécie de resolução negociada que ocorre durante a instrução do pro-
+cesso. Essa proposta se baseia na interpretação dos precedentes já julgados pela própria CGU, 
+da legislação em vigor e mesmo de decisões judiciais que tenham tratado sobre o assunto. A resolução negociada abre a possibilidade para que o órgão detentor disponibilize diretamente a 
+informação ao cidadão, garantindo sua a efetiva entrega, bem como gera oportunidade de refle-
+xão para alteração da cultura organizacional e o fomento à transparência pública.
+Nos casos em que o órgão mantiver seu posicionamento negando acesso à informação, a CGU 
+tende a decidir pelo provimento do recurso, determinando o efetivo atendimento à demanda. 
+Quando isso ocorre, define-se um prazo para que o órgão forneça a informação ao demandante. 32Uma vez exarada a decisão, o recorrido deve proceder à entrega da informação, sob pena de 
+responsabilização.
+A prerrogativa que a CGU possui para determinar a entrega da informação decorre da própria 
+LAI, que diz que “[...] a Controladoria-Geral da União determinará ao órgão ou entidade que adote as providências necessárias para dar cumprimento ao disposto nesta Lei”.
+O cumprimento de decisões da CGU
+No momento em que a decisão da CGU é inserida no sistema e-SIC, tanto o recorrente (cida-dão) como o recorrido (órgão/entidade) são informados, por meio de e-mails enviados automa-
+ticamente. É nesse momento que se dá a ciência da decisão e, a partir daí, inicia-se a contagem 
+do prazo para o seu cumprimento.
+O sistema e-SIC foi configurado para disponibilizar uma aba específica nos casos de recursos pro -
+vidos pela CGU. É na aba “Cumprimento da Decisão” que deve ser comprovado o atendimento 
+à decisão da CGU.
+O órgão ou entidade deve, portanto, dentro do prazo definido na decisão, inserir a informação 
+solicitada no sistema, onde é possível, inclusive, adicionar anexos.
+Uma vez inserida a informação no e-SIC, o recorrente tem o prazo de 30 dias para denunciar o 
+descumprimento da decisão (no próprio sistema), seja por entender que a informação inserida na aba “Cumprimento da Decisão” não corresponde àquela solicitada, seja por ela estar incompleta 
+ou por divergir da decisão da CGU. Interposta a denúncia ou de ofício, a CGU realizará a análise 
+do cumprimento, podendo inclusive buscar novos esclarecimentos junto ao recorrido, de forma a se posicionar sobre o integral cumprimento da decisão. Nesse processo, podem ser envolvidas 
+as demais áreas da CGU, como a Corregedoria-Geral da União, a Secretaria Federal de Contro -
+le Interno ou ainda a Secretaria de T ransparência e Prevenção da Corrupção.33A Comissão Mista de Reavaliação de Informações - CMRI é a quarta (4ª) e última instância re-
+cursal administrativa em caso de pedido de acesso à informação. A CMRI, órgão colegiado, 
+composto por representantes de 10 órgãos/entidades do governo, foi criada pela LAI e regula-
+mentada pelo Decreto nº 7.724/20123 e se reúne mensalmente, sendo possível a convocação 
+de reuniões extraordinárias.
+A CMRI tem diversas competências no âmbito do Poder Executivo Federal, que se dividem em 
+três blocos:
+• decidir os recursos interpostos contra decisões da CGU em pedidos de acesso à informação;
+• exercer atribuições vinculadas ao tratamento e classificação de informações sigilosas;
+• estabelecer orientações normativas para suprir eventuais lacunas na aplicação da LAI e 
+do Decreto nº 7.724/2012.
+Em face da negativa de acesso mantida pela CGU, pode o cidadão, via e-SIC, encaminhar recur -
+so à CMRI no prazo de 10 dias contados da decisão da CGU. Nesse caso, conforme estabelece o Regimento da CMRI, a CGU instrui o recurso e o encaminha para a Comissão, que decidirá 
+até a terceira reunião ordinária subsequente à interposição do recurso.
+3  Compõem a CMRI os titulares das seguintes pastas: Casa Civil da Presidência da República, Controladoria-
+Geral da União, AdvocaciaGeral da União, Ministério da Justiça, Ministério da Fazenda, Ministério do Planejamento, 
+Orçamento e Gestão, Ministério da Defesa, Ministério das Relações Exteriores, Secretaria de Direitos Humanos da Presidência da República, Gabinete de Segurança Institucional da Presidência da República.Consulte o sítio http://buscaprecedentes.cgu.gov.br/busca/SitePages/principal.aspx e conheça as decisões da CGU em re-
+cursos contra negativa de acesso a informações.34A CMRI detém diversas competências no que se refere ao tratamento de informações classifica -
+das. Elas serão tratadas adiante nesta publicação.
+Por fim, a CMRI tem a competência para estabelecer orientações normativas que auxiliem na 
+interpretação e aplicação da Lei e do Decreto nº 7.724/2012.
+Nesse sentido, é importante destacar as sete súmulas aprovadas pela CMRI desde janeiro de 
+2015, que devem ser observadas na aplicação da LAI por todos os atores envolvidos:
+Número Assunto Súmula Observação
+01/2015 Procedimento 
+específico“Caso exista canal ou procedimento específico efetivo 
+para obtenção da informação solicitada, o órgão ou a entidade deve orientar o interessado a buscar a informação por intermédio desse canal ou procedi
+-
+mento, indicando os prazos e as condições para sua utilização, sendo o pedido considerado atendido.”É importante ressaltar que a Súmula prevê a indi -
+cação de canal específico quando ele for efetivo. Ou seja, caso o cidadão demonstre que não foi possível obter a informação por meio do canal indicado, a Lei de Acesso à Informação pode ser utilizada.
+02/2015 Inovação em fase recursal“É facultado ao órgão ou entidade demandado conhecer parcela do recurso que contenha matéria estranha: i) ao objeto do pedido inicial ou; ii) ao objeto do recurso que tiver sido conhecido por instância anterior - devendo o órgão ou entidade, sempre que não conheça a matéria estranha, indicar ao interessado a necessidade de formulação de novo pedido para apreciação da matéria pelas instâncias administrativas iniciais.”Quando o cidadão inova em sede recursal, o órgão pode escolher não conhecer do recurso (em respeito ao princípio do duplo grau de jurisdição) ou pode optar por conhecer do recurso (considerando os princípios da eficiência e da economicidade, entre outros). Contudo, é importante destacar que na justificativa da Súmula, a CMRI estabelece: “(...) não poderá o órgão deixar de conhecer de matéria que tenha sido objeto de apreciação por instância inferior sob o pretexto de que tal matéria não conste no pedido original.”Embora a CMRI se reúna uma vez por mês (no mínimo), ela não é obrigada a decidir todos os recursos na primeira reu-
+nião. O recurso pode ser julgado até a terceira reunião ordinária realizada após sua interposição.35Número Assunto Súmula Observação
+03/2015 Extinção por classifi -
+cação da informação“Observada a regularidade do ato administrativo 
+classificatório, extingue-se o processo cujo objeto tenha sido classificado durante a fase de instrução processual, devendo o órgão fornecer ao interessado o respectivo Termo de Classificação de Informa -
+ção, mediante obliteração do campo ‘Razões da Classificação’.”Cumpre relembrar que as informações só podem ser classificadas nas hipóteses previstas nos artigos 23 e 24 da Lei de Acesso à Informação!
+04/2015 Procedimento para desclassificação
+“O pedido de desclassificação não se confunde com o pedido de acesso à informação, sendo ambos cons
+-
+tituídos por ritos distintos e autuados em processos apartados. Nos termos dos artigos 36 e 37 do Decreto 7.724, de 2012, o interessado na desclassificação da informação deve apresentar o seu pedido à autori
+-
+dade classificadora, cabendo recurso, sucessiva -
+mente, à autoridade máxima do órgão ou entidade classificador e, em última instância, à CMRI.”Esse entendimento se aplica mesmo quando a infor -
+mação for classificada no curso do processo de acesso à informação, que deve ser extinto e reiniciado como pedido de desclassificação de informação.
+05/2015 Conhecimento - Au -
+toridade que profere a decisão“Poderão ser conhecidos recursos em instâncias superiores, independente da competência do agente que proferiu a decisão anterior, de modo a não cer -
+cear o direito fundamental de acesso à informação.”As instâncias podem conhecer de recursos julgados por autoridades incompetentes, mas o órgão não pode alegar a nulidade de seus próprios atos em face de tal incompetência.
+06/2015 Inexistência da Informação“A declaração de inexistência de informação objeto de solicitação constitui resposta de natureza satisfativa; caso a instância recursal verifique a existência da informação ou a possibilidade de sua recuperação ou reconstituição, deverá solicitar a recuperação e a consolidação da informação ou reconstituição dos autos objeto de solicitação, sem prejuízo de eventuais medidas de apuração de responsabilidade no âmbito do órgão ou da entidade em que tenha se verificado sua eliminação irregular ou seu descaminho.”A declaração de inexistência de informação é suficien-te para o atendimento do pedido, mas as instâncias revisoras podem determinar sua produção em algu -
+mas situações. Na justificativa da Súmula, destaca-se precedente no seguinte sentido: “(...) Na Decisão nº 268/2014, (ref. Proc. nº 60502.002541/201457), a CMRI declarou perdido o objeto do recurso após solicitar que o órgão demandado produzisse a informação considerada necessária ao exercício de suas competências legais.”36Número Assunto Súmula Observação
+07/2015 Conselhos profis-
+sionais - Não são cabíveis os recursos de que trata o art. 16 da Lei nº 12.527, de 2011, contra decisão tomada por autoridade máxima de conselho  profissional.“Não são cabíveis os recursos de que trata o art. 16 da Lei nº 12.527, de 2011, contra decisão tomada por autoridade máxima de conselho profissional, visto que estes não integram o Poder Executivo Federal, não estando sujeitos, em consequência, à disciplina do Decreto nº 7.724/2012.”Apesar de geralmente constituídas sob a forma de autarquias, o que resulta na submissão ao regime de acesso à informação previsto na Lei de Acesso a Infor -
+mação, a natureza pública singular das entidades de fiscalização profissional não implica que integrem a estrutura do Estado nem tampouco que façam parte do Poder Executivo federal, de modo que não cabe atribuir à CGU e à CMRI o poder revisional das res -
+postas a pedidos de acesso às informações proferidas por conselhos profissionais.
+Inovação Recursal
+Outro aspecto relevante sobre os procedimentos recursais criados pela LAI diz respeito à chama-
+da Inovação Recursal. A CMRI emitiu a Súmula nº 02/2015 sobre o tema:
+INOVAÇÃO RECURSAL– É facultado ao órgão ou entidade demandado conhecer parcela 
+do recurso que contenha matéria estranha: i) ao objeto do pedido inicial ou; ii) ao objeto do 
+recurso que tiver sido conhecido por instância anterior - devendo o órgão ou entidade, sempre 
+que não conheça a matéria estranha, indicar ao interessado a necessidade de formulação de 
+novo pedido para apreciação da matéria pelas instâncias administrativas iniciais.
+Segundo este entendimento, como regra geral, os recursos apenas podem ser apreciados por 
+instância superior no que se refere à matéria já apreciada pela instância inferior. Em outras pala -
+vras, a alteração do objeto do pedido de acesso ao longo dos recursos poderá não ser apreciada pela instância superior, uma vez que os recursos são destinados à discussão dos motivos da ne-gativa de acesso original, por pressuposto lógico.
+Esta regra, contudo, pode ser flexibilizada, sendo boa prática administrativa avaliar, por exemplo, 
+se o atendimento do novo pedido é simples. Da mesma forma, pode a autoridade máxima aco -37lher a inovação se a informação solicitada for de natureza complementar àquela do pedido inicial 
+e se sua disponibilização for viável no prazo de resposta ao recurso.
+Caso entenda que a inovação representa novo pedido, o órgão deverá se manifestar na primeira 
+oportunidade, orientando o cidadão a realizar um novo pedido de acesso referente àquela par -
+cela do recurso.
+Informação Inexistente
+Ainda que o procedimento da LAI tenha sido desenhado essencialmente para se conceder acesso a uma informação, nem sempre a informação desejada pelo cidadão existe. T anto é assim que a 
+lei autoriza a instituição pública a “comunicar que não possui a informação”, conforme prescrito 
+no inciso III do §1º de seu art. 11.
+Esses casos não são caracterizados como hipótese de negativa de acesso, pois, para isso, a infor -
+mação deve existir, mesmo que em outro órgão. Dessa forma, como regra geral, a existência do 
+objeto é condição para conhecimento de um pedido de acesso à informação. 
+Ressalte-se que “a alegação de inexistência de documento/informação por órgão público é re-
+vestida de presunção relativa de veracidade, decorrente do princípio da boa fé e da fé pública”, além de ser consequência direta da presunção de legalidade dos atos administrativos (CUNHA 
+FILHO e XAVIER, 2014, p. 351). É importante que o órgão/entidade comprove concretamente 
+os esforços realizados na busca pela informação, essencial para o tratamento adequado de um pedido de informação. Ademais, pode o interessado fornecer, no curso do processo adminis -
+trativo, indícios ou provas de que a informação de fato existe, contrapondo-se à alegação da instituição pública.38A Comissão Mista de Reavaliação de Informações publicou a Súmula CMRI nº 6, de 2015, trans-
+crita abaixo:
+Súmula CMRI nº 6/2015
+“INEXISTÊNCIA DE INFORMAÇÃO – A declaração de inexistência de informação objeto 
+de solicitação constitui resposta de natureza satisfativa; caso a instância recursal verifique 
+a existência da informação ou a possibilidade de sua recuperação ou reconstituição, deverá 
+solicitar a recuperação e a consolidação da informação ou reconstituição dos autos objeto de 
+solicitação, sem prejuízo de eventuais medidas de apuração de responsabilidade no âmbito do órgão ou da entidade em que tenha se verificado sua eliminação irregular ou seu descaminho.”
+A CMRI consagrou o entendimento de que “a declaração de inexistência de informação objeto 
+de solicitação constitui resposta de natureza satisfativa”. Entretanto, a partir da interpretação da 
+súmula, frisa-se que a autoridade revisora do processo (instâncias internas da instituição deman-
+dada, CGU ou CMRI, no âmbito federal) poderá: (1) se constatar a existência da informação ou se esta for localizada no curso da instrução recursal, manifestar-se sobre o mérito da disponibi -
+lização; (2) decidir pela reconstituição do registro da informação sempre que viável; (3) apurar a responsabilidade por eventuais condutas ilícitas, tais como a destruição ou não localização da informação, bem como quando constatar a sua injustificada negativa; (4) determinar a produção 
+da informação, excepcionalmente quando previsto em lei.
+Pedido Genérico
+Um pedido de acesso à informação, para ser atendido e considerado como válido, deve permitir 
+que a Administração identifique a informação que interessa ao cidadão. Os pedidos genéricos são 
+aqueles que não descrevem de forma delimitada o objeto do pedido de acesso à informação, o 
+que impossibilita a identificação e compreensão da solicitação. 39É um pedido que se caracteriza pelo seu aspecto generalizante, com ausência de dados impor -
+tantes para a sua delimitação e seu atendimento. Nos termos do Decreto nº. 7.724/2012:
+Art.12. O pedido de acesso à informação deverá conter:
+(...)
+III - especificação, de forma clara e precisa, da informação requerida;
+Art. 13. Não serão atendidos pedidos de acesso à informação:
+I - genéricos;
+(...)
+Exemplo:
+Eu quero saber os contratos do governo com educação básica.
+O pedido não está adequadamente descrito nem apresenta interpretação única: tratam-se de 
+contratos ativos, apenas, ou também dos contratos já finalizados? Qual o período pretendido? 
+Para melhor efetividade da relação entre a Administração Pública e os cidadãos, recomenda-se, sempre que um pedido for considerado genérico, que se apontem os dados faltantes ou não ade
+-
+quadamente apresentados que poderiam ensejar atendimento futuro. Recomenda-se, inclusive, interlocução com o cidadão, orientando-o a apresentar novo pedido com maior precisão e clareza.Muito embora a especificação do pedido seja um requisito para sua admissibilidade, é importante que a Administração 
+não faça exigências demasiadas, o que prejudica o exercício do direito de acesso à informação pelos cidadãos. Isso signifi-
+ca que não é necessário que o pedido contenha todos os elementos de especificação (quantidade, período temporal, locali-
+zação, sujeito, recorte temático, formato, etc.) para ser considerado válido; basta que a Administração consiga identificar a informação. Afinal, exigências exageradas de especificação demandariam que o cidadão praticamente já conhecesse a 
+informação que deseja acessar, motivo pelo qual a caracterização de um pedido como genérico deve ser cautelosa.40Pedido desarrazoado
+É aquele que não encontra amparo para a concessão de acesso solicitado nos objetivos da LAI e 
+tampouco nos seus dispositivos legais, nem nas garantias fundamentais previstas na Constituição. É 
+um pedido que se caracteriza pela desconformidade com os interesses públicos do Estado em prol 
+da sociedade, como a segurança pública, a celeridade e a economicidade da administração pública.
+Importante ressaltar que não é possível caracterizar como desarrazoado o pedido avaliando-se a motivação do solicitante, nos termos do parágrafo 3º do art. 10 da LAI.
+§ 3º São vedadas quaisquer exigências relativas aos motivos determinantes da solicitação de 
+informações de interesse público.
+A título de exemplo, considera-se desarrazoado, a princípio, o seguinte pedido de acesso hipo -
+tético: “Gostaria de obter cópia da planta da penitenciária Y”.
+Pedido desproporcional
+Um pedido de acesso à informação, para ser atendido, também não deve comprometer signi-
+ficativamente a realização das atividades rotineiras da instituição requerida, acarretando prejuízo 
+injustificado aos direitos de outros solicitantes. 
+Decreto nº 7.724/2012
+Art. 13. Não serão atendidos pedidos de acesso à informação:
+II - desproporcionais ou desarrazoados; ou
+Aplicando-se a conceituação abaixo transcrita do Professor Bandeira de Mello (2013, p.113114) 
+ao contexto do artigo 13 do Decreto nº 7.724/12, verifica-se que a ‘desvantagem’ em um pe-41dido desproporcional pode ser entendida como a possibilidade de que uma única demanda, em 
+decorrência da sua dimensão, inviabilize o trabalho de toda uma unidade do órgão ou da entida -
+de pública por um período considerável.
+Entendido como o princípio da justa medida, meios e fins são colocados em equação median-
+te um juízo de ponderação, com o objetivo de se avaliar se o meio utilizado é ou não despro -
+porcionado em relação ao fim. Trata-se, pois, de uma questão de ‘medida’ ou ‘desmedida’ para se alcançar um fim: pesar as desvantagens do meio em relação às vantagens do fim.
+Para a adequada caracterização da desproporcionalidade do pedido, é imprescindível que o ór -
+gão, ao responder o pedido inicial, indique ao cidadão de forma clara e concreta que o seu pedi -
+do inviabilizaria a rotina da unidade responsável pela produção da resposta. 
+O órgão é responsável por mostrar a relação entre a dimensão do pedido e a sua inviabilidade 
+operacional, pois, nos pedidos desproporcionais, geralmente, os seus objetos não estão prote-
+gidos por salvaguardas legais, sendo informações de caráter público que, em tese, deveriam ser franqueadas ao demandante. O que inviabiliza a sua entrega, portanto, é a dificuldade operacional 
+em se organizar a informação, e não o seu conteúdo.
+A análise do impacto da solicitação sobre o exercício das funções rotineiras de um órgão público 
+– para fins de caracterização da sua desproporcionalidade – deve sempre fundamentar-se em da-
+dos objetivos, cabendo à Administração o ônus de a comprová-la, quando da negativa de acesso 
+à informação, conforme o inciso II do parágrafo 1° do art. 11 da LAI:
+Art. 11. O órgão ou entidade pública deverá autorizar ou conceder o acesso imediato à in-
+formação disponível.
+§ 1º Não sendo possível conceder o acesso imediato, na forma disposta no caput, o órgão ou 
+entidade que receber o pedido deverá, em prazo não superior a 20 (vinte) dias:
+(...)
+II - indicar as razões de fato ou de direito da recusa, total ou parcial, do acesso pretendido;42A demonstração da desproporcionalidade do pedido, ademais, deverá considerar as variáveis e 
+procedimentos a seguir:
+• O quantitativo de registros componentes do banco de dados solicitado e objeto de 
+eventual triagem, bem como seu método e critério de classificação;
+• A natureza e os motivos que embasariam a presunção de existência de informação pes-
+soal ou sigilosa no documento ou banco de dados;
+• A quantidade estimada de horas de trabalho necessárias para o atendimento ao pedido;
+• O percentual de servidores do órgão/setor que seriam dedicados ao fornecimento da 
+informação (número de servidores necessários ao atendimento do pedido em relação ao 
+número de servidores existentes no órgão/setor); e
+• As ações desenvolvidas pelo órgão, à luz da Lei 12.527/2011, no que se refere à gestão 
+e à classificação das informações produzidas, acumuladas e custodiadas, demonstrando os 
+esforços para otimização do atendimento de futuros pedidos.
+- Proporcionalidade em sentido estrito;
+- Informação existente;
+- Dimensão do pedido do requerente;
+- Possibilidade de a demanda do cidadão ocasionar prejuízo às atividades rotineiras da entidade requerida;
+- Indicar as razões de fato ou de direito da recusa total ou parcial da demanda, apresentado o nexo entre 
+o pedido e os impostos negativos ao órgão.
+Pedido
+DesproporcionalPedido
+Desproporcional43Pedidos que exigem trabalhos adicionais de análise, inter-
+pretação ou consolidação de dados e informações, ou ser-
+viço de produção ou tratamento de dados que não seja de 
+competência do órgão ou entidade
+O dispositivo legal do inciso III do art. 13 do Decreto n° 7.724/12 refere-se a duas situações distintas:
+• Pedidos de acesso à informação que exijam trabalhos adicionais de análise, interpretação 
+ou consolidação de dados e informações; e
+• Pedidos de acesso à informação que exijam serviço de produção ou tratamento de da-
+dos que não seja de competência do órgão ou entidade.
+Art. 13. Não serão atendidos pedidos de acesso à informação:
+(...)
+III - que exijam trabalhos adicionais de análise, interpretação ou consolidação de dados e 
+informações, ou serviço de produção ou tratamento de dados que não seja de competência 
+do órgão ou entidade.
+Parágrafo único. Na hipótese do inciso III do caput, o órgão ou entidade deverá, caso tenha 
+conhecimento, indicar o local onde se encontram as informações a partir das quais o reque-
+rente poderá realizar a interpretação, consolidação ou tratamento de dados.
+A primeira hipótese ocorre quando o órgão ou a entidade pública possui as informações solicita -
+das, mas elas não estão dispostas nos moldes pretendidos pelo cidadão. Diversos aspectos po -
+dem configurar a divergência entre a pretensão do solicitante e a forma como a instituição dispõe 
+da informação. Um exemplo dessa situação é o caso em que o cidadão demanda a organização dos dados em modelo, software ou indicadores não existentes no órgão ou entidade pública.- Proporcionalidade em sentido estrito;
+- Informação existente;
+- Dimensão do pedido do requerente;
+- Possibilidade de a demanda do cidadão ocasionar prejuízo às atividades rotineiras da entidade requerida;
+- Indicar as razões de fato ou de direito da recusa total ou parcial da demanda, apresentado o nexo entre 
+o pedido e os impostos negativos ao órgão.
+Pedido
+Desproporcional44No segundo caso, pode-se indicar a hipótese em que a resposta ao pedido demande atividades 
+(como a coleta, o agrupamento e a análise de documentos) que não estejam dentre as compe-
+tências da instituição. Dessa maneira, caso a produção da informação demandada pelo cidadão 
+não seja de competência do órgão requerido - ou este não a tenha sob sua posse -, o Serviço de Informações ao Cidadão deste órgão não está obrigado legalmente a fornecê-la. No entanto, 
+deverá remeter o pedido de acesso dirigido erroneamente a ele diretamente ao órgão compe-
+tente, caso tenha conhecimento, para que este produza a resposta, informando o cidadão sobre este procedimento. Assim, o prazo para a resposta é reiniciado a partir do reencaminhamento 
+do pedido ao órgão/ entidade competente.
+Nas duas hipóteses, o órgão ou a entidade pública deve indicar o local onde se encontram as 
+informações demandadas, de maneira que o cidadão possa, ele próprio, realizar o trabalho de 
+análise, interpretação e consolidação dos dados. Entretanto, caso o órgão recorrido tenha co-nhecimento de que, dentre as informações sobre as quais o cidadão fará sua pesquisa, existam 
+informações de caráter sigiloso ou protegidas por salvaguardas legais, o cidadão não poderá ter 
+acesso direto a tais informações, podendo pesquisá-las somente após trabalho de análise e tria-gem que oculte as partes sigilosas.
+-- A informação solicitada não existe no formato especificado pelo requerente;
+- A produção da informação é possível;- Necessidade de tratamento da informação;- Indicar as razões de fato ou de direito da recusa total ou parcial da demanda, apresentado o nexo entre o pedido e os 
+impactos negativos ao órgãoTrabalhos adicionais de 
+análise, interpretação ou 
+consolidação de 
+dados/informações45No segundo caso, pode-se indicar a hipótese em que a resposta ao pedido demande atividades 
+(como a coleta, o agrupamento e a análise de documentos) que não estejam dentre as compe-
+tências da instituição. Dessa maneira, caso a produção da informação demandada pelo cidadão 
+não seja de competência do órgão requerido - ou este não a tenha sob sua posse -, o Serviço de Informações ao Cidadão deste órgão não está obrigado legalmente a fornecê-la. No entanto, 
+deverá remeter o pedido de acesso dirigido erroneamente a ele diretamente ao órgão compe-
+tente, caso tenha conhecimento, para que este produza a resposta, informando o cidadão sobre este procedimento. Assim, o prazo para a resposta é reiniciado a partir do reencaminhamento 
+do pedido ao órgão/ entidade competente.
+Nas duas hipóteses, o órgão ou a entidade pública deve indicar o local onde se encontram as 
+informações demandadas, de maneira que o cidadão possa, ele próprio, realizar o trabalho de 
+análise, interpretação e consolidação dos dados. Entretanto, caso o órgão recorrido tenha co-nhecimento de que, dentre as informações sobre as quais o cidadão fará sua pesquisa, existam 
+informações de caráter sigiloso ou protegidas por salvaguardas legais, o cidadão não poderá ter 
+acesso direto a tais informações, podendo pesquisá-las somente após trabalho de análise e tria-gem que oculte as partes sigilosas.
+-Solicit  antes Frequentes
+Há um fenômeno bastante recorrente na aplicação das legislações de acesso à informação em 
+diversos países, inclusive no Brasil. T rata-se dos chamados solicitantes frequentes. Apesar disso, a 
+Lei de Acesso à Informação não trouxe uma definição ou um parâmetro que nos permita definir, 
+de antemão, os limites que tornam determinado cidadão um solicitante frequente. 
+O termo frequência traz a ideia de repetição, de algo que se reitera a miúdo. A partir dessa orien-
+tação, apresentam-se duas realidades: (1) o cidadão que reiteradamente realiza pedidos idênticos 
+ou muito semelhantes; (2) o cidadão que reiteradamente realiza pedidos diversos.
+Enquanto mecanismo de diálogo permanente, as Ouvidorias e os SICs - ancorados em princípios democráticos - buscam produzir soluções para os cidadãos e para o Estado. É fundamental, por-
+tanto, que em seu campo de visão estejam presentes o esclarecimento do cidadão quanto ao re-
+gular exercício de seus direitos tal como a boa gestão das práticas de acesso à informação. Quan-do se está diante de um solicitante frequente, deve-se, então, buscar soluções que atendam ao 
+cidadão e ao Estado. É, portanto, com essa percepção bidirecional que a questão deve ser tratada.
+O papel do órgão/entidade e da própria OGU é de orientação. O cidadão deve ser instruído 
+sobre o escopo da legislação de acesso a informações e sobre os canais específicos para o atendi-
+mento das demandas de natureza diversa, quando assim couber. Ainda quando estruturalmente 
+separado da Ouvidoria, o trabalho em parceria com o SIC é fundamental para a aproximação - Órgão não possui a informação ou ela não é de sua competência;
+- Indicar, caso tenha conhecimento, o órgão ou entidade responsá-
+vel pela informação ou que a detenhaPedidos de acesso à informação que 
+exijam serviço de produção ou tratamento de dados que não seja de competência do órgão ou entidade46entre a Administração e o solicitante, assim como para eventuais tentativas de resolução nego -
+ciada de “conflitos”.
+O exame dos pedidos de acesso a informações elaborados por solicitantes frequentes deve ser 
+realizado com isonomia, imparcialidade e consoante os princípios da impessoalidade e da fina-lidade preconizados pelo artigo 37 da Constituição Federal. A autoridade respondente buscará 
+tratar cada solicitação objetivamente, atendendo ao fim almejado pela LAI, sem quaisquer discri -
+minações motivadas pelos reiterados pedidos de um mesmo cidadão. O foco, portanto, estará 
+centrado no pedido e não na pessoa.
+Há casos extremos, entretanto, em que o exercício do direito de acesso à informação por soli-
+citantes frequentes acaba por prejudicar o direito de outros cidadãos, onerando a Administração em demasia. Não há, contudo, na LAI e no Decreto nº 7.724/2012, referências ao exercício 
+abusivo do direito de demandar informações ao Estado. Isso porque limitar o acesso à informa-
+ção de determinado cidadão significa impedi-lo de exercer um direito fundamental, pelo qual isso só pode ser feito em situações excepcionalíssimas. 
+Em 19 de agosto de 2016, a CGU emitiu o parecer nº 3.102, em que foi analisada a possibilidade 
+desse tipo de ocorrência no âmbito da Lei de Acesso à Informação. Naquela decisão, argumen-
+tou-se que, para a caracterização desse tipo de situação, devem estar presentes, cumulativamen-
+te, três requisitos: 
+• desvio de finalidade; 
+• potencial dano a terceiros; e 
+• má-fé do cidadão. 
+Os dois primeiros requisitos – desvio de finalidade e potencial dano a terceiros – lembram os conceitos de pedidos desarrazoado e desproporcional que vimos anteriormente.
+Um pedido, contudo, pode ser desarrazoado ou desproporcional sem ser abusivo. Para identifi -
+cação de abuso de direito, no entanto, as três características abaixo devem estar presentes: 47a) o cidadão não tem por objetivo o acesso à informação propriamente dito; 
+b) no atendimento do pedido, há prejuízo a terceiros; e 
+c) é possível identificar a má-fé do agente.
+A tentativa de resolução negociada para a busca de acordos entre as partes interessadas tem sido 
+uma importante alternativa para solucionar essas situações de “conflito”.
+CGU
+CIDADÃO ÓRGÃO/ENTIDADE
+DETENTOR DA INFORMAÇÃO
+Canais específi  cos de atendimento ao cidadão
+Finalmente, cabe destacar que a Lei de Acesso à Informação criou um novo instrumento de 
+relacionamento entre a sociedade e o Estado, porém não extinguiu os canais de comunicação 
+previamente existentes. Em alguns casos, a Administração Pública recebe pedidos que poderiam 
+ser atendidos por meio do Serviço de Informações do Cidadão (SIC). No entanto, se houver canais mais específicos e eficientes para determinados tipos de demandas, o SIC não se mostra 
+necessariamente como o melhor canal de comunicação entre o órgão/entidade e o cidadão.
+Este tema foi objeto da Súmula nº 01/2015 da Comissão Mista de Reavaliação de Informações 
+(CMRI), que assim dispõe:48PROCEDIMENTO ESPECÍFICO - Caso exista canal ou procedimento específico efetivo para 
+obtenção da informação solicitada, o órgão ou a entidade deve orientar o interessado a 
+buscar a informação por intermédio desse canal ou procedimento, indicando os prazos e as 
+condições para sua utilização, sendo o pedido considerado atendido.
+Em síntese, a CMRI entendeu que, caso exista um canal ou procedimento específico e efetivo 
+para obtenção da informação solicitada por meio de um pedido de acesso, é suficiente que a Administração Pública, na resposta inicial ao pedido, indique a existência deste canal/procedimen-
+to. Este entendimento justifica-se já que o processo administrativo de acesso à informação não 
+prejudica nem elimina formas específicas anteriormente constituídas de relacionamento entre Administração e administrados.
+Ante a existência de canais específicos, a demanda do cidadão será processada por meio do SIC ape -
+nas se ficar demonstrada a ausência de efetividade do canal indicado, seja em razão da ausência de prazos e procedimentos pré-determinados, ou porque fique demonstrada a inobservância destes.
+Como exemplos de canais específicos podemos citar aqueles decorrentes da Carta de Serviços ao Cidadão, criada pelo Decreto nº 6.932/2009. T rata-se de um documento elaborado pelos órgãos/entidades que prestam serviços diretamente ao cidadão, com o objetivo de informar a 
+população sobre os serviços prestados, as formas de acesso a eles e os padrões de qualidade de 
+atendimento ao público.
+Portanto, os canais específicos, desde que constituídos com prazos e procedimentos que se 
+mostrem efetivos para o atendimento da demanda do cidadão, devem ser priorizados. Em sen-tido contrário, caso o cidadão não tenha seu pedido atendido por meio do canal específico, é 
+importante frisar que ele poderá dirigir sua solicitação à Administração Pública por meio da LAI.CAPÍTULO II
+Publicidade e Restrições50Procedimentos para proteção da informação
+Como vimos, a existência de informações sigilosas ou de acesso restrito em determinado do -
+cumento não significa necessariamente que ele é completamente sigiloso – é preciso analisá-lo 
+de modo a identificar eventuais informações sigilosas, possibilitando a divulgação de eventuais 
+informações públicas também presentes.
+A LAI prevê, no art. 7º, parágrafo 2º:
+§ 2º Quando não for autorizado acesso integral à informação por ser ela parcialmente sigi -
+losa, é assegurado o acesso à parte não sigilosa por meio de certidão, extrato ou cópia com 
+ocultação da parte sob sigilo.
+Dentre as três opções apresentadas pelo legislador (certidão, extrato ou cópia com tarja), a CGU 
+tem privilegiado a ocultação de trechos sigilosos, de modo que a primariedade da informação 
+seja garantida. Por meio da tarja, não há intermediários entre a informação e o cidadão, que pode 
+vê-la com os próprios olhos. Esse tipo de prática diminui a desconfiança do cidadão perante a administração e está intimamente relacionado à primariedade – conceito chave para a compre-
+ensão deste tópico (conforme definido na LAI, art. 4º):
+Art. 4º Para os efeitos desta Lei, considera-se:
+X - primariedade - qualidade da informação coletada na fonte, com o máximo de detalha -
+mento possível, sem modificações;
+Cunha Filho e Xavier (2014, p. 150) afirmam que: 
+“(...) a noção de primariedade diz respeito à fonte da informação. O interessado tem direito de 
+obter informações diretamente na fonte original, sem intermediações. Por exemplo, a solicita -
+ção, a um órgão qualquer, de um determinado despacho faz com que se tenha direito a obter o inteiro teor de cópia deste despacho, e não a um relato ou descrição indireta de seu conteú
+-
+do. Para fiscalizar a atividade pública com efetividade, o cidadão faz jus a acessar as próprias informações produzidas pela Administração, e não a interpretações ou relatos indiretos.” 51E no caso concreto? Quando um cidadão solicitou o contrato de patrocínio realizado entre a 
+Caixa Econômica Federal e o Sport Club Corinthians Paulista, após interlocução com a CGU, o 
+documento foi entregue, com tarjas apenas naquelas informações que eram estritamente relacio -
+nadas ao clube ou que podiam comprometer a atuação da Caixa no mercado privado, garantindo 
+o controle social por meio da máxima divulgação possível.
+Proteção da Informação Pessoal
+Em sua origem ocidental, o conceito de privacidade foi associado à ideia de “estar só”, de “não ser incomodado” (Warren e Brandeis, 1890). Atualmente, o direito à privacidade é objeto de res-
+trições na medida em que cresceu a preocupação com a segurança e o combate ao terrorismo 
+(Cohen, 2012). É considerado essencial, todavia, para a autodeterminação dos indivíduos, como elemento dos Direitos Humanos ou Fundamentais. 
+De acordo com o inciso IV do artigo 4° da Lei n° 12.527/11, informação pessoal é aquela relacionada à pessoa natural identificada ou identificável. Entende-se por pessoa natural a pessoa física, ou seja, o 
+indivíduo, ao qual são atribuídos direitos e obrigações. 
+Os contornos mais relevantes desse conceito são apresentados pelo artigo 31 da LAI, o qual foi regu
+-
+lamentado pelos artigos 55 a 62 do Decreto nº 7.724/12. Preciso tarjar um documento! É importante escolher ferramentas confiáveis e realizar testes para garantir que a infor -
+mação a ser protegida não possa ser acessada por quem não deve. A opção pela tarja de informações fortalece o acesso à 
+informação, mas deve ser realizada com segurança e confiabilidade!52Não é toda e qualquer informação pessoal que está sob proteção. As informações pessoais 
+que devem ser protegidas são aquelas que se referem à intimidade, à vida privada, à honra e à 
+imagem. Pretende-se, portanto, proteger os direitos à privacidade e à vida privada, conforme 
+determina a Constituição Federal. 
+Segundo Mendes e Branco (2013), no âmago do direito à privacidade está o controle de informa-
+ções sobre si mesmo. Assim, o direito à privacidade, em sentido estrito, conduz à pretensão do 
+indivíduo de não ser foco de observação de terceiros, de não ter os seus assuntos, informações pessoais e características expostas a terceiros ou ao público em geral. Os doutrinadores afirmam, 
+assim, que o objeto do direito à privacidade seriam os comportamentos e os acontecimentos 
+atinentes aos relacionamentos pessoais em geral, às relações comerciais e profissionais que o 
+indivíduo não deseja que se espalhem ao conhecimento público; por conseguinte, o objeto jurí-
+dico protegido seriam as conversações e os episódios ainda mais íntimos, envolvendo relações familiares e amizades mais próximas.
+A LAI não trouxe exemplos concretos do que seriam informações pessoais sensíveis, isto é, que 
+se referem à intimidade, à vida privada, à honra e à imagem do indivíduo. Nesse sentido, outros 
+dispositivos podem ajudar.
+Em 2003, na cidade de Herédia (Costa Rica), juristas de diversas nacionalidades se reuniram no 
+seminário “Sistema Judicial e Internet”, cujas discussões centraram-se, prioritariamente, na difusão de informação judicial na internet. A partir daí, foram estabelecidas algumas diretrizes sobre trans-
+parência e proteção de dados pessoais, conhecidas como as “Regras de Herédia”. 
+Essas regras têm por objetivo nortear a divulgação de informações judiciais na América Latina, 
+muito embora não sejam de observância obrigatória. Ao trazer exemplos de dados pessoais, as 
+“Regras de Herédia” podem contribuir para a interpretação da legislação brasileira de acesso à 
+informação.
+Segundo as Regras de Herédia, são dados pessoais aqueles concernentes a uma pessoa física ou 
+moral, identificada ou identificável, capaz de revelar informações sobre sua personalidade, sua origem étnica ou racial, ou que se refiram às características físicas, morais ou emocionais, à sua 53vida afetiva e familiar, domicílio físico e eletrônico, número nacional de identificação de pessoas, 
+número telefônico, patrimônio, ideologia e opiniões políticas, crenças ou convicções religiosas 
+ou filosóficas, estados de saúde físicos ou mentais, preferências sexuais ou outras análogas que 
+afetem sua intimidade ou sua autodeterminação informativa. 
+Segundo as Regras de Herédia, ainda:
+• prevalecem os direitos de privacidade e intimidade quando se tratar de dados pessoais 
+que se refiram a crianças, adolescentes (menores) ou incapazes, assuntos familiares ou 
+que revelem a origem racial ou étnica, as opiniões políticas, as convicções religiosas ou 
+filosóficas, a participação em sindicatos; assim como o tratamento dos dados relativos à 
+saúde ou à sexualidade; ou vítimas de violência sexual ou doméstica; ou quando se trate de dados sensíveis ou de publicação restrita segundo cada legislação nacional aplicável ou que 
+tenham sido considerados na jurisprudência emanada dos órgãos encarregados da tutela 
+jurisdicional dos direitos fundamentais;
+• prevalecem a transparência e o direito de acesso à informação pública quando a pessoa 
+concernente tenha alcançado voluntariamente o caráter de pública e o processo esteja 
+relacionado com as razões de sua notoriedade. Sem embargo, consideram-se excluídas as 
+questões de família ou aquelas em que exista uma proteção legal específica. Nesses casos, 
+poderão manter-se os nomes das partes na difusão da informação judicial, mas se evitarão os domicílios ou outros dados identificatórios.
+Outro normativo que pode auxiliar na exemplificação de dados pessoais sensíveis é a Lei do Cadastro Positivo, Lei nº 12.414/11, que caracteriza informações sensíveis como sendo aquelas pertinentes à origem social e étnica, à saúde, à informação genética, à orientação sexual e às 
+convicções políticas, religiosas e filosóficas.
+No que se refere aos procedimentos para acesso e proteção de informações pessoais, a Lei 
+de Acesso à Informação dispõe que as informações pessoais sensíveis terão seu acesso restrito, 
+independentemente de classificação de sigilo, pelo prazo máximo de 100 (cem) anos a contar da sua data de produção, aos agentes públicos legalmente autorizados e à pessoa a que elas se 54referirem, sendo que o indivíduo que obtiver acesso de maneira irregular será responsabilizado 
+por seu uso indevido. O Decreto n° 7.724/12 trata do tema da seguinte maneira:
+Art. 55. As informações pessoais relativas à intimidade, vida privada, honra e imagem detidas 
+pelos órgãos e entidades:
+- terão acesso restrito a agentes públicos legalmente autorizados e a pessoa a que se referi-
+rem, independentemente de classificação de sigilo, pelo prazo máximo de cem anos a contar 
+da data de sua produção; e
+- poderão ter sua divulgação ou acesso por terceiros autorizados por previsão legal ou consen-
+timento expresso da pessoa a que se referirem.
+Parágrafo único. Caso o titular das informações pessoais esteja morto ou ausente, os direitos 
+de que trata este artigo assistem ao cônjuge ou companheiro, aos descendentes ou ascen-
+dentes, conforme o disposto no parágrafo único do art. 20 da Lei no 10.406, de 10 de janeiro 
+de 2002, e na Lei no 9.278, de 10 de maio de 1996.
+Art. 56. O tratamento das informações pessoais deve ser feito de forma transparente e com 
+respeito à intimidade, vida privada, honra e imagem das pessoas, bem como às liberdades e 
+garantias individuais.
+A divulgação de informações pessoais poderá ser autorizada ou poderá ser permitido o acesso a 
+elas por terceiros somente diante de previsão legal ou de consentimento expresso da pessoa a 
+que elas se referirem.
+T ambém há possibilidade de acesso mediante assinatura de termo de responsabilidade; contudo, 
+não é toda e qualquer informação pessoal sensível que pode ser acessada mediante tal procedi-
+mento, devendo ser obedecidas as exigências do art. 60 do Decreto nº 7.724/2012 (como, por 
+exemplo, comprovação das hipóteses excludentes da necessidade do consentimento, previstas nos artigos 57 e 58):55Casos em que o consentimento do titular das informações não será exigido
+- À prevenção e diagnóstico médico, quando a pessoa estiver física ou legalmente incapaz, e 
+para utilização exclusivamente para o tratamento médico;  
+À realização de estatísticas e pesquisas científicas de evidente interesse público ou geral, 
+previstos em lei, vedada a identificação da pessoa a que a informação se referir;
+Ao cumprimento de decisão judicial;
+À defesa de direitos humanos de terceiros; ou
+À proteção do interesse público geral e preponderante.
+- O sigilo não poderá ser invocado com o intuito de prejudicar processo de apuração de ir -
+regularidades, conduzido pelo Poder Público, em que o titular das informações for parte ou 
+interessado; ou
+- Quando as informações pessoais não classificadas estiverem contidas em conjuntos de do -
+cumentos necessários à recu peração de fatos históricos de maior relevância
+Por fim, destaca-se que o pedido de acesso a informações pessoais do próprio requerente é legí-
+timo e pode ser protocolado por meio do e-SIC, mas seu atendimento deve ser condicionado à 
+comprovação de identidade pelo requerente (procedimento que não ocorre no sistema).
+Casos em que o consentimento do titular das informações não será exigido
+- À prevenção e diagnóstico médico, quando a pessoa estiver física ou legalmente incapaz, e para utilização exclusivamen -
+te para o tratamento médico;  
+- À realização de estatísticas e pesquisas científicas de evidente interesse público ou geral, previstos em lei, vedada a 
+identificação da pessoa a que a informação se referir;
+- Ao cumprimento de decisão judicial;
+- À defesa de direitos humanos de terceiros; ou- À proteção do interesse público geral e preponderante.56Restrições de Acesso por Determinação Legal
+Neste tópico, serão apresentadas as principais hipóteses em que o fundamento para restrição de 
+acesso é devido a determinação legalmente estabelecida. Isso significa que outras leis estabelece -
+ram o sigilo de determinadas informações, o que não foi revogado, em regra, pela Lei de Acesso à Informação. Isso se deve à específica disposição contida na LAI e no Decreto 7.724/2012, abaixo transcrita:
+LAI
+Art. 22. O disposto nesta Lei não exclui as demais hipóteses legais de sigilo e de segredo de 
+justiça nem as hipóteses de segredo industrial decorrentes da exploração direta de atividade 
+econômica pelo Estado ou por pessoa física ou entidade privada que tenha qualquer vínculo 
+com o poder público.
+Decreto 7.724/2012Art. 6º O acesso à informação disciplinado neste Decreto não se aplica:- às hipóteses de sigilo previstas na legislação, como fiscal, bancário, de operações e serviços 
+no mercado de capitais, comercial, profissional, industrial e segredo de justiça; e
+- às informações referentes a projetos de pesquisa e desenvolvimento científicos ou tecnológi-
+cos cujo sigilo seja imprescindível à segurança da sociedade e do Estado, na forma do §1º do 
+art. 7º da Lei no 12.527, de 2011.O sigilo não poderá ser invocado com o intuito de prejudicar processo de apuração de irregularidades, conduzido pelo 
+Poder Público, em que o titular das informações for parte ou interessado; ou
+Quando as informações pessoais não classificadas estiverem contidas em conjuntos de documentos necessários à recu 
+peração de fatos históricos de maior relevância57Sigilo bancário
+O sigilo bancário pode ser compreendido como o direito de manter, sob segredo, informações 
+relativas a transações bancárias passivas e ativas, conforme estabelece a Lei Complementar n. 
+105, de 10 de janeiro de 2001. Em seu art. 1º, lê-se que “as instituições financeiras conservarão 
+sigilo em suas operações ativas e passivas e serviços prestados”.
+Devem ser mantidas sob sigilo as operações de bancos de quaisquer espécies (inclusive o Banco 
+Central), distribuidoras de valores mobiliários, corretoras de câmbio e de valores mobiliários, sociedades de crédito, financiamento e investimentos, dentre outras instituições financeiras men-
+cionadas no §1º do art. 1º da Lei. Ou seja, como regra geral, todas as operações financeiras 
+realizadas pelas entidades mencionadas estão protegidas pelo sigilo bancário.
+Entretanto, a Lei Complementar n. 105/01 também discrimina diversas exceções à configuração 
+do sigilo bancário. Por exemplo, não constitui violação do dever de sigilo “a troca de informações 
+entre instituições financeiras, para fins cadastrais, inclusive por intermédio de centrais de risco, observadas as normas baixadas pelo Conselho Monetário Nacional e pelo Banco Central do Bra-
+sil” (art. 1º, § 3º, I). T ampouco constitui violação do sigilo bancário “a revelação de informações 
+sigilosas com o consentimento expresso dos interessados” (art. 1º, § 3º, V). A Lei ainda dispõe que a quebra do sigilo pode ser decretada quando necessária para apuração de ocorrência de 
+qualquer ato ilícito, em qualquer fase do inquérito ou do processo judicial.
+Além disso, o Poder Judiciário já relativizou a incidência desse sigilo. Por exemplo, o Min. Carlos 
+Mário Velloso, do STF , afirmou que o direito ao sigilo bancário “[não é] um direito absoluto, 
+devendo ceder, é certo, diante do interesse público, do interesse da justiça, do interesse social, 
+conforme aliás tem decidido esta Corte” (STF , Pet. 577, julgado em 25/03/1992, Relator Min. Carlos Velloso). 58Sigilo fiscal
+São informações protegidas por sigilo fiscal, por exemplo, as relativas a rendas, rendimentos, 
+patrimônio, débitos, créditos, dívidas e movimentação financeira ou patrimonial; as que revelem 
+negócios, contratos, relacionamentos comerciais, fornecedores, clientes e volumes ou valores de 
+compra-e-venda; as relativas a projetos, processos industriais, fórmulas, composição e fatores de produção. Assim como o sigilo bancário, o sigilo fiscal é ligado à noção de privacidade, isto é, a 
+informações que dizem respeito ao indivíduo na sua esfera privada.
+O Código T ributário Nacional (CTN) prevê duas situações não abrangidas pelo sigilo fiscal: a 
+hipótese de requisição de autoridade judiciária no caso de interesse da Justiça; e a hipótese de 
+solicitação de autoridade administrativa no interesse da Administração Pública, desde que seja comprovada a instauração regular de processo administrativo, no órgão ou na entidade respec-
+tiva, com o objetivo de investigar o sujeito passivo a que se refere a informação, por prática de 
+infração administrativa (art. 198, § 1º, I e II, CTN). No que se refere à quebra judicial do sigilo fiscal, contudo, é necessário asseverar que a “decisão que determina a quebra de sigilo fiscal deve 
+ser interpretada como atividade excepcional do Poder Judiciário, motivo pelo qual somente deve 
+ser proferida quando comprovado nos autos a absoluta imprescindibilidade da medida” (STF , AI 856552 AgR/BA, Rel. Min. Roberto Barroso, julgado em 25/03/2014).
+Sobre os sigilos bancário e fiscal, é importante ressaltar que eles não se aplicam aos próprios 
+requerentes, visto que estes são os titulares da informação. O acesso, nesse sentido, deve ser garantido mediante comprovação da identidade do cidadão, fora do e-SIC.
+Segredo de justiça
+O sigilo (ou simplesmente “segredo”, conforme termo consagrado pela legislação e pela doutrina brasileiras) de justiça tem por finalidade a preservação da intimidade do indivíduo. No entanto, 59em alguns casos o fundamento do segredo de justiça é o interesse social, e não a privacidade dos 
+envolvidos no processo judicial. Esta conclusão é extraída da leitura do art. 5º, LX, da Consti-
+tuição Federal: “a lei só poderá restringir a publicidade dos atos processuais quando a defesa da 
+intimidade ou o interesse social o exigirem.”
+O Novo Código de Processo Civil (Lei nº 13.105/2015) incluiu procedimentos de arbitragem 
+nas possibilidades de decretação de segredo de justiça, conforme art. 189 do referido normativo:
+Art. 189.  Os atos processuais são públicos, todavia tramitam em segredo de justiça os pro -
+cessos:
+I - em que o exija o interesse público ou social;II - que versem sobre casamento, separação de corpos, divórcio, separação, união estável, 
+filiação, alimentos e guarda de crianças e adolescentes;
+III - em que constem dados protegidos pelo direito constitucional à intimidade;
+IV - que versem sobre arbitragem, inclusive sobre cumprimento de carta arbitral, desde que a 
+confidencialidade estipulada na arbitragem seja comprovada perante o juízo. 
+Além do juiz, pode a autoridade administrativa (delegado) decretar o sigilo no âmbito criminal, 
+conforme art. 20 do Código de Processo Penal:
+Art. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exi-
+gido pelo interesse da sociedade.
+Parágrafo único. Nos atestados de antecedentes que lhe forem solicitados, a autoridade poli-
+cial não poderá mencionar quaisquer anotações referentes a instauração de inquérito contra 
+os requerentes. (Redação dada pela Lei nº 12.681, de 2012).60Segredo industrial
+A proteção a criações industriais está expressa na CF de 1988, que, em seu art. 5º, XXIX, afirma 
+que “a lei assegurará aos autores de inventos industriais privilégio temporário para sua utilização, 
+bem como proteção às criações industriais, à propriedade das marcas, aos nomes de empresas 
+e a outros signos distintivos, tendo em vista o interesse social e o desenvolvimento tecnológico e econômico do País”.
+As criações industriais, desde que registradas ou patenteadas frente ao Instituto Nacional de Pro -
+priedade Industrial (INPI), têm o seu uso e gozo protegidos.
+Nogueira Júnior (2003:98) destaca que “o que se protege através das patentes não é o segredo, 
+mas a exclusividade de fruição das vantagens dos produtos de propriedade industrial e intelectual”.
+Segredo decorrente de direitos autorais
+A Constituição Federal estabelece que “aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de suas obras, transmissível aos herdeiros pelo tempo que a lei fixar” 
+(art.5º, XXVII).
+No inciso seguinte, a Constituição dispõe alguns dos direitos de autor protegidos:
+XXVII - aos autores pertence o direito exclusivo de utilização, publicação ou reprodução de 
+suas obras, transmissível aos herdeiros pelo tempo que a lei fixar;
+XXVIII - são assegurados, nos termos da lei:a) a proteção às participações individuais em obras coletivas e à reprodução da imagem e voz 
+humanas, inclusive nas atividades desportivas;
+b) o direito de fiscalização do aproveitamento econômico das obras que criarem ou de que par -
+ticiparem aos criadores, aos intérpretes e às respectivas representações sindicais e associativas;61A Lei nº 9.610/98 regulamentou o tema, conceituando aspectos relevantes com relação à abran-
+gência do direito autoral:
+Art. 7º São obras intelectuais protegidas as criações do espírito, expressas por qualquer meio 
+ou fixadas em qualquer suporte, tangível ou intangível, conhecido ou que se invente no futuro, 
+tais como:
+I - os textos de obras literárias, artísticas ou científicas; (...)
+Art. 24. São direitos morais do autor:
+- o de reivindicar, a qualquer tempo, a autoria da obra;
+- o de ter seu nome, pseudônimo ou sinal convencional indicado ou anunciado, como sendo o 
+do autor, na utilização de sua obra;
+- o de conservar a obra inédita;
+- o de assegurar a integridade da obra, opondo-se a quaisquer modificações ou à prática de 
+atos que, de qualquer forma, possam prejudicá-la ou atingi-lo, como autor, em sua reputação 
+ou honra; Art. 29. Depende de autorização prévia e expressa do autor a utilização da obra, 
+por quaisquer modalidades, tais como:
+I - a reprodução parcial ou integral;
+(...)
+Da leitura dos dispositivos acima transcritos, depreende-se que os direitos autorais compreen-
+dem o direito de não ter sua obra publicada ou reproduzida sem a devida autorização do autor, 
+que é a pessoa física criadora da obra científica.
+Ressalte-se que a jurisprudência pátria tem dado definições amplas ao conceito de “obra científi -
+ca” contido na Lei de Direitos Autorais. A título de exemplo, tem-se considerado “obra científica” 
+curso apostilado de telemarketing (TJSP - Apelação APL 9098507672005826), material publici -
+tário (TJPR - Apelação Cível AC 2787639), redação de contrato de prestação de serviços (TJRS 62- Apelação Cível AC 70038351052), trabalho científico (STJ – Recurso Especial REsp 150.467), 
+entre outros.
+O que se percebe é que qualquer texto que produza algum tipo de inovação merece ser quali -
+ficada como “obra científica”, apta a receber as proteções da Lei de Direitos Autorais, tais como 
+proibição de publicação sem o consentimento do autor. A proteção aos direitos autorais e a 
+proibição de publicação de obra científica sem consentimento do autor funcionam, por analogia, 
+como uma hipótese de sigilo legal específico (art. 22 da LAI). 
+Sigilo empresarial
+A aplicação da Lei nº 12.527/11, no âmbito das empresas estatais – gênero no qual se inserem as empresas públicas e as sociedades de economia mista (empresas com controle estatal, mas que 
+contam com participação de entes privados) – apresenta particularidades. T rata-se de entidades 
+híbridas, que ora se submetem a um regime jurídico de direito público (no qual se incluiria as obrigações de publicidade decorrentes da LAI), ora se submetem a um regime jurídico de direito privado (regime em que, tal como ocorre com as empresas privadas, não há incidência da obri-
+gação de observar a regra da publicidade estabelecida pela LAI).
+Sobre o caráter híbrido destas entidades, vejam-se as palavras de Carvalho Filho:
+[As empresas públicas e as sociedades de economia mista] nem estão sujeitas inteiramente ao 
+regime de direito privado nem inteiramente ao regime de direito público. Na verdade, pode di-zer-se como o fazem alguns estudiosos, que seu regime tem certa natureza híbrida, já que sofrem 
+o influxo de normas de direito privado em alguns setores de sua atuação e de normas de direito 
+público em outros desses setores (...)
+T orna-se necessário, todavia, verificar tais aspectos de atuação. Quando se trata do aspecto rela-
+tivo ao exercício em si da atividade econômica, predominam as normas de direito privado, o que 
+se ajusta bem à condição dessas entidades como instrumento do Estado-empresário. É comum, 63portanto, a incidência de normas de Direito Civil ou Empresarial (...), reguladoras que são das 
+relações econômicas de direito privado (Carvalho Filho, 2014:504).
+Assim, apesar de existirem empresas estatais sujeitas à concorrência, o art. 1º da Lei de Acesso 
+à Informação determina que todas as estatais devem garantir o direito de acesso às informações descritas no inciso XXXIII do art. 5 da Constituição da República, a saber: “informações de seu in-
+teresse particular, ou de interesse coletivo ou geral”. Ressalva-se que, excepcionalmente, o aces-
+so à informação poderá ser negado, como quando se comprova o risco à sua competitividade ou sua estratégia comercial, bem como quando existe sigilo legal sobre a informação (bancário, fiscal, 
+judicial etc). T al entendimento tem fundamento no art. 173, §1º, II, CF , no qual se lê:
+Art. 173. Ressalvados os casos previstos nesta Constituição, a exploração direta de atividade 
+econômica pelo Estado só será permitida quando necessária aos imperativos da segurança 
+nacional ou a relevante interesse coletivo, conforme definidos em lei.
+§ 1º A lei estabelecerá o estatuto jurídico da empresa pública, da sociedade de economia 
+mista e de suas subsidiárias que explorem atividade econômica de produção ou comercia-
+lização de bens ou de prestação de serviços, dispondo sobre: (Redação dada pela Emenda 
+Constitucional nº 19, de 1998)
+(...)II - a sujeição ao regime jurídico próprio das empresas privadas, inclusive quanto aos direitos 
+e obrigações civis, comerciais, trabalhistas e tributários; (Incluído pela Emenda Constitucional 
+nº 19, de 1998)
+Sigilo das Sociedades Anônimas
+Mesmo as sociedades anônimas privadas estão submetidas, até certo ponto, a requisitos de 
+transparência. Isso ocorre porque há interesse da sociedade em ter condições mínimas de avaliar 64a atuação das empresas no mercado, para verificar, ao menos, aspectos de lisura e licitude nesta 
+atuação. O dever de sigilo previsto no art. 155 da Lei nº 6.404/76 estabelece que:
+Art. 155. O administrador deve servir com lealdade à companhia e manter reserva sobre os 
+seus negócios, sendo-lhe vedado:
+(...)
+§ 1º Cumpre, ademais, ao administrador de companhia aberta, guardar sigilo sobre qualquer 
+informação que ainda não tenha sido divulgada para conhecimento do mercado, obtida em 
+razão do cargo e capaz de influir de modo ponderável na cotação de valores mobiliários, 
+sendo-lhe vedado valer-se da informação para obter, para si ou para outrem, vantagem me-
+diante compra ou venda de valores mobiliários.
+§ 2º O administrador deve zelar para que a violação do disposto no § 1º não possa ocorrer 
+através de subordinados ou terceiros de sua confiança.
+§ 3º A pessoa prejudicada em compra e venda de valores mobiliários, contratada com in-
+fração do disposto nos §§ 1° e 2°, tem direito de haver do infrator indenização por perdas e danos, a menos que ao contratar já conhecesse a informação.
+§ 4º É vedada a utilização de informação relevante ainda não divulgada, por qualquer pessoa 
+que a ela tenha tido acesso, com a finalidade de auferir vantagem, para si ou para outrem, 
+no mercado de valores mobiliários.
+Sendo assim, as informações produzidas por sociedades anônimas podem vir a estar protegidas 
+pelo sigilo da Lei nº 6.404/76. De outro lado, a Comissão de Valores Mobiliários (CVM) estabe -
+lece, em sua Instrução Normativa de nº 480/2009, um rol extenso de informações que devem necessariamente ser publicadas. 
+Sendo assim, deve haver restrição de acesso nas hipóteses em que a divulgação da informação 
+possa trazer riscos à atividade empresarial.65A CGU já decidiu que a lista estabelecida pela CVM (de informações que devem ser disponibi -
+lizadas) é meramente exemplificativa. Veja-se, nesse sentido, o recurso de acesso à informação 
+de nº 99901.000091/2012-39:
+Acerca deste ponto, é importante que se diga que a negativa de acesso à informação sob o 
+argumento de inexistência de norma da CVM que exija a divulgação vai contra o espírito da Lei 
+de Acesso à Informação materializado em seu art. 3º, inciso I, ao determinar a observância da 
+publicidade como preceito geral e do sigilo como exceção. Assim, tendo em mente os objetivos 
+da lei, a exigência de divulgação já está capitulada na LAI, podendo o administrador público tão 
+somente valer-se de normas da CVM aplicáveis ao caso específico para negar a informação, des -
+de que demonstrada a aderência da mesma ao caso concreto. Em contraposição, não se pode invocar a inexistência de norma, em abstrato, para negar todo e qualquer tipo de informação.
+Ou seja, o fato de uma informação não constar na lista da CVM não significa, por si só, que a 
+informação não pode ser divulgada.
+Sigilo decorrente de risco à competitividade 
+e à governança empresarial
+O Decreto nº 7.724/2012, com fundamento no art. 173 da Constituição, previu duas hipóteses em que o risco à competitividade e à governança empresarial pode embasar negativas de acesso 
+à informação. Conforme o artigo 5º do referido Decreto:
+§ 1º A divulgação de informações de empresas públicas, sociedade de economia mista e 
+demais entidades controladas pela União que atuem em regime de concorrência, sujeitas ao 
+disposto no art. 173 da Constituição, estará submetida às normas pertinentes da Comissão 
+de Valores Mobiliários, a fim de assegurar sua competitividade, governança corporativa e, 
+quando houver, os interesses de acionistas minoritários.66§ 2º  Não se sujeitam ao disposto neste Decreto as informações relativas à atividade empre-
+sarial de pessoas físicas ou jurídicas de direito privado obtidas pelo Banco Central do Brasil, 
+pelas agências reguladoras ou por outros órgãos ou entidades no exercício de atividade de 
+controle, regulação e supervisão da atividade econômica cuja divulgação possa representar 
+vantagem competitiva a outros agentes econômicos.
+Sendo assim, no que diz respeito ao parágrafo 1º, a CGU tem entendido que algumas informa-
+ções de empresas públicas, sociedades de economia mista e outras entidades que atuem em 
+regime de concorrência, podem ser negadas, desde que seja demonstrada a presença de risco 
+à competitividade nessa divulgação. Reconhecendo, por exemplo, que as empresas que atuam 
+em regime de concorrência devem ter tratamento diferenciado, a Portaria Interministerial nº 
+233/2012, que regulamentou a publicidade dos salários dos servidores públicos federais, não determinou a divulgação da remuneração dos funcionários de entidades que atuem em regime 
+de concorrência.
+Já no parágrafo 2º, o objetivo foi proteger informações de empresas privadas (ou mesmo indiví -
+duos empresários) que depositam, em entidades públicas, informações acerca de suas atividades 
+econômicas.
+A Superintendência da Zona Franca de Manaus, por exemplo, como entidade responsável por 
+criar um modelo de desenvolvimento comercial, industrial e agropecuário da região, coleta e 
+armazena informações importantes acerca das mais diversas atividades econômicas locais. Ainda 
+que se trate de informações importantes para que o governo planeje, monitore e avalie as suas políticas nessa área, não se pode considerá-las públicas, pois isso acarretaria prejuízos para a com-
+petitividade dessas empresas. A divulgação de informações sensíveis de certas empresas poderia 
+fazer com que outras se apropriassem da sua inteligência industrial, causando prejuízos à livre iniciativa e à ordem econômica.
+Na análise da aplicabilidade do art. 5º do Decreto nº 7.724/2012, portanto, a CGU tem decidido 
+que deve haver uma análise do caso concreto para decidir se há restrição à regra da publicida -
+de. Deve-se analisar, concretamente, se a disponibilização das informações solicitadas acarretará 67prejuízo à atividade econômica da empresa. Dessa forma, a mera menção ao art. 5º, §1º, do 
+Decreto nº 7.724/12 não constitui fundamentação suficiente para restringir a publicidade.
+Restrição Especial - Documento Preparatório
+Diferentemente dos sigilos legais, em que há uma legislação específica determinando o sigilo de determinada informação, esta restrição especial é uma hipótese prevista pela própria LAI e repi-
+sada pelo Decreto nº 7.724/2012. Documentos preparatórios, nos termos do parágrafo 3º do 
+art. 7º da LAI, são aqueles que servem para fundamentar tomada de decisão. A LAI não proíbe a entrega de tais documentos, mas garante o seu acesso após a edição do ato relativo à tomada de 
+decisão que os usou como fundamento. Entende-se, portanto, haver relativa discricionariedade 
+da Administração ao conceder acesso a tais documentos antes que o processo de tomada de decisão seja concluído. No âmbito da CGU, por exemplo, processos disciplinares são mantidos 
+sob acesso restrito até sua conclusão, de modo a não prejudicar o andamento das investigações. 
+Em observância ao princípio da máxima divulgação, no entanto, uma negativa que se fundamente 
+na natureza preparatória do documento deve observar alguns critérios a fim de ser adequada -
+mente motivada. Ambos estão diretamente relacionados à ideia de risco: em um caso, risco ao processo; em outro, risco à sociedade. 
+O primeiro critério é a finalidade do processo: quando a disponibilização de uma informação em 
+um processo cuja decisão ainda não foi adotada possa frustrar a sua própria finalidade, é recomen-dável que esta informação somente seja disponibilizada quando da conclusão do procedimento. 
+Já o segundo critério relevante tem a ver com as expectativas dos administrados: sabemos que 
+muitas vezes uma informação incorreta ou incompleta pode causar grandes transtornos, ao dis -
+seminar na sociedade expectativas que não necessariamente se cumprirão. T rata-se, portanto, 
+de uma cautela necessária para zelar pela segurança jurídica e pela confiança dos administrados. 
+T rata-se do caso, por exemplo, de informações sobre uma minuta de decreto que impactasse 68em algum setor do sistema financeiro: dependendo do seu conteúdo e da forma como fossem 
+divulgadas, informações sobre essa discussão poderiam gerar expectativas em indivíduos, que, 
+reagindo a elas tomariam decisões mal informadas.   
+De toda forma, devemos ter em mente que, em qualquer uma dessas hipóteses, caso concluí-
+do o processo de tomada de decisão, os documentos que a fundamentaram deverão ter o seu 
+acesso garantido à sociedade, a fim de que esta possa fazer o seu controle sobre os atos públicos. 
+LAI
+Art. 7º O acesso à informação do que trata esta Lei compreende, entre outros, os direitos de 
+obter:
+(...)
+§3º O direito de acesso aos documentos ou às informações neles contidas utilizados como 
+fundamento da tomada de decisão e do ato administrativo será assegurado com a edição do 
+ato decisório respectivo. Decreto n° 7.724/12
+Art. 3º Para os efeitos deste Decreto, considera-se:
+(...)
+XII - documento preparatório - documento formal utilizado como fundamento da tomada de 
+decisão ou de ato administrativo, a exemplo de pareceres e notas técnicas.
+Informação necessária à tutela judicial ou administrativa 
+de direitos fundamentais
+O acesso à informação é entendido como um direito que fortalece a participação da sociedade 
+civil nos assuntos do Estado e da coletividade e que contribui à busca dos cidadãos pela efetivida -69de de outros direitos4. A importância da disponibilização de informações para a defesa de direitos 
+é um tema presente no art. 21 da Lei nº 12.527/2011, o qual enfatizou a garantia de acesso a 
+informações necessárias à tutela judicial ou administrativa de direitos fundamentais:
+Art. 21. Não poderá ser negado acesso à informação necessária à tutela judicial ou adminis-
+trativa de direitos fundamentais.
+A expressão “direitos fundamentais” faz referência ao conjunto de direitos que estão relacionados 
+com a garantia do princípio da dignidade da pessoa humana. O constitucionalista José Afonso da Silva prefere utilizar o termo “direitos fundamentais do homem”
+5:
+No qualitativo fundamentais acha-se a indicação de que se trata de situações jurídicas sem 
+as quais a pessoa humana não se realiza, não convive e, às vezes, nem mesmo sobrevive; 
+(...) Do homem, não como o macho da espécie, mas no sentido de pessoa humana. (SILVA, 
+2010, p. 178).
+A Constituição da República do Brasil de 1988 consagra diversos direitos e garantias sob a denomina-
+ção de “fundamentais”. O Título II da Constituição de 1988 dispõe a respeito dos seguintes direitos 
+fundamentais: Dos Direitos e Deveres Individuais e Coletivos, Direitos Sociais, Da Nacionalidade, 
+Dos Direitos Políticos, Dos Partidos Políticos. A doutrina jurídica destaca que outros direitos existen-tes na Constituição de 1988, para além dos presentes no Título II, devem ser consideradas como fun-damentais, como os direitos ambientais (art. 225), direito à saúde (196), direito à educação (art. 205)
+6 
+ – entendimento que já foi aceito pelo Supremo T ribunal Federal no que diz respeito ao princípio 
+da anterioridade tributária (art. 150, III, “b”)7.
+4 Controladoria-Geral da União. Acesso à Informação Pública: uma introdução à Lei no 12.527/2011. Bra-
+sília: Imprensa Nacional, 2011, p.8. Disponível em: http://www.acessoainformacao.gov.br/central-de-conteudo/pu-
+blicacoes/cartilhaacessoainformacao-1.pdf. Acesso em: 17/03/2015.5 SILVA, José Afonso da. Curso de Direito Constitucional Positivo. São Paulo: Malheiros, 2010, p.178.
+6 FERNANDES, Bernardo Gonçalves. T eoria Geral dos Direitos Fundamentais. Bahia: JusPodivm, 2012, p. 
+310-3117 BRANCO, Paulo Gustavo Gonet. In: Mendes, Gilmar Ferreira et al. Curso de Direito Constitucional. São 
+Paulo: Saraiva, 2010 p. 314.70A leitura do art. 21 da LAI poderia sugerir que, por meio de uma simples referência à necessidade 
+de tutela judicial ou administrativa de direitos fundamentais, o solicitante poderia obter acesso 
+irrestrito às informações acumuladas pelo Estado. No entanto, ao regulamentar a LAI, o Decreto 
+nº 7.724/2012 pontuou um requisito para atendimento do pedido: o solicitante deve demons-trar a “existência de nexo entre as informações requeridas e o direito que se pretende proteger” 
+(art. 42, parágrafo único).
+A análise da “existência de nexo” prevista no parágrafo único do art. 42 é uma condicionante ex -
+clusiva para os casos em que o cidadão pretende a disponibilização de informações que costumam 
+ser consideradas merecedoras de restrição e proteção (art. 6º, III, LAI). 
+Em outras situações, deve-se lembrar de aplicar a regra geral do art. 10, §3º, da LAI, que proíbe 
+a administração pública de realizar exigências relativas aos motivos determinantes da solicitação de informações, ou seja, não se faz sempre necessária a análise contida no parágrafo único do art. 42 
+do Decreto nº 7.724/2012.
+Dessa forma, a administração pública deve avaliar e se posicionar, de acordo com o caso concre -
+to, a respeito da disponibilização da informação de acesso restrito requisitada sob o fundamento da necessidade de tutela de direitos fundamentais, tendo por parâmetro a análise de nexo refe-
+rida no parágrafo único do art. 42 do Decreto nº 7.724/2012 e o eventual risco apresentado a outros direitos previstos na LAI e na Constituição de 1988.DIREITOS FUNDAMENTAIS (Definição)
+Conjunto de direitos pertencentes ao homem e positivados constitucionalmente, devendo-se incluir os direitos individuais, 
+sociais, econômicos, culturais e coletivos (TAVARES apud DIMOULIS, 2012, p. 143).71T al preocupação não é vã. A Lei de Acesso brasileira foi resultado, dentre vários fatores, de mo -
+vimento surgido com condenação sofrida pelo Brasil na Corte Interamericana de Direitos Huma-
+nos relativa à necessidade de o Estado prestar informações sobre violação de direitos humanos 
+perpetrada por agentes do próprio Estado. No caso Gomes Lund e Outros (“Guerrilha do Ara-guaia”) vs. Brasil, a Corte considerou o estado brasileiro responsável pela violação do direito à 
+liberdade de pensamento e de expressão consagrado na Convenção Americana sobre Direitos 
+Humanos, pela afetação do direito a buscar e a receber informação, bem como do direito de conhecer a verdade sobre o ocorrido. 
+Desde a sua promulgação, a LAI se mostra um dos instrumentos indispensáveis para o efetivo 
+exercício do direito à verdade e à memória, que se constitui no direito da sociedade, das vítimas e de seus familiares de conhecer a verdade sobre circunstâncias de detenção, desaparecimento 
+forçado ou morte perpetrada por agente de Estado.
+Informações Classificadas Quais informações podem 
+ser classificadas?
+O princípio da publicidade não se aplica, necessariamente, a todas as informações produzidas ou 
+acumuladas pela Administração, encontrando barreiras ora na proteção de direitos fundamentais, 
+ora em outros princípios da administração e ora naquilo que se denomina “interesse da sociedade No âmbito da proteção aos direitos fundamentais, a LAI deu atenção especial às informações ou documentos que versem 
+sobre condutas que impliquem violação de direitos humanos praticadas por agentes públicos ou a mando de autoridades 
+públicas. Segundo o parágrafo único do seu art. 21, tais informações não poderão ser objeto de restrição de acesso, sob 
+hipótese alguma. A destruição ou a subtração de tais informações é prevista, inclusive, como conduta ilícita que enseja a responsabilidade do agente público ou militar que o fizer.72e do Estado”. Esta última hipótese pode parecer bastante abrangente; por isso mesmo, o legisla -
+dor cuidou de criar um rol exaustivo dos tipos de informações a que ela se aplica, estabelecendo, 
+inclusive, procedimentos e prazos específicos para a restrição de acesso a tais informações.
+A noção de restrição de acesso à informação por meio de classificação encontra amparo na 
+própria Constituição Federal, no mesmo inciso XXXIII do art. 5º, que eleva o direito de acesso 
+à informação à categoria de direito fundamental. Ao disciplinar este dispositivo, a Lei de Acesso 
+estabeleceu apenas nove hipóteses de restrição de acesso. Estão sujeitas à classificação, portanto, as informações que possam:
+• pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional;
+• prejudicar ou pôr em risco a condução de negociações ou as relações internacionais do 
+País, ou as que tenham sido fornecidas em caráter sigiloso por outros Estados e organismos internacionais;
+• pôr em risco a vida, a segurança ou a saúde da população;
+• oferecer elevado risco à estabilidade financeira, econômica ou monetária do País;
+• prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas;
+• prejudicar ou causar risco a projetos de pesquisa e desenvolvimento científico ou tecno -
+lógico, assim como a sistemas, bens, instalações ou áreas de interesse estratégico nacional;
+• pôr em risco a segurança de instituições ou de altas autoridades nacionais ou estrangei -
+ras e seus familiares;• comprometer atividades de inteligência, bem como de investigação ou fiscalização em 
+andamento, relacionadas com a prevenção ou repressão de infrações; e• colocar em risco a segurança do Presidente e Vice-Presidente da República e respectivos 
+cônjuges e filhos(as).73Isso significa que, para classificar determinada informação, a administração deve, necessariamente, 
+enquadrar o sigilo em alguma dessas hipóteses, não havendo possibilidade de classificação com 
+outros fundamentos. As informações protegidas por sigilos legais, informações pessoais, documen -
+tos preparatórios ou aquelas em que incidem as hipóteses do art. 13 do Decreto nº 7.724/2012 
+não devem ser classificadas. A restrição de acesso a esse tipo de informação sigilosa independe de 
+classificação, pois seu sigilo tem outros fundamentos. As informações passíveis de classificação são 
+apenas aquelas que se enquadram nas nove hipóteses previstas nos artigos 23 e 24 da LAI.
+Na Bulgária a lei atribui ampla margem ao conceito de autoridade classificadora permitindo a 
+qualquer signatário do documento classificá-lo. T ambém no país poucos documentos referentes 
+ao antigo serviço de segurança estão disponíveis no Arquivo Nacional. Já na República T checa, aprovou-se uma legislação que autoriza os cidadãos a obter arquivos pessoais elaborados pela 
+polícia secreta comunista. Nos EUA, o Information Security Oversight Office (uma divisão do 
+Arquivo Nacional) fiscaliza o sistema de classificação. Em um levantamento feito em 2004, des-cobriu-se que foram erroneamente classificados 51% dos documentos classificados examinados. 
+Na Alemanha, o Stasi
+8 Records Act (1991) autorizou o acesso a arquivos da polícia secreta da 
+antiga República Democrática da Alemanha (RDA). Disponibilizou-se material que foi produzido 
+entre 1949 e 1990 composto de aproximadamente 28400 áudios, 3000 filmes e 1,6 milhão de 
+fotografias. T ais registros estão organizados em uma linha de 111 quilômetros!
+Por quanto tempo as informações classificadas estão protegidas?
+As informações em poder dos órgãos e entidades públicas, observado o seu teor e em razão de 
+sua imprescindibilidade à segurança da sociedade ou do Estado, poderão ser classificadas em três 
+diferentes graus:
+• ultrassecreto, com prazo de sigilo de até 25 anos (único passível de prorrogação);
+8  Ministério para a Segurança do Estado da República Democrática da Alemanha (Alemanha Oriental).74• secreto, com prazo de sigilo de até 15 anos; e
+• reservado, com prazo de sigilo de até 5 anos.
+Vale ressaltar que a classificação da informação como ultrassecreta é a única passível de prorroga-
+ção, por até igual período. A competência para a prorrogação de uma classificação ultrassecreta 
+é prerrogativa exclusiva da Comissão Mista de Reavaliação de Informações.
+As informações classificadas com os demais tipos de sigilo, após o prazo de validade da classifica -
+ção, tornam-se ostensivas, ou seja, de acesso público, o que não implica afirmar que não necessi-
+tem de triagem para proteção de eventuais informações pessoais sensíveis ou cobertas por sigilo 
+legal, porventura presentes.
+É importante salientar, também, que o prazo de restrição de acesso começa a contar a partir 
+da data de produção do documento que registra a informação que esteja sendo classificada. Ou seja, se uma informação produzida há 10 anos for classificada como secreta na data de hoje, ela 
+se tornará ostensiva em 5 anos.
+Quais autoridades podem classificar?
+Como em qualquer ato administrativo, a validade da decisão de classificação da informação está 
+condicionada à competência daquele que decide pela classificação. Assim, a Lei de Acesso tratou 
+de enumerar as autoridades com esta prerrogativa.
+A competência para classificação das informações varia de acordo com o grau (ultrassecreto, 
+secreto e reservado), assim como acontece com os prazos.
+São autoridades competentes para a classificação de informações no grau ultrassecreto : o/a Pre-
+sidente da República; o/a Vice-Presidente da República; Ministros e ministras de Estados e autori-
+dades com as mesmas prerrogativas; Comandantes da Marinha, do Exército e da Aeronáutica; e 
+Chefes de Missões Diplomáticas e Consulares permanentes no exterior.75No caso de Comandantes da Marinha, do Exército e da Aeronáutica; e Chefes de Missões Diplo -
+máticas e Consulares permanentes no exterior, a prerrogativa de classificação está condicionada 
+à ratificação expressa ulterior do titular máximo da pasta a que pertençam, em prazo máximo de 
+30 dias contados a partir da lavratura do TCI. T ais autoridades figuram no rol de autorizados a classificar informação em razão da peculiaridade do tema com que atuam. Imagine que um chefe 
+de missão diplomática no exterior seja obrigado a enviar até o Ministro das Relações Exteriores 
+uma informação sempre que necessitar classificá-la em grau ultrassecreto. Neste caso, até o mo -
+mento em que o TCI fosse assinado pelo Ministro, tal informação, sensível, não teria qualquer 
+restrição de acesso.
+A informação pode ser classificada como secreta pelos titulares de autarquias, fundações ou em-
+presas públicas e sociedades de economia mista, assim como por todos os autorizados para 
+classificação da informação como ultrassecreta.
+A classificação no grau reservado, por sua vez, poderá ser realizada por autoridades que exer -
+çam funções de direção, comando ou chefia, de hierarquia equivalente ou superior ao nível 
+DAS 101.5, do Grupo-Direção e Assessoramento Superiores, de acordo com regulamentação 
+específica de cada órgão ou entidade, assim como por todos os demais qualificados para a clas-
+sificação em grau secreto e ultrassecreto. No âmbito do Poder Executivo Federal, a classificação 
+em grau reservado é suscetível de delegação, que poderá se dar a ocupante de cargo de direção, comando ou chefia, por ato do dirigente máximo do órgão ou da entidade. A classificação feita 
+por meio deste expediente deve ser acompanhada pela ciência do ato por parte da autoridade 
+delegante, no prazo de 90 dias.76Quais são os procedimentos para a classificação de informações?
+No âmbito do Poder Executivo Federal, a classificação de informação necessária à segurança da 
+sociedade e do Estado é realizada por meio de um ato administrativo formal, denominado T er -
+mo de Classificação de Informação - TCI. O TCI é documento ostensivo, recaindo restrição de acesso somente a um de seus campos: o campo “razões da classificação”. T al precaução é com-preensível, pois é justamente nele que a autoridade deverá motivar a sua decisão de classificar, 
+assinalando as razões conjunturais que a levaram a adotar determinada hipótese ou grau de sigilo.- Presidente da República;
+- Vice-Presidente da República;- Ministros de Estado e autoridades com as mesmas prerrogativas;- Comandantes da Marinha, do Exército e da Aeronáutica;- Chefes de Missões Diplomáticas e Consulares permanentes no exterior.
+- Todos os autorizados para o grau ultrassecreto;- Titulares de autarquias, fundações ou empresas públicas e sociedades de economia mista.
+- Todos os autorizados para os graus ultrassecreto e secreto;- Autoridades que exerçam funções de direção, comando ou chefia,   nível DAS 101.5, ou superior, do Grupo-Direção e Assessoramento Superiores, ou de 
+hierarquia equivalente.
+77Segundo o modelo previsto pelo Decreto nº 7.724/2012, o TCI é composto pelos seguintes 
+campos: órgão/entidade; Código de Indexação de Documento que contém Informação Classi -
+ficada - CIDIC; grau de sigilo; categoria na qual se enquadra a informação; tipo de documento; data da produção do documento; indicação de dispositivo legal que fundamenta a classificação; razões da classificação; indicação do prazo de sigilo ou do evento que defina o seu termo final; 
+data da classificação; e identificação da autoridade que classificou a informação. 
+O TCI é indexado por meio do CIDIC, conforme orientações existentes no Decreto nº 
+7.845/2012. Esse código é composto pelo número único de protocolo do documento ou pro -
+cesso; o grau de sigilo (reservado - R, secreto - S ou ultrassecreto-U); a categoria (01 a 17); a 
+data da produção da informação (DD/MM/AAAA); a data de desclassificação da informação (data 
+em que a informação será desclassificada - DD/MM/AAAA); a indicação de reclassificação (sim - S 
+ou não - N); e a data da prorrogação (DD/MM/AAAA).O campo “razões para a classificação” deverá conter as informações necessárias e suficientes à avaliação da classificação, 
+incluindo a descrição da informação classificada. É o que determina a Resolução nº 4/2016 da CMRI.78
+79Para as informações classificadas no grau reservado e secreto, a 2ª parte do CIDIC terá sempre 
+28 posições com caracteres alfanuméricos e separadores. Para as informações classificadas no 
+grau ultrassecreto, a 2ª parte do CIDIC terá 28 posições com caracteres alfanuméricos e separa -
+dores, enquanto não ocorrer prorrogação do prazo do sigilo. Quando ocorrer a prorrogação do 
+prazo de sigilo da informação classificada no grau ultrassecreto, a nova data deverá constar no final 
+da 2ª parte do CIDIC, totalizando as 39 posições com caracteres alfanuméricos e separadores.
+Tratamento de informação classificada
+O acesso, a divulgação e o tratamento de informações classificadas são restritos a pessoas com 
+necessidade de conhecê-las e que sejam credenciadas, em conformidade com o Decreto nº 
+7.845/2012. Isso quer dizer que a pessoa, para o exercício de suas atribuições, deve precisar 
+conhecer a informação classificada, além de possuir credencial de segurança.
+Uma credencial de segurança é um documento obtido após um processo de credenciamento le-
+vado a cabo pelo Gestor de Segurança e Credenciamento do órgão ou entidade. Ao longo desse processo, o solicitante da credencial deverá obter anuência da sua chefia e encaminhar extenso formulário acerca de dados pessoais. Além disso, será realizada investigação de sua vida pregres-
+sa, de modo a verificar se aquela pessoa pode acessar esse tipo de informação sigilosa. Ao final 
+deste processo, a credencial de segurança, emitida para nível reservado, secreto ou ultrassecreto, lhe garantirá o acesso a todos os documentos classificados naquele órgão.
+Contudo, nem todo mundo precisa passar por esse procedimento para conhecer de informa-
+ções classificadas. As exceções são duas:
+• Considera-se que aquele que tenha a competência para classificar em determinado grau 
+de sigilo seja habilitado de ofício para ter acesso às informações classificadas naquele grau de sigilo. Assim, por exemplo, um DAS 101.5 não precisaria credenciar-se para ter acesso 
+a informações classificadas em grau reservado; tampouco um Ministro de Estado precisaria 80credenciar-se para ter acesso a informações classificadas em grau de sigilo ultrassecreto.
+• Em razão da dificuldade do processo e da necessidade de atendimento célere a algumas 
+demandas, o acesso a informações em qualquer grau de sigilo por pessoa não credenciada 
+ou não autorizada por legislação poderá, excepcionalmente, ser permitido mediante as-sinatura de T ermo de Compromisso de Manutenção de Sigilo TCMS, pelo qual a pessoa 
+se obriga a manter o sigilo da informação. A não observância do sigilo pode resultar em 
+responsabilidade penal, civil e administrativa, na forma da lei.
+Desclassificação e reclassificação
+Qualquer interessado pode solicitar ao órgão ou entidade a desclassificação ou a reavaliação da classificação de informações classificadas com grau de sigilo. O Serviço de Informações ao Cida -
+dão (SIC) é responsável pelo recebimento de pedidos de desclassificação ou reavaliação de clas-sificação de informações. Esses pedidos seguem um fluxo diferente do estabelecido para pedidos de acesso à informação e não devem ser inseridos no sistema e-SIC, por este não estar adaptado ao fluxo desse tipo de pedido.
+O órgão ou entidade pode obter os formulários para pedidos de desclassificação e de reclassifi -
+cação, assim como os formulários para a apresentação de recursos contra a negativa do pedido, 
+em http://www.acessoainformacao.gov.br/lai-para-sic/sic-apoio-orientacoes/formularios/orien-
+tacoes-de-utilizacao-e-de-tramitacao-dos-formularios-de-pedido-de-desclassificacao-e-respecti-vos-recursos.
+Nos casos de pedido de acesso à informação em que o objeto de solicitação seja informação 
+classificada com grau de sigilo, a negativa de acesso deve ser instruída com o fundamento legal da classificação, a autoridade classificadora e o CIDIC.
+O pedido de desclassificação ou de reavaliação deve ser encaminhado à autoridade classificadora 
+ou à autoridade hierarquicamente superior, que decidirá no prazo de trinta dias. Negado o pedi -81do, o requerente poderá apresentar recurso no prazo de 10 dias, contado da ciência da negativa, 
+à autoridade máxima do órgão (1ª instância), que decidirá no prazo de trinta dias. Desprovido 
+esse recurso, poderá o requerente apresentar ainda recurso à Comissão Mista de Reavaliação de 
+Informações – CMRI (2ª instância), no prazo de dez dias, contados da ciência da decisão.
+A Comissão Mista de Reavaliação de Informações – CMRI tem competências específicas quanto 
+à classificação de informações. São elas:
+• Rever a classificação de documentos secretos e ultrassecretos – Em seu art. 35, parágrafo 
+3º, a LAI estabeleceu a obrigatoriedade de revisão de ofício (isto é, quando a administração 
+age sem necessidade de ser demandada) das informações classificadas a cada quatro anos. T al 
+revisão foi regulamentada por meio da Resolução CMRI nº 03, de 30 de março de 2016.9
+9  http://www.acessoainformacao.gov.br/assuntos/recursos/recursos-julgados-a-cmri/sumulas-e-resolucoes/
+resolucao-no-03-de-30-de-marco-de-2016.
+82• Requisitar esclarecimentos sobre informações classificadas – quando as informações 
+presentes no TCI não são suficientes, a CMRI pode solicitar ao órgão mais detalhes para 
+subsídio de sua decisão;
+• Decidir recursos sobre pedidos de desclassificação de informações – a CMRI é a última 
+instância recursal no que se refere a pedidos de desclassificação de informações; e
+• Prorrogar, uma única vez por até 25 anos, o prazo de sigilo de documentos classificados 
+em grau ultrassecreto – apenas a CMRI possui a competência de prorrogação de prazo de 
+documentos ultrassecretos.
+É importante destacar, portanto, que além de ser a última instância recursal nos casos de pedidos de acesso à informação, a CMRI também é a última instância recursal em casos de pedidos de 
+desclassificação de informações.
+Ou seja, diferentemente da CGU, que não detém competência para analisar o mérito de pedidos 
+que envolvam informações classificadas, os membros da CMRI devem se posicionar, em última 
+instância, sobre o mérito das decisões de classificação.
+As informações classificadas podem ser desclassificadas a qualquer momento pela autoridade 
+que as tenha classificado ou por superior hierárquico, bem como nas reavaliações periódicas de 
+informações classificadas.
+Comissão Permanente de Avaliação de Documentos Sigilosos 
+(CPADS)
+Para auxiliar no fluxo de classificação de informações, orienta-se que o órgão ou entidade consti-tua uma Comissão Permanente de Avaliação de Documentos Sigilosos (CPADS), colegiado pre-
+visto pelo Decreto nº 7.724/2012. A Comissão deve ser formada com a designação formal de 
+seu presidente e dos demais membros e suplentes, preferencialmente com um representante de 83cada área demandante de classificação de informação. No mesmo ato de instituição da CPADS e 
+designação de seus membros, a alta administração do órgão poderá estabelecer as responsabili -
+dades e regular o funcionamento e a periodicidade das reuniões da Comissão.
+A CPADS não tem o poder de classificar diretamente a informação, mas deve ter atribuições 
+como: opinar sobre a informação produzida no âmbito da sua atuação para fins de classificação 
+em qualquer grau de sigilo; assessorar a autoridade classificadora ou a autoridade hierarquica-
+mente superior, quanto à desclassificação, reclassificação ou reavaliação de informação classificada em qualquer grau de sigilo; propor o destino final das informações desclassificadas, indicando os 
+documentos para guarda permanente, com a observação do disposto na Lei nº 8.159, de 8 de 
+janeiro de 1991; e subsidiar a elaboração do rol anual de informações desclassificadas e docu-
+mentos classificados em cada grau de sigilo a ser disponibilizado na Internet.
+Como a CPADS opina sobre gestão documental em alguns casos específicos, nota-se que possui 
+competência compartilhada com outra estrutura existente nos órgãos da Administração Públi-ca: a Comissão Permanente de Avaliação de Documentos – CPAD, instituída pelo Decreto nº 
+4.073/2002, que regulamenta a Lei de Arquivos. É importante que, no ato de instauração da 
+CPADS ou no seu Regimento Interno seja estabelecida a forma de exercício de tais competências.
+Publicação do rol de documentos classificados e desclassificado 
+na internet
+O órgão ou entidade deverá, anualmente, publicar, em sua página na Internet, o rol de documen-tos classificados e desclassificados, conforme descrito no artigo 45 do Decreto nº 7.724/2012:
+Art. 45: A autoridade máxima de cada órgão ou entidade publicará anualmente, até o dia Segundo a Resolução nº 3/2016 da CMRI, as autoridades competentes para classificar informações e documentos, nos ní-
+veis secreto e ultrassecreto, poderão acionar as CPADS para auxiliarem na revisão desses atos de classificação, produzindo 
+Relatório de Avaliação de Documentos Sigilosos.841° de junho, em sítio na Internet:
+I - rol das informações desclassificadas nos últimos doze meses;
+II - rol das informações classificadas em cada grau de sigilo, que deverá conter:
+a) código de indexação de documento;
+b) categoria na qual se enquadra a informação;
+c) indicação de dispositivo legal que fundamenta a classificação; e
+d) data da produção, data da classificação e prazo da classificação;
+III - relatório estatístico com a quantidade de pedidos de acesso à informação recebidos, 
+atendidos e indeferidos; e
+IV - informações estatísticas agregadas dos requerentes.
+A divulgação do conteúdo estabelecido pelos incisos I e II do artigo 45 do Decreto nº 7.724/2012 
+deve ser realizada no menu da seção Acesso à Informação, no item Informações Classificadas.
+No item Informações Classificadas deve constar texto explicativo sobre o seu objetivo de atender 
+aos incisos I e II do Artigo 45 do Decreto nº 7.724/2012. Esse item deve apresentar também duas áreas específicas para a apresentação das listagens:
+• Rol de informações desclassificadas: De acordo com a Resolução CMRI nº 02/2016, o 
+rol de informações desclassificadas deve conter, no mínimo: a) dados que identifiquem o 
+documento desclassificado, a exemplo do Número Único de Protocolo - NUP , do Código 
+de Indexação de Documento que contém Informação Classificada - CIDIC, ou outro; b) grau de sigilo ao qual o documento desclassificado ficou submetido; e c) breve resumo do 
+documento desclassificado.
+• Rol de informações classificadas - O conteúdo dessa área deve apresentar o Código 
+de Indexação de Documento que contém Informação Classificada – CIDIC; a categoria 
+na qual se enquadra a informação (Anexo II do Decreto nº 7.845/2012); a indicação do 85dispositivo legal que fundamenta a classificação; a data da produção, data da classificação e 
+prazo da classificação.
+É recomendável que haja suficiente descrição do conteúdo/assunto dos documentos desclassi -
+ficados, de modo que torne viável, aos cidadãos em geral, solicitar acesso a esses documentos com base nesse critério.
+Somente devem ser incluídas no “Rol de informações classificadas” as informações classificadas nos termos do §1º do art. 24 da Lei nº 12.527/2011, ou seja, como reservadas, secretas e ultrasse
+-
+cretas. Informações cujo sigilo se deve a outras legislações, como fiscal e bancário, assim como do -
+cumentos preparatórios e informações pessoais não estão sujeitos à divulgação no referido item.
+Classificação da informação durante o curso do processo 
+de pedido de acesso à informação
+A Súmula nº 3/2015 da Comissão Mista de Reavaliação de Informações (CMRI) prevê o jul-gamento do recurso correspondente, sem análise de mérito, quando ocorra a classificação da 
+informação durante o processo:
+Súmula CMRI nº 3/2015
+EXTINÇÃO POR CLASSIFICAÇÃO DA INFORMAÇÃO – Observada a regularidade do ato ad-
+ministrativo classificatório, extingue-se o processo cujo objeto tenha sido classificado durante Nos termos da Resolução nº 2/2016 da CMRI, o rol deve conter breve resumo do documento desclassificado, a fim de 
+facilitar eventuais pedidos de acesso a documentos desclassificados. A CMRI também orienta os órgãos a manterem, em 
+transparência ativa, as listas anuais anteriores.86a fase de instrução processual, devendo o órgão fornecer ao interessado o respectivo Termo 
+de Classificação de Informação, mediante obliteração do campo ‘Razões da Classificação.
+A classificação regular da informação constitui fato superveniente, portanto, a partir do qual a 
+CGU não tem mais competência para analisar o mérito do recurso. Em decorrência disso, deve 
+o processo ser extinto, nos termos do artigo 52 da Lei nº 9.784/1999, que tem aplicação sub-
+sidiária ao Decreto nº 7.724/2012, por força de seu artigo 75. A partir daí, o interessado deve, se assim entender adequado, ingressar com pedido específico de desclassificação de informação, 
+que segue rito próprio.
+O órgão ou entidade deve cumprir os requisitos formais e materiais para a classificação da infor -
+mação. Caso a informação seja irregularmente classificada, a CGU ou a CMRI podem solicitar 
+que o órgão ou entidade sane a irregularidade, aventando-se o risco de anulação do ato classifi -
+catório e disponibilização da informação solicitada.87Referências
+AMARAL, Sueli Angelica do; AROUCK, Osmar. Atributos da qualidade da informação e a lei de 
+acesso à informação. Anais do XXV Congresso Brasileiro de Biblioteconomia, Documentação e 
+Ciência da Informação. Florianópolis, 2013.
+BRANCO, Paulo Gustavo Gonet; COELHO, Inocêncio Mátires; MENDES, Gilmar Ferreira. 
+Curso de Direito Constitucional. São Paulo: Saraiva, 2010.
+BRASIL. Constituição da República Federativa do Brasil de 1988.BRASIL. Decreto n. 6.932, de 11 de agosto de 2009. Dispõe sobre a simplificação do atendi -
+mento público prestado ao cidadão, ratifica a dispensa do reconhecimento de firma em docu-
+mentos produzidos no Brasil, institui a “Carta de Serviços ao Cidadão” e dá outras providências. 
+Disponível em: <http://www.planalto.gov.br/ccivil_03/_ ato2007-2010/2009/decreto/d6932.
+htm>. Acesso em: 20 abril 2015.
+BRASIL. Decreto n. 7.724, de 16 de maio de 2012. Regulamenta a Lei n. 12.527, de 18 de novem -
+bro de 2011, que dispõe sobre o acesso a informações previsto no inciso XXXIII do caput do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição. Disponível em: <http://www.
+planalto.gov.br/ccivil_03/_ato20112014/2012/decreto/d7724.htm>. Acesso em: 20 abril 2015.
+BRASIL. Decreto n. 7.845, de 14 de novembro de 2012. Regulamenta procedimentos para cre-
+denciamento de segurança e tratamento de informação classificada em qualquer grau de sigilo, e 
+dispõe sobre o Núcleo de Segurança e Credenciamento. Disponível em: http://www.planalto.
+gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7845.htm. Acesso em: 10 de outubro de 2017.
+BRASIL. Decreto n. 8.777, de 11 de maio de 2016. Institui a Política de Dados Abertos do Poder 
+Executivo federal. Disponível em: http://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/
+decreto/d8777.htm. Acesso em: 10 de outubro de 2017.88BRASIL. Dicionário brasileiro de terminologia arquivística. Rio de Janeiro: Arquivo Nacional, 2005.
+BRASIL. Instrução Normativa OGU/CGU n. 1, de 5 de novembro de 2014. Disponível em: 
+<http://www.cgu.gov.br/sobre/legislacao/arquivos/instrucoes-normativas/in-ogu-01-2014. 
+pdf>. Acesso em: 20 abril 2015.
+BRASIL. Instrução Normativa SLTI/MPn. 4, de 12 de abril de 2012. Institui a Infraestrutura Na-
+cional de Dados Abertos – INDA. Disponível em: <http://dados.gov. br/instrucao-normativa-da-inda/>. Acesso em: 20 abril 2015.
+BRASIL. Lei n. 4.595 de 31 de dezembro de 1964. Dispõe sobre a Política e as Instituições Mone -
+tárias, Bancárias e Creditícias, Cria o Conselho Monetário Nacional e dá outras providências. Dis -
+ponível em: <http://www.planalto.gov.br/ccivil_03/leis/l4595. htm> Acesso em: 20 abril 2015.
+BRASIL. Lei n. 6.404, de 15 de dezembro de 1976. Dispõe sobre as Sociedades por Ações. Disponível em: <http://www.planalto.gov.br/ccivil_03/leis/l6404compilada.htm>. Acesso em: 
+20 abril 2015.
+BRASIL. Lei n. 8.112, de 11 de dezembro de 1990. Dispõe sobre o regime jurídico dos servi-
+dores públicos civis da União, das autarquias e das fundações públicas federais. Disponível em: 
+<http://www.planalto.gov.br/ccivil_03/leis/l8112cons.htm>. Acesso em: 20 abril 2015
+BRASIL. Lei n. 8.906, de 4 de julho de 1994. Dispõe sobre o Estatuto da Advocacia e a Ordem 
+dos Advogados do Brasil (OAB). Disponível em: <http://www.planalto.gov.br/ ccivil_03/leis/
+l8906.htm>. Acesso em: 20 abril 2015.
+BRASIL. Lei n. 9.278, Regula o § 3° do art. 226 da Constituição Federal. Lei n. 9.278, de 10 de 
+maio de 1996. Disponível em <http://www.planalto.gov.br/ccivil_03/leis/l9278. htm> Acesso 
+em: 20 abril 2015.
+BRASIL. Lei. n. 9.610 de 19 de fevereiro de 1998. Altera, atualiza e consolida a legislação so -
+bre direitos autorais e dá outras providências. Disponível em: <http://www.planalto.gov. br/
+ccivil_03/leis/l9610.htm>. Acesso em: 20 abril 2015.89BRASIL. Lei n. 9.883, de 7 de dezembro de 1999. Institui o Sistema Brasileiro de Inteligência, 
+cria a Agência Brasileira de Inteligência - ABIN, e dá outras providências. Disponível em: <http://
+www.planalto.gov.br/ccivil_03/Leis/L9883.htm>. Acesso em: 20 abril de 2015.
+BRASIL. Lei n. 9.784, de 29 de janeiro de 1999. Regula o processo administrativo no âmbito da 
+Administração Pública Federal. Disponível em: <http://www.planalto.gov.br/ ccivil_03/leis/l9784.
+htm>. Acesso em: 20 abril 2015.
+BRASIL. Lei n. 10.406 Institui o Código Civil. Lei n. 10.406, de 10 de janeiro de 2002. Disponível 
+em <http://www.planalto.gov.br/ccivil_03/leis/2002/l10406.htm> Acesso em: 20 abril 2015.
+BRASIL. Lei n. 12.414 Lei do Cadastro Positivo, de 09 de junho de 2009. Disciplina a formação 
+e consulta a bancos de dados com informações de adimplemento, de pessoas naturais ou de 
+pessoas jurídicas, para formação de histórico de crédito. Disponível em: <http://www.planalto.
+gov.br/ccivil_03/_Ato2011-2014/2011/Lei/L12414.htm> Acesso em: 20 abril 2015.
+BRASIL. Lei n. 12.527, de 18 de novembro de 2011. Regula o acesso a informações previsto 
+no inciso XXXIII do art. 5º, no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição Federal; altera a Lei n. 8.112, de 11 de dezembro de 1990; revoga a Lei n. 11.111, de 5 de maio de 2005, e dispositivos da Lei no 8.159, de 8 de janeiro de 1991; e dá outras providências. 
+Disponível em: <http://www.planalto.gov. br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm>. 
+Acesso em: 20 abril 2015.
+BRASIL. Lei Complementar n. 105 de 10 de janeiro de 2001. Dispõe sobre o sigilo das opera-
+ções de instituições financeiras e dá outras providências. Disponível em: <http://www.planalto.gov.br/ccivil_03/leis/lcp/lcp105.htm>. Acesso em: 20 abril 2015.
+BRASIL. Portaria Interministerial CGU MP n. 140, de 16 de março de 2006. Disciplina a divulga-
+ção de dados e informações pelos órgãos e entidades da Administração Pública Federal, por meio da rede mundial de computadores – internet, e dá outras providências. Disponível em: <http://
+www.cgu.gov.br/sobre/legislacao/arquivos/portarias/portaria_cgu-mpog_140_2006.pdf>. Aces-
+so em: 20 abril 2015.90BRASIL. Súmulas CMRI n. 1 a 6, de 27 de janeiro de 2015. Disponível em: http://www. aces-
+soainformacao.gov.br/assuntos/recursos/recursos-julgados-a-cmri/sumulas-e-resolucoes. Acesso 
+em: 20 abril 2015.
+CARVALHO FILHO, José dos Santos. Manual de Direito Administrativo. São Paulo: Atlas, 2013.
+COHEN, Julie E. That Privacy is for? Harvard Law Review: 2012, volume 14. Disponível em: 
+http://papers.ssrn.com/sol3/papers.cfm?abstract_id=2175406 .  Acesso em: 11 jul. 2016.
+CONTROLADORIA-GERAL DA UNIÃO. Acesso à Informação Pública: uma introdução à Lei n. 
+12.527/2011. Brasília: Imprensa Nacional, 2011. Disponível em: <http://www. acessoainforma-
+cao.gov.br/central-de-conteudo/publicacoes/cartilhaacessoainformacao-1.pdf>. Acesso em: 20 abril 2015.
+FERNANDES, Bernardo Gonçalves. T eoria Geral dos Direitos Fundamentais. Bahia: JusPodivm, 2012.
+MELLO, Celso Antônio Bandeira de. Curso de Direito Administrativo. São Paulo: Malheiros, 2013.
+NOGUEIRA JÚNIOR, Alberto. Cidadania e direito de acesso aos documentos administrativos. Rio de Janeiro: Renovar, 2003.
+SILVA, José Afonso da. Curso de Direito Constitucional Positivo. São Paulo: Malheiros, 2010.
+TAVARES, André Ramos. In: DIMOULIS, Dimitri (org.) Dicionário Brasileiro de Direito Constitu-
+cional. São Paulo: Saraiva, 2012.
+WARREN, Samuel D.; BRANDEIS, Louis D. Right to Privacy. Harvard Law Review: 1890, vo -
+lume IV . Disponível em: http://groups.csail.mit.edu/mac/classes/6.805/articles/privacy/Privacy_ 
+brand_warr2.html . Acesso em: 11 jul. 2016. 
+XAVIER, Vitor Cesar Silva; CUNHA FILHO, Márcio Camargo. Lei de Acesso à Informação: 
+T eoria e Prática. Rio de Janeiro: Lumen Juris, 2014.           LEI DE ACESSO
+À INFORMAÇÃOMinistério da T ransparência e Controladoria-Geral da União
+plicação da
+3ª Ediçãona Administração Pública Federal
+MINISTÉRIO DA
+TRANSPARÊNCIA E
+CONTROLADORIA-GERAL DA UNIÃO

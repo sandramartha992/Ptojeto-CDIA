@@ -1,0 +1,626 @@
+
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+2/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+ inteligência), e as demais hipóteses de sigilo expressamente previstas em outras leis, 
+ao teor do art. 22 da Lei 12.527/2011. 
+Qualquer pessoa, natural ou jurídica, pode apresentar pedido de acesso à informação, 
+garantindo-se  a  disponibilização  das  informações  de  interesse  público,  produzido  ou 
+custodiadas pelo órgão público, ressalvados os casos em que  se tratar de informação 
+sigilosa, definida nos termos da Lei nº 12.527, de 2011 e da Lei Estadual nº 18.025, de 
+2013.  
+Considerando  a  gama  de  informações  geridas  pelo  SNVS  e  ressaltando  que  parte 
+dessas  informações  pode  vir  a  se  enquadrar  nas  hipóteses  de  sigilo  previstas  na 
+legislação  com  conseqüente  restrição  de  acesso,  a  depender  da  fase  do  processo,  é 
+imprescindível definir em termos procedimentais a conduta esperada quanto à 
+classificação  das  informações  pelos  agentes  públicos  relacionadas  às  atividades  de 
+licenciamento, autorização, certificação, inspeção e fiscalização. 
+ 
+2. OBJETIVO 
+Classificação das informações de licenciamento, autorização, certificação,  inspeção e 
+fiscalização, sob restrição de acesso e sigilo. 
+ 
+3. ABRANGÊNCIA 
+Este procedimento se aplica a todos os servidores da Gerência de Vigilância Sanitária, 
+envolvidos  nas  atividades  de  licenciamento,  autorização,  inspeção  e  fiscalização,  nos 
+estabelecimentos pertencentes à cadeia de fabricação, distribuição, transporte e 
+armazenamento  de  produtos  sujeitos  a  vigilância  sanitária  e  dos  estabelecimentos  de 
+saúde. 
+ 
+4. REFERÊNCIAS 
+ Lei  nº  9.784,  de  29  de  janeiro  de  1999,  que  regula  o  processo  administrativo  no 
+âmbito  da  Administração  Pública  Federal,  garante,  em  seu  art.  46,  o  direito  dos  
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+3/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+interessados à vista dos processos administrativos, bem como à obtenção de certidões 
+e cópias de dados e documentos, com exceção dos pertencentes a  terceiros 
+protegidos por sigilo ou pelo direito à  privacidade, à honra e à imagem; A Lei Estadual 
+nº 13.800, de 18 de janeiro de 2001, que regula o processo administrativo no âmbito da 
+Administração  Pública  do  Estado  de  Goiás,  também  traz  disposição  semelhante  em 
+seu art. 46. 
+ Lei Federal nº 12.527, de 18 de novembro de 2011, dispõe sobre os  procedimentos 
+a  serem  observados  pela  União,  Estados,  Distrito Federal  e  Municípios,  com  o  fim  de 
+garantir o acesso a informações; 
+ Lei  Estadual  nº  18.025,  de  2022  de  maio  de  2013,  dispõe  sobre  o  acesso  a 
+informações e a aplicação da Lei Federal nº 12.527/2011, âmbito do Estado de Goiás 
+para a garantia do acesso a informações; 
+ Decreto  nº  7.724,  de  16  de  maio  de  2012,  regulamenta,  no  âmbito  do  Poder  
+Executivo federal, os procedimentos para a garantia do acesso à informação e para  a 
+classificação  de  informações  sob  restrição  de  acesso,  observados  grau  e  prazo  de 
+sigilo, conforme o disposto na Lei nº 12.527, de 18 de novembro de 2011;  
+ Decreto Estadual nº 7.904, de 11 de junho de 2013, regulamenta a Lei nº 18.025, de 
+22 de maio de 2013, que dispõe sobre o acesso à informação e a aplicação da Lei nº 
+12.527, de 18 de novembro de  2011, no âmbito do Estado de Goiás, institui o serviço 
+de informação ao cidadão e dá outras providências. 
+ POP-Q-SNVS-030,  revisão  00-  Elaboração  de  Procedimento  para  a  Classificação 
+das  Informações  de  licenciamento,  autorização,  certificação,  inspeção  e  fiscalização, 
+sob restrição de acesso e sigilo. 
+ 
+5. DEFINIÇÕES 
+Para efeito deste procedimento aplicam-se as seguintes definições: 
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+4/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+ Auto  de  Infração:  é  o  documento  que  inicia  o  processo  administrativo  sanitário, 
+fundamentado nas normas sanitárias,  e que descreve as infrações constatadas (artigo 
+222 da Lei nº 16.140, de 02 de outubro de 2007). 
+ Decisum: Decisão, sentença; 
+ Interessado  direto:  pessoa  física  ou  jurídica,  titular  de  direitos  ou  no  exercício  dos 
+poderes  de  representação.  No  caso  de  processos  relacionados  à  Licenciamento, 
+Autorização ou Certificação, considera-se interessado direto a empresa solicitante. No 
+caso  de  dossiês  de  inspeções,  fiscalizações  e  processos  administrativos  sanitários, 
+consideram-se interessados diretos as empresas alvo das ações; 
+ Informação  sigilosa:  aquela  submetida  temporariamente  à  restrição  de  acesso 
+público  em  razão  de  sua  imprescindibilidade  para  a  segurança  da  sociedade  e  do 
+Estado; 
+ Procuração: instrumento do contrato de mandato no qual se estabelecem os limites 
+dos poderes outorgados; 
+ Processo Administrativo Sanitário: Composto por informações geradas a partir da 
+apuração das infrações sanitárias, no qual se utiliza do poder de polícia para imprimir a 
+observância  da  legislação,  como  forma  de  apoiar  e  legitimar  a  ação  da  autoridade 
+pública competente no exercício regular de seus atos, estabelecendo ações 
+satisfatórias  para  a  correção  das  infrações sanitárias,  observados  o  rito  e  os  prazos 
+estabelecidos pela lei. 
+ Requerente: pessoa física ou jurídica que solicita cópia de documentos ou vista de 
+autos de processo administrativo; 
+ Requerimento: ato ou efeito de requerer; pedido, solicitação,  petição formulada por 
+qualquer meio legítimo; 
+ Terceiro: requerente que não é interessado direto, mas pode fazer parte,  incluindo 
+os casos previstos no art. 7º, inciso XIV da Lei nº 8.906/1994, considerando o seu § 11 
+e Lei nº12.527/2011. 
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+5/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+ Modus  Operandi:  Modo  pelo  qual  um  indivíduo  ou  uma  organização  desenvolve 
+suas atividades ou opera. 
+ 
+6. SÍMBOLOS E ABREVIATURAS 
+ Anvisa: Agência Nacional de Vigilância Sanitária; 
+ POP: Procedimento Operacional Padrão; 
+ SNVS: Sistema Nacional de Vigilância Sanitária; 
+ GVSPSS: Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde; 
+ Visas: Vigilâncias sanitárias estaduais, municipais e do Distrito Federal. 
+ 
+7. RESPONSABILIDADES 
+Compete aos gestores de vigilância sanitária: 
+ • Realizar a classificação das informações sob sua competência do ponto de vista do 
+sigilo e da restrição de acesso. 
+Compete aos técnicos de vigilância sanitária: 
+• Observar a classificação disposta neste documento na rotina dos pedidos de vista e 
+acesso a autos e dos pedidos de cópia. 
+ 
+8. PRINCIPAIS PASSOS 
+8.1. Da Classificação das Informações ao Interessado Direto. 
+O quadro  1  apresenta  de  forma  geral  a  classificação  ao  interessado  direto  das  
+informações custodiadas pelas Visas. 
+ 
+Quadro 1 – Classificação, aplicável ao interessado direto, dos documentos relacionados aos 
+processos administrativos de licenciamento, autorização, certificação, inspeção e fiscalização. 
+ 
+Tipo da Documentação 
+Custodiada 
+Decisão não Proferida Decisão Proferida 
+Produzida pelo Interessado Direto Não restrita Não restrita 
+Produzida pelas VISAS Diferida até a manifestação da decisão Não restrita2 
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+6/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+relacionada ao documento pelas 
+Visas1 
+Produzido por Terceiro 
+Diferida até a manifestação da decisão 
+relacionada ao documento pelas 
+Visas1 
+Não restrita2 
+ 
+Nota  1:  A  informação  relacionada  a  documentos  preparatórios  para  a  tomada  de  
+decisão não é sigilosa, ela é restrita até a prolação da decisão, tem a sua publicidade 
+diferida para o momento posterior à tomada de decisão e edição do ato administrativo, 
+como forma de resguardar a atividade administrativa. Ressalte-se que não se trata de 
+conferir  sigilo  a  determinada  informação,  e  sim  na  procrastinação  do  acesso  aos 
+documentos utilizados como fundamento da tomada de decisão e do ato administrativo 
+contidos no processo. Dessa feita, a partir do momento da tomada de decisão, pode-se 
+ter livre acesso à documentação que compõe a base preparatória para a manifestação 
+do  órgão.  Adicione-se  o  fato  de  que  um  processo  administrativo  pode  ter  várias 
+instâncias  de  decisão,  e  um  documento  somente  pode  ser  considerado  preparatório 
+quando relacionado a decisão ainda não manifestada.  
+Ex.:  Documentos  relacionados  ao  Auto  de  Infração  não  podem  ser  considerados 
+restritos  em  um  Processo  Administrativo  Sanitário,  caso  a  etapa  de  imposição  de 
+penalidade seja a atualmente discutida nos autos. 
+ 
+Nota  2:  Com  relação  ao  interessado  direto,  não  há  como  se  restringir  seu  acesso,  a 
+menos  que  a  informação  esteja  abarcada  por  uma  das  hipóteses  de  sigilo,  uma  vez 
+que  não  se  pode  perder  de  vista  que  o  interessado  direto  sempre  terá  acesso  aos 
+autos. Exceções específicas são apresentadas no Quadro 2 a seguir. 
+ 
+O  Quadro  2  apresenta  de  forma  não  exaustiva,  exceções  de  acesso  ao  interessado 
+direto para documentos produzidos pelas Visas ou por terceiros. Em outras palavras, o 
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+7/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+Quadro  2  apresenta  exemplos  de  documentos que  podem  ser  declarados  como 
+restritos pelas Visas ao interessado direto. 
+ 
+Quadro 2 – exceções de acesso ao interessado direto para documentos produzidos pelas Visas 
+ou por terceiros. 
+EXCEÇÃO CONTEXTUALIZAÇÃO 
+Informações Fornecidas em 
+Caráter Sigiloso por outros países 
+e  organismos  internacionais  (LEI 
+12.527. ART. 23-II) 
+ 
+Desde  que  a  informação  tenha  sido  expressamente  declarada 
+como  sigilosa  pelo  organismo  internacional  ou  pelo  país  que  a 
+forneceu,  ou  que  o  acordo  entre  as  partes  que  possibilitou  o 
+acesso  à  informação  alvo  a  preveja  como  sigilosa,  o  documento 
+custodiado  no  processo  pode  ser  classificado  como  restrito,  e  ter 
+seu acesso negado  ao interessado direto, não importando a fase 
+em que se encontra a decisão relacionada. 
+Informações Pessoais (LEI 
+12.527, ART. 31-§1º-I e LEI 
+18.025/2013, ART. 56-I) 
+ 
+Dados  pessoais  dos  servidores  relacionados  ao  processo  como 
+CPF, RG, endereço, podem ser classificados como restritos caso 
+estejam relacionados no processo. 
+Informações que Possam 
+Comprometer Atividades de 
+Investigação ou Fiscalização em 
+Andamento,  Relacionadas  com  a 
+Prevenção ou Repressão de 
+Infrações  (LEI  12.527,  ART.  23-
+VIII E LEI 18.025/2013, ART. 
+4,IV) 
+Documentos como procedimentos ou programas que expliquem o 
+modus operandi das Visas e que permitam ao interessado prever 
+ações de fiscalização ou se antecipar a atos futuros de 
+fiscalização podem ser declarados como restritos.  
+Ex.:  Matriz  de  risco  que  determina  quais  medicamentos  serão 
+objeto de análise fiscal a cada ano. 
+ 
+O Quadro 3 apresenta situações em que as Visas podem negar o pedido de 
+informação.   
+É importante ressaltar que o Quadro 3 não efetua a classificação de informações como 
+restritas  e  sigilosas,  mas  sim  apresenta  situações  específicas  em  que  a  negativa  de 
+acesso  ao  pedido  de  informação  pode  ser  realizada.  Não  se  trata,  portanto,  da 
+discussão  material  (sigiloso  ou  restrito,  e  sim  de  resposta  a  um  pedido  específico, 
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+8/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+devendo sempre ser aplicadas para casos concretos, com a devida fundamentação em 
+cada pedido e sua necessidade, e não como regra geral). 
+ 
+Quadro 3 – Situações em que as Visas podem negar o pedido de informação. 
+Razões de Negativa para Casos 
+Específicos 
+Contextualização 
+Pedidos Genéricos, Desproporcionais ou 
+Desarrazoados (Decreto 7.724, ART. 13-I E 
+II; LEI 18.025/2013, Art. 11, I E II E Decreto 
+Estadual nº 7.904/2013, Art. 11, I E II) 
+Pedidos que requeiram do órgão o exercício da 
+atividade de suposição para identificação dos processos 
+requeridos ou que não delimitem claramente os 
+processos específicos.  
+Ex.:  “Requeiro todos os processos em que meu CNPJ 
+possa ter sido relacionado” 
+ 
+Pedidos  que  Exijam  Trabalhos  Adicionais 
+de  Análise,  Interpretação  ou  Consolidação 
+de  Dados  e  Informações  (Decreto  7.724. 
+ART.  13-III;  LEI  18.025/2013,  Art.  11,  III  E 
+Decreto Estadual nº 7.904/2013, Art. 11, III) 
+ 
+Pedidos que requeiram qualquer trabalho adicional além 
+da  obtenção  das  cópias  ou  da  preparação  das  vistas 
+podem  ser  negados.  A  negativa  deve  estar  baseada  na 
+comparação entre o número de horas para o 
+atendimento  ao  pedido  e  o  número  de  horas  utilizado 
+pelas Visas para suas atividades finalísticas, 
+demonstrando o impacto no pedido nas atividades 
+rotineiras. 
+Um pedido de acesso à informação não deve 
+comprometer a realização das atividades rotineiras. 
+ 
+8.2. Da classificação das Informações ao Terceiro. 
+O  Quadro  4  apresenta  de  forma  geral  a  classificação  ao  terceiro  das  informações  
+custodiadas pelas Visas. 
+No quadro em questão, o termo terceiro se refere a pessoa jurídica ou física distinta do 
+potencial requisitante. 
+ 
+ 
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+9/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+Quadro 4 – Classificação, aplicável à terceiros, dos documentos relacionados aos processos 
+administrativos de licenciamento, autorização, certificação, inspeção e fiscalização. 
+Tipo da 
+Documentação 
+Custodiada 
+ 
+Decisão não Proferida 
+ 
+Decisão 
+Proferida 
+ 
+Exceções 
+ 
+Produzida 
+pelas VISAS 
+Diferida até a 
+manifestação  da  decisão 
+relacionada ao 
+documento pelas Visas1 
+Não restrita2 Sigilo  por  segredo  industrial/  Sigilo 
+decorrente de risco à 
+competitividade (Lei 12.527-Art.22 
+E LEI 18.025/2013, Art. 30; Lei 
+9.279- Art.195-XI; Lei 6.404-Art. 
+155-§1º e 2º)3,4 
+Produzido por 
+Terceiro 
+Diferida até a 
+manifestação  da  decisão 
+relacionada ao 
+documento pelas Visas1 
+Não restrita2 Sigilo  por  segredo  industrial/  Sigilo 
+decorrente de risco à  
+competitividade (Lei 12.527-Art.22 
+E LEI 18.025/2013, Art. 30; Lei 
+9.279- Art.195-XI; Lei 6.404-Art. 
+155-§1º e 2º)3,4 
+ 
+Nota 1 e a Nota 2 presentes na seção 8.1, permanecem aplicáveis também ao  Quadro 4. 
+ 
+Nota  3:  O  sigilo  decorrente  de  risco  à  competitividade  ocorre  quando  a  informação, 
+custodiada  pelas  Visas,  se  fornecida  a  terceiro  possa  vir  a  representar  vantagem 
+competitiva a outros agentes econômicos. Neste sentido, informações relacionadas ao 
+licenciamento, autorização, certificação,  inspeção  ou  fiscalização,  produzida  pelas 
+Visas ou pelo terceiro que fora objeto do pedido, que contenham informações técnicas 
+ou industriais, ligadas à forma como os procedimentos, métodos, processos ou 
+sistemas  são  desempenhados  pelo  terceiro  que  fora  alvo  da  requisição  devem  ser 
+negadas. 
+ 
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+10/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+Nota 4:  Quando da configuração do sigilo por segredo industrial/ sigilo decorrente  de 
+risco  a  competitividade,  as  Visas  devem  averiguar  a  possibilidade  de  tarjamento  das 
+seções  em  que  as  informações  restritas  estejam,  e  subseqüente  disponibilização  do 
+documento tarjado. Em documentos de cunho integralmente técnico, o tarjamento pode 
+demonstrar-se inviável, sendo necessária a negativa de acesso ao todo do documento, 
+por  não  existirem  seções  ou  partes  passíveis  de  serem  disponibilizadas  sem  infração 
+ao sigilo decorrente de risco a competitividade. 
+ 
+8.3. Da Classificação das Informações quando Demandadas pelo Ministério 
+Público. 
+A  Lei  Complementar  nº  75/1993  garante  ao  Ministério  Público  o  direito  de  acesso  à 
+informação  qualificação  como  sigilosa  ou  restrita  para  cumprimento  de  seu  dever 
+institucional,  com  impedimento  a  todas  as  autoridades  de  opor  a  exceção  de  sigilo 
+como óbice para o seu fornecimento. 
+Documentos que contenham informações sigilosas, na hipótese de advir demanda  do 
+Ministério  Público  para  a  sua  apresentação,  devem  ser  juntados  de  forma  irrestrita, 
+sendo consignado a natureza sigilosa das informações ao órgão demandante. 
+ 
+8.4. Da classificação das Informações quando Demandadas Judicialmente. 
+No  caso  de  cumprimento  de  determinação  judicial,  as  partes  ou  terceiros  não  podem 
+opor  qualquer  empecilho  à  efetivação  do  decisum,  devendo  cumprir  com  exatidão  o 
+comando judicial, nos termos do art. 77, IV, do Código de Processo Civil. 
+Documentos que contenham informações sigilosas, na hipótese de advir determinação 
+judicial  para  a  sua  apresentação,  devem  ser  juntados  de  forma irrestrita,  sendo 
+consignada a natureza sigilosa das informações ao órgão demandante. 
+ 
+ 
+ 
+ 
+PS 
+ 
+  
+ESTADO DE GOIÁS 
+ 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+POP-O-GVSPSS-015 
+Revisão: 
+00 
+Página:
+11/11 
+Vigência: 
+09/2022 
+Título:  Procedimento  para  a  Classificação  das  Informações  de  Licenciamento, 
+Autorização,  Certificação,  Inspeção  e  Fiscalização,  sob  restrição  de  acesso  e 
+sigilo. 
+ 
+ 
+ 
+9. ANEXOS 
+Anexo  l  -  Acesso  para  a  publicação:  Aplicação  da  Lei  de  Acesso  à  Informação  na 
+Administração Pública Federal - 4ª Edição. Revista, Atualizada e ampliada. 
+ 
+10. HISTÓRICO DE REVISÃO 
+Nº da Revisão Item Alterações 
+0 N/A Emissão Inicial. 
+ 
+ 
+ 
+11.   APROVAÇÃO 
+Responsabilidade Nome Setor Assinatura 
+ 
+Elaboração 
+ 
+Aparecida Gomes dos 
+Santos Lousa 
+ 
+CGQ 
+ 
+ 
+Revisão 
+ 
+Mauro Célio Correia 
+Gomes 
+ 
+Jurídico 
+ 
+ 
+Revisão 
+ 
+ 
+Morgana Souto de 
+Souza Pedrosa 
+ 
+ 
+GVSPSS 
+ 
+ 
+Aprovação 
+ 
+Eliane Rodrigues da 
+Cruz 
+ 
+ 
+GVSPSS 
+ 
+ 
+ 
+ 
+ 
+  
+Assinado de forma 
+digital por APARECIDA 
+GOMES DOS SANTOS 
+LOUSA:61304620182 
+Dados: 2022.09.05 
+09:00:58 -03’00’ 
+ 
+ 
+  
+ GOVERNO DO ESTADO DE GOIÁS
+SECRETARIA DE ESTADO DA SAÚD
+FISCAL DE VIGILÂNCIA
+      GVSPSS/SUVISA/SES/GO
+ 
+ 
+GOVERNO DO ESTADO DE GOIÁS 
+SECRETARIA DE ESTADO DA SAÚDE 
+DE VIGILÂNCIA SANITÁRIA  
+SUVISA/SES/GO 
+Assinado de forma 
+digital por MORGANA 
+SOUTO DE SOUZA 
+PEDROSA:9980866810
+0 
+Dados: 2022.09.06 
+08:25:35 -03’00’ 
+GOVERNO DO ESTADO DE GOIÁS  
+SECRETARIA DE ESTADO DA SAÚDE 
+GERENTE DE VIGILÂNCIA SANITÁRIA 
+GVSPSS/SUVISA/SES/GO  
+Assinado de forma 
+digital por ELIANE 
+RODRIGUES DA 
+CRUZ:7853518218
+7 
+Dados: 2022.09.09 

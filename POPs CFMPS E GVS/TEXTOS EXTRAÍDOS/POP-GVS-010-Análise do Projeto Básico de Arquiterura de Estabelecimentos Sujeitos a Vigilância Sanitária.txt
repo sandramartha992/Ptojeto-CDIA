@@ -1,0 +1,530 @@
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+1/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+1. INTRODUÇÃO  
+Este procedimento estabelece os passos para Análise do Projeto Básico de Arquitetura 
+(PBA) de estabelecimentos sujeitos a Vigilância Sanitária.  
+A Análise de Projetos Arquitetônicos deve ser feita, antes de começar a construir ou 
+reformar uma edificação, uma vez que é analisado se o projeto arquitetônico atende ao 
+desenvolvimento das atividades da empresa, de modo que não gere riscos à saúde, seja 
+de forma direta ou indireta, baseada em normas previstas na Legislação Sanitária vigente.  
+Os estabelecimentos a que se refere o art. 115 da Lei 16.140/2007,  alterada pela Lei nº 
+22.456, de 8 de dezembro de 2023 , terão os seus projetos arquitetônicos, memo rial 
+descritivo de atividades e a obra avaliados, aprovados e licenciados, nos termos da 
+legislação vigente, pela Superintendência de Vigilância  Sanitária, Ambiental e Saúde do 
+Trabalhador ou pelo município correspondente, conforme pactuação em Plano de Aç ão 
+Municipal em Vigilância Sanitária.  
+ 
+2. OBJETIVO  
+Estabelecer normas e critérios a serem seguidos para análise do projeto arquitetônico 
+de estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+3. ABRANGÊNCIA  
+Integrantes da GVS responsáveis pela atividade de  análise do projeto arquitetônico, de 
+estabelecimentos sujeitos a Vigilância Sanitária.  
+ 
+4. REFERÊNCIAS  
+Regulamentação e Fiscalização da Anvisa/ Suvisa, consulte os link’s:  
+https://antigo.anvis a.gov.br/legislacao#/  
+https://extranet.saude.go.gov.br/sinavisa -
+publico/include/analiseProjetos/legislacaoRequisitos/legislaCAo_analis e-de-projetos.pdf  
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+2/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+5. DEFINIÇÕES  
+Agência Virtual: é uma ferramenta desenvolvida pela Superintendência de Vigilância 
+em Saúde/SES que utiliza a Internet como meio de comunicação para demandas do 
+setor regulado de produtos e serviços;  
+Licença Sanitária : docu mento emitido pela autoridade sanitária competente dos 
+Estados, do Distrito Federal e dos Municípios, onde constam as atividades sujeitas à 
+Vigilância Sanitária que o estabelecimento está apto a exercer;  
+Análise de Projetos Básicos de Arquitetura : análise de projetos básicos de arquitetura 
+de estabelecimentos sujeitos à Vigilância Sanitária de acordo com legislação federal, 
+estadual e municipal, acompanhados de documentação complementar assinada por 
+técnico legalmente habilitado pelo Sistema CREA/Confea ou CAU;  
+Planta Baixa: vista superior do plano secante horizontal, localizado a, 
+aproximadamente, 1,50 m do piso em referência. A altura desse plano pode ser variável 
+para cada projeto de maneira a representar todos os elementos considerados 
+necessários;  
+Layout: indicação completa de todos os equipamentos e mobiliários previstos para o 
+estabelecimento com a finalidade de apresentar a localização e medidas dos mesmos e 
+o fluxo interno dos ambientes.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• Anvisa : Agência Nacional de Vigilância Sanitária;  
+• ABNT : Associação Brasileira de Normas Técnicas;  
+• ART: Anotação de Responsabilidade Técnica;  
+• CAPA : Coordenação de Avaliação de Projetos Arquitetônicos;  
+• CAU : Conselho de Arquitetura e Urbanismo de Goiás;  
+• CCR : Coordenação de Cadastro e Registro;  
+• CESPCISS: Coordenação Estadual de Segurança do Paciente e Controle de Infecção 
+em serviços de Saúde;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+3/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+• CFMPS : Coordenação de Fiscalização e Monitoramento de Medicamentos e Produtos 
+para Saúde;  
+• CFMA : Coordenação de Fiscali zação de Alimentos e Monitoramento de Alimentos;  
+• CFMCS : Coordenação de Fiscalização e Monitoramento de Cosméticos e Saneantes;  
+• CFCMPC : Coordenação de Fiscalização do Comércio de Medicamentos e Produtos 
+Controlados;  
+• CFMSIS : Coordenação de Fiscalização e Mon itoramento de Serviços de Interesse à 
+Saúde;  
+• CFMSS : Coordenação de Fiscalização e Monitoramento de Serviços de Saúde;  
+• CCPAS: Coordenação da Central de Processos Administrativos Sanitário;  
+• CPESS : Coordenação de Programas Especiais em Serviços de Saúde;  
+• CNPJ: Cadastro Nacional da Pessoa Jurídica;  
+• CREA : Conselho Regional de Engenharia e Arquitetura;  
+• CRF-GO – Conselho Regional de Farmácia do Estado de Goiás;  
+• CRQ -GO: Conselho Regional de Química do Estado de Goiás;  
+• DARE : Documento de Arrecadação de Receitas Estaduais;  
+• GVS : Gerência de Vigilância Sanitária;  
+• MEI: Microempreendedor Individual;  
+• NBR : Norma Brasileira Regulamentadora;  
+• POP : Procedimento Operacional Padrão;  
+• RRT: Registro de Responsabilidade Técnica;  
+• Sinavisa : Sistema de Informação em Vigilância Sanitária;  
+• SUVISAST: Superintendência de Vigilância Sanitária, Ambiental e Saúde do 
+Trabalhador ; 
+• VISA : Vigilância Sanitária.  
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+4/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade das Coordenações da 
+GVS. 
+ 
+8. PRINCIP AIS PASSOS  
+8.1. Orientações Gerais  
+Antes de começar a construir ou reformar as instalações dos estabelecimentos, o 
+requerente deve solicitar a análise do Projeto  Básico de Arquitetura , pois a legislação 
+sanitária exige para a obtenção do Alvará Sanitário.  
+O dimensionamento dos ambientes deve ser condicionado às atividades desenvolvidas 
+pelo estabelecimento e às legislações pertinentes.  
+Os projetos básicos de arquitetura de estabelecimentos privados, públicos, filantrópicos 
+e MEI’s são  analisados por meio da Agênc ia Virtual .  
+O profissional do setor de projetos arquitetônicos  da Suvisa  (engenheiro civil ou arquiteto, 
+legalmente habilitados) é responsável pela análise e aprovação do projeto.  Cabe a ele 
+orientar sobre a realização das alterações que se fizerem necessárias, para adequar o 
+projeto arquitetônico às legislações vigentes e conferir os documentos ap resentados 
+necessários à aprovação do projeto arquitetônico.  
+ 
+Nota 1:  Quando julgar necessário, a CAPA pode solicitar técnicos/fiscais das áreas de 
+fiscalização para análise conjunta.  
+ 
+Nota 2:  Nos casos de reforma, que não envolva alteração da estrutura fí sica, ou seja, 
+apenas troca de acabamento, pinturas, trocas de telha ou manutenções em geral, a 
+aprovação do projeto é dispensada.  
+ 
+8.2. Estabelecimentos não cadastrados  na Agência Virtual   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+5/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+O servidor da Coordenação de Cadastro e Registro (CCR), deve orientar o requerente a 
+acessar o site:  https://extranet.saude.go.gov.br/sinavisa -publico/  
+ou entrar em contato pelo telefone: 62 -3201 -4472 ou  62-3201 -7844, ou pelo e -mail: 
+suvisa.cadastro@goias.gov.br , enviar o Cartão de CNPJ, emitido pela Receita Federal, 
+e o Formulário de Solicitação de Análise de Projeto.  
+Caso o estabelecimento não possua CNPJ, o cadastro poderá ser realizado como 
+pessoa física (no CPF do responsável legal).  Devem ser enviados os documentos 
+pessoais do Responsável Legal, como identidade e o CPF.   
+O servidor da CCR, após recebimento dos documentos, informa ao requerente por e-
+mail, que o pré -cadastro foi realizado e que, pode acessar a Agência Virtual para criar 
+uma senha e solicitar a Análise do Projeto Arquitetônico.  
+A senha de acesso ao portal deve ser gerada, no ato da primeira entrada (deverá conter 
+03 letras e 03 números) . De posse da senha de acesso à Agência Virtual, o requerente 
+deve a nexar os seguintes documentos, em formato PDF e em arquivo único:  
+• Formulário para solicitar análise do Projeto Arquitetônico;  
+• Cartão de CNPJ, emitido pela Receita Federal e documen tos do proprietário (caso 
+não possua CNPJ, anexar os documentos pessoais do Responsável Legal);  
+• Projeto Básico de Arquitetura ; 
+•  Anotação de Responsabilidade Técnica – ART (CREA), ou Registro de 
+Responsabilidade Técnica -RRT (CAU);  
+•  Memorial Descritivo de Ob ras e Memorial Descritivo de Atividades;  
+• Certidão de Uso e Ocupação do Solo  Urbano.  
+ 
+Nota 3: Os seguintes  documentos devem estar assinados:  Projeto, Memorial, RRT/ART 
+e Uso e Ocupação do Solo . 
+ 
+8.2.1 . Após acessar o link : https://extranet.saude.go.gov.br/sinavisa -publico/ , abrirá  a 
+seguinte tela.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+6/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+7/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+8.2.2. Na sequência, rolando a barra , clicar no campo “Documentos para Alvará 
+Sanitário ”, ou acesse o link: https://extranet.saude.go.gov.br/sinavisa -
+publico/DocumentoLicenciamentoSanitario.jsf  e abrirá tela abaixo ; 
+ 
+8.2.3 . Neste campo, encontra -se a relação de toda documentação necessária, para a 
+obtenção da licença sanitária, de acordo com cada atividade pretendida.  
+ 
+8.2.4. Toque nos “links”, para obter o(s) arquivo(s) da atividade pretendida:  
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+8/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+ 
+ 
+O servidor da Coord enação de Avaliação de Projetos Arquitetônicos (CAPA) é 
+responsável pela triagem/conferência  dos documentos e a adequação destes.  
+Assim que a documentação for deferida na triagem, o requerente terá acesso a o DARE 
+para realizar o pagamento.  
+ 
+Nota 4: A taxa é liberada apenas para estabelecimentos privados. Estabelecimentos 
+públicos, filantrópicos e MEI são isentos do pagamento da mesma , e após aprovado na 
+triagem, entra automaticamente na fila de análise.  
+ 
+Após 24 horas da efetivação do pagamento do documento, a CCR faz  o download do 
+arquivo no programa FileZilla da Secretaria da Economia – Go, de forma automática, a 
+documentação é disponibilizada para análise.  
+ 
+8.3. Documentos e Procedimentos para  Análise de Projeto Arquitetônico  
+8.3.1 . Formulário para Solicitar Análise do Projeto Arquitetônico, disponível no site  
+disponível no site da Agência Virtual : https://extranet.saude.go.gov.br/sinavisa -
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+9/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+publico/include/analiseProjetos/FORMULARIO_PARA_SOLICITAR_ANALISE_PLANTA
+_BAIXA.pdf  
+8.3.2 . Pranchas do Projeto Básico de Arquitetura , contendo:  
+8.3.2.1 . As Plantas Baixas de cada pavimento, contendo todas as dimensões (medidas 
+lineares e áreas internas dos compartimentos), além da locação de louças sanitárias, 
+bancadas e layout  de mobiliários e equipamentos;  
+8.3.2.2. Planta  de locação da edificação ou conjun to de edificações e seus acessos de 
+pedestres e veículos;  
+8.3.2. 3. Indicação  dos locais de armazenamento de resíduos sólidos, específico para 
+área de saúde e para os serviços de interesse a saúde;  
+8.3.2.4.  Planta de cobertura, com todas as indicações pertinentes, q uando a edificação 
+for constituída por mais de um bloco e os mesmos forem interligados;  
+8.3.2.5.  Planta de situação do terreno, em relação ao seu entorno urbano;  
+8.3.2.6.  Planta de Fluxos (Indústria , cozinhas industriais e Farmácias de Manipulação).  
+ 
+Nota 5: Nos projetos de reforma e ampliação de edifícios existentes, devem conter 
+legenda, indicando as áreas a serem demolidas, a serem construídas e área existente.  
+ 
+Nota 6: As pranchas do projeto deverão conter obrigatoriamente: tabela de 
+revestimentos (piso,  parede e teto), quadro de indicação de mobiliários e quadro de 
+esquadrias.  
+ 
+8.3.3. Anotação de Responsabilidade Técnica – ART, emitido pelo CREA ou Registro de 
+Responsabilidade Técnica (RRT), emitido pelo CAU;  
+8.3.4. Memorial Descritivo de Obras: indicação da área, descrição dos revestimentos e 
+acabamentos de pisos, tetos, parede e divisórias de cada ambiente do estabelecimento, 
+mobiliários e equipamentos. Memorial Descritivo de Atividades: descrição das atividades 
+que serão desenvolvidas em cada ambiente do estabelecimento.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+10/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+ Nota 7: Os dois memoriais podem  ser feitos conjuntamente, e  devem ser assinados pelo 
+Proprietário e pelo profissional legalmente  habilitado.  
+ 
+8.3.5. Uso e Ocupação do Solo: Documento obrigatório, de uso e ocupação do solo, ou 
+outro que o substitua, no qual o órgão municipal responsável pelo licenciamento de 
+construções, manifeste -se quanto à existência ou não de restrições à implantação do 
+estabelecimento pretendido, no endereço indica do (o município poderá emitir 
+declaração) . 
+ 
+8.4. Análise e Aprovação do Projeto Arquitetônico  
+A GVS/CAPA , tem até 90 úteis  dias para realizar a análise , conforme Lei Estadual 16.140 
+de 2007  a depender da demanda atual de projetos. Após  a análise do Projeto 
+Arquitetônico, será disponibilizado, via Agência Virtual, o resultado da análise:  
+• Aprovado : O requerente deve acompanhar, via Agência Virtual, o resultado da análise. 
+Após aprovação, a assinatura do projeto realizada pelo técnico da GVS  será presencial 
+(física):  
+• Assinatura Presencial  (física): Se aprovado, o requerente, deve comparecer à 
+SUVISAS T, com a cópia impressa do projeto (no máximo 2 vias), para devida assinatura 
+e carimbo da equipe de aprovação de Projetos Arquitetônicos da SUVISAST . O analista 
+técnico da GVS/CAPA  deve realizar a conferência da versão que foi analisada e 
+aprovada via agê ncia virtual, para que o projeto possa ser carimbado e assinado.   
+ 
+Nota 8: Não há a retenção de cópia impressa do projeto básico de arquitetura.  
+  
+• Pendente : Será disponibilizado, via Agência Virtual, o relatório técnico 
+(Acompanhamento do projeto arquitetônico), com as adequações a serem realizadas no 
+projeto. Após realizar as alterações, o requerente deverá solicitar nova Análise de Projeto  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+11/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+Arquitetônico na A gência Virtual, anexando  toda documentação corrigida, o qual entrará 
+no fluxo da fila de análise  da CAPA . 
+ 
+Nota 9:  O prazo para anexar as correções no projeto básico de arquitetura , não poderá 
+exceder 6 (seis) meses, a contar da data do relatório técnico, sob pena de encerramento 
+do processo.  
+ 
+9. ANEXOS  
+N/A. 
+ 
+10. HISTÓRICO DE REVISÃO  
+Nº. 
+Revisão  Item Alterações  
+00 N/A Por se tratar da mesma atividade, este procedimento resulta da 
+junção dos procedimento específicos das  Coordenações de 
+Medicamento (POP -GVSP -CFM -007,revisão 02 - Liberação/ 
+Renovação de Licença Sanitária para Estabelecimentos sob  
+Responsabilidade da Coordenação de Fiscalização de 
+Medicamentos ), Produtos para Saúde (POP -GVSP -CFPS -004, 
+revisão 05 - Liberação de Licença Sani tária para Empresas de 
+Produtos para Saúde), Alimentos (POP -GVSP -CFA-001, revisão 
+02 – Liberação/ Renovação Licença Sanitária) e Comércio de 
+Medicamentos e Produtos Controlados (POP -GVSP -CFCM -008, 
+revisão 06 - Liberação / Renovação de Licença Sanitária).  
+01 Cabeça
+lho Alteração da codificação da Gerência – GVSPSS, para GVS, e 
+alteração do título do POP . 
+6 Atualização das siglas das Coordenações.  
+4 Atualização da legislação.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+12/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+N/A Inclusão da Nota 1 e renumeração das outras notas.  
+ 
+8.2, 8.3 
+e 8.4   
+Atualização do texto  e inserção das informações para o acesso a 
+agência virtual , análise e aprovação do projeto . 
+02 N/A Alteração da codificação da SUVISA, para SUVISAST ; 
+Inserção das Notas: 8 e 9;  
+Renumeração das Notas.  
+Atualização do  texto: Planta de Fluxos (Indústria , cozinhas 
+industriais e Farmácias de Manipulação)  
+8.4 Alteração do prazo de 30 dias, para 90 dias uteis para realizar a 
+análise.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e Saúde 
+do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -GVS -010 Revisão:  
+     02 Página:  
+13/13 Vigência: 
+01/2025 
+Título: Análise do Projeto Básico de Arquitetura de Estabelecimentos Sujeitos a 
+Vigilância Sanitária . 
+ 
+ 
+11. APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+Elaboração  José Xavier de 
+Godoi Neto  CAPA   
+João Paulo 
+Marques Santana  CCR   
+Revisão  Yuri de Barcelos 
+Tomazetti  GVS   
+Aparecida Gomes 
+dos Santos Lousa  CGQ   
+Aprova ção Morgana Souto 
+de Souza 
+Pedrosa  GVS   
+ 

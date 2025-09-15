@@ -1,0 +1,460 @@
+
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+7/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+Ou 
+Inspeção Sanitária: Certificado de Boas Práticas de Insumos 
+Farmacêuticos 
+Especificação Codificar como: VISA/UF/Tipo de Relatório/Data do Relatório/Empresa 
+Onde UF representa a sigla do estado do órgão que envia o Relatório 
+Onde Tipo de Relatório deve ser Inspeção, Reinspeção ou 
+Fiscalização de acordo com a situação. 
+Onde  Data  do  Relatório  é  a  data  de  início  da  inspeção  objeto  do 
+envio 
+Onde Empresa é o segundo nome da Razão Social. 
+Interessado Selecionar: “Pessoa Jurídica”. 
+Informar dados da empresa responsável pelo produto. 
+Documento Principal Fazer  Upload  do  Relatório  de  Inspeção,  Reinspeção  ou  Fiscalização 
+objeto do envio 
+Tipo de Documento Selecionar “Relatório” 
+Nível de Acesso Selecionar “Restrito” com justificativa “Documento Preparatório” 
+Formato Selecionar “Digitalizado” 
+Documentos 
+Complementares 
+Não aplicável 
+ 
+NOTA  4:  O  protocolo  por  Peticionamento  Novo  de  relatórios  de  inspeção  deve  gerar, 
+por parte da Anvisa em sua respectiva coordenação responsável, a imediata 
+concessão  de  acesso  ao  processo  gerado  no  SEI  para  visualização,  a  todos  os 
+gestores do órgão estadual respectivo que estejam corretamente informados como tal 
+no  cadastro  de  gestores  da  CGPIS  e  devidamente  cadastrados  como  “usuários 
+externos” no SEI. 
+Quadro 2 – Diretrizes de protocolo no sistema SEI-Anvisa para Peticionamento Intercorrente 
+(Relatórios subsequentes de inspeção, reinspeção ou fiscalização de estabelecimentos 
+fabricantes de medicamentos ou insumos farmacêuticos, encaminhado pelas diretrizes deste 
+novo procedimento) 
+Categoria de Peticionamento Selecionar “Peticionamento Intercorrente”. 
+Número do Processo Informar  Os 17 números do Processo no qual foi realizado o protocolo 
+no  sistema  SEI-Anvisa  do  primeiro  envio  de  relatório  realizado  para 
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+8/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+este estabelecimento. 
+Documento Fazer  Upload  do  Relatório  de  Inspeção,  Reinspeção  ou  Fiscalização 
+objeto do envio 
+Tipo de Documento Selecionar Relatório 
+Complemento do 
+Documento 
+Informar VISA/UF/Tipo de Relatorio/Data do Relatorio 
+Onde UF representa a sigla do estado do órgão que envia o Laudo 
+Onde Tipo de Relatório deve ser Inspeção, Reinspeção ou 
+Fiscalização de acordo com a situação. 
+Onde  Data  do  Relatório  é  a  data  de  início  da  inspeção  objeto  do 
+envio. 
+Nível de Acesso Selecionar Restrito com justificativa Documento Preparatório 
+Formato Selecionar Digitalizado 
+ 
+Todos os documentos integrantes da ação de inspeção, quer sejam relatórios, anexos, 
+autos, termos, medidas, publicações, formulários, devem ser protocolados como envio 
+único no Sistema SEI-Anvisa tanto para o Peticionamento Novo como para o 
+Peticionamento  Intercorrente,  portanto,  a  condensação  prévia  destes  documentos  em 
+um único PDF é necessária. 
+Imediatamente  após  o  envio  pela  modalidade  de  Peticionamento  Novo,  a  Vigilância 
+Sanitária  recebe  o  número  de  protocolo,  que  corresponde  ao  número  do  Processo. 
+Para  o  Peticionamento  Intercorrente,  o  número  do  processo  no  sistema  SEI-Anvisa 
+permanece o mesmo. 
+8.3. Do envio de relatórios de inspeção, reinspeção, fiscalização para 
+medicamentos  e  insumos  farmacêuticos  pelo  Sistema  de  Inspeções  Sanitárias. 
+Alternativamente  e  opcionalmente  ao  envio  padronizado  no  item  8.2,  os  relatórios  de 
+inspeção e reinspeção para verificação do cumprimento dos requisitos técnicos 
+vigentes de boas práticas de fabricação de medicamentos e insumos farmacêuticos, os 
+relatórios de fiscalização e as cópias das medidas administrativas podem ser enviados 
+pelo Sistema de Inspeções Sanitárias da Anvisa. 
+ 
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+9/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+NOTA  5:  O  Sistema  de  Inspeções  Sanitárias  da  Anvisa  (Sanitary  Inspections)  é  uma 
+solução  completa  para  a  gestão  de  inspeções  e  das  equipes  inspetoras,  agrupando 
+todas  as  etapas  do  planejamento  de  uma  inspeção  até  a  elaboração  do  relatório  por 
+sua  equipe.  O  sistema  foi  desenvolvido  pela  Anvisa  e  está  aberto  para  uso  por 
+quaisquer Visas. 
+ 
+As  instruções  de  uso do  Sistema  de  Inspeções  Sanitárias  da  Anvisa  são  descritas  no 
+procedimento  POP-O-SNVS-001.  As  instruções  incluem  as  explicações  referentes  ao 
+objeto desta seção. 
+8.4. Dos prazos de envio dos relatórios de inspeção e reinspeção de BPF e BPDA. 
+Os prazos aplicáveis estão dispostos no Quadro 3. 
+Quadro 3 – Prazos de envio dos relatórios de inspeção e reinspeção. 
+RELATÓRIO  PRAZO  
+Relatórios de inspeção ou reinspeção de fabricantes que 
+demandem a adoção de medidas preventivas de interesse sanitário 
+em âmbito nacional. 
+72h após entrega à empresa 
+Relatórios de inspeção ou reinspeção de distribuidores e 
+importadores que demandem a adoção de medidas preventivas de 
+interesse sanitário em âmbito nacional. 
+72h após a entrega à empresa  
+Demais relatórios. 10  dias  úteis  após  entrega  à 
+empresa 
+ 
+Para a finalidade de certificação de Boas Práticas, o relatório de inspeção de 
+fabricantes  deve  ter  a  validade  estipulada  de  acordo  com  a  frequência  de  inspeção 
+determinada, conforme versões vigentes dos procedimentos de planejamento de 
+inspeção  com  base  no  risco  POP-O-SNVS-015  (fabricantes  de  medicamentos  e/ou 
+insumos farmacêuticos, incluindo gases medicinais). 
+Para efeito da validade disposta acima, os relatórios de inspeção devem estar 
+acompanhados do respectivo anexo do procedimento POP-O-SNVS-015, que 
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+10/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+estabelece  a  complexidade,  a  criticidade  (quando  aplicável),  o  índice  de  risco  e  a 
+frequência de inspeção do estabelecimento. 
+Caso  não  sejam  enviados  os  anexos  do  procedimento  POP-O-SNVS-015,  deve  ser 
+aplicado  um  prazo  de 12  meses para a validade  de relatórios de inspeção de 
+fabricantes de medicamentos e insumos. 
+No caso de relatórios de inspeção de distribuidoras e/ou importadoras de 
+medicamentos  ou  insumos  farmacêuticos  deve  ser  aplicado  um  prazo  de  validade  de 
+48 meses. 
+No caso dos relatórios de inspeção para verificação de condições técnico-operacionais 
+–  CTO  nos  estabelecimentos  fabricantes  de  medicamentos  e  insumos  farmacêuticos 
+deve ser aplicado um prazo de validade de 24 meses. 
+8.5. Dos prazos de envio dos relatórios de inspeção investigativa. 
+Os prazos aplicáveis estão dispostos no Quadro 4. 
+Quadro 4 – Prazos de envio dos relatórios de inspeção investigativa. 
+Relatório Prazo 
+Relatórios de inspeção investigativa que demandem a adoção de 
+medidas preventivas de interesse sanitário em âmbito nacional. 
+72h após entrega à empresa 
+Demais relatórios de inspeções investigativas 10 dias úteis após a entrega à 
+empresa 
+ 
+As cópias das medidas administrativas adotadas pela equipe inspetora (com a ciência 
+de  entrega para empresa),  como  autos e  termos, devem  ser  digitalizados e anexados 
+ao relatório de inspeção ou documento pertinente para serem encaminhados à Anvisa. 
+8.6. Do recebimento, triagem e cadastro dos relatórios por parte da Anvisa. 
+A caixa de Entrada do SEI-Anvisa deve ser triada diariamente pelas pessoas 
+delegadas,  sempre  no  início  e  no  fim  da  jornada  de  trabalho,  visando  a  garantia  da 
+temporalidade das ações derivadas dos relatórios de inspeção recebidos. 
+Os  processos  triados  como  pertencentes  à  relatórios  de  medicamentos  ou  insumos 
+farmacêuticos  devem  ser  repassados  ao  responsável  pela  atividade  de  cadastro  em 
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+11/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+cada coordenação, e cadastrados de acordo com os procedimentos internos 
+estabelecidos para o gerenciamento de relatórios. 
+8.7. Das solicitações de esclarecimento em relação aos relatórios de 
+inspeção/reinspeção. 
+Conforme  disposto  na  Instrução  Normativa  nº  32/2019  e  suas  atualizações,  não  são 
+passíveis de esclarecimento, os relatórios elaborados pelas vigilâncias sanitárias com a 
+competência de inspeção delegada. 
+Sendo assim, devem ser emitidas solicitações de complementação, apenas quando os 
+dados  faltantes  impossibilitarem  a  produção  dos  efeitos  administrativos  devidos  ao 
+relatório recebido. 
+Nestes casos, a Anvisa deve requerer por e-mail no sistema SEI-Anvisa, as 
+informações necessárias à produção dos efeitos do relatório. 
+O  órgão  de  vigilância  sanitária  deve  responder  ao  que  foi  requisitado  no  prazo  de  20 
+dias úteis. 
+ 
+9. DO SISTEMA DE ALERTA RÁPIDO RELATIVO A MEDICAMENTOS E INSUMOS 
+FARMACÊUTICOS 
+9.1. Das Visas para a Anvisa. 
+Este item descreve a transmissão de informações das Visas para a Anvisa, por meio de 
+alerta rápido, uma vez identificadas as seguintes situações: 
+• Desvios de qualidade classe I ou II, inclusive os atestados por laudos de análise 
+iniciais ou definitivos, conforme Anexo I; 
+• Falsificações; 
+• Achados em inspeções, nos casos em que seja necessário impedir o alcance do 
+produto em questão ao mercado; 
+• Situações  em  que  o  órgão  sanitário  perceber  uma  presunção  de  risco  sanitário 
+elevado e que requeiram ação urgente para proteção da saúde pública; 
+ 
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+12/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+As situações de risco descritas neste item devem ser enviadas à Anvisa, em até 72h da 
+confirmação do fato, para o e-mail: rapidalerts@anvisa.gov.br, no formato constante no 
+Anexo  II,  com  cópia  para  autoridade  sanitária  estadual,  caso  o  alerta  rápido  seja 
+emitido pela autoridade sanitária municipal. Os campos cujas informações não estejam 
+disponíveis  devem  ser  preenchidos  indicando  tal  situação.  Caso  aplicável,  podem  ser 
+anexados ao e-mail outros documentos pertinentes ao caso, como por exemplo, fotos e 
+laudos. No caso específico de achados de BPF, adicionalmente, o relatório de inspeção 
+deve ser enviado via mecanismos previsto nos itens 8.2 ou 8.3. 
+Os alertas rápidos enviados à Anvisa devem ser triados e avaliados quanto a 
+necessidade de adoção de medidas em nível nacional. 
+ 
+NOTA 6: As comunicações enviadas via alerta rápido devem ser devidamente 
+notificadas no Sistema Notivisa, antes do envio do alerta, e o número do Notivisa deve 
+ser  informado  no  formulário  constante  no  anexo  II.  Sempre  que  possível,  fotos  da 
+queixa técnica devem ser enviadas como anexo do e-mail. 
+ 
+NOTA  7:  As  Vigilâncias  Sanitárias  devem  monitorar  a  eficácia  do  sistema  de  alerta 
+rápido por meio de indicadores, conforme definido em procedimento específico. 
+ 
+9.2. Da Anvisa para as Visas 
+Quando a Anvisa detectar situações que ensejem a comunicação aos demais entes do 
+SNVS, deve ser emitido alerta conforme procedimento interno específico, por meio de 
+formulário próprio, que deve ser disparado para os e-mails institucionais das vigilâncias 
+sanitárias  estaduais,  sendo  de  responsabilidade de  cada estado  a  divulgação  para  as 
+visas de seus municípios. 
+ 
+10.  DO  GERENCIAMENTO  DE  QUEIXAS  TÉCNICAS  NO  NOTIVISA  RELATIVAS  A 
+MEDICAMENTOS 
+10.1. Da notificação e do Tratamento das Queixas Técnicas (QT). 
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+13/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+As  Visas  devem  notificar  no  Notivisa,  todas  as  queixas  técnicas  recebidas  em  seu 
+estado, referentes a medicamentos, vacinas e imunoglobulinas, independentemente do 
+local em que esteja localizado o fabricante ou importador do produto objeto da queixa. 
+Cabe  à  Anvisa  fazer  a  triagem  do  Notivisa,  conforme  estabelecido  em  procedimento 
+interno. 
+A responsabilidade pela apuração das QT consideradas de alto risco (classe I e II) é da 
+Anvisa, podendo esta envolver os demais entes do SNVS quando julgar necessário. As 
+demais QT devem ser avaliadas pelas empresas. 
+É responsabilidade de cada vigilância sanitária estadual, monitorar as notificações das 
+indústrias  fabricantes  ou  importadoras/distribuidoras  localizadas  sob  sua  jurisdição, 
+realizar investigações quando necessário, conforme procedimentos internos 
+específicos, bem como atualizar o histórico do Notivisa, com informações sobre essas 
+ações. 
+ 
+11. ANEXOS 
+Anexo I – Sistema de Alerta Rápido para Medicamento. 
+Anexo II – Notificação de Alerta Rápido. 
+ 
+12. HISTÓRICO DE REVISÃO 
+Nº. da 
+Revisão 
+Item Alterações 
+00 N/A Emissão Inicial 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6 
+Inclusão das siglas CMIFMPS: Coordenação de 
+Monitoramento, Investigação e Fiscalização de Medicamentos 
+e Produtos para Saúde; 
+GVSPSS:  Gerência  de  Vigilância  Sanitária  de  Produtos  e 
+Serviços de Saúde; 
+PAS: Processo Administrativo Sanitário; 
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+14/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+ 
+ 
+01 
+N/A Harmonização  do  texto  com o  procedimento  do  SNVS: POP-
+O-SNVS-023-  Fluxo  das  Informações  de  Vigilância  Sanitária 
+Relacionadas  aos  Fabricantes,  Distribuidores  e  Importadores 
+de Medicamentos e Insumos Farmacêuticos, Medidas 
+Administrativas e Acompanhamento de Ações. 
+9.1 Inclusão de Notas de esclarecimento sobre alertas rápidos. 
+9.2 Ajuste do texto do parágrafo  
+10 Exclusão do item Desvios e Ações Necessárias 
+Inclusão do Gerenciamento de Queixas Técnicas no Notivisa 
+10.1 Inclusão da notificação e do Tratamento das Queixas 
+Técnicas (QT) 
+11 Adequação do texto dos anexos l e ll. 
+ 
+ 
+ 
+ 
+02 
+4. Inclusão dos POPs SNVS 019 e 020 
+8.1 Retirada da previsão de envio de relatórios de CBPF de gases 
+medicinais e CBPDA de medicamentos e insumos para fins 
+de certificação em todos os casos. 
+Autorização para o recebimento de e-mail de remetente 
+particular. 
+8.2 Alteração do prazo de validade dos relatórios de distribuidoras 
+e/ou 
+importadoras de medicamentos e insumos farmacêuticos de 
+24 
+meses. 
+8.5 e 8.6 Exclusão dos itens aplicáveis exclusivamente a (transposição 
+para o POP-O-SNVS019). 
+9. Alteração na previsão de envio de alertas rápidos referentes a 
+achados de BPF. Alteração no canal para envio de fotos de 
+desvios 
+ESTADO DE GOIÁS 
+Superintendência de Vigilância em Saúde 
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO 
+Número: 
+ POP-O-GVS-CFMPS-012 
+Revisão: 
+4 
+Página: 
+15/16 
+ 
+Vigência: 
+08/2023 
+Título: Fluxo das Informações de Vigilância Sanitária Relacionadas aos 
+Fabricantes, Distribuidores e Importadores de Medicamentos e Insumos 
+Farmacêuticos, Medidas Administrativas e Acompanhamento de Ações. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+03 
+8.1 Inclusão de item contendo as explicações sobre o canal 
+padronizado de envio de relatórios à Anvisa (SEI) 
+8.2 8.1 original passa a constar como 8.2, discriminando a forma 
+de envio de relatórios pelo SEI-Anvisa, e não mais por e-mail 
+8.3 Inclusão de item para discriminação do canal alternativo para 
+envio de relatórios de inspeção (Sistema Sanitary Inspection) 
+8.4 8.2 anterior passa a constar como 8.4, apenas com alterações 
+menores para concordância com o resto do procedimento. 
+8.5 8.3 anterior passa a constar como 8.5, apenas com alterações 
+menores para concordância com o resto do procedimento. 
+8.6 8.4 anterior passa a constar como 8.6 com simplificação e 
+alteração do mecanismo de triagem e cadastro 
+8.7 8.5 anterior passa a constar como 8.7, sem alterações de 
+conteúdo. 
+ 
+4 
+Cabeçalho  Alteração da sigla da gerência de GVSPSS para: GVS. 
+8.4 Acréscimo da informação: 
+No caso dos relatórios de inspeção para verificação de 
+condições  técnico-operacionais  –  CTO  nos  estabelecimentos 
+fabricantes  de  medicamentos  e  insumos  farmacêuticos  deve 
+ser aplicado um prazo de validade de 24 meses. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

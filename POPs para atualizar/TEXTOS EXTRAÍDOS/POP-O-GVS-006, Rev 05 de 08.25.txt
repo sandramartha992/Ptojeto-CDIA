@@ -1,0 +1,1219 @@
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+1/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+1. INTRODUÇÃO  
+Este procedimento estabelece como elaborar um relatório de inspeção em empresas 
+Distribuidoras, Importadoras, Armazenadoras e/ou transportadoras de Medicamentos, 
+Produtos para Saúde, Alimentos, Cosméticos, Produtos de Higiene, Perfumes e Sane-
+antes, a fim de padronizar o conteúdo do relatório. O relatório é o produto de uma inspe-
+ção sanitária realizada, nesse caso especificamente, com base nos regulamentos técni-
+cos que versam sobre as boas práticas de distribuição, armaz enamento e transporte de 
+Medicamentos, Produtos para Saúde, Alimentos, Cosméticos, Produtos de Higiene, Per-
+fumes e Saneantes,  bem como sobre a garantia da qualidade de produtos importados, 
+de cada área.  
+A necessidade de se estabelecer um padrão para este t ipo de documento se baseia na 
+harmonização dos relatórios de inspeção, definindo um conteúdo mínimo de informações 
+e um modelo de documento a ser seguido para a elaboração do relatório de inspeção 
+realizada pelos integrantes da GVS.  
+2. OBJETIVO  
+Orientar sobr e a elaboração do relatório de inspeção para verificação do cumprimento 
+das boas práticas de distribuição, armazenamento e/ou transporte de Medicamentos, 
+Produtos para Saúde, Alimentos, Cosméticos, Produtos de Higiene, Perfumes e Sane-
+antes, para fins de Au torização de Funcionamento (AFE),  assim como o cumprimento 
+dos requisitos para a garantia da qualidade dos produtos importados.  
+Ainda, definir o procedimento de revisão de relatório por par técnico e o prazo para en-
+trega do relatório de inspeção.  
+3. ABRANGÊN CIA 
+Técnicos da GVS/SUVISAST, responsáveis pelas atividades de inspeção em empresas 
+Distribuidoras, Importadoras, Armazenadoras e/ou transportadoras de importação de  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+2/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+Medicamentos, Produtos para Saúde, Alimentos, Cosméticos, Produtos de Higiene, Per-
+fumes e Saneantes.  
+4. REFERÊNCIAS  
+• Lei Federal nº 6.360/1976. Dispõe sobre a Vigilância Sanitária a que ficam sujeitos os 
+Medicamentos, as Drogas, os Insumos Farmacêuticos e Correlatos, Cosméticos, Sane-
+antes e Outros Produtos, e dá outras Providências  
+• Decreto nº 8.077/2013. Regulamenta as condições para o funcionamento de empre-
+sas sujeitas ao licenciamento sanitário e o registro, controle e monitoramento, no âmbito 
+da Vigilância Sanitária, dos produtos de que trata a Lei nº 6.360 de 23 de setembro de 
+1976 e dá out ras providências.  
+• Lei Estadual n° 16.140/2007. Dispõe sobre o Sistema Único de Saúde, as condições 
+para a promoção, proteção e recuperação da saúde, a organização, regulamentação, 
+fiscalização e o controle dos serviços correspondentes e dá outras providênc ias. 
+• Lei 20.328/2018, que altera a Lei nº 16.140, de 02 de outubro de 2007, que dispõe 
+sobre o Sistema Único de Saúde – SUS, as condições para a promoção, proteção e 
+recuperação da saúde, a organização, regulamentação, fiscalização e o controle dos 
+serviço s correspondentes;  
+• Lei 22.456/2023, que a ltera a Lei nº 16.140, de 02 de outubro de 2007, que dispõe 
+sobre o Sistema Único de Saúde – SUS, as condições para a promoção, proteção e 
+recuperação da saúde, a organização, regulamentação, fiscalização e o contro le dos 
+serviços correspondentes;  
+•  RDC nº 16/2014. Dispõe sobre os Critérios para Peticionamento de Autorização de 
+Funcionamento e Autorização Especial de Empresas.  
+• RDC nº 860/ 2024. Dispõe sobre alteração da Resolução da Diretoria Colegiada - RDC 
+nº 16, de  01/04/2014.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+3/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• RDC nº 234/2018. Dispõe sobre a terceirização de etapas de produção, de análises 
+de controle de qualidade, de transporte e de armazenamento de medicamentos e produ-
+tos biológicos, e dá outras providências.  
+• RDC nº 268/2019: Dispõe sobre alteraçã o da Resolução da Diretoria Colegiada - RDC 
+nº 234, de 21 de junho de 2018.  
+• RDC nº 430/2020. Dispõe sobre as Boas Práticas de Distribuição, Armazenagem e de 
+Transporte de Medicamentos.  
+• RDC nº 497/2021. Dispõe sobre os procedimentos administrativos para concessão de 
+Certificação de Boas Práticas de Fabricação e de Certificação de Boas Práticas de Dis-
+tribuição e/ou Armazenagem.  
+• RDC nº 670/2022. Dispõe sobre os requisitos mínimos para garantir a qualidade dos 
+medicamentos importados.  
+• RDC nº 669/2022. Dispõe sobre os requisitos mínimos para garantir a qualidade dos 
+produtos biológicos importados.  
+• RDC n° 653/2022. Altera a Resolução de Diretoria Colegiada - RDC nº 430, de 8 de 
+outubro de 2020.  
+• RDC nº 887/2024 – Dispõe sobre as boas práticas de distribuição, armazenagem, 
+transporte e dispensação de gases medicinais, e dá outras providências.  
+• Resolução RDC n° 665/2022. Dispõe sobre as Boas Práticas de Fabricação de Pro-
+dutos Médicos e Produtos para Diagnóstico de Uso In Vitro.  
+• Resolução  RDC n°687/2022. Dispõe sobre os critérios para a concessão ou renova-
+ção da Certificação de Boas Práticas de Fabricação de Dispositivos Médicos.  
+• Resolução RDC nº 497/2021. Dispõe sobre os procedimentos administrativos para 
+concessão de Certificação de Boas  Práticas de Fabricação e de Certificação de Boas 
+Práticas de Distribuição e/ou Armazenagem.  
+• Resolução RDC nº 67/2009. Dispõe sobre normas de tecnovigilância aplicáveis aos 
+detentores de registro de produtos para saúde no Brasil.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+4/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• RDC nº 48/2013.  Aprova o Regulamento Técnico de Boas Práticas de Fabricação 
+para Produtos de Higiene Pessoal, Cosméticos e Perfumes, e dá outras providências.  
+• RDC nº 47/2013.  Aprova o Regulamento Técnico de Boas Práticas de Fabricação 
+para Produtos Saneantes, e dá outras providên cias. 
+• Portaria SVS/MS nº 326/1997, regulamento Técnico Sobre as Condições Higiênico -
+Sanitárias e de Boas Práticas de Fabricação para Estabelecimentos 
+Produtores/Industrializadores de Alimentos;  
+• RDC/ANVISA nº 275/2002, dispõe sobre o Regulamento Técnico de Procedimentos 
+Operacionais Padronizados aplicados aos Estabelecimentos Produtores / 
+Industrializadores de Alimentos e a Lista de Verificação das Boas Práticas de Fabricação 
+em Estabelecimentos Produtores/Industrializadores de Alimentos;  
+• RDC/ANVISA nº 243/2 018, dispõe sobre os requisitos sanitários dos suplementos 
+alimentares;   
+• RDC/ANVISA nº 843/2024, que dispõe sobre a regularização de alimentos e embala-
+gens sob competência do Sistema Nacional de Vigilância Sanitária (SNVS) destinados à 
+oferta no território  nacional;  
+• RDC/ANVISA nº 655/2022, que dispõe sobre o recolhimento de alimentos e sua co-
+municação à Anvisa e aos consumidores.  
+• POP - O- SNVS -011. Elaboração de Relatório de Inspeção de Distribuidoras ou Impor-
+tadoras, Armazenadoras e Transportadoras de Medic amentos.  
+• POP -O-SNVS -032. Categorização de não conformidades e classificação de estabele-
+cimentos importadores, distribuidores, armazenadores e/ou transportadores de medica-
+mentos.  
+• POP -O-SNVS -031: Planejamento de inspeções em estabelecimentos, importadores, 
+distribuidores, armazenadores e/ou transportadores de medicamentos.  
+ 
+Nota 1: para consulta das normas vigentes consolidadas acessar o link:   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+5/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+http://antigo.anvisa.gov.br/legislacao#/  
+5. DEFINIÇÕES  
+Para melhor entendimento deste procedimento aplicam -se as seguintes definições:  
+• Armazenamento : guarda, manuseio e conservação segura de Medicamentos, Pro-
+dutos para Saúde, Alimentos, Cosméticos, Produtos de Higiene, Perfumes e Sane-
+antes ; 
+• Boas Práticas de Armazenagem (BPA):  conjunto de ações que asseguram a qua-
+lidade de um Medicamentos, Produtos para Saúde, Alimentos, Cosméticos, Produtos 
+de Higiene, Perfumes e Saneantes  por meio do con trole adequado durante o pro-
+cesso de armazenagem, bem como fornecem ferramentas para proteger o sistema 
+de armazenagem contra Medicamentos, Produtos para Saúde, Alimentos, Cosméti-
+cos, Produtos de Higiene, Perfumes e Saneantes,  falsificados, reprovados, ile gal-
+mente importados, roubados, avariados e/ou adulterados;  
+• Boas Práticas de Distribuição e Armazenagem (BPDA):  conjunto de ações que 
+asseguram a qualidade de um produto por meio do controle adequado durante o pro-
+cesso de distribuição e armazenagem, bem com o fornecem ferramentas para prote-
+ger o sistema de distribuição contra produtos falsi ficados, reprovados, ilegalmente 
+importados, roubados, avariados e/ou adulterados;  
+• Boas Práticas de Transporte (BPT):  conjunto de ações que asseguram a qualidade 
+de um prod uto por meio do controle adequado durante o transporte e armazenagem 
+em trânsito, bem como fornecem ferramentas para proteger o sistema de transporte 
+contra produtos roubados, avariados e/ou adulterados;  
+• Certificado de Boas Práticas de Distribuição e Armaz enamento (CBPDA): docu-
+mento emitido pela Anvisa atestando que determinado estabelecimento cumpre com 
+os requisitos técnicos de Boas Práticas de Distribuição e Armazenagem conforme, 
+legislação em vigor, necessários à comercialização do produto;  
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+6/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• Condições Té cnico -Operacionais  (CTO): classificação aplicada em território naci-
+onal aos estabelecimentos ou linhas de produção em início de atividades ou também 
+às linhas de produção já existentes quando da inclusão de nova forma farmacêutica/ 
+classe de risco, que pos suem capacidade técnica e operacional adequada à fabrica-
+ção em escala industrial de medicamentos ou produtos para saúde;  
+• Distribuição: conjunto de atividades relacionadas à movimentação de cargas que 
+inclui o abastecimento, armazenamento e a expedição de p rodutos, excluída a de 
+fornecimento direto ao público;  
+• Estabelecimento classificado como “Cumpre as Boas Práticas”: Estabeleci-
+mento onde não foram encontradas NC em relação às normas sanitárias;  
+• Estabelecimento classificado como “Cumpre as Boas Práticas co m Ação Cor-
+retiva”: Estabelecimento onde foram encontradas NC em relação às normas sanitá-
+rias. Contudo, tais NC foram corrigidas de maneira adequada ou estão sendo geren-
+ciadas por um plano de ação aprovado pela autoridade sanitária, o qual abordou e 
+control ou os riscos de forma eficiente;  
+• Estabelecimento classificado como “Não cumpre as Boas Práticas”:  Estabele-
+cimento onde foram encontradas NC em relação às normas sanitárias e que tais NC, 
+não foram corrigidas de maneira adequada ou, o plano de ação apresentado não 
+controla os riscos de forma eficiente. A depender do risco ocasiona a adoção de me-
+didas preventivas por parte da autoridade sanitária competente, e/ou indicação des-
+favorável ao licenciamento sanitário e certificação de boas práticas;  
+• Formul ário de Comunicação de Não Conformidades : formulário contendo a lista 
+das não -conformidades detectadas durante a inspeção e entregue à empresa inspe-
+cionada;  
+• Inspeção: conjunto de procedimentos técnicos e administrativos que visa a proteção 
+da saúde individual e coletiva, por meio da verificação in loco do cumprimento dos 
+marcos legal e regulatório sanitários relacionados às atividades desenvolvidas e às  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+7/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+condições sanitárias de estabelecimentos, processos e produtos. A inspeção permite 
+a adoção de med idas de orientação e correção de situações que possam causar da-
+nos à saúde da população;  
+• Não Conformidade (NC): deficiência ou desvio relativo às BP estabelecidas, identi-
+ficado em inspeção sanitária e documentada no relatório de inspeção. As Não Con-
+formida des são categorizadas como “Crítica”, “Maior” e “Outra”;  
+• Não conformidade Crítica: Uma NC é considerada "Crítica" quando apresenta um 
+risco significativo de resultar em um produto prejudicial ao paciente. Uma NC Crítica 
+também ocorre quando há evidência de  fraude ou falsificação de produtos. Além 
+disso, uma NC Crítica pode ser composta por várias NC inter -relacionadas, que indi-
+vidualmente não seriam consideradas críticas, mas juntas representam uma NC Crí-
+tica. Geralmente, uma NC Crítica está associada a uma  medida sanitária;  
+• Não conformidade Maior: Trata -se de uma NC que não fora classificada como crí-
+tica, mas resultou, ou pode resultar, em um produto não conforme com seu registro 
+sanitário, especificações e requisitos farmacopeicos. Também se aplica quando não 
+garante a implementação efetiva das medidas de controle de BP exigidas, que são 
+importantes para os controles de rastreabilidade, integridade e qualidade dos produ-
+tos. Além disso, pode consistir em várias NC Outras inter -relacionadas, que juntas 
+podem representar uma Não Conformidade Maior, devendo ser explicadas e relata-
+das dessa forma.  
+• Não Conformidade Outra: Trata -se de uma NC que não se enquadra nas categorias 
+Crítica ou Maior, mas aponta uma inconsistência em relação às Boas Práticas. Uma 
+NC pode s er classificada como Outra quando não há informações suficientes para 
+categorizá -la como Crítica ou Maior;  
+• Operador logístico (OL):  empresa detentora de Autorização de Funcionamento 
+(AFE) e Autorização Especial (AE), quando aplicável, capacitada a prestar os servi-
+ços de transporte e/ou armazenamento;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+8/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• Par Técnico: Profissional que não participou da inspeção e que possui nível de qua-
+lificação, capacitação e experiência equivalente ao (s) inspetor (es) que originou 
+(aram) o relatório de inspeção e que atenda à s diretrizes do PROG -GVS -001, versão 
+vigente. É aceitável que o par técnico seja um inspetor em treinamento desde que 
+possua pelo menos dois anos de experiência na realização de inspeções;  
+• Revisor : Profissional que não participou da inspeção e que possui n ível de qualifica-
+ção, capacitação e experiência equivalente ao (s) inspetor (es) que originou (aram) o 
+relatório de inspeção;  
+• Relatório de Inspeção : documento formal elaborado pela equipe inspetora que des-
+creve as condições do estabelecimento diante das Bo as Práticas.  
+6. SÍMBOLOS E ABREVIATURAS  
+• AE: Autorização Especial;  
+• AFE: Autorização de Funcionamento de Empresa;  
+• Anvisa: Agência Nacional de Vigilância Sanitária;  
+• BP: Boas Práticas;  
+• BPF: Boas Práticas de Fabricação;  
+• BPDA: Boas Práticas de Distribuição e Armazenamento;  
+• CFMCS: Coordenação de Fiscalização e Monitoramento de Cosméticos e Saneantes;  
+• CFMPS: Coordenação de Fiscalização e Monitoramento de Medicamentos e Produtos 
+para Saúde;  
+• CFMA: Coordenação de Fiscalização e Monitoramento de Alime ntos;  
+• CTO: Condição Técnico - Operacional;  
+• VISA: Vigilância Sanitária;  
+• GVS: Gerência de Vigilância Sanitária;  
+• NC: Não Conformidade;  
+• POP: Procedimento Operacional Padrão;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+9/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+• SNVS: Sistema Nacional de Vigilância Sanitária;  
+• SUVISAST: Superintendência de Vigilânci a Sanitária, Ambiental e Saúde do 
+Trabalhador.  
+• Visas: Vigilâncias Sanitárias Estaduais, Municipais.  
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade dos gestores e técnicos 
+das coordenações de inspeção da Gerência de Vigilância Sanitária, sendo elas: Coorde-
+nação de Fiscalização e Monitoramento, de Medicamentos e Produtos para Saúde - 
+CFMPS, Coordenação de Fiscalização e Monitoramento de Cosméticos e Saneantes - 
+CFMCS, Coordenação de Fiscalização e Monitoramento de Alim entos - CFMA e das 
+VISAS pactuadas do Estado de Goiás.  
+8. PRINCIPAIS PASSOS  
+Todos os campos do relatório de inspeção são numerados e devem ser preenchidos de 
+acordo com as instruções constantes no Anexo I , III e lV. 
+Ao elaborar o relatório, a e quipe inspetora deve apagar as orientações de preenchimento 
+constantes nos modelos proposto de relatórios de inspeções.  
+Caso os inspetores julguem importante contemplar outras informações que não estejam 
+descritos nos modelos constantes nos anexos I e III,  tais informações podem ser 
+acrescentadas nos campos correspondentes ao assunto em pauta.  
+Caso a informação requerida pela instrução de preenchimento em determinado campo 
+não seja aplicável  à empresa inspecionada, a numeração do item deve ser mantida e o 
+campo relacionado ao assunto deve ser preenchido como “Não aplicável”. I sto inclui os 
+itens não avaliados, quando se tratar de inspeção inicial para obtenção de AFE/Licença.  
+O Anexo III (Modelo de Relatório de Inspeção para Autorização de Funcionamento de 
+Empresa (AFE), se aplica apenas na Autorização de Funcionamento da Empresa, para  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+10/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+liberação do Alvará Sanitário, para início de atividades, para as áreas nas quais a AFE é 
+necessária . 
+Os documentos verificados que forem citados ao longo do relatório de inspe ção, devem 
+ser referenciados, contendo no mínimo, o código, versão/revisão, título e data de apro-
+vação, bem como as evidências verificadas durante a inspeção.  
+Exemplo de descrição de documento, em relatório inspeção:  
+“A empresa apresentou o POP n° 00000000, versão 01, recolhimento de produtos, apro-
+vado em __/__/____ e que prevê......”  
+Nos casos em que a empresa já tenha sido inspecionada anteriormente em um modelo  
+completo de relatório descritivo  (anexo l ), exceto nos casos de desinterdição, o relatório 
+pode ser elaborado  somente citando os documentos avaliados (identificação, título, ver-
+são e data), sem a  descrição detalhada dos procedimentos , conforme modelo  simplifi-
+cado (anexo lV). Quando ocorrerem alterações maiores, estas  precisam ser descritas  
+conforme modelo completo anexo l . 
+Em todos os relatórios, no caso de detecção de não -conformidades, é necessário des-
+crever as evidências encontradas, conforme item 8. 2. 
+O inspetor deve descrever a sua avaliação sobre o documento, não devendo apenas 
+copiar trechos do procedimento e repassá -los para o relatório.  
+O relatório de Inspeção em Empresas Importadoras, Distribuidoras, Armazenadoras e/ou 
+Transportadoras de Alimentos, Cosméticos, Produtos de Higien e, Perfumes e Sanean-
+tes, Medicamentos e Produtos para Saúde, deve ser revisado pelo par técnico/revisor.  
+ 
+Nota 2:  Para Distribuidora exclusiva de Produtos para Saúde, é aplicável o POP -O-GVS -
+CFMPS -014-Elaboração de Relatório de Inspeção em Fabricantes, Distribuidora e Arma-
+zenadora de Produtos para Saúde versão vigente.  
+ 
+8.1.  Formatação do Relatório de Inspeção   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+11/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+Todos os campos do relatório de Inspeção deverão se numerados e devem contemplar 
+o mesmo padrão de capa e conteúdo interno.  
+A formatação dos documentos deve observar as orientações a seguir. A padronização 
+de fonte e parágrafos deve ser realizada conforme a Tabela  1. 
+As páginas do Relatório deverão ser numeradas iniciando pela capa utilizando o formato 
+Página X de Y.  
+ 
+Tabela  1 – Padronizaçã o de fonte e parágrafo dos relatórios de Inspeção da GVS.  
+Parâmetro  Padronização  
+Texto  Fonte: Arial 
+Tamanho da fonte  10 
+Espaçamento entre linhas  1,5 
+Espaçamento entre parágrafos  0 pt (antes e depois)  
+Tabela  2 – Configuração de Página  
+ Parâmetro   Padronização  
+Margem superior  2,5 cm  
+Margem esquerda  3 cm  
+Margem inferior  1,75 cm  
+Margem direita  1,5 cm  
+Medianiz  0 
+Posição da Medianiz  Esquerda  
+ 
+Nas inspeções com participação de mais de um ente do SNVS, inserir na capa do rela-
+tório a logo da outra instituição . 
+O modelo de relatório contemplando a formatação acima, com o modelo de capa e o 
+conteúdo mínimo que deve conter em cada item (em vermelho e negrito), estará dispo-
+nível no AVA -SUVISA.  
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+12/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+Nota 3 : No rodapé do relatório deve constar apenas a numeração das páginas conforme 
+modelo descrito abaixo, não devendo conter nenhuma informação de anexo de 
+procedimentos da GVS.  
+ 
+8.2. Descrevendo uma Não Conformidade  
+A NC deve ser composta pela combinação do requisito regulamentar descumprido com 
+a evidência, que representa a descrição da situação encontrada no estabelecimento.  
+A descrição deve ser autoexplicativa, possibilitando ao leitor tanto a identificação clara 
+do que foi enco ntrado na empresa, como também, do requisito regulamentar descum-
+prido.  
+ A evidência, que representa a segunda parte da descrição da NC, deve contemplar:  
+ • Como a evidência foi coletada;  
+ • Quem: os produtos, sistemas, lotes, equipamentos ou áreas atingidas;  
+• O que: a descrição do fato encontrado.  
+ As NC devem ser subsidiadas com a descrição da evidência, a qual deve ser feita após 
+a descrição do requisito regulamentar, sendo que este deve ser negativado para conferir 
+sentido ao encontrado na evidê ncia. Adicionalmente, a transcrição do requisito regula-
+mentar deve se restringir à parte objeto da infração.  
+Para facilitar o entendimento, o Quadro 1 e o Quadro 2, mostram exemplos fictícios:  
+ 
+Quadro 1: Exemplo de descrição de não conformidade  
+Descrição  
+Incorreta  As condições de armazenagem dos medicamentos não seguem as especificações do 
+detentor do registro, descumprindo o artigo 50.  
+Descrição  
+Correta  Requisito  
+regulamentar  RDC  
+430/2020  
+Art. 50  As condições de armazenagem dos medica-
+mentos devem seguir as especificações do 
+detentor do registro.  
+Requisito regulamentar  
+negativado e restrito à Art. 50  As condições de armazenagem dos medica-
+mentos não seguem as especificações do  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+13/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+parte objeto da infração.  detentor do registro descumprindo o artigo 
+50 da RDC 430/2020.  
+Evidência  Como  Durante a inspeção das instalações do almo-
+xarifado foi observado...  
+Quem  ...no registro de monitoramento de tempera-
+tura dos dias 02 e 31 de dezembro de 2020  
+O que  ...resultados de temperatura de 31 e 32ºC, 
+respectivamente, em desacordo com a espe-
+cificação de 20 ± 5 ºC, estabelecida no pro-
+cedimento POP -GSQ - 006 - “Monitoramento 
+das condições ambientais”, revisão 02, vi-
+gente em 01/05/2019.  
+Texto final  Requisito 
+descumprido 
+mais a  
+evidência  As condições de armazenagem dos medica-
+mentos não seguem as especificações do 
+detentor do registro, descumprindo o artigo 
+50 da RDC 430/2020 , conforme evidências 
+abaixo:  
+Durante a inspeção das instalações do almo-
+xarifado foi observado, no registro de moni-
+toram ento de temperatura dos dias 02 e 31 
+de dezembro de 2020, resultados de tempe-
+ratura de 31 e 32ºC, respectivamente, em 
+desacordo com a especificação de 20 ± 5ºC, 
+estabelecida no procedimento POP -GSQ - 
+006, revisão 02 - Monitoramento das condi-
+ções ambientais,  vigente em 01/05/2019.  
+ 
+Quadro 2: Exemplo de descrição de não conformidade  
+Descrição  
+Incorreta  A qualificação do fornecedor não foi pautada pela verificação de requisitos especí-
+ficos e não foi registrada, descumprindo o §2° do Art. 72.  
+Descrição  
+Correta  Requisito  
+regulamentar  RDC  
+430/2020  A qualificação do fornecedor deve ser pau- 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+14/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+§2° do Art. 72 tada pela verificação de requisitos específi-
+cos e deve ser registrada.  
+Requisito regula-
+mentar  
+negativado e res-
+trito à parte objeto 
+da infração.   
+ 
+§2º do Art.  
+72 A qualificação do fornecedor não foi pau-
+tada pela verificação de requisitos específi-
+cos e não foi registrada, descumprindo o 
+§2º do Art. 72 da RDC 430/2020.  
+Evidência  Como  No ato da inspeção da distribuidora foi cons-
+tatado que...  
+Quem  ...o prestador de serviço de armazena-
+mento...  
+O que  ... não realizou auditoria no transportador 
+terceirizado de produtos devolvidos, pre-
+visto no acordo de qualidade entre a distri-
+buidora e o prestador de serviço e no proce-
+dimento POP -XXX-004, revisão 5, do pres-
+tador de serviço.  
+Texto final  Requisito  
+descumprido  
+mais a evidên-
+cia A qualificação do fornecedor não foi pau-
+tada pela verificação de requisitos específi-
+cos e não foi registrada, descumprindo o 
+§2º do Art. 72 da RDC 430/2020 , conforme 
+evidências abaixo:  
+No ato da inspeção da distribuidora foi cons-
+tatado que o prestador de serviço de arma-
+zenamento não realizou auditoria no trans-
+portador terceirizado de produtos devolvi-
+dos, previsto no acordo de qualidade entre 
+a distribuidora e o prestador de serviço e no 
+procedimento POP -XXX- 004, revisão 5, do 
+prestador de serviço, de XX/XX/XXXX.  
+ 
+8.3. Descrevendo a Reinspeção   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+15/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+O relatório de Reinspeção compõe -se do mesmo texto do relatório de inspeção acrescido 
+das verificações feitas nas reinspeções.  
+A cada não conformidade, do relatório de inspeção, será acrescida sua respectiva verifi-
+cação na reinspeção.  
+No que se refere a formatação, segue a mesma do relatório de inspeção, considerando 
+também, o que se segue:  
+O espaçamento entre a não conformidade e o texto da reinspeção, deve ser de 1,5. Este 
+texto será escrito todo em itálico, sendo iniciado com a palavra “ Reinspeção” e termi-
+nado com a conclusão ( Item Cumprido, item Não Cumprido e Item Parcialmente 
+Cumprido ), ambas em  negrito.  
+Na ocorr ência de mais de uma reinspeção na mesma empresa, deve enumerar a partir 
+da segunda, seguido da palavra “Reinspeção” e a data da ocorrência, em negrito e 
+itálico (arial 10), conforme modelo abaixo:  
+2ª Reinspeção: 01/01/ 2025  
+3ª Reinspeção: 03/03/2025  
+ 
+Modelo:  
+“Reinspeção:  
+Foi aberto o RNC nº 01/17 em 20/01/17, onde foi relatada a não conformidade e como 
+medida corretiva, para cumprimento em 5 dias, foi determinada a aquisição de 5 termohi-
+grômetros os quais foram calibrado s e instalados nas áreas críticas do depósito. Foi ve-
+rificado o POP – 201/17 – versão 00 – Leitura de Temperatura e Umidade dos Almoxa-
+rifados, vigência 04/02/17 e o registro do treinamento dos funcionários no referido pro-
+cedimento, datado de 03/02/17. Item Cumprido.”  
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+16/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+As ações corretivas apresentadas pela empresa para sanar as não conformidades des-
+critas durante inspeção/ reinspeção, devem ser descritas após a não conformidade da 
+inspeção ou reinspeção, conforme o que se segue:  
+O espaçamento entre a não con formidade e o texto da ação corretiva, deve ser de 1,5. 
+Este texto será escrito em arial 10, sendo iniciado com a palavra “ Ação corretiva ” e 
+terminado com a conclusão ( Item Cumprido, item Não Cumprido e Item Parcialmente 
+Cumprido ), ambas em  negrito.  
+ 
+Model o: 
+Ação Corretiva : 
+Durante a inspeção foi apresentado (descreve o cumprimento da não conformidade) e 
+finaliza com Item Cumprido, item Não Cumprido e Item Parcialmente Cumprido , 
+em negrito . 
+ 
+8.4. Considerações Finais/ Avaliação de Risco  
+Deverá ser elaborada uma avaliação de risco dos pontos não conformes encontrados na 
+inspeção de forma a justificar a conclusão do relatório.  
+Para as inspeções de BPDATI, Caso todas as correções e ações corretivas frente a uma 
+não conformidade detectada sejam completa mente implementadas durante o período da 
+inspeção, o estabelecimento pode ser classificado como “Cumpre as Boas Práticas 
+com Ação Corretiva” , devendo constar no relatório as não conformidades encontradas 
+e as ações corretivas associadas, além da análise de  risco, devendo esta informação ser 
+relatada no item ‘CONSIDERAÇÕES FINAIS / AVALIAÇÃO DE RISCOS”.  
+No caso de inspeção para concessão/alteração de AFE/Licença, os estabelecimen-
+tos podem ser classificados como “Cumpre as Boas Práticas” ou “Não cumpre as 
+Boas Práticas”, com base no cumprimento dos requisitos passíveis de serem ava-
+liados em inspeções iniciais.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+17/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+Nota 4:  Considerando que para estabelecimentos que exercem a atividade de distribui-
+ção de diferentes classes de produtos (medicamentos, produtos para s aúde, insumo far-
+macêutico etc.) é facultativo à Visa, a emissão de relatório de inspeção único. A GVS 
+optou pela utilização do modelo único de relatório. Neste caso, o relatório deve cumprir 
+as recomendações específicas nos procedimentos para cada classe d e produto.  
+ 
+Exemplo:  Se a distribuidora tem o escopo para produtos para saúde, insumos farma-
+cêuticos, medicamentos, o relatório de inspeção único deve contemplar os aspectos es-
+pecíficos contidos no procedimento (POP -O-GVS -006- Elaboração de Relatório de In s-
+peção de Distribuidora, Importadora, Armazenadora e/ou Transportadora de  Produtos 
+Sujeitos à Vigilância Sanitária, versão vigente ) e nos procedimentos POP -O-GVS -
+CFMPS -003 (Elaboração de Relatório de Inspeção em empresas Distribuidoras com Fra-
+cionamento de  Insumos Farmacêuticos) e POP -O-GVS -CFMPS -014 (Elaboração de Re-
+latório de Inspeção em Fabricantes, Distribuidoras e Armazenadoras de Produtos para 
+Saúde).  
+ 
+As instruções para preenchimento dos campos do relatório encontram -se no Anexo I,  
+destacadas de verm elho e itálico. Na formatação final do Relatório de Inspeção estas  
+instruções devem ser excluídas.  
+Esse procedimento é comum para os níveis estadual, municipal, que deverão adotá -lo 
+na integra. Os relatórios devem conter as informações indicadas no Anexo I, porém o 
+formato dependerá do procedimento/ sistema de cada órgão de Visa.  
+No campo das Considerações Finais devem ser colocadas quaisquer recomendações, 
+sugestão de melhoria e observações que o fiscal julgar pertinente.  
+8.5. Da Comunicação das Não Conf ormidades  
+As NC encontradas durante a inspeção devem ser comunicadas formalmente à empresa 
+por meio do Anexo II ou relatório de inspeção.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+18/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+8.6.  Da Avaliação do Plano de Ação  
+A avaliação do plano de ação deve ser realizada pela equipe inspetora que participou da 
+inspeção previamente à finalização e entrega do relatório.  
+A equipe de inspeção deve avaliar se o plano de ação se direciona para a correção da  
+NC ou a devida mitigação do risco, de forma específica, mensurável, atingível, relevante 
+e dentro de um prazo de tempo pré -definido e alcançável.  
+A análise do plano de ação deverá ser registrada no Anexo ll (Formulário de NC).  
+8.7. Prazo de Entrega do Relatório de Inspeção  
+A notificação sobre a entrega do relatório de inspeção à empresa deve ser realizada n o 
+prazo máximo de 40 dias úteis após a data final da inspeção.  
+A categorização das não conformidades, encontradas durante a inspeção, devem ser 
+descritas no relatório de inspeção.  
+8.8. Da revisão por par técnico  
+Os relatórios de inspeção de empresas Distribuido ras, Importadoras, Armazenadoras 
+e/ou Transportadoras de Alimentos, Cosméticos, Produtos de Higiene, Perfumes e Sa-
+neantes, Medicamentos e Produtos para Saúde, devem ser submetidos a uma revisão 
+por par técnico/ revisor antes da entrega para as empresas ins pecionadas, com objetivo 
+de verificação  dos seguintes aspectos: conformidade do conteúdo e formato do relatório; 
+descrição das não conformidades; categorização das não conformidades; classificação 
+final adotada pela equipe inspetora. Esses aspectos devem ser revisados de forma a 
+verificar o cumprimento aos procedimentos harmonizados pelo SNVS em tripartite.  
+O desenvolvimento profissional dos inspetores envolvidos e a harmonização dos relató-
+rios emitidos deve ser o foco dessa medida. A realização da revisão  por par técnico/re-
+visor será documentada com assinatura deste em campo específico no relatório de ins-
+peção. O relatório revisado e entregue a empresa, constando todas as assinaturas, de-
+verá ser arquivado em pasta específica em cada coordenação.  
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+19/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+8.9. Das Medida s preventivas/cautelares  
+A equipe de inspeção deve avaliar se as ações apresentadas no plano de ação mitigam  
+o risco. A depender da Criticidade da NC e da urgência do caso, medidas preventivas 
+podem ser tomadas imediatamente.  
+8.10.  Dos Prazos Aplicáveis às inspeções de Distribuidora, Importadora, Armaze-
+nadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+Figura 2: Prazos Aplicáveis às inspeções de Distribuidora, Importadora, Armazenadora 
+e/ou Transportadora de Produtos Sujei tos à Vigilância Sanitária  
+ 
+9. ANEXOS  
+Anexo I:  Modelo do Relatório de Inspeção de Importadora, Distribuidora, Armazenadora 
+e/ou Transportadora de Produtos Sujeitos à Vigilância Sanitária.  
+Anexo II:  Formulário de Comunicação de Não Conformidades.  
+Anexo III: Modelo de Relatório de Inspeção para Autorização de Funcionamento de 
+Empresa (AFE).  
+ 
+10. HISTÓRICO DE REVISÃO  
+Nº da Revisão  Item Alterações  
+00 N/A Emissão inicial  
+01 Todas as Correção da numeração dos itens conforme 
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+20/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+páginas  procedimento harmonizado SNVS.  
+Revisão do item 4 – Referências.  
+Nova redação do item 11 – Impressão do Relatório de 
+Inspeção e Arquivo – implementação do arquivo de 
+documentos  
+02 N/A Revalidação do Procedimento, conforme previsto no 
+POP -GVSP -001. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Cabeçalho  Alteração da sigla CFM para CFMPS  
+6 Acréscimo dos Símbolos e Abreviaturas:  
+CFMPS: Coordenação de Fiscalização de Medica-
+mentos e Produtos para Saúde;  
+PCMSO: Programa de Controle Médico e Saúde Ocu-
+pacional;  
+PPRA : Programa de Prevenção dos Riscos Ambien-
+tais; 
+8 Acréscimo das informações referentes ao PCMSO e 
+PPRA.  
+Alteração do item e acréscimo de informações:  
+ 9. Programa de Sanitização e Higiene.  
+Alteração do item e acréscimo de informações:  
+10. Áreas Físicas:  
+Recebimento; Armazenamento; Expedição; 
+Segurança Biológica.  
+Acréscimo do item:  
+3 11.Sistema de Ar - Controle Ambiental  
+Alteração do item e acréscimo de informações:   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+21/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 12.Equipamentos (manutenção, limpeza, calibração, 
+qualificação)  
+Alteração do item e acréscimo de informações  
+13.Sistemas Computadorizados  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Alteração e acréscimo de informações:  
+14. Gerenciamento da Qualidade  
+Manual de Boas Práticas de Distribuição e Armazena-
+gem;  
+Gerenciamento da Documentação;  
+Autoinspeção e Auditoria da Qualidade;  
+4 Responsabilidade Gerencial;  
+5 Recolhimento;  
+6 Devolução;  
+7 Investigação de Desvios;  
+Reclamação;  
+Qualificação de Fornecedores / Controle de Compras;  
+Qualificação dos Compradores;  
+Transporte;  
+Gerenciamento de Resíduos;  
+Instalação de Equipamento e Assistência Técnica;  
+Instalação;  
+Assistência Técnica;  
+Alteração e acréscimo de informações no item:   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+22/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+ 
+03  
+ 
+8.3 8 17. Conclusão;  
+Alteração e acréscimo de informações nos itens:  
+19. Equipe Inspetora  
+20. Registro de Revisão Por Par Técnico  
+Alteração e acréscimo de informações no item:  
+21. Registro de Entrega do Relatório, Termos e Autos.  
+Alteração do item e acréscimo de informações:  
+ 9. Programa de Sanitização e Higiene.  
+Alteração do item e acréscimo de informações:  
+10. Áreas Físicas:  
+Recebimento; Armazenamento; Expedição; 
+Segurança Biológica.  
+Acréscimo do item:  
+9 11. Sistema de Ar - Controle Ambiental  
+Alteração do item e acréscimo de informações:  
+12. Equipamentos (manutenção, limpeza, calibração, 
+qualificação)  
+Alteração do item e acréscimo de informações  
+13. Sistemas Computadorizados  
+Alteração e acréscimo de informações:  
+14. Gerenciamento da Qualidade  
+Manual de Boas Práticas de Distribuição e Armazena-
+gem;  
+Gerenciamento da Documentação;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+23/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+Autoinspeção e Auditoria da Qualidade;  
+10 Responsabilidade Gerencial;  
+11 Recolhimento;  
+12 Devolução;  
+13 Investigação de Desvios;  
+Reclamação;  
+Qualificação de Fornecedores / Controle de Compras;  
+Qualificação dos Compradores;  
+Transporte;  
+Gerenciamento de Resíduos;  
+Instalação de Equipamento e Assistência Técnica;  
+Instalação;  
+Assistência Técnica.  
+3.1. Cabeçalho  Exclusão do código CFMPS  
+3 Inclusão da Nota 1 em abrangência.  
+6 Alteração da sigla CFMPS para CMIFMPS;  
+Alteração da sigla CFCS para CMIFCS; Alteração da 
+sigla CFA para CMIFA.  
+8.2 Exclusão dos itens: Instruções de  
+preenchimento.  
+9 Exclusão dos itens Desvios e Ações  
+Necessárias e Recursos Necessários.  
+NA Revisão sem impacto 09/2020.  
+4 2 Inclusão verificação das Condições -técnico Operacio-
+nal (CTO).  
+4 Alteração das referências   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+24/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+Inclusão Nota 1  
+5 Inclusão das definições de CBPDA, CTO e distribuição  
+6 Alteração dos símbolos e abreviaturas  
+8 Atualização dos Principais Passos:  
+Autorização de Funcionamento:  
+Remoção da Informação sobre necessidade  
+de renovar a AFE;  
+Autorização Especial: Remoção da  
+Informação sobre necessidade de renovar a  
+AE. 
+Anexo I  Alteração do modelo de relatório Alteração do título do 
+item 7 para “Terceirização e Prestação de Serviços”, 
+exclusão da coluna “situação”.  
+Junção dos itens Qualificação de fornecedores/ 
+Controle de Compras e Qualificação dos 
+compradores.  
+5 N/A Alteração da codificação da SUVISA, para SUVISAST.  
+Todas as 
+Páginas  Atualização do POP para adequação ao POP -O- 
+SNVS -011, harmonizado em tripartite.  
+Anexo II e 
+III Inclusão dos Anexos  
+Anexo III  Alteração da conclusão do relatório para adequação 
+da classificação estabelecida pelo SNVS.  
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ Superintendência de Vigilância Sanitária, Ambiental e 
+Saúde do Trabalhador  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -006 Revisão:  
+05 Página:  
+25/25 Vigência:  
+08/2025  
+Título : Elaboração de Relatório de Inspeção de Distribuidora, Importadora, Ar-
+mazenadora e/ou Transportadora de  Produtos Sujeitos à Vigilância Sanitária  
+ 
+  
+ 
+11.  APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura/Data  
+Elaboração  Aparecida Gomes 
+dos Santos Lousa   
+CGQ   
+Revisão  Érica Oliveira 
+Scudeller Pena  
+ CFMPS   
+Aprovação  Morgana Souto de 
+Souza Pedrosa  GVS   
+ 
+ GOVERNO DO ESTADO DE GOI ÁS 
+SECRETARIA DE ESTADO DA SA ÚDE 
+GVS/SUVISA/SES/GO  
+ 
+Assinado de forma digital 
+por MORGANA SOUTO DE SOUZA PEDROSA:99808668100 Dados: 2025.08.04 17:32:33 -03'00'

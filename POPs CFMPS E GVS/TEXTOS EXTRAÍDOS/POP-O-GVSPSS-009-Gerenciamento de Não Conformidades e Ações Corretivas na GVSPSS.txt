@@ -1,0 +1,795 @@
+ 
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+1/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ 1. INTRODUÇÃO  
+Um dos processos para melhoria e manutenção da efetividade do SGQ é o 
+gerenciamento de ações corretivas, em que são estabelecidas as ferramentas 
+administrativas que orientam decisões, para que estas sejam adotadas de maneira 
+proporcional ao sign ificado do risco da não conformidade para o processo ao qual está 
+relacionada na Vigilância Sanitária.  
+As ações de melhoria representam uma ferramenta fundamental para assegurar a  
+qualidade dos produtos e processos de trabalho  e para garantir a efetiva  
+implementação de seu Sistema de Gestão da Qualidade (SGQ).  Neste sentido, a  
+GVSPSS estabeleceu métodos e definiu  controles  apropriados para melhorar seus 
+processos com o intuito de atender requisitos; endereçar  futuras necessidades e 
+expectativas; corrigir, p revenir ou reduzir efeitos indesejados e  melhorar o desempenho 
+e a eficácia do SGQ.  O gerenciamento de não conformidades e  ações corretivas 
+destaca -se entre os instrumentos de melhoria dos quais lança  mão para manutenção 
+da efetividade dos processos  de tra balho . Tal gerenciamento  deve ser norteado por 
+uma abordagem baseada em risco, em que as decisões e ações  adotadas sejam 
+proporcionais ao significado do risco da não conformidade para o  processo ao qual 
+está relacionada . 
+As ações corretivas devem ser imple mentadas quando forem identificados trabalhos 
+não conforme ou desvios das políticas e procedimentos no Sistema de Gestão da 
+Qualidade da Gerência de Vigilância Sanitária de Produtos e Serviços de Saúde da 
+Suvisa.  A implantação e implementação destas ações deve ser monitorada pelos 
+gestores do Sistema de Gestão da Qualidade.  
+ 
+2. OBJETIVO  
+Estabelecer fluxo de trabalho para registro, acompanhamento e tratamento de não 
+conformidades e para implementação de ações corretivas referentes a processos, 
+serviços e gestã o da qualidade da GVSPSS.  
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+2/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ 3. ABRANGÊNCIA  
+Este procedimento se aplica a todos os gestores e servidores da GVSPSS e suas 
+áreas subordinadas:  
+• Coordenação de Garantia da Qualidade  
+• Coordenação de Fiscalização e Monitoramento de Medicamentos Produtos para 
+Saúde;  
+• Coordenação de Fiscalização e Monitoramento de Alimentos;  
+• Coordenação de Fiscalização e Monitoramento de Cosméticos e Saneantes;  
+• Coordenação de Fiscalização do Comércio de Medicamentos e Produtos 
+Controlados;  
+• Coordenação de Fiscalização e Monitoramento de Serviços de Interesse à Saúde;  
+• Coordenação de Fiscalização e Monitoramento de Serviços de Saúde;  
+• Coordenação  de Programas Especiais de Serviços de Saúde ; 
+• Coordenação de Cadastro e Registro;  
+• Coordenação de Avaliação de Projetos Arquitetônicos;  
+• Coordenação  Geral de Apoio Administrativo;  
+• Coordenação de Segurança do Paciente e Controle  de Infecção Hospitalar.  
+ 
+4. REFERÊNCIAS  
+• POP -Q-SNVS -029, revisão 0, Elaboração de Procedimento para Gerenciamento de 
+Não Conformidades e Ações Corretivas nas Visas . 
+• ABNT - Associaç ão Brasileira de Normas Técnicas. NBR ISO 9000/2015 - Sistema 
+de Gestão da Qualidade: Fundamentos e Vocabulário. Rio de Janeiro, ABNT, 2015;  
+• ABNT - Associação Brasileira de Normas Técnicas. NBR ISO 9001/2015 - Sistemas 
+de Gestão da Qualidade - Requ isitos. R io de Janeiro, ABNT, 2015;  
+• MDSAP QMS Nonconformity and Corrective Action Procedure – MDSAP QMS  
+P0009.005;  
+• WHO guideline on the implementation of quality management systems for national  
+regulatory authorities - TRS 1025, 2020 - Annex 13 :  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+3/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+  https://w ww.who.in t/publications/m/item/trs -1025 -annex -13-qms-nra. 
+ 
+5. DEFINIÇÕES  
+Para melhor entendimento deste procedimento aplicam -se as seguintes definições:  
+Ação C orretiva : ação adotada para eliminar a causa de uma não conformidade 
+detectada ou outra situação  indesejável.  
+Ação de M itigação : ação adotada para manter sob controle determinado risco ou  
+ameaça associada a uma não conformidade planejada.  
+Auditoria : processo sistemático, independente e documentado para obter Evidências 
+da Auditoria e avaliá -las objetivam ente, com  o propós ito de determinar a extensão do 
+cumprimento dos Critérios da Auditoria.  
+Não C onformidade : não atendimento ou atendimento parcial a um requisito da norma  
+aplicada, do processo ou do produto.  
+Não C onformidade Planejada : situação em que se i dentifica  previamente a  
+necessidade de executar determinada atividade ou processo contrariando aspectos  
+previstos em procedimentos ou outra situação atípica.  
+Reclamação : expressão de insatisfação feita a uma organização relativa a seus  
+produtos ou serviços , ou ao p róprio processo de tratamento das reclamações, para a  
+qual explícita ou implicitamente espera -se uma resposta ou resolução.  
+Oportunidade de Melhoria : são eventos  que não colocam em risco interesses da  
+instituição  e dos clientes e nem comprometem o s process os de trabalho, mas, que  
+quando devidamente tratados permitem a melhora destes.  
+Auditoria Interna:  Processo interno,  sistemát ico e documentado , para se obter 
+evidência s e avaliá -las, com o propósito de  determinar a extensão com que  os critérios 
+de auditori a são atendidos.  
+Auditoria Externa : Tem como objetivo verificar se  a instituição está atendendo aos 
+padrões, sem qu e haja nã o conformidade com as nor mas vigentes.  
+Ação Preventiva:  Ação adotada para prevenir a causa de uma provável não 
+conformidade.  
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+4/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ 6. SÍMBO LOS E ABREVIATURAS  
+• Anvisa: Agência nacional de Vigilância Sanitária;  
+• CAPA: Coordenação de Avaliação de Projetos Arq uitetônic os; 
+• CCR: Coordenação de Cadastro e Registro;  
+• CGQ: Coordenação de Garantia da Qualidade ; 
+• CGAD: Coordenação Geral de Apoio Administrat ivo; 
+• CFMPS: Coordenação de Fiscalização e Monitoramento de Medicamentos Produtos 
+para Saúde;  
+• CFMA: Coordenação de F iscalizaç ão e Monitoramento de Alimentos;  
+• CFMCS: Coordenação de Fiscalização e Monitoramento de Cosméticos e 
+Saneantes;  
+• CFCMPC: Coordenação d e Fiscalização do Comércio de Medicamentos e Produtos 
+Controlados;  
+• CFMSIS: Coordenação de Fiscalização e Monitorame nto de Se rviços de Interesse à 
+Saúde;  
+• CFMSS:  Coordenação de Fiscalização e Monitoramento de Serviços de Saúde;  
+• CPESS: Coordenação de Progr amas Especiais de Serviços de Saúde;  
+• CSPCIH: Coordenação de Segurança do Paciente e Controle de Infecção 
+Hospitalar;  
+• GVSP SS: Gerência de Vigilância Sanitária de Produtos  e Serviços de Saúde ; 
+• N/A: Não Aplicável;  
+• POP: Procedimento Operacional Padrão;  
+• RACP: R elatório de Ação Corretiva e Preventiva  
+• Suvisa : Superintendência de Vigilância em Saúde;  
+ 
+7. RESPONSABILID ADES  
+A aplicação deste procedimento é de responsabilidade do Gerente, dos coordenadores  
+das áreas da GVSPSS . 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+5/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ Quadro de Responsabilidades  
+Coordenação 
+de Garantia da 
+Qualidade  - Supervisionar a implementação das ações corretivas propostas, 
+avalia r a efetividade das açõ es implementadas (após verificação 
+pela área responsável);  
+-Viabilizar e mobilizar a estrutura institucional, de modo a prover a 
+execução e acompanhamento das ações corretivas.  
+Coordenadores * - Avaliar a  necessidade de implementar ações para mitigar ou 
+eliminar a(s) causa(s) da não conformidade;  
+- Orientar sobre correções a serem adotadas;  
+- Preencher ou designar servidor responsável pela abe rtura e 
+acompanhamento do Formulário para Acompanhamento de Ações 
+Corretivas;  
+- Aprovar as ações  corretivas e método s para ver ificação da 
+efetividade proposta s; 
+- Avaliar , periodicamente , os dados das não conformidades e ações  
+corretivas;  
+- Atualizar a sit uação das ações corretivas individualmente e da s 
+não conformidade s em andamento , no formulário;  
+- Preparar os dados referentes ao gerenciamento das não 
+conformidades e ações corretivas, para apresentação nas revisões 
+gerenciais.  
+Técnicos e 
+Servidores  - Identificar as não conformidades e reportá -las ao coordenador  da 
+área;  
+- Quando designado, registrar a ocorrência de n ão conformidades 
+que requeiram implementação de ações corretivas;  
+- Quando designado, executar investigações de causas raiz, propor 
+ações co rretivas e método de verificação da efetividade;  
+- Quando designado, implementar as ações corretiva s e verificar a 
+efetividade das ações implementadas;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+6/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ - Quando designado, manter o formulário atualizado  quanto à 
+evolução da implementação das Ações  Corretiv as. 
+*Na ausência do coordenador da área, estas responsabilidades podem ser atribuídas a 
+seu substi tuto. 
+ 
+8. PRINCIPAIS  PASSOS  
+8.1.  Identificação e Registro de Não Conformidades  
+Qualquer servidor  da GVSPSS  pode identificar uma não conformidade como resultado  
+de: falhas na execução de atividades de rotina da área, ou auditorias (internas ou 
+externas),  ou revisões gerenciai s, ou investigações de reclamação (interna ou externa) 
+ou qualquer outra  origem.  
+Uma vez identificada a não conformidade, esta deve ser repo rtada por e-mail ao 
+coordenador da área responsável pelo processo afetado, que deve reagir à não 
+conformidade de  forma a tomar ação para controlá -la, corrigi -la, e ainda, lidar com suas 
+consequências,  se houver.  
+O coordenador  da área deve avaliar a necessi dade de implementar ações , para mitigar 
+ou eliminar a(s) causa(s) da não conformidade, a fim de que  ela não se repit a ou ocorra 
+em outras instâncias da instituição . 
+Para tanto, deve considerar o impacto da não conformi dade nos processos de trabalho, 
+realiz ando-se as seguintes perguntas:  
+a) O evento infringe a legislação vigente, pode comprometer a integ ridade de dados 
+(inclusive rastreabilidade, quebra de sigilo), pode comprometer a imagem da  Suvisa  ou 
+tem impacto na coordenação , gerência  ou articulação  do SNVS?  
+ b) Causa algum dano ao requerente ou à populaçã o (atrasos recorrentes em ações 
+administrativ as como certifica ções, recolhimentos, publicações, não apuração de  
+denúncias, cancelamento ou adiamento de in speções) compromete ou impede 
+atendimento a algu m cliente interno  (Procuradoria, Ministério Público , Ouvidoria , etc.)  
+ou gera despesa ou desperdíci o de recurso públ ico?  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+7/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ c) Representa uma falha recorrente e/ou sistêmica de algum elemento do SGQ 
+relacionado a processos de trabalho sob sua responsabilidade  ou de outra área da  
+GVSPSS ? 
+d) Pode comprometer o cumprimento de metas institucionais (previstas n o 
+Planejamento Es tratégico, Contrato de Gestão)?  
+Caso a reposta para alguma das perguntas acima seja SIM, o evento deve ser 
+considerado como uma não conformi dade passível de implementação de ação 
+corretiva e deve ser documentado e tratado por meio do Formu lário para 
+Acompa nhamento de Ações Corretivas (Anexo I).  
+Caso a resposta para as perguntas acima seja NÃO , o evento deve ser considerado 
+como oportunidade de  melhoria e pode ser eventualmente utilizado, se necessário, 
+como parte de alguma investigação futu ra. 
+Pedidos de al terações, correções ou ajustes decorr entes de revisão de análises de 
+processos ou relatórios de inspeção, ou ainda, falhas p ontuais nas roti nas de trabalho 
+também não devem ser registradas como  não conformidades passíveis de 
+implementação de ações corretiv as. 
+Nas situações acima, o responsável pela área  deve orientar a pessoa que  identificou a 
+falha e/ou outro servidor relacionado à atividade , por e-mail, sobre a correção a ser 
+adotada, não havendo necessidade de abrir um Formulário para Ac ompanhamento de 
+Ações Corretivas.  
+ 
+8.2. Tipos de Não Conformidades  
+8.2.1.  Não Conformidades Provenientes de Auditorias Internas ou E xternas  
+Quando do recebim ento de relatório de auditoria interna ou externa, o responsável da 
+área da unidade auditada, ou pe ssoa por ele desi gnada, deve efetuar reg istro das 
+ações corretivas necessárias no Formulário para Acompanhamento de Aç ões 
+Corretivas, Formulário para Acompan hamento de Ações Corretivas (Anexo I).  
+Todas as recomendações presentes no relatório de auditoria d evem ser devidame nte 
+endereçadas, podendo o responsável da área auditada  agrupar recomendações que  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+8/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ tenham relação entre si (mesma causa raiz ou mesmas ações corretivas propostas) em 
+um único  formulário para acompanhamento das Ações Corretivas.  
+Caso a não c onformidade ident ificada esteja relacio nada a processo de trabalho sob 
+competência de outra área na GVSPSS , o responsável pel a área auditada deve 
+informar o responsável da área , responsável pelo processo em questão, para que inicie 
+o Formulário  para Acompa nhamento de Ações  Corretivas.  
+É de responsabilidade do Coordenador  da área auditada , o registro  no Plano de Ação , 
+dos números de todos os formulários abertos  para atender às recomendações da 
+auditoria,  incluindo aqueles formulários eventualmente abertos po r responsáveis  de 
+outras áreas.  
+8.2.2 . Não Conformidades P rovenientes de Revisões Gerenciais  
+Não conformidades identificadas por ocasião de Revisões Gerencia is, realizadas pela  
+GVSPSS , conforme POP -O-GVSPSS -007-Revisão Gerencial, versão vigente, devem  
+ter a necessidade de implementação de  ação corretiva determinada na própria reunião. 
+Esta decisão deve ser documentada em Ata.  
+Caso seja determinada a necessidad e de implementação  de ação corretiva, o 
+responsável  da área cujo processo de trabalho, atividade o u documento refere -se à 
+não conformidade identificada, é responsável pelo registro da ação corretiva necessária 
+no Formulário para Acompanhamento de Ações Cor retivas (Anexo I) . 
+8.2.3 . Não Conformidades P lanejadas  
+Em situações em que a GVSPSS  ou suas áreas identificarem a ne cessidade de 
+executar  determinada atividade ou processo que esteja sob sua atribuição , 
+contrariando aspectos  previstos em procedimentos ou o utras situações atípicas, a área 
+responsável deve  efetuar uma análise de risco identificando poten ciais ameaças e 
+estabelecendo ações  de controle necessárias à mitigação dos riscos identificados. Tais 
+situações devem ser  registradas no Formulário para Acom panhamento de Não 
+conformidades Planejadas (Anexo II).  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+9/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ 8.3. Abertura e Preenchimento do Formulári o para Acompanhame nto de Ações  
+Corretivas  
+Quando da identificação da necessidade de implementação de ação corretiva, o 
+Coordenador da área , ou pessoa por el e designada, deve abrir um novo Formulário  
+para Acompanhamento de Ações Corretivas (Anexo I) . 
+A desc rição da não confo rmidade no campo apropriado d eve ser feita de forma factual, 
+objetiva, precisa e detalhada, isto é, deve conter os fatos que justificam a abertura da 
+ocorrência, evitando juízo de valor e contendo todos  os detalhes relacionados à não 
+conformidade identific ada. 
+Caso haja envolvimento de outras unidades organizacionais, o responsável  da área ou 
+pessoa  por ele designada, deve registrar a manife stação das demais unidades e 
+articular seu  envolvimento, caso necessário, na implantação de ações co rretivas.  
+O respon sável pela abertura do formulário fica encarreg ado de acompanhar as 
+tratativas dadas à não conformidade, ficando também resp onsável por ma nter o 
+formulário devidamente atualizado à medida que as aç ões previstas forem realizadas, 
+acompanha ndo sua evolução a té a conclusão da não conformidade.  
+ 
+8.4. Análise de Risco e Investigação de Causa Raiz  
+Quando da investigação das não conformidades, o re sponsável designado deve 
+realizar  uma análise de risco a fim de verificar se a não conformidade caus ou ou tem 
+potencia l para causar uma falha sistêmica no SGQ ou ainda se pode resultar em falhas 
+nos produtos entregues pela GVSPSS  (inspeções, re latórios, pu blicações, ações de 
+fiscalização  etc.).  
+Todo o processo de investigação e ações corretivas subsequen tes deve ser condu zido 
+de maneira que as medidas adotadas sejam proporcionais ao risco atribuído à não  
+conformidade.  
+Para a realização da análise de risco e  investigação d a causa raiz, diversas técnicas 
+podem ser empregadas, por exemplo:  
+a) Diagrama de Causa e Efeito de Espinh a de Peixe/Ishikawa: Esta ferramenta recorre 
+ao uso de diagramas que mostram as causas de um evento específico. Um  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+10/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ investigador  pode agrup ar as causas em categorias principais para identificar as fontes 
+de variação.  
+Estas categorias podem  incluir: 1) Pesso as, 2) Métod os, 3) Máquinas (computadores, 
+etc.), 4) Materiais, 5) Medições e 6) Ambiente. A cria ção de um diagrama que avalia a 
+possível contribuição de cada uma dessas categorias , geralmente revela a causa da 
+não conformidade.  
+b) Análise de 5 porquês (5 Whys analysis): O objetivo de sta análise é rastrear a cadeia 
+de causalidade em incrementos diretos do efeito , através de quaisquer camadas  de 
+abstração para uma causa que tem alguma conex ão com o problema original. Por 
+exemplo, se o probl ema é que os inspe tores estão emitindo relatórios em desacordo 
+com os procedimentos vigentes, o Responsável pela investigação perguntaria:  
+1) por quê?  
+-Um exemplo de resposta pode ser “as informações contidas no procedimento não são 
+claras”.  
+Então, o Re sponsável pela Açã o Corretiva perguntaria:  
+2) por quê? – Um exemplo de resposta para isso é “há necessidade d e repetir a 
+mesma informação em lugares distint os, podendo gerar erro”.  
+O Responsável pela Ação Corretiva perguntaria:  
+3) por quê? Isso continuari a para detalhar a principal caus a do problema. Isso pode 
+exigir mais de 5 porquês (usualmente são utilizados de 3 a 5 porquês).  
+ 
+NOTA 1 : As ferramentas acim a são apenas exe mplos, seu uso não é mandatório , 
+podendo ser utilizadas quaisquer técnicas e fer rame ntas que o respons ável pela 
+investigação considerar adequadas.  
+ 
+NOTA 2 : É razoável supor que, para algumas não conformidades, a causa raiz pode 
+não ser clar a ou claramente determinada. Além disso, em certos casos, a falha é 
+atribuída a  circunstâncias impre visíveis, às quais  a área não tem controle. Em qualquer 
+caso, as conclusões e as razões devem sempre ser bem embasadas e bem 
+documentadas.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+11/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ O resultado da i nvestigação pode concluir que uma ou  mais causas foram 
+responsáveis  pela ocorrência da não conformid ade. As informaçõe s referentes à 
+análise de risco e  investigação devem ser registradas no campo “Extensão / 
+Relevância da não  conformidade” , no Formulário A companhamento de Ações 
+Corretivas (Anexo I).  
+Como produto da investigação, a causa atribuída à não c onformidade deve s er 
+registrada no campo “Causa” no Formulário Acompanhamento de Ações Corretivas. 
+Caso haja  mais de uma causa atribuída, estas devem ser re gistradas separadamente 
+nos respectivos  campos do formulário.  
+No caso de não conformidades planejada s, não se espera q ue a área responsável faça  
+uma investigação de causa raiz. O responsável design ado deve fazer uma avaliação do 
+contexto que levou à situaç ão atípica e realizar uma anális e de risco a fim de identificar 
+os potenciais riscos e ameaças assoc iados à situação n ão conforme . 
+ 
+8.5. Proposição de Ações Corretivas e Método de Verificação de Efetividade  
+O servidor designado para a conduzir a investigaç ão, após identificação da (s) causa 
+(s), quando possível, deve apresentar ao Coordenador da área , proposta de ação (ões) 
+corretiva ( s). Em caso de identificação de mais de uma  causa, o responsável designado 
+deve propor uma ação corretiva para endereçar cad a causa identificada.  
+As ações corretivas devem ser propostas objetivando a resolução sistêmica das não 
+conformidades , de forma a evitar sua recorrência. O s ervidor designado pode utilizar 
+para tal proposição, a ferramenta 5W2H, de acor do com o modelo prop osto abaixo:  
+✓ O que ( What ): descrição da ação a ser impl antada, contemplando as tarefas 
+envolvidas;  
+✓ Por que ( Why): justificativa para implantação da ação corretiva ; 
+✓ Como ( How): descrever o procedimento, o método para implantar a ação corretiva ; 
+✓ Onde ( where ): ond e será desenvolvida a ação (i mportante descrever as unidades 
+organizacionais envolvidas, entes do SNVS, ou ambiente virtual) ;  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+12/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ ✓ Quem ( Who): indicar os responsáveis pela exe cução da ação corretiva, ou da s 
+tarefas envolvidas nesta;  
+✓ Quando ( When ): estabelec er o prazo para conclusão da ação;  
+✓ Quanto custa ( How much ): quando possível desc rever o custo da ação (pode ser 
+usado para estimar horas de trabalho, aquisição de r ecursos, custo de treinamentos, 
+diárias e passagens etc.).  
+Quando da proposição de ações c orretivas, o servidor  designado deve ainda assegurar 
+que os seguintes aspectos sejam considerados:  
+✓ A ação proposta elimina ou estabelece controles a propriados sobre a causa da não 
+conformidade?  
+✓ A ação proposta contempla todos os produtos e processos af etados?  
+✓ A ação proposta afet a outros produtos ou processos?  
+ ✓ É possível concluir a ação em tempo hábil?  
+✓ A ação proposta é proporcional ao risco atribuído à não conformidade?  
+✓ A ação proposta introduz novos riscos ou a possibilidade de ocorrência de no vas 
+não conformidades?  
+Ao definir as ações corretivas a serem implementadas, o responsável designado deve  
+também propor um método para verificação da efetividade dessas ações na mitigação 
+da (s) causa ( s) da não conformidade. Tal método deve conter informa ções sobre o 
+racional  adotado para a verificação da efetividade das ações, incluindo informações 
+como: período em que determinada atividade será monitorada, documentos, processos 
+e evidências a serem considerados etc.  
+É importante destacar que o método de verificação da efetividade não é simplesmente  
+checar se a ação corretiva foi implementada, mas sim demonstrar que as ações  
+corretivas implementadas foram eficazes no sentido de evitar a recorrência de não  
+conformidades similares à não conformidade que orig inou a abertura do formulário.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+13/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ A área pode propor, por exemplo, uma verificação de 100% dos processos X ou da 
+atividade Y, por um período determinado, a fim de verificar se o problema foi sanado de  
+forma efetiva.  
+A (s) ação ( ões) corretiva ( s) propostas e o método de verificação da efetividade devem 
+ser aprovados pelo coordenador da área  e, se preciso, pela CGQ e Gerente.  
+A avaliação da efetividade das ações corretivas deve considerar os seguintes aspectos:  
+• O problema foi tratado de forma precisa e de for ma a evitar recorrências?  
+• O problema foi tratado de forma exaustiva, i.e., em toda sua extensão?  
+• A causa do problema foi efetivamente identificada e mitigada?  
+• A Ação Corretiva foi devidamente definida, planejada, documentada, verificada,  
+validada e i mplementada conforme pretendido?  
+Após anuência do Coordenador , o responsável designado deve registrar as ações 
+propostas,  datas previstas para implementação de cada ação e método de verificação 
+de efetividade  das ações nos campos apropriados do Formulário Acompanhamento de 
+Ações Corretivas . 
+No caso de não conformidades planejadas, não são propostas ações corretivas e sim  
+ações para mitigar os riscos identificados pelo período que perdurar a não 
+conformidade  planejada. As ações de mitigação devem ser registr adas nos respectivos 
+campos do Formulário para Acompanhamento de Não Conformidades Planejadas.  
+ 
+8.6.  Implementação das Ações Corretivas e Verificação de Efetividade  
+O responsável designado deve acompanhar a implementação das ações corretivas  
+propostas, as segurando o atendimento aos prazos previstos e registrando as 
+evidências e datas em que as ações foram efetivamente implementadas.  
+Opcionalmente, o responsável pode fazer o acompanhamento da evolução das ações 
+previstas, utilizando o calendário do Outlook,  ou outra ferramenta, para rastreabilidade  
+das datas previstas para conclusão das atividades.  
+Havendo intercorrências que impeçam a implementação das ações no prazo 
+inicialmente estabelecido, a nova data alvo estabelecida e uma j ustificativa para tal 
+devem  ser registradas nos campos apropriados do formulário.   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+14/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ O Coordenador da área  é responsável pela verificação da implementação da ação 
+corretiva e  atualização da situação in dividual de cada ação corretiva, a CGQ verificará 
+na auditoria interna.  
+ Após a imple mentação, ou, caso aplicável, no decorrer da implementação das ações 
+corretivas, deve m ser realizadas as verificações de efetividade , conforme método  
+estabelecido anteriormente.  
+Caso a verificação da efetividade aponte a existência de recorrência da mesma não 
+conformidade ou ocorrência de nova não conformidade associada à original, resultando  
+na necessidade de nova investigação e/ou implementação de ações corretivas  
+adicionais, um novo Formulário de Acompanhamento de Ações Corretivas deve ser  
+aberto pela ár ea, fazendo referência ao anterior no campo apropriado.  
+Todas as informações relacionadas à implementação das  ações corretivas e 
+verificação da efetividade devem ser registradas nos ca mpos apropriados do 
+formulário.  
+Caso a avaliação tenha sido satisfatória , a não confor midade pode ser concluída, após 
+avaliação da efetividade pela CGQ . 
+ 
+8.7. Avaliação da Efetividade da Ação Corretiva e Encerramento da Não 
+Conformidade pela CGQ  
+ A CGQ  é a área responsável pela supervisão da imp lementação das ações corretivas 
+propostas, avaliação da efetividade (após verif icação pela área responsável) e 
+atualização da situação da não conformidade no formulário, podendo ser considerada  
+como:  
+✓ Aberta: a área responsável iniciou a tratativa da não conformidade, todavia as ações  
+corretivas/ações de mitigação ainda não foram implementadas ou foram 
+implementadas parcialmente;  
+✓ Aguardando verificação da efetivida de: a área responsável concluiu satisfatoriamente 
+a implementação das ações corretivas propostas, todavia, ainda não  finalizou a 
+avaliação da efetividade;   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+15/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ ✓ Encerrada: as ações corretivas/de mitigação foram integralmente implementadas e  a 
+verificação da efetividade (se aplicável) foi feita pela área técnica, demonstrando a  
+efetividade das ações propostas; e  
+✓ Encerrada com abe rtura de novo formulário de acompanhamento de ação corretiva:  
+a verificação da efetividade indicou a recorrência da mesma não conformidade ou  
+ocorrência de nova não conformidade assoc iada à original. No caso de não 
+conformidades planejadas, esta situação d eve ser assina lada quando forem 
+identificadas intercorrências  que demandem abertura de novo formulário.  
+Informações relacionadas à avaliação da efetividade ou outro aspecto relacionado à 
+não conformidade e suas ações corretivas devem ser registradas pela CGQ no campo 
+“Observações da CGQ ”. 
+Os formulários de ações corretivas abertos em função de recomendações de auditorias 
+internas devem ser avaliados e ter seus status atualizados pelo auditor líder da  
+respectiva auditoria interna que gerou a recomendação.  
+ 
+8.8. Prazos  
+Uma vez identificada e registrada uma não conformidade, é recomendável o prazo de 
+até 60 dias  para a conclusão da investigação, proposição  de ações corretivas, 
+aprovação e implantação das ações. É aceitável que algumas a ções corretivas mais 
+comp lexas, que envolvam transformações profundas nos processo s de trabalho 
+possam levar mais tempo. Nestes casos, uma justificativa para a extensão do prazo 
+proposto deve ser  registrada no campo "Ação Corretiva".  
+ 
+8.9. Monitoramento dos Formulários de Acompanh amento das Ações Corretivas  
+A CGQ  é responsável pelo monitoramento dos formulários d esde sua abertura, 
+verificando o correto preenchimento de todos os campos previstos, até seu  
+encerramento.  
+Semanalmente, o Coordenador ou servidor designad o deve fazer um l evantamento da 
+situação dos formulários de ações corretivas a fim de id entificar a existência de novos   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+16/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ formulários, necessidades de correções ou ajustes nos formulários preenchidos ou  
+ações que estejam próximas do vencimento ou vencidas , bem como atualizar  a 
+situação das não conformidades.  
+Caso sejam identificadas ações (corretivas, de mitigação ou de verificação de  
+efetividade) vencidas ou a menos de 21 dias do vencimento, o servidor designado deve 
+encaminhar um e -mail ao responsável pelo formulário , para que este implemente a 
+ação ou a verificação da efetividade. O responsável deve s er orientado para que, caso 
+não seja possível a implementação na data prevista, atualize o formulário com a nova 
+data,  incluindo justificativa para não atendimento à data inici almente proposta.  
+ 
+8.10. Dados da Qualidade  
+Periodicamente, os registros das não conformidades devem ser avaliados pelo 
+responsável da área , a fim de verificar o número de não confor midades abertas e 
+encerradas no  período, atendimento aos prazos propostos, percentual de não 
+conformidades cujas  ações corretivas tenham sido consideradas efetivas, dentre 
+outros.  
+Os dados referentes ao gerenciamento das não conformidades e ações corretivas 
+devem  ser preparados pelo res ponsável da  área e submetidos para apreciação por 
+ocasião das revisões  gerenciais.  
+ 
+9. ANEXOS  
+Anexo I  – Modelo de Formulário para Acompanhamento de Ações Corretivas  
+Anexo II  – Modelo de Formulário para Acom panhamento de Não Conformidades 
+Planejadas  
+ 
+10. HISTÓRICO  DE REVISÃO  
+Nº. da Revisão  Item Alterações  
+00 N/A Emissão Inicial  
+01 N/A Alteração da Revisão de 00 para 01   
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+17/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ Alteração da vigência  
+1.1 Cabeçalho  Alteração da Gerência de Vigilância Sanitária 
+de Produtos para: Gerência de Vigilância 
+Sanitária de Produtos e Serviços de Saúde;  
+Todo o documento  Alteração da sigla GVSP para GVSPSS.  
+ N/A Revisã o sem impacto realizada em 
+16/04 /2020.  
+02 Cabeçalho  Alteração do número POP -GVSPSS -009, 
+para POP -O-GVSPSS -009. 
+Alteração do título  de: Gerenciamento de Não 
+Conform idades e Ações Corretivas  para: 
+Gerenciamento de Não Conformidades e 
+Ações Corretivas  na GVSPSS  
+Alteração do Título Monitoramento e 
+Implementação de  Ação Corretiva e 
+Preventiva para Gerenciamento de Não 
+Conformidades e Ações Corretivas . 
+Todo o documen to Alteração do documento para internalização do 
+POP -Q-SNVS -029, revisão 0, Elaboração de 
+Procedimento para Gerenciamento de Não 
+Conformidades e Ações Corretivas nas Visas.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ESTADO DE GOIÁS    
+   Superintendência de Vigilância em Saúde  
+Gerência de Vigilância San itária de Produtos e Serviços de 
+Saúde 
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVSPSS -009 Revisão:  
+02 Página:  
+18/18 Vigência:  
+03/2023  
+Título : Gerenciamento de Não Conformidades e Ações Corretivas  na GVSPSS  
+ 
+ 11. APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+Elaboração  Aparecida Gom es dos 
+Santos Lousa  CGQ   
+Revis ão Morgana Souto  de 
+Souza Pedrosa  GVSPSS   
+Aprovação  Eliane Rodrigues da 
+Cruz  GVS PSS  
+ 

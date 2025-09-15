@@ -1,0 +1,638 @@
+MINISTÉRIO D A SAÚDE
+AGÊNCIA  NACIONAL  DE VIGILÂNCIA  SANIT ÁRIA
+DIRET ORIA  COLE GIAD A
+RESOL UÇÃO DA DIRET ORIA  COLE GIAD A - RDC Nº 848, DE 6 DE MARÇ O DE 2024
+Dispõe sobr e os requisit os essenciais de segurança e
+desempenho aplicá veis aos dispositiv os médic os e
+dispositiv os médic os para diagnóstic o in vitro (IVD ). 
+Ficha Técnica
+A DIRET ORIA  COLE GIAD A DA AGÊNCIA  NACIONAL  DE VIGILÂ NCIA  SANIT ÁRIA, no uso das atribuiç ões que lhe confere
+o art. 15, III e IV, aliado ao art. 7º, III e IV da Lei nº 9.782, de 26 de janeir o de 1999 , e ao art. 187, VI, § 1º do Regimen to
+Interno  aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembr o de 2021 , resol ve adotar a
+seguin te Resolução , conforme deliberado em reunião realizada em 6 de março de 2024, e eu, Diretor-Presiden te,
+determino a sua publicação .
+CAPÍTUL O I
+DAS DISPOSIÇ ÕES INICIAIS
+Seção I
+Obje to
+Art. 1º Esta Resolução possui o obje tivo de deﬁnir os princípio s essenciais de segurança e desempenho como critérios
+gerais que de vem ser  atendidos pelos dispositiv os médic os e dispositiv os médic os para diagnóstic o in vitro (IVD ).
+§1º A conformidade com os princípios essenciais de segurança e desempenho deve ser man tida duran te todo o ciclo
+de vida dos dispositiv os médic os e IVD .
+§2º Os dispositiv os médic os e IVD de vem ser:
+I - pr ojetados para ser em segur os e e ﬁcaz es, c onforme os princípios essenciais de segurança e desempenho;
+II - fabricados para man terem as caract erísticas de pr ojeto; e
+III - usados c onforme de terminado em pr ojeto.
+§3º A veriﬁcação da conformidade dos dispositiv os médi cos e IVD aos requisit os essenciais é realizada pela
+autoridade de vigilância sanitária por ocasião da inspeção de Boas Práticas de Fabricação , do registr o ou notiﬁcação
+dos pr odut os jun to à Anvisa ou da ﬁscalização sanitária de pr odut os.
+Seção II
+Âmbit o de Aplicação
+Art. 2º Esta Resolução se aplic a a todos os dispositiv os médic os e IVD e destina-se a iden tiﬁcar  e descr ever princípios
+essenciais de segurança e desempenho que devem ser levados em conta duran te os processos de projeto e
+fabricação .
+Parágra fo únic o. A depender  do dispositiv o, podem não se aplicar  alguns dos princípios essenciais de segurança e
+desempenho , devendo ser  apresen tadas justiﬁca tivas para sua e xclusão .
+Seção III
+Deﬁniç ões
+Art. 3º P ara ﬁns da pr esen te Resolução serão aplicadas as seguin tes de ﬁnições:
+I - Análise de risc os: uso sist emá tico das in formaç ões disponív eis para iden tiﬁcar  perigos e calcular  o risc o;
+II - Avaliação clínica: conjun to de atividades contínuas que utilizam métodos cien tiﬁcamen te sólidos para a avaliação
+e análise de dados clínic os a ﬁm de veriﬁcar  a segurança e desempenho clínic o do dispositiv o médic o quando se
+utiliza segundo o pr evisto pelo fabrican te;
+III - Avaliação de riscos: procedimen to baseado na análise de riscos para determinar  se foi ultrapassado o risco
+tolerá vel;
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 1/14
+IV - Bene fício: impact o positiv o ou resultado desejá vel do uso de um dispositiv o médic o no estado de saúde de um
+indivíduo , ou um impact o positiv o no ger enciamen to do pacien te ou saúde pública;
+V - Ciclo de vida: todas as fases da vida de um dispositiv o médic o, desde a concepção inicial  até o
+desc omissionamen to e descart e ﬁnal;
+VI - Controle de risco: processo no qual  se tomam decisões e se implemen tam medidas para reduzir  ou man ter os
+riscos den tro dos nív eis especiﬁcados pelo fabrican te sem pr ejudicar  a razão risc o-bene fício;
+VII - Dados clínic os: informaç ões de segurança e/ou desempenho que são geradas a partir  do uso clínic o de um
+dispositiv o médic o;
+VIII - D ano: lesão ou pr ejuíz o à saúde das pessoas, ou pr ejuíz o à pr opriedade ou ao meio ambien te;
+IX - Desempenho analític o de um dispositiv o médic o para diagnóstic o in vitro: capacidade de um dispositiv o médic o
+para diagnóstic o in vitro de de tectar  ou medir  um analit o especíﬁc o;
+X - Desempenho clínic o de um dispositiv o médic o para diagnóstic o in vitro: capacidade de um dispositiv o médic o
+para diagnóstic o in vitro de produzir  resultados correlaciona dos com uma condição clínica ou um estado ﬁsiológic o
+especíﬁc os, de ac ordo c om a população-al vo e o usuário pr evisto;
+XI - Desempenho clínic o de um dispositiv o médic o: capacidade de um dispositiv o médic o de alcançar  resultados
+clínic os em sua ﬁnalidade pr etendida c onforme r eivindicado pelo fabrican te;
+XII - Desempenho de um dispositiv o médic o para diagnóstic o in vitro: capacidade de um dispositiv o médic o para
+diagnóstic o in vitro de alcançar  a ﬁnalidade ou o uso pr evisto tal  como alegados pelo fabrican te;
+XIII - Desempenho: capacidade  de um dispositiv o médic o de alcançar  a ﬁnalidade pretendida segundo a declaração
+do fabrican te, podendo incluir  tanto aspect os clínic os como t écnic os;
+XIV - De terminação de risc os: pr ocesso geral  que c ompr eende uma análise de risc os e uma a valiação de risc os;
+XV - Eﬁcaz: capacidade de um dispositiv o médic o ou dispositiv o médic o para diagnóstic o in vitro de fornec er
+resultados clinicamen te signiﬁcan tes em uma par cela signiﬁcan te da população-al vo;
+XVI - Estabilidade: capacidade de um dispositiv o médic o e dispositiv o médic o para diagnóstic o in vitro de man ter
+inalt eráveis suas caract erísticas e/ou seu desempenho dura nte um determinado período de tempo , de acordo com
+as condiç ões adequadas pr eviamen te estabelecidas;
+XVII - Estado da arte: estágio desen volvido da capacidade técnica em um dado momen to com relação aos produt os,
+processos e serviç os, c om base nas desc obertas c onsolidadas pertinen tes da ciência, t ecnologia e e xperiência;
+XVIII - Evidência clínica para um dispositiv o médic o para diagnóstic o in vitro: todas as informaç ões que suportam a
+validade cien tíﬁca e o desempenho para seu uso c onforme pr etendido pelo fabrican te.
+XIX - Evidência clínica: dados clínic os e o r elatório de a valiação clínica r elativos a um dispositiv o médic o;
+XX - Gerenciamen to de risco: aplicação sistemá tica de políticas, procedimen tos e práticas de gerenciamen to às
+tarefas de análise, a valiação , controle e monit oramen to de risc os associados a de terminado pr odut o ou pr ocesso;
+XXI - Investigação clínica: investigação ou estudo sistemá tico envolvendo um ou mais seres humanos, efetuada para
+avaliar  a segurança e/ ou desempenho clínic o e/ ou e ﬁcácia de um dispositiv o médic o;
+XXII - P erigo: f onte po tencial  de dano;
+XXIII - Praz o de validade ou período máximo de armaz enamen to: período máximo de tempo até a data de validade
+duran te o qual  um dispositiv o médic o em sua embalagem original  man tém sua estabilidade nas condiç ões de
+armaz enamen to especiﬁcadas pelo fabrican te;
+XXIV  - Reduzir  adequadamen te os riscos: redução de riscos a um nível aceitável determinado pelo fabrican te e pela
+autoridade r eguladora sem pr ejudicar  a relação en tre bene fícios e risc os;
+XXV  - Relatório de avaliação clínica: documen to que contém a avaliação e análise de dados clínic os relativos ao
+dispositiv o médic o, para veriﬁc ar a segurança clínica e o desempenho do dispositiv o quando usado como pretendido
+pelo fabrican te;
+XXVI - R isco: combinação da pr obabilidade de oc orrência do dano e da se veridade desse dano;
+XXVII - Rótulo: informação escrita, impr essa ou gráﬁca que consta no próprio dispositiv o, na embalagem de cada
+unidade ou na embalagem de vários dispositiv os;
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 2/14XXVIII - Segurança: ausência de risc os inac eitáveis;
+XXIX  - Situação perigosa: circunstância onde pessoas, a propriedade ou o ambien te é/está expost o a um ou mais
+perigos;
+XXX  - Uso normal: operação , incluindo inspeção e ajust es de rotina por qualquer  usuário , e stand-b y, de acordo com
+as instruç ões de uso ou de acordo com a prática geralmen te aceita para os dispositiv os médic os e dispositiv os
+médic os para diagnóstic o in vitro fornecidos sem instruç ões de uso;
+XXXI - Uso pretendido/ ﬁnalidade pretendida: a utilização a que um dispositiv o se destina, de acordo com a
+informação declarada pelo fabrican te na a valiação clínica;
+XXXII - Vida útil: período de tempo especiﬁcado pelo fabrican te duran te o qual  se espera que o dispositiv o médic o e
+dispositiv o médic o para diagnóstic o in vitro man tenha o uso segur o e eﬁcaz, podendo ser determinada pela
+estabilidade;
+§1º O bene fício de ﬁnido no inciso IV  pode incluir:
+I - impact o positiv o no resultado clínic o, na qualidade de vida do pacien te e nos resultados relacionados ao
+diagnóstic o;
+II - impact o positiv o a partir  de pr odut os de diagnóstic o em r esultados clínic os; ou
+III - impact o positiv o em saúde pública.
+§2º O desempenho clínic o de dispositiv o médic o para diagnóstic o in vitro pode incluir:
+I - a sensibilidade e a especiﬁcidade diagnósticas c om base no estado clínic o ou ﬁsiológic o conhecido do indivíduo; e
+II - os valores pr editiv os nega tivos e positiv os em função da pr evalência da doença.
+§3º O desempenho de um dispositiv o médic o para diagnóstic o in vitro deﬁnido no inciso XII consist e no desempenho
+analític o e, quando aplicá vel, no desempenho clínic o que respaldam o uso pretendido do dispositiv o médic o para
+diagnóstic o in vitro.
+§4º A capacidade de um dispo sitivo médic o ou dispositiv o médic o para diagnóstic o in vitro é avaliada em situaç ões
+em que o dispositiv o médic o ou dispositiv o médic o para diagnóstic o in vitro é usado para seus usos e condiç ões de
+uso pr etendidos e ac ompanhado por  instruç ões de uso adequadas e adv ertências c ontra uso insegur o.
+§5º A redução adequada de risc os de ﬁnida no inciso XXIV  deve ser:
+I - redução a um risc o tão baix o quan to raz oavelmen te possív el;
+II - redução a um risc o tão baix o quan to raz oavelmen te exequív el;ou
+III - r edução do risc o tan to quan to possív el
+§6º O uso normal  deﬁnido no inciso XXX  não deve ser confundido com o uso pretendido , embora ambos incluam o
+conceito de uso conforme pretendido pelo fabrican te, o uso pretendido concentra-se na ﬁnalidade médica, enquan to
+o uso normal  incorpora não apenas a ﬁnalidade médica, mas também manut enção , transport e e outr os aspect os.
+§7ºO err o de uso pode oc orrer no uso normal  deﬁnido no inciso XXX.
+§8ºOs Dispositiv os médic os e dispositiv os médic os para diagnóstic o in vitro que podem ser usados com segurança
+sem instruç ões de uso estão isen tos de t er instruç ões de uso por  algumas aut oridades c ompe tentes.
+CAPÍTUL O II
+SEGURANÇ A E DESEMPENHO DE DISPOSITIV OS MÉDIC OS
+Seção I
+Princípios E ssenciais Ger ais
+Art. 4º Esta Resolução descr eve os requisit os fundamen tais de projeto e fabricação , denominados "princípios
+essenciais de segurança e desempenho ", para assegurar  a segurança e o desempenho de um dispositiv o médic o ou
+IVD.
+§1º O fabrican te de um dispositiv o médic o ou IVD deve projetar e fabricar  um produt o que seja segur o e que funcione
+conforme pr evisto em pr ojeto duran te todo o seu ciclo de vida.
+§2º As atividades de projeto e fabricação de dispositiv os médic os e IVD devem ser controladas pelo sistema de
+gestão da qualidade do fabrican te.
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 3/14§3º A conformidade do dispositiv o médic o ou IVD a todos os princípios essenciais aplicá veis deve ser demonstrada no
+dossiê técnic o do produt o ou arquiv os referentes ao processo de fabricação e/ou validação , disponív eis no
+fabrican te.
+Seção II
+Princípios Essenciais Aplicá veis a Todos os Dispositiv os M édic os e IVD
+Art. 5º Os princípios essenciais de projeto e fabricação enumerados nesta seção são aplicá veis aos dispositiv os
+médic os e aos IVD .
+Subseção I
+Consider ações Ger ais
+Art. 6º Os dispositiv os médic os e IVD de vem a tender  aos seguin tes requisit os:
+I - alcançar  o desempenho pr evisto pelo fabrican te;
+II - ser projetados e fabricado s para que sejam adequados para a ﬁnalidade pretendida sob as condiç ões de uso
+estabelecidas;
+III - ser  segur os;
+IV - funcionar  conforme pr evisto;
+V - ter riscos ac eitáveis em c omparação aos bene fícios para o pacien te;
+VI - não c ompr ome ter a condição clínica nem a segurança dos pacien tes, ou de outras pessoas.
+Art. 7º Os fabrican tes devem estabelec er, implemen tar, documen tar e man ter um sistema de gerenciamen to de risco
+para assegurar  a qualidade, a segurança e o desempenho permanen tes do dispositiv o médic o e do IVD .
+§1º O gerenciamen to de risco deve ser compr eendido como um processo contínuo ao longo do todo o ciclo de vida
+de um dispositiv o médic o e IVD , com a nec essidade de a tualização sist emá tica e periódica.
+§2º Ao realizar  o ger enciamen to de risc o, os fabrican tes de vem:
+I - estabelec er e documen tar um plano de ger enciamen to de risc o para cada dispositiv o médic o e IVD;
+II - iden tiﬁcar  e analisar  os perigos c onhecidos e pr evisív eis associados a cada dispositiv o médic o e IVD;
+III - estimar  e avaliar  os riscos associados e que ocorrem durante o uso pretendido e o uso inde vido razoavelmen te
+previsív el;
+IV - eliminar  ou c ontrolar os risc os mencionados no inciso III de ac ordo c om os r equisit os dos artigos 10 e 11 adian te;
+V - avaliar  o impact o de informaç ões das fases de produção e pós-pr odução sobr e o risco geral, a determinação do
+risco-bene fício e a aceitabilidade do risco, incluindo o impact o de perigos que anteriormen te não eram conhecidos
+ou situaç ões perigosas, a aceitabilidade dos riscos estimado s decorrentes de uma situação perigosa e mudanças do
+estado da art e; e
+VI - com base na avaliação do impact o das informaç ões mencionadas no inciso V, se necessário , alterar as medidas
+de c ontrole de ac ordo c om os r equisit os indicados nos artigos 9º e 10.
+Art. 8º As medidas de controle de riscos adotadas pelos fabrican tes para o projeto e a fabricação do dispositiv o
+médic o e do IVD de vem se ajustar  aos princípios de segurança, le vando em c onsideração o estado da art e.
+§1º Quando a redução de riscos é necessária, os fabrican tes devem controlá-los de modo que o risco residual
+associado a cada perigo e o risc o residual  geral  sejam c onsiderados ac eitáveis.
+§2º Os fabrican tes de vem selecionar  as soluç ões mais adequadas, nesta or dem de prioridade:
+I - eliminar  ou r eduzir  adequadamen te os risc os por  meio de pr ojeto e fabricação segur os;
+II - conforme o caso , adotar medidas de proteção adequadas, com a inclusão de alarmes se necessário , em relação
+aos risc os que não podem ser  eliminados; e
+III - fornec er informaç ões sobr e segurança: advertências, precauç ões e contraindicaç ões e, conforme o caso ,
+treinamen to aos usuários.
+Art. 9º. O fabrican te de ve informar  aos usuários qualquer  risco residual  relevante.
+Art. 10. N a eliminação ou r edução dos risc os relacionados ao uso , o fabrican te de ve:
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 4/14I - reduzir  adequadamen te os riscos relacionados com as caract erísticas do dispositiv o médic o e IVD e com o
+ambien te de uso pr evisto desses dispositiv os; e
+II - considerar  os conhecimen tos técnic os, a experiência, a educação , o treinamen to e o ambien te de uso e, conforme
+o caso , as c ondiç ões médicas e físicas dos usuários pr etendidos.
+Art. 11. As caract erísticas e o desempenho de um dispositiv o médic o ou IVD não devem ser prejudicados a ponto de
+compr ome ter a saúde ou segurança do pacien te, do usuário , e quando aplicá vel, de outras pessoas duran te a vida útil
+do dispositiv o, especiﬁcada pelo fabrican te, quando o dispos itivo médic o ou o IVD é subme tido ao estresse que pode
+ocorrer duran te as condiç ões normais de uso e deve ser adequadamen te man tido e calibrado , se for o caso , de
+acordo c om as instruç ões do fabrican te.
+Art. 12. Os dispositiv os médic os e IVD devem ser projetados, fabricados e embalados de tal maneira que suas
+caract erísticas e desempenho , incluindo a integridade, a limpe za dos produt os e a esterilidade, quando aplicá vel,
+sejam man tidas para a sua utilização de acordo com o uso pretendido , e não sejam prejudicados pelo transport e e
+armaz enamen to como por: impactos, vibraç ões e variaç ões de tempera tura e umidade, levando em consideração as
+instruç ões e as in formaç ões f ornecidas pelo fabrican te.
+Parágra fo únic o. O desempenho , a segurança e a esterilidade, quando aplicá vel, do dispositiv o médic o ou do IVD
+devem ser  man tidos ao longo do praz o de validade especiﬁcado pelo fabrican te.
+Art. 13. Os dispositiv os médic os e IVD de vem t er estabilidade ac eitável duran te os seguin tes períodos:
+I - período do praz o de validade;
+II - tempo de uso depois de abert o, inclusiv e depois de instalados no instrumen to no caso de IVD; e
+III - transport e ou en vio, incluindo as amostras no caso de IVD .
+Art. 14. Todos os riscos conhecidos e previsív eis, e eventuais efeitos colaterais indesejá veis, devem ser minimizados e
+aceitáveis quando comparados aos bene fícios decorrentes do desempenho alcançado do dispositiv o duran te as
+condiç ões pr etendidas de uso , levando em c onsideração o estado da art e.
+Subseção II
+Avaliação Clínica
+Art. 15. A indicação e ﬁnalida de de uso, o desempenho e a segurança de um dispositiv o médic o devem ser
+sust entados por  dados clínic os relevantes, ob tidos por  meio de uma a valiação clínica do dispositiv o médic o.
+Art. 16. A avaliação clínica deve analisar  os dados clínic os com validade cien tíﬁca para compr ovar a existência de uma
+relação risc o-bene fício fa vorável do dispositiv o médic o ou do IVD median te um ou mais dos seguin tes documen tos:
+I - relatório(s) de avaliação clínica contendo análise crítica de literatura cien tíﬁca relevante, cujos resultados
+apresen tem nív el de e vidência ac eitável na hierar quia utilizada pela medicina baseada em e vidências; e
+II - relatório(s) de in vestigação( ões) clínica(s) (para IVD , relatórios de a valiação de desempenho clínic o).
+§1º O relatório de avaliação clínica deve estar  em consonância com o estado da arte, conhecimen to atual, ser
+cien tiﬁcamen te sólido e abranger  todos os aspect os da ﬁnalidade pretendida do(s) dispositiv o(s) médic o(s)
+constan te(s) no esc opo da a valiação clínica.
+§2º O relatório de avaliação clínica deve contemplar  os dados favoráveis e dados desfa voráveis, resumindo-os
+adequadamen te, por  meio de iden tiﬁcação , avaliação , análise e r eferenciação .
+§3º A atualização do relatório de avaliação clínica deve ser realizada periodicamen te, cuja frequência deve ser
+estabelecida pelo fabrican te considerando a existência de riscos signiﬁca tivos e quando ocorrer alteraç ões que
+impactam o desempenho e/ ou a segurança do dispositiv o.
+Art. 17. As investigaç ões clínicas de dispositiv os médic os e IVD devem ser realizadas de acordo com as boas práticas
+clínicas.
+Parágra fo únic o. As investigaç ões clínicas conduzidas no Brasil  devem atender  aos regulamen tos especíﬁc os da
+Anvisa.
+Art. 18. Investigaç ões clínicas de um dispositiv o médic o especíﬁc o são obriga tórias quando os dados existentes,
+coletados pelo fabrican te e documen tados no relatório de avaliação clínica, não forem suﬁcien tes para abor dar o
+perﬁl  de risco-bene fício , aleg ações e eventos adversos de forma a demonstrar  o atendimen to aos princípios de
+segurança e desempenho aplicá veis a est e dispositiv o médic o especíﬁc o.
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 5/14Art. 19. Deverão ser apresen tados os relatórios de investigaç ões clínicas conduzidas especiﬁcamen te com o
+dispositiv o médic o a ser regularizado na Anvisa, como forma de compr ovação de sua segurança e eﬁcácia, nas
+seguin tes situaç ões:
+I - Dispositiv os médic os contendo inovações em desenho , matéria-prima, indicação de uso, entre outras,
+independen temen te de sua classe de risc o; e
+II - Dispositiv os médic os de classe de risco III e IV que, devido à sua natureza única e desempenho bastan te atrelado
+ao desenho do material  e processo de fabricação , exigem veriﬁcação de segurança e eﬁcácia utilizando dados
+clínic os especíﬁc os do dispositiv o médic o sob a valiação .
+Subseção III
+Propriedades Químicas, F ísicas e Biológicas
+Art. 20. Com relação às propriedades químicas, físicas e biológicas de um dispositiv o médic o e IVD, deve-se dar
+atenção especial  a:
+I - esc olha de ma teriais e substâncias usados, principalmen te no que se r efere a:
+a) toxicidade;
+b) bioc ompa tibilidade; e
+c) in ﬂamabilidade;
+II - impact o dos pr ocessos nas pr opriedades dos ma teriais e do pr odut o ﬁnal;
+III - quando for o caso , resultados de pesquisas biofísicas ou de modelagem cuja validade tenha sido demonstrada
+previamen te;
+IV - propriedades mecânicas  dos materiais usados, reﬂetindo , conforme o caso , aspect os como resist ência,
+ductilidade, r esist ência à fra tura, r esist ência ao desgast e e r esist ência à fadiga;
+V - pr opriedades de superfície;
+VI - conﬁrmação de que o dispositiv o cumpr e todas as especiﬁcaç ões químicas e/ou físicas e/ou biológicas
+deﬁnidas; e
+VII - combinação de materiais adequados para produt os compost os por diferentes materiais e também o empr ego de
+materiais adequados de ac ordo c om as caract erísticas do pr ojeto e a indicação de uso .
+Art. 21. Os dispositiv os médic os e IVD devem ser projetados,  fabricados e embalados de maneira a minimizar  o risco
+causado por contaminan tes e resíduos para os usuários e pacien tes, levando em consideração sua ﬁnalidade
+pretendida, assim c omo para as pessoas en volvidas no transport e, no armaz enamen to e no uso dos dispositiv os.
+Parágra fo únic o. Deve-se dar atenção especial  aos tecidos de usuários e pacien tes expost os aos contaminan tes e
+resíduos citados no caput, e à duração e fr equência da e xposição .
+Art. 22. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a reduzir  adequadamen te os
+riscos causados pela liberaçã o de substâncias, incluindo lixiviação e/ou evaporação , produt os da degradação ,
+resíduos de pr ocessamen to, entre outr os.
+Parágra fo únic o. Deve-se dar atenção especial  à liberação ou lixiviação de substâncias carcinogênicas, mutagênicas
+ou tóxicas para a r eprodução .
+Art. 23. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a reduzir  adequadamen te os
+riscos decorrentes da entrada não intencional  de substâncias no dispositiv o, levando em consideração o dispositiv o e
+a na tureza do ambien te previsto de uso .
+Art. 24. Os dispositiv os médic os e IVD e seus processos de fabricação devem ser concebidos de maneira a eliminar  ou
+reduzir  adequadamen te o risco de infecção dos usuários e de todas as outras pessoas que possam entrar em contato
+com o dispositiv o, devendo o pr ojeto:
+I - permitir  o manuseio fácil  e segur o;
+II - reduzir  adequadamen te qualquer  liberação micr obiana do dispositiv o médic o ou IVD e/ou exposição micr obiana
+duran te a utilização;
+III - e vitar  a contaminação micr obiana do dispositiv o médic o e IVD ou de seu c onteúdo; e
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 6/14IV - reduzir  adequadamen te os risc os de e xposição não in tencional.
+Subseção IV
+Esterilização e C ontaminação Micr obiana
+Art. 25. Quando necessário , os dispositiv os médic os e IVD devem ser projetados para facilitar  que o usuário proceda
+de maneira segura c om a limpe za, desin fecção, esterilização e r eest erilização , quando aplicá vel.
+Art. 26. Os dispositiv os médic os e IVD que possuem um estado micr obiano especíﬁc o devem ter suas especiﬁcaç ões
+micr obiológicas estabelecidas  em projeto, as quais devem ser man tidas ao longo do praz o de validade do produt o e
+sob as c ondiç ões de uso e ac ondicionamen to previstas pelo fabrican te.
+Art. 27. Os dispositiv os médic os e IVD fornecidos estéreis devem ser projetados, fabricados e embalados de acordo
+com procedimen tos adequados, a ﬁm de assegurar  que estejam estéreis quando colocados no mercado e que,
+exceto se a embalagem destinada a man ter a condição estéril for daniﬁcada, man tenham-se estéreis nas condiç ões
+de transport e e armaz enamen to especiﬁcadas pelo fabrican te até que a embalagem seja aberta no local  de uso .
+Parágra fo únic o. Deve-se garan tir que o usuário ﬁnal  não t enha dúvidas sobr e a in tegridade da embalagem.
+Art. 28. Os dispositiv os médic os e IVD especiﬁcados como estéreis devem ser processados, fabricados, embalados e
+esterilizados por  métodos adequados e validados.
+Parágra fo únic o. O período máximo de armaz enamen to dos dispositiv os médic os e IVD citados no caput deve ser
+determinado por  métodos validados.
+Art. 29. Os dispositiv os médic os e IVD destinados a serem esterilizados, pelo fabrican te ou pelo usuário , devem ser
+fabricados e embalados em c ondiç ões ambien tais e instalaç ões adequadas e c ontroladas.
+Art. 30. Os dispositiv os médic os e IVD fornecidos em condição não estéril e destinados a serem esterilizados antes do
+uso de vem seguir  os seguin tes requisit os:
+I - o sistema de embalagem deve minimizar  o risco de contaminação micr obiana e deve ser adequado , levando em
+consideração o mé todo de est erilização indicado pelo fabrican te; e
+II - o mé todo de est erilização indicado pelo fabrican te de ve ser  validado .
+Art. 31. Os dispositiv os médic os e IVD colocados no mercado tanto em condição estéril quan to não estéril devem
+possuir  rótulo que dif erencie claramen te as versões.
+Subseção V
+Consider ações sobr e o Ambien te e as C ondiç ões de U so
+Art. 32. Se o dispositiv o médic o ou IVD se destinar  ao uso combinado a outr os dispositiv os médic os ou IVD e/ou
+equipamen to, todo o conjun to ou sistema, incluindo as conexões, devem ser segur os e não prejudicar  o desempenho
+especiﬁcado do(s) dispositiv o(s).
+§1º Qualquer  restrição conhecida aplicá vel a essas combinaç ões deve ser indicada no rótulo e/ou nas instruç ões de
+uso.
+§2º Quaisquer  conexões manuseadas pelo usuário , como as destinadas a transf erências de líquidos ou gases e
+acoplamen tos elétricos ou mecânic os, devem ser projetadas e fabricadas de maneira a eliminar  ou reduzir
+adequadamen te todos os risc os possív eis, incluindo err os de c onexão ou perigos para a segurança.
+Art. 33. Os dispositiv os médic os e IVD devem ser projetados e fabricados levando em consideração o ambien te e as
+condiç ões de uso pr evistos e de maneira a eliminar  ou r eduzir  adequadamen te:
+I - os riscos de lesão aos usuár ios ou a outras pessoas relacionados às suas caract erísticas físicas, ergonômicas ou de
+usabilidade;
+II - os riscos de erro de usuário  decorrentes do projeto da interfac e de usuário , das caract erísticas ergonômicas ou de
+usabilidade, e do ambien te previsto de uso do dispositiv o médic o ou IVD;
+III - os riscos associados a inﬂuências externas ou condiç ões ambien tais razoavelmen te previsív eis, como campos
+magné ticos, efeitos elétricos e eletromagné ticos externos, descar ga eletrostá tica, radiação associada a
+procedimen tos diagnóstic os ou terapêutic os, pressão , umidade, tempera tura e/ou variaç ões de pressão e
+aceleração;
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 7/14IV - os riscos associados ao uso do dispositiv o médic o ou IVD quando esses entram em contato com materiais,
+líquidos e substâncias, incluindo gases, aos quais são e xpost os nas c ondiç ões pr etendidas de uso;
+V - os riscos associados à possív el interação nega tiva entre o software e o ambien te de tecnologia da informação (TI)
+no qual  funciona e in terage;
+VI - os riscos ao meio ambien te deriv ados da liberação aciden tal de substâncias do dispositiv o médic o ou IVD duran te
+o uso , levando em c onsideração o dispositiv o e a na tureza do ambien te previsto de uso;
+VII - o risco de iden tiﬁcação errada de amostras ou dados e o risco de resultados errados decorrentes de confusão da
+codiﬁcação de cores e/ou numérica de recipien tes para amostras, das partes remo víveis e/ou dos acessórios usados
+para r ealizar  a análise, o t este ou o ensaio pr evisto e outras situaç ões; e
+VIII - os riscos de interferência com outr os dispositiv os médic os ou IVD normalmen te usados no diagnóstic o,
+monit oramen to ou tra tamen to.
+Art. 34. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a eliminar  ou reduzir
+adequadamen te os risc os de inc êndio ou e xplosão duran te o uso normal  e em c ondição de falha única.
+Parágra fo únic o. Deve-se dar atenção especial  aos dispositiv os médic os e IVD cujo uso pretendido inclua a exposição
+ou a associação a substâncias in ﬂamá veis ou e xplosiv as que possam causar  combustão .
+Art. 35. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira que o ajust e, a calibração e a
+manut enção possam ser  feitas c om segurança e e ﬁcácia.
+§1º Especiﬁcamen te quando a manut enção não é possív el, os riscos de envelhecimen to dos materiais, entre outr os,
+devem ser  reduzidos adequadamen te.
+§2º Especiﬁcamen te quando o ajust e e a calibração não são possív eis, os riscos de perda da exatidão de qualquer
+mecanismo de medição ou c ontrole de vem ser  reduzidos adequadamen te.
+Art. 36. Os dispositiv os médic os e IVD destinados ao funcionamen to em conjun to com outr os dispositiv os ou produt os
+devem ser projetados e fabricados de maneira que a interoperabilidade e a compa tibilidade sejam conﬁáveis e
+seguras.
+Art. 37. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a reduzir  adequadamen te o risco
+de acesso não autorizado que os impediria de funcionar  conforme previsto ou que causaria um problema de
+segurança.
+Art. 38. Qualquer  escala de medição , monit oramen to ou leitura dos dispositiv os médic os e IVD deve ser projetada e
+fabricada de acordo com princípios ergonômic os e de usabilidade, levando em consideração o uso pretendido , os
+usuários e as c ondiç ões ambien tais de uso pr evisto.
+Art. 39. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a facilitar  seu descart e ou
+reciclagem segur os, bem como o descart e ou a reciclagem segur os de resíduos gerados pelo usuário , pacien te ou
+outra pessoa.
+Parágra fo únic o. As instruç ões de uso devem iden tiﬁcar  os procedimen tos e medidas de descart e ou reciclagem com
+segurança, quando aplicá vel.
+Subseção VI
+Proteção C ontra Riscos Elé tricos, M ecânic os e Térmic os
+Art. 40. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a proteger  os usuários, contra
+riscos mecânic os, tais c omo aqueles r elacionados à r esist ência ao mo vimen to, à instabilidade e às part es mó veis.
+Art. 41. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a reduzir  adequadamen te os
+seguin tes risc os:
+I - riscos decorrentes das vibraç ões por eles produzidas, levando em consideração o progresso tecnológic o e os
+recursos disponív eis para limitar as vibraç ões, principalme nte na fonte, exceto se as vibraç ões ﬁzerem parte do
+desempenho especiﬁcado;
+II - riscos decorrentes do ruído emitido , levando em consideração o progresso tecnológic o e os recursos disponív eis
+para r edução de ruídos, principalmen te na f onte, exceto se o ruído ﬁz er part e do desempenho especiﬁcado; e
+III - risco relacionado com a falha de qualquer  parte do dispositiv o destinada a ser conectada ou reconectada antes
+ou duran te o uso .
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 8/14Art. 42. As partes acessív eis de dispositiv os médic os e IVD, exceto as partes ou áreas destinadas a fornec er calor  ou
+alcançar  determinadas tempera turas, e entorno não devem alcançar  tempera turas potencialmen te perigosas, em
+condiç ões normais de uso .
+Subseção VII
+Dispositiv os M édic os Ativos, IVD e D ispositiv os M édic os C onectados a Eles
+Art. 43. Com relação aos dispos itivos médic os ativos e IVD, no caso de uma condição de falha única, devem-se adotar
+medidas adequadas para eliminar  ou r eduzir  adequadamen te os risc os dec orrentes.
+Art. 44. Os dispositiv os médic os e IVD em que a segurança  do pacien te dependa de uma fonte de ener gia interna
+devem dispor  de um meio para determinar  o estado dessa fonte e de uma advertência ou indicação adequada para o
+caso de a capacidade da f onte de ener gia se t ornar  crítica.
+Art. 45. Os dispositiv os médic os e IVD em que a segurança do pacien te dependa de uma fonte de ener gia externa
+devem dispor  de um sist ema de alarme que indique uma e ventual falha de ener gia.
+Art. 46. Os dispositiv os médic os e IVD destinados a monit orar um ou mais parâme tros clínic os de um pacien te devem
+estar  equipados com sistemas de alarme adequados para alertar  o usuário de situaç ões que poderiam provocar  a
+mort e ou a de terioração gra ve do estado de saúde do pacien te.
+Art. 47. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a reduzir  adequadamen te os
+seguin tes risc os:
+I - riscos de interferência eletromagné tica que possam prejudicar  o funcionamen to de qualquer  dispositiv o ou
+equipamen to instalado no ambien te previsto; e
+II - risco de descar gas elétricas aciden tais no usuário ou em qualquer  outra pessoa, tanto duran te o uso normal
+quan to em uma condição de falha única, desde que os dispositiv os sejam instalados e man tidos conforme a
+indicação do fabrican te.
+Art. 48. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira a propor cionar  um nível de
+segurança satisfa tório contra eventuais interferências eletromagné ticas e que permita seu funcionamen to conforme
+previsto.
+Subseção VIII
+Dispositiv os M édic os e IVD que Inc orpor am um So ftware ou que C onstituem por  Si M esmos um So ftware como
+Dispositiv o Médic o
+Art. 49. Os dispositiv os médic os e IVD que incorpor em sistemas eletrônic os programá veis, incluindo software, ou que
+constituam por si mesmos um software como dispositiv o médic o, devem ser projetados para garan tir exatidão ,
+conﬁabilidade, pr ecisão , segurança e desempenho de ac ordo c om o uso pr etendido .
+Parágra fo únic o. Caso se veriﬁque uma condição de falha única, devem-se adotar medidas adequadas para eliminar
+ou reduzir  adequadamen te os risc os dec orrentes ou o c ompr ome timen to do desempenho .
+Art. 50. No caso de dispositiv os médic os e IVD que incorpor em software ou que constituam por si mesmos um
+software como dispositiv o méd ico, o software deve ser desen volvido , fabricado e man tido de acordo com o estado da
+arte, levando em consideração os princípios de ciclo de vida do desen volvimen to, gerenciamen to de riscos, incluindo
+a segurança das in formaç ões, veriﬁcação e validação .
+Art. 51. O software que se destine a ser utilizado em conjun to com plataformas móveis, deve ser concebido e
+desen volvido levando em consideração a própria plataforma, incluindo o tamanho , contrast e da tela, conectividade e
+memória, e os fatores externos relacionados à sua utilização , incluindo o ambien te variável no que diz respeit o ao
+nível de luz ou de ruído .
+Art. 52. Os fabrican tes devem indicar  os requisit os mínimos de hardware, as caract erísticas das redes de tecnologia da
+informação (TI) e as medidas de segurança de TI, incluindo proteção contra o acesso não autorizado , necessários para
+executar  o so ftware conforme pr evisto.
+Art. 53. O dispositiv o médic o e IVD devem ser projetados, fabricados e man tidos de maneira a propor cionar  um nível
+adequado de cibersegurança c ontra tentativas de ac esso não aut orizado .
+Subseção IX
+Dispositiv os M édic os e IVD c om F unção de D iagnós tico ou M edição
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_menu… 9/14Art. 54. Os dispositiv os médic os e IVD que tenham uma função de diagnóstic o ou medição , incluindo monit oramen to,
+devem ser projetados e fabricados de maneira a propor cionar , entre outras caract erísticas de desempenho , exatidão ,
+precisão e estabilidade suﬁcien tes para a ﬁnalidade pretendida, com base em métodos cien tíﬁcos e técnic os
+adequados.
+§1º O fabrican te de ve indicar  os limit es da e xatidão quando aplicá vel.
+§2º Os valores expressos numericamen te devem estar  em unidades de medida comumen te aceitas e padr onizadas
+sempr e que possív el e os usuários do dispositiv o médic o ou IVD de vem c ompr eendê-las.
+§3º Os aspect os de segurança, familiaridade do usuário e prática clínica consagrada podem justiﬁcar  o uso de outras
+unidades de medida reconhecidas, embora geralmen te se apoie a convergência mundial  para o uso de unidades de
+medidas padr onizadas in ternacionalmen te.
+§4º A função dos c ontroles e indicador es de ve ser  claramen te especiﬁcada no dispositiv o médic o e IVD .
+§5º As instruç ões de operação ou a indicação de parâme tros de operação ou ajust e de um dispositiv o médic o ou IVD
+apresen tadas por meio de um sistema visual  devem ser compreensív eis para o usuário e, conforme o caso , para o
+pacien te.
+Subseção X
+Rótulo e Ins truç ões de U so
+Art. 55. Os dispositiv os médic os e IVD devem ser acompanhados das informaç ões necessárias para iden tiﬁcar  de
+forma especíﬁca o dispositiv o e seu fabrican te.
+§1º Cada dispositiv o médic o e IVD deve estar  acompanhado também de informaç ões de segurança e desempenho
+pertinen tes para o usuário , ou qualquer  outra pessoa, ou direcionar  o usuário para essas informaç ões, conforme
+adequado .
+§2º Essas informaç ões podem ﬁgurar  no corpo do dispositiv o médic o ou IVD, no rótulo ou nas instruç ões de uso, ou
+estar  prontamen te acessív eis por meios eletrônic os, quando  permitido , e devem ser facilmen te compr eendidas pelo
+usuário pr etendido .
+§3º Os requisit os para o rótulo e instruç ões de uso de dispositiv os médic os e IVD determinados em regulamen tos
+especíﬁc os de vem ser  observ ados.
+Subseção XI
+Proteção C ontra Radiação
+Art. 56. Os dispositiv os médic os e IVD devem ser projetados, fabricados e embalados de maneira que a exposição de
+usuários, outras pessoas ou, quando for o caso , pacien tes, à radiação seja reduzida adequadamen te de maneira
+compa tível com a ﬁnalidade pretendida, sem, no entanto, restringir  a aplicação dos níveis especiﬁcados adequados
+para ﬁnalidades diagnósticas e t erapêuticas.
+Art. 57. As instruç ões de operação de dispositiv os médic os e IVD que emit em radiação perigosa ou potencialmen te
+perigosa devem conter informaç ões detalhadas sobr e a natureza da radiação emitida, os meios de proteção de
+usuários, outras pessoas ou, conforme o caso , pacien tes, e as formas de evitar  o uso inde vido e de reduzir
+adequadamen te os risc os iner entes ao transport e, ao armaz enamen to e à instalação .
+Art. 58. Quando os dispositiv os médic os e IVD destinam-se a emitir  radiação perigosa, ou potencialmen te perigosa,
+devem ser  equipados, quando possív el, com indicador es visuais e/ ou adv ertências sonoras dessas emissões.
+Art. 59. Os dispositiv os médic os e IVD devem ser projetados e fabricados de maneira que se reduza adequadamen te
+a exposição de usuários, outras pessoas, ou quando for o caso, pacien tes, à emissão de radiação não intencional,
+desviada ou dispersa.
+Parágra fo únic o. Quando possív el e adequado , devem ser selecionados métodos que reduzam a exposição à radiação
+de usuários, outras pessoas ou, quando f or o caso , pacien tes, que possam ser  afetados.
+Art. 60. No caso de dispositiv os médic os e IVD que emitam  radiação perigosa ou potencialmen te perigosa e que
+exijam instalação , as informaç ões relativas aos ensaios de aceitação e desempenho , os critérios de aceitação e o
+procedimen to de manut enção de vem ser  especiﬁcados nas instruç ões de operação .
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_men… 10/14Art. 61. Quando os dispositiv os médic os e IVD destinam-se a emitir  radiação perigosa ou potencialmen te perigosa,
+que pode atingir  o usuário , paciente ou outra pessoa, devem ser projetados e fabricados de maneira a garan tir que a
+quan tidade, a geome tria, a distribuição (ou qualidade ) da ener gia e outras caract erísticas essenciais da radiação
+emitida possam ser  adequadamen te controladas e ajustadas e, c onforme o caso , monit oradas duran te o uso .
+Parágra fo únic o. Esses dispositiv os médic os e IVD devem ser projetados e fabricados de modo a assegurar  a
+reprodutibilidade de parâme tros variáveis pertinen tes com uma t olerância ac eitável.
+Subseção XII
+Proteção C ontra os R iscos Associados a D ispositiv os M édic os e IVD Des tinados pelo F abrican te ao U so por  Leigos
+Art. 62. Os dispositiv os médic os e IVD destinados ao uso por leigos devem ser projetados e fabricados de maneira
+que tenham um desempenho adequado para o uso ou a ﬁnalidade pretendida, levando em consideração as
+habilidades e os meios à disposição dos usuários leigos e a inﬂuência resultan te das variaç ões da técnica do usuário
+leigo ou do ambien te, que podem ser  razoavelmen te previsív eis.
+Parágra fo únic o. As informaç ões e instruç ões fornecidas pelo fabrican te devem ser de fácil  compr eensão e aplicação
+por leigos ao usar em o dispositiv o médic o ou IVD e in terpr etarem os r esultados.
+Art. 63. Os dispositiv os médic os e IVD destinados ao uso por  leigos de vem ser  projetados e fabricados de maneira a:
+I - assegurar  que o dispositiv o médic o e IVD possa ser usad o com segurança e exatidão pelo usuário , conforme as
+instruç ões de uso; e
+II - reduzir  adequadamen te o risco de erro por parte do usuário no manuseio do dispositiv o médic o ou IVD e, se for o
+caso , na in terpr etação dos r esultados.
+Parágra fo únic o. Quando os riscos associados à interpr etação das instruç ões de uso não podem ser reduzidos a níveis
+aceitáveis, esses risc os podem ser  mitigados pelo tr einamen to.
+Art. 64. Os dispositiv os médic os e IVD destinados ao uso por leigos devem, quando adequado , incluir  meios pelos
+quais est es:
+I - possam veriﬁcar , no mom ento do uso, se o dispositiv o médic o ou IVD tem o desempenho pretendido pelo
+fabrican te; e
+II - sejam a visados se o dispositiv o médic o ou IVD não funcionar  como pr evisto ou não f ornec er um r esultado válido .
+Subseção XIII
+Dispositiv os M édic os e IVD que Inc orpor am M aterial  de O rigem Biológica
+Art. 65. Com relação aos dispositiv os médic os e IVD que contenham tecidos, células ou substâncias de origem animal,
+vegetal ou bact eriana ou seus deriv ados, não viáveis ou tornados não viáveis, devem-se aplicar  as seguin tes
+disposiç ões:
+I - conforme o caso , levando em consideração a espécie de animal, os tecidos e células de origem animal, ou seus
+deriv ados, devem provir de animais que tenham sido subme tidos a controles veterinários adap tados ao uso
+pretendido dos t ecidos; e
+II - a obtenção , o processamen to, a preserv ação , a análise e o manuseio de tecidos, células e substâncias de origem
+animal, ou de seus deriv ados, devem ser realizados de modo a garan tir a segurança dos pacien tes, dos usuários e,
+conforme o caso , de outras pessoas.
+Parágra fo únic o. A segurança em relação a vírus e outr os agen tes transmissív eis deve ser abor dada pela
+implemen tação de métodos atualizados e validados para  a eliminação ou inativação duran te o processo de
+fabricação , a não ser quando o uso desses métodos possa causar  deterioração inac eitável que prejudique o
+dispositiv o médic o ou IVD .
+Art. 66. Com relação aos dispositiv os médic os e IVD fabricados com uso de substâncias biológicas diferentes das
+citadas no artigo 65, o processamen to, a conserv ação , a análise e o manuseio dessas substâncias devem ser
+realizados de maneira a garan tir a segurança dos pacien tes, dos usuários e, conforme o caso , de outras pessoas,
+inclusiv e na cadeia de eliminação de r esíduos.
+RET., 29/ 09/ 2024 - Seção 1
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_men… 11/14
+Parágra fo únic o. A segurança em relação a vírus e outr os agen tes transmissív eis deve ser abor dada por métodos
+adequados de coleta e pela implemen tação de métodos validados de eliminação ou inativação duran te o processo
+de fabricação .
+Seção III
+Princípios E ssenciais Aplicá veis aos D ispositiv os M édic os, Ex ceto aos IVD
+Art. 67. Os princípios essenciais de projeto e fabricação enumerados nesta Seção são complemen tares aos princípios
+essenciais enumerados na Seção II.
+Subseção I
+Propriedades Químicas, F ísicas e Biológicas
+Art. 68. Com relação às propriedades químicas, físicas e biológicas de um dispositiv o médic o, deve-se dar atenção
+especial  à compa tibilidade entre os materiais e substâncias usados e os tecidos biológic os, células e líquidos
+corporais, levando em consideração a ﬁnalidade pretendida do dispositiv o e, quando pertinen te, sua absor ção,
+distribuição , me tabolismo e e xcreção .
+Art. 69. Os dispositiv os médic os devem ser projetados e fabricados de maneira que possam ser usados de forma
+segura c om os ma teriais, substâncias e gases c om os quais en tram em c ontato duran te o uso pr etendido .
+Art. 70. Os dispositiv os médic os que se destinam a administrar  medicamen tos, devem ser projetados e fabricados de
+maneira a serem compa tíveis com os medicamen tos em questão , de acordo com as disposiç ões e restriç ões que
+regulam esses medicamen tos e de modo que o desempenho tanto dos medicamen tos quan to dos dispositiv os seja
+man tido c onforme as r espectiv as indicaç ões e o uso pr etendido .
+Art. 71. Os dispositiv os médic os devem ser projetados e fabricados de maneira a reduzir  adequadamen te os riscos
+associados ao tamanho e às propriedades de partículas que se liberam ou que podem ser liberadas no corpo do
+pacien te ou do usuário , a não ser  que en trem em c ontato unicamen te com a pele in tacta.
+Parágra fo únic o. Deve-se dar  atenção especial  aos nanoma teriais.
+Subseção II
+Proteção C ontra Radiação
+Art. 72. Os dispositiv os médic os que emit em radiação ionizan te destinada a exames por imagem devem ser
+projetados e fabricados de maneira a alcançar  uma qualidade de imagem e/ou resultado adequado à ﬁnalidade
+médica pr etendida, embora c om a menor  exposição possív el do pacien te, do usuário e de outras pessoas à radiação .
+Art. 73. Os dispositiv os médic os que emit em radiação ionizan te devem ser projetados para permitir  a estima tiva
+acurada ( ou monit oramen to), a visualização , a no tiﬁcação e o r egistr o da dose de um tra tamen to.
+Subseção III
+Requisit os E specíﬁc os par a Dispositiv os M édic os Implan táveis
+Art. 74. Os dispositiv os médic os implan táveis devem ser projetados e fabricados de maneira a eliminar  ou reduzir
+adequadamen te os risc os associados ao tra tamen to médic o.
+Art. 75. Os dispositiv os médic os implan táveis programá veis ativos devem ser projetados e fabricados de maneira a
+permitir  a iden tiﬁcação inequív oca do dispositiv o sem a nec essidade de uma in tervenção cirúr gica.
+Subseção IV
+Proteção C ontra os R iscos que os D ispositiv os M édic os que Adminis tram E nergia ou S ubstâncias P odem Of erecer
+ao P acien te ou ao U suário
+Art. 76. Os dispositiv os médic os destinados a administrar  ener gia ou substâncias ao pacien te devem ser projetados e
+fabricados de maneira que seja possív el ajustar  e man ter a quan tidade administrada com exatidão suﬁcien te para
+garan tir a segurança do pacien te, do usuário e de outras pessoas.
+Art. 77. Os dispositiv os médic os devem ser equipados com meios para prevenir e/ou indicar  qualquer  quan tidade
+inadequada de ener gia ou de substâncias administradas, que possa r epresen tar um perigo .
+Parágra fo únic o. Os dispositiv os devem incorporar  meios adequados para reduzir  adequadamen te o risco de
+liberação aciden tal de nív eis perigosos de ener gia ou substâncias.
+Subseção V
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_men… 12/14Dispositiv os M édic os que Inc orpor am uma S ubstância C onsider ada M edicamen to ou F ármac o
+Art. 78. Quando um dispositiv o médic o incorpora como parte integran te uma substância que, se usada
+separadamen te, pode ser considerada um medicamen to ou fármac o, e que pode atuar no organismo como auxiliar
+do dispositiv o médic o, devem-se veriﬁcar  a segurança e o desempenho do dispositiv o médic o como um todo, assim
+como a iden tidade, a segurança, a qualidade e a e ﬁcácia da substância pr esen te no pr odut o combinado .
+Seção IV
+Princípios E ssenciais Aplicá veis a IVD
+Art. 79. Os princípios essenciais de projeto e fabricação enumerados nesta Seção são complemen tares aos princípios
+essenciais de segurança e desempenho enumerados na Seção II.
+Subseção I
+Propriedades Químicas, F ísicas e Biológicas
+Art. 80. Com relação às propriedades químicas, físicas e biológicas de IVD, deve-se considerar  a possibilidade de
+compr ome timen to do desempenho analític o em razão da incompa tibilidade física e/ou química entre os materiais
+usados e as amostras, o analit o ou o marcador  a ser detectado e medido , levando em consideração a ﬁnalidade
+pretendida do dispositiv o.
+Subseção II
+Características de Desempenho
+Art. 81. Os IVD devem alcançar  o desempenho analític o e clínic o declarado pelo fabrican te que é aplicá vel ao uso ou
+ﬁnalidade pretendida, levando em consideração a população de pacien tes alvo, os usuários e o ambien te de uso
+previstos.
+§1º As caract erísticas de desempenho de vem ser  estabelecidas por  métodos adequados, validados e a tualizados.
+§2º O desempenho analític o inclui, en tre outr os:
+I - rastr eabilidade de calibrador es e c ontroles;
+II - acurácia da medição ( exatidão e pr ecisão );
+III - sensibilidade analítica/limit e de de tecção;
+IV - especiﬁcidade analítica;
+V - intervalo/ faixa de medição; e
+VI - estabilidade da amostra.
+§3º O desempenho clínic o, deve ser dado pela sensibilidade clínica ou diagnóstica, especiﬁcidade clínica ou
+diagnóstica, valor preditiv o positivo, valor preditiv o nega tivo, razões de verossimilhança e valores esperados em
+populaç ões normais e a fetadas.
+§4º Procedimen tos de controle validados devem assegurar  ao usuário que o IVD tem o desempenho pretendido e,
+portan to, os r esultados são adequados para o uso pr etendido .
+Art. 82. Quando o desempenho de um IVD depende do uso de calibrador es ou de materiais de controle, a
+rastr eabilidade de valores atribuídos a esses calibrador es ou materiais de controle deve ser garan tida por meio de
+procedimen tos de medição de referência disponív eis ou por materiais de referência disponív eis de ordem superior
+(padrão primário ).
+Art. 83. Sempr e que possív el, os valores expressos numericamen te devem estar  em unidades comumen te aceitas,
+padr onizadas, e c ompr eendidas pelos usuários do IVD .
+Art. 84. As caract erísticas de desempenho do IVD devem ser avaliadas de acordo com a ﬁnalidade pretendida, que
+deve incluir:
+I - usuário pr evisto: leigo ou pr oﬁssional;
+II - ambien te de uso previsto: domicílio do pacien te, unidades de emer gência, ambulâncias, centros de atenção à
+saúde, labora tório; e
+III - populaç ões alvo: pediá trica, adulta, gestan tes, pessoas com sinais e sintomas de uma doença especíﬁca,
+pacien tes em pr ocesso de diagnóstic o dif erencial, doador es de sangue, en tre outr os.
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_men… 13/14§1º As populaç ões avaliadas devem represen tar, conforme o caso , grupos diversos do ponto de vista étnico, de
+gêner o e gené tico, de modo que sejam r epresen tativos das populaç ões às quais se destina o dispositiv o.
+§2º Com relação às doenças infecciosas, recomenda-se que as populaç ões selecionadas tenham taxas de
+prevalência semelhan tes.
+CAPÍTUL O III
+DISPOSIÇ ÕES FINAIS E TRANSIT ÓRIA S
+Art. 85. O descumprimen to das disposiç ões contidas nesta Resolução constitui infração sanitária, nos termos da Lei nº
+6.437 , de 20 de agost o de 1977 , sem pr ejuíz o das r esponsabilidades civil, administra tiva e penal  cabív eis.
+Art. 86. Fica revogada a Resolução da Diretoria Colegia da - RDC nº 546, de 30 de agost o de 2021 , publicada no Diário
+Oﬁcial  da U nião nº 165, de 31 de agost o de 2021, Seção 1, pág. 131.
+Art. 87. Os protocolos de petições de regularização de dispositiv os médic os e dispositiv os médic os para diagnóstic o in
+vitro (IVD ) protocolizados antes do período de vigência desta Resolução serão aceitos com os requisit os essenciais de
+segurança e e ﬁcácia de ﬁnidos na Resolução da Dir etoria Colegiada - RDC nº 546, de 30 de agost o de 2021 .
+Art. 88. Esta R esolução en tra em vigor  em 180 ( cento e oit enta) dias após sua publicação .
+ANT ONIO B ARRA  TORRES
+Diretor-Presiden te
+PUB D .O.U., 08/ 03/ 2024 - Seção 1
+Este texto não substitui a Publicação Oﬁcial.
+28/05/2025, 08:40 Resolução da Diretoria Colegiada - RDC nº 848, de 06/03/2024
+https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00000848&seqAto=000&valorAno=2024&orgao=RDC/DC/ANVISA/MS&cod_modulo=310&cod_men… 14/14

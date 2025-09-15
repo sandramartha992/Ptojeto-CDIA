@@ -1,0 +1,1149 @@
+ 
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+1/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+1. INTRODUÇÃO  
+Este procedimento disponibiliza ferramentas de categorização de Não Conformidades 
+(NC, deficiências) de forma harmonizada com os guias internacionais para promover a 
+convergência regulatória internacional.  
+A convergência regulatória garante que todas as ações resultantes de inspeção sejam 
+equivalentes entre todos os entes do SNVS e, ainda, em contexto internacional. O 
+procedimento define padrões para categorização de Não Conformidades ( NC) Críticas, 
+Maiores ou Outras ao considerar nuances de risco relacionadas com as características 
+da deficiência, características do produto e pontuações adicionais atenuantes e 
+agravantes.  
+Por fim, o presente procedimento traz definições para a classificação do 
+estabeleciment o/linha(s) de produção e sugestões para encaminhamentos frente as 
+deficiências avaliadas durante as inspeções sanitárias e indicações sobre o 
+licenciamento e a certificação de boas práticas de fabricação.  
+ 
+2. OBJETIVO  
+Os objetivos específicos deste procedi mento incluem:  
+• Padronizar a descrição das Não Conformidades nos relatórios de inspeção de Boas 
+Práticas de Fabricação de Medicamentos e Insumos Farmacêuticos;  
+• Sistematizar a categorização de Não Conformidades;  
+• Facilitar a comunicação e o compartilhamento d e informações entre os entes do 
+SNVS, agências reguladoras e agentes regulados em relação às Não Conformidades;  
+• Harmonizar a resposta e a gestão das áreas responsáveis pelas inspeções em 
+relação às Não Conformidades;  
+• Orientar os reguladores sobre as ações a serem adotadas em respostas às 
+constatações de Não Conformidades Críticas e Maiores;  
+• Garantir a transparência na maneira como as Não Conformidades  são categorizadas 
+e tratadas;   
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+2/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+• Facilitar a análise de tendências de Não Conformidades em inspeções nacionais  e 
+internacionais informadas em relatórios de inspeção utilizando um sistema comum de 
+categorização entre diferentes áreas responsáveis pelas inspeções e;  
+• Estabelecer uma sistemática de classificação dos estabelecimentos/linha(s) de 
+produção.  
+ 
+3. ABRANGÊNCIA  
+Este procedimento é aplicável a todos os entes do SNVS e da SUVISA/GVS/CFMPS, 
+que realizam inspeções para verificar a conformidade com as Boas Práticas de 
+Fabricação de Medicamentos e Insumos Farmacêuticos.  
+O procedimento abrange também fabrica ntes de produtos biológicos, homeopáticos, 
+radiofármacos e produtos derivados de cannabis, excluindo -se gases medicinais.  
+Este procedimento não se aplica a inspeções para avaliação de Autorização de 
+Funcionamento  (AFE)  e Autorização Especial  (AE), desinter dição e inspeções 
+investigativas.  
+Este procedimento deve ser utilizado para inspeções de rotina e aquelas relacionadas 
+com a liberação para produção em escala comercial de novas formas farmacêuticas, 
+novos insumos farmacêuticos ou novas linhas de produção/ estabelecimentos.  
+ 
+4. REFERÊNCIAS  
+• PIC/S PI 040 -1, Guidance on Classification of GMP Deficiencies, January 2019.  
+• Resolução RDC nº 497, de 20 de maio de 2021. Dispõe sobre os procedimentos 
+administrativos para concessão de Certificação de Boas Práticas de Fabricação e de 
+Certificação de Boas Práticas de Distribuição e/ou Armazenagem.  
+• Resolução RDC nº 654, de 24 de março de 2022. Dispõe sobre as Boas Práticas de 
+Fabricação de Insumos Farmacêuticos Ativos.  
+• Resolução – RDC nº 658, de 30 de março de  2022. Dispõe sobre as Diretrizes 
+Gerais de Boas Práticas de Fabricação de Medicamentos.   
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+3/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+• Procedimento Operacional Padrão – Categorização de não conformidades, 
+classificação de estabelecimentos quanto ao cumprimento das boas práticas e 
+determinação do risco  regulatório – POP -O-SNVS – 014.  
+ 
+5. DEFINIÇÕES  
+Para melhor entendimento deste procedimento aplicam -se as seguintes definições:  
+Estabelecimento/linha(s) de produção classificado como “Cumpre as Boas 
+Práticas de Fabricação”:  Estabelecimento/linha(s) de pro dução onde não foram 
+encontradas NC em relação às normas sanitárias.  
+Estabelecimento/linha(s) de produção classificado como “Cumpre as Boas 
+Práticas de Fabricação com Ação Corretiva”:  Estabelecimento/linha(s) de produção 
+onde foram encontradas NC em relaçã o às normas sanitárias. Contudo, tais NC foram 
+corrigidas de maneira adequada ou estão sendo gerenciadas por um plano de ação 
+aprovado pela autoridade sanitária, o qual abordou e controlou os riscos de forma 
+eficiente.  
+Estabelecimentos/ linha(s) de produçã o classificado como “Não cumpre as Boas 
+Práticas de Fabricação”:  Estabelecimento/linha(s) de produção onde foram 
+encontradas NC em relação às normas sanitárias e que tais NC não foram corrigidas 
+de maneira adequada ou o plano de ação apresentado não contro la os riscos de forma 
+eficiente. A depender do risco ocasiona a adoção de medidas preventivas por parte da 
+autoridade sanitária competente, e/ou indicação desfavorável ao licenciamento 
+sanitário e certificação de boas práticas de fabricação.  
+Medidas preven tivas ou cautelares:  Medida preventiva é uma providência 
+acautelatória amparada no art. 6º da Lei 9.782/1999, art. 6º e 7º da Lei 6.360/1976, art. 
+23 da Lei 6.437/1977 e art. 45 da Lei 9.784/1999. Permite a criação de uma situação 
+provisória de segurança d iante de um perigo iminente a fim de promover a proteção da 
+saúde da população. As medidas preventivas indicadas por esse procedimento não 
+possuem caráter definitivo, sancionatório nem alberga a inutilização de produtos.  
+Não Conformidade Crítica:  Uma NC é considerada “Crítica” quando resulta ou 
+apresenta um risco significativo de resultar em um produto prejudicial ao paciente. Uma  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+4/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+NC Crítica também ocorre quando o fabricante se envolve em fraude, má 
+representação1 ou falsificação de produtos. Além disso, uma NC Crítica pode ser 
+composta por várias NC inter -relacionadas, que individualmente não seriam 
+consideradas críticas, mas juntas representam uma NC Crítica. Geralmente, uma NC 
+Crítica está associada a uma medida  preventiva.  
+ 
+Nota 1: a) má representação (deturpação) pode ser intencional ou não intencional,  
+ b) a redação na diretriz PIC/S PI 040 -1 foi escolhida para deixar claro que deturpar os 
+fatos precisa ser intencional para que a deficiência seja considerada crítica.  
+ 
+Não Conformidade Maior:  Trata -se de uma NC que não fora classificada como crítica, 
+mas resultou, ou pode resultar, em um produto não conforme com seu registro 
+sanitário, autorização de ensaio clínico, especificações do produto, requisitos 
+farmacopeicos. Também se aplica quando não garante a implementação efetiva das 
+medidas de controle de BP F exigidas, indica um desvio significativo dos termos do 
+registro sanitário ou aponta uma falha na realização de procedimentos adequados para 
+a liberação de lotes. Além disso, pode consistir em várias NC Outras inter -relacionadas, 
+que juntas podem represen tar uma Não Conformidade Maior, devendo ser explicadas e 
+relatadas dessa forma.  
+Não Conformidade Outra:  Trata -se de uma NC que não se enquadra nas categorias 
+Crítica ou Maior, mas aponta uma inconsistência em relação às Boas Práticas de 
+Fabricação. Uma NC pode ser classificada como Outra quando não há informações 
+suficientes para categorizá -la como Crítica ou Maior.  
+Não Conformidade/Deficiência:  desvio relacionado com as diretrizes de BPF 
+estabelecidas na legislação sanitária, identificado em inspeção sanit ária e 
+documentado no relatório de inspeção. As NC são categorizadas como Críticas, 
+Maiores e Outras.  
+Produto prejudicial ao paciente:  refere -se a um produto que pode representar um 
+risco à saúde, resultando em consequências graves como morte, danos perman entes  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+5/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+ou temporários, hospitalização ou necessidade de assistência médica devido a 
+condições não previamente identificadas como efeitos adversos.  
+ 
+6. SÍMBOLOS E ABREVIATURAS  
+• Anvisa:  Agência Nacional de Vigilância Sanitária;  
+• BPF:  Boas Práticas de Fabricação ; 
+• CBPF : Certificado de Boas Práticas de Fabricação;  
+• CFMPS : Coordenação de Fiscalização, Monitoramento de Medicamentos e 
+Produtos para Saúde;  
+• CQ: Controle de Qualidade;  
+• Cumpre BPF : Estabelecimento/linha(s) de produção sem NC;  
+• Cumpre BPF com AC : Estabelecimento/linha(s) de produção com NC, mas com 
+plano de ações aprovado pela Autoridade Sanitária;  
+• Não Cumpre BPF : Estabelecimento/linha(s) de produção em situação de Risco Não 
+Controlado, ou seja, as NC identificadas não foram corrigidas de maneira a dequada ou 
+o plano de ação não foi aprovado pela Autoridade Sanitária;  
+• GQ: Garantia da Qualidade;  
+• GVS : Gerência de Vigilância Sanitária;  
+• NC: Não Conformidade;  
+• RDC : Resolução da Diretoria Colegiada;  
+• SNVS : Sistema Nacional de Vigilância Sanitária;  
+• Suvisa:  Superintendência de Vigilância em Saúde;  
+• VISA : Órgão de vigilância sanitária Estadual, Municipal ou do Distrito Federal.  
+ 
+7. RESPONSABILIDADES  
+A correta aplicação deste procedimento é de responsabilidade dos integrantes da 
+GVS/CFMPS, responsáveis por realiz ar atividades de inspeção sanitária para 
+verificação das Boas Práticas de Fabricação de Medicamentos e Insumos 
+Farmacêuticos.   
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+6/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+8. PRINCIPAIS PASSOS  
+8.1. Descrição Textual das Não Conformidades Identificadas  
+A descrição de uma NC deve ser composta por duas partes:  
+1 – Descrição do requisito regulamentar descumprido e,  
+2 – Descrição detalhada da(s) evidência(s) associada(s).  
+A descrição do requisito regulamentar não cumprido deve ser objetiva, sem modificar o 
+texto original da norma e transcrevendo -o na forma negativa com remoção de partes 
+não relevantes ao contexto da NC.  
+A descrição da(s) evidência(s) relacionada(s) precisa abordar os fatos que comprovem 
+a existência da NC. Estes fatos podem referenciar registros, procedimentos, protocolos, 
+relatórios,  entre outros documentos, bem como a descrição de fatos presenciados pela 
+equipe inspetora.  O Quadro 1 apresenta o passo a passo para redigir uma NC.  
+ 
+Quadro 1. Procedimento para descrição textual de Não Conformidades.  
+Descrição 
+incorreta  A empresa não possui áreas de armazenamento com capacidade 
+suficientes.  
+ 
+ 
+ 
+ 
+ 
+ 
+Descrição do 
+requisito 
+regulamentar 
+descumprido   
+ 
+ 
+ 
+ 
+Passo 1  
+– Identificação 
+do requisito 
+regulamentar 
+relacionado ao 
+descumprimento.   
+ 
+ 
+ 
+ 
+Busca -se o 
+requisito 
+descumprido da 
+norma 
+relacionada (RDC 
+658/2022).  Art. 85 As áreas de 
+armazenamento devem ter 
+capacidade suficiente para 
+permitir o estoque ordenado 
+das várias categorias de 
+materiais e produtos, tais 
+como matérias -primas, 
+materiais de embalagem, 
+produtos intermediários, a 
+granel e terminados, em sua 
+condição de quarentena, 
+liberados, rejeitados, 
+devolvidos ou recolhidos.   
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+7/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+Passo 2  
+– Negativa -se o 
+requisito 
+descumprido 
+para que o texto 
+da NC seja 
+criado.  Monta -se frase 
+na forma 
+negativa. 
+Preserva -se o 
+texto da norma e 
+retira -se as 
+partes não 
+relacionadas/não 
+identificadas. As 
+áreas de 
+armazenamento 
+não possuem 
+capacidade 
+suficiente para 
+possibilitar o 
+estoque 
+ordenado de 
+produtos 
+terminados, 
+descumprindo o  As áreas de armazenamento 
+não possuem capacidade 
+suficiente para possibili tar o 
+estoque ordenado de 
+produtos terminados, 
+descumprindo o art. 85 da 
+RDC 658/2022.  
+ 
+ 
+ 
+Descrição 
+das 
+evidências 
+associadas   
+ 
+ 
+Passo 3  
+– Criação da 
+evidência 
+relacionada à 
+NC Quando/ Como?  Durante a inspeção das 
+instalações do almoxarifado 
+foram observados...  
+Quem/Onde?  ..no interior da câmara fria 
+F1-CR05...  
+O que/ de que 
+forma?  ...pallets posicionados 
+diretamente sobre os 
+produtos Insulina Humana 
+Solução Injetável e Insulina  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+8/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+Humana Suspensão 
+Injetável.  
+ 
+ 
+ 
+ 
+ 
+Junção 
+(requisito + 
+evidência) 
+para 
+formação da 
+NC  
+ 
+ 
+ 
+ 
+ 
+Texto final   
+ 
+ 
+ 
+ 
+ 
+Requisito 
+descumprido 
+mais a evidência  As áreas de armazenamento 
+não possuem capacidade 
+suficiente para possibilitar o 
+estoque ordenado de 
+produtos terminados, 
+descumprindo o art. 85 da 
+RDC 658/2022, visto que 
+durante a inspeção das 
+instalações do almoxarifado 
+foram observados no interior 
+da câmar a fria F1 -CR05 
+pallets posicionados 
+diretamente sobre os 
+produtos Insulina Humana 
+Solução Injetável e Insulina 
+Humana Suspensão Injetável  
+ 
+8.2. Regras Gerais quanto à Emissão de Não Conformidades  
+As seguintes regras se aplicam à emissão de Não Conformidades:  
+REGRA 1  
+As NC identificadas devem ser redigidas de acordo com as instruções do Quadro 1.  
+REGRA 2  
+Caso sejam identificados múltiplos descumprimentos do mesmo artigo ou item do 
+instrumento legal/normativo aplicável, deve ser emitida uma única NC. As diversas 
+observações devem ser incluídas como várias evidências na descrição desta Não 
+Conformidade.  
+REGRA 3   
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+9/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+Conforme as definições deste procedimento, várias NC classificadas como Outras ou 
+Maiores podem ser reportadas como uma única NC de maior nível, Maior ou Crítica, 
+respectivamente. Quando esse conjunto de NC inferiores agrupadas demonstrarem 
+risco nos termos da NC superior. Neste caso, o inspetor deve especificar quais NC 
+estão sendo agrupadas para a criação da NC de nível superior e fo rnecer uma 
+justificativa lógica que respalde a alegação de falha do sistema.  
+Por exemplo: Em um sistema de geração e distribuição de água purificada, se outras 
+NC forem identificadas no projeto, validação e monitoramento, o inspetor pode 
+argumentar que ess as deficiências menores podem estar interligadas, aumentando a 
+probabilidade de falha do sistema. Assim, aquelas diversas “NC outras” podem ser 
+agrupadas e contabilizadas como uma “NC maior”.  
+REGRA 4  
+Se a NC foi identificada previamente pelo estabelecimento (p. ex, em auditoria interna, 
+em investigação de desvios), os inspetores podem mencionar o fato no relatório de 
+inspeção sem classificá -lo como uma NC. Isso é válido desde que haja um plano de 
+ação adequado, com a implementação das ações co rretivas necessárias em um prazo 
+apropriado e razoável.  
+REGRA 5  
+A equipe de inspeção poderá receber e avaliar planos de ação e melhorias durante a 
+inspeção, a seu critério, com fins a otimização do tempo do processo de inspeção.  
+ 
+8.3. Categorização de N ão Conformidades  
+A categorização de NC deve ser realizada de modo consistente e objetiva de acordo 
+com os princípios de gestão de risco. Para a categorização deve ser utilizada a 
+Ferramenta de Categorização de Não Conformidades, apresentada  no Anexo I , a qual 
+permite classificar a NC como Crítica, Maior ou Outra.  
+8.4. Exemplos de Categorização de Não Conformidades  
+A lista preliminar das deficiências do Quadro 2, serve como exemplo ilustrativo e não é 
+exaustivo  ou obrigatória. Nelas, são apresentados exemplos de NC classificadas como  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+10/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+Críticas e Maiores, antes da aplicação dos fatores atenuantes e agravantes (passos 1 5 
+a 19 do Anexo I). Esses exemplos têm como objetivo, dar um ponto de partida ao 
+inspetor no curso da categorização das NC, que em seguida devem utilizar os pontos 
+atenuantes e agravantes até a categorização final da deficiência.  
+ 
+Quadro 2. Lista Prelimin ar de Não Conformidades.  
+Não Conformidades 
+Críticas (sem 
+atenuantes ou 
+agravantes  1) Estabelecimento sem AFE ou Licença.  
+2) Evidência de grave infestação de pragas.  
+3) Ausência, falsificação ou representação equivocada 
+(intencional) de resultados analíticos ou registros de fabricação e 
+embalagem.  
+4) Liberação de lotes ao mercado por meio de decisões que 
+comprometem a qualidade dos produtos e que indiquem risco 
+não aceitável à população.  
+5) Liberação de produto terminado com resultados de análise 
+não conformes ou de documentação de qualidade de suporte 
+insuficiente e imprecisos.  
+6) Ausência de evidências que o produto terminado foi testado 
+antes da liberação para a venda, para avaliação da sua 
+conformidade com as especificações registradas pelo fabri cante.  
+7) Ausência de medidas de controle adequadas resultando em 
+risco iminente de contaminação cruzada acima do limite de PDE 
+em produtos subsequentes.  
+8) Evidências de que as instalações produtivas são inadequadas 
+gerando risco iminente de contaminação.  
+9) Segregação inadequada de áreas de fabricação (incluindo 
+sistemas de ar) utilizadas na fabricação de produtos de alto 
+risco.  
+10) Uso de equipamentos com produtos/lotes diferentes  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+11/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+simultaneamente, levando a contaminação cruzada ou misturas.  
+11) Mau funci onamento do sistema de ventilação (HVAC) com 
+evidências de contaminação cruzada generalizada.  
+12) Sistema HVAC para produtos estéreis não validado.  
+13) Manuseio e descarte inadequados dos produtos recolhidos e 
+rejeitados, permitindo retorno dessas unidades  ao mercado.  
+14) Paredes e tetos danificados em áreas de produção, onde o 
+produto estéril esteja exposto.  
+15) Ausência de validação dos processos de esterilização para 
+produtos estéreis.  
+16) Ausência de controles ambientais ou ausência de 
+monitoramento de  microrganismos viáveis durante o envase de 
+produtos assépticos.  
+17) Operações de envase asséptico, realizadas mesmo após a 
+obtenção de resultados insatisfatórios, nos estudos de simulação 
+do envase asséptico.  
+18) Ausência de condições ambientais adequadas  para 
+operações assépticas.  
+19) Ausência de sistema de produção de água com qualidade 
+apropriada aos produtos fabricados.  
+20) Sistema de água para injetáveis não validado e com 
+evidências de resultados fora de especificação em parâmetros 
+relevantes (contam inações microbianas e por endotoxinas)  
+21) Equipamentos não qualificados e utilizados em processos de 
+esterilização, ou operados em desacordo com os ciclos 
+qualificados.  
+22) Equipamentos não qualificados e utilizados em processo de 
+fabricação complexo de produtos críticos, ou com evidências de  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+12/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+mau funcionamento e ausência de monitoramento /manutenções 
+adequadas.  
+23) Ausência de estudos de validação para processo crítico de  
+fabricação, incluindo a aprovação de protocolos e relatórios.  
+24) Evidência de resíduo ou material estranho indicando limpeza 
+inadequada de áreas críticas.  
+25) Ausência de evidências do uso de padrões de referência 
+adequados.  
+Não Conformidades 
+Maiores (sem 
+atenuantes ou 
+agravantes)  1) Falha em garantir a qualidade ou identidade de materiais de 
+partida.  
+2) Ausência de validação de processos críticos (aplicável a todos 
+os medicamentos. Podendo ser agravada para NC Crítica, em 
+caso de  produtos de alta potência/baixa dose e especialmente 
+para processos de esterilização de produtos estéreis).  
+3) Ausência ou inadequação da filtragem de ar para minimizar 
+contaminantes transportados pelo ar (aplicável a todos os 
+fabricantes de medicamentos.  Podendo ser agravada para NC 
+Crítica, caso os possíveis contaminantes forem uma 
+preocupação de segurança ou em caso de medicamentos 
+estéreis).  
+4) Ausência ou ineficácia de medidas de controle sobre o risco 
+de contaminação cruzada seria controlada dentro d o limite de 
+exposição PDE em produtos subsequentes. Podendo ser 
+agravada para NC Crítica, caso a contaminação cruzada 
+resultante tiver ultrapassado ou for provável que ultrapasse o 
+limite de exposição baseado na saúde).  
+5) Paredes e tetos danificados em ár eas de fabricação onde 
+produtos não estéreis são expostos.   
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+13/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+6) Espaço de fabricação insuficiente podendo levar a misturas.  
+7) Conexões sanitários não utilizadas em equipamentos de 
+fabricação de líquidos/cremes.  
+8) Ausência de área de amostragem de matéria -prima para 
+fabricantes de medicamentos.  
+9)Equipamentos armazenados sem proteção contra 
+contaminação.  
+ 10) Pessoal responsável pelo Controle de Qualidade/produção 
+não qualificado, sem a experiência e competência necessária.  
+11) Ausência de evidência s e inadequação de treinamento inicial 
+e contínuo.  
+12) Ausência de procedimentos de limpeza ou registros de 
+limpeza.  
+13) Procedimentos de limpeza de equipamentos de produção 
+não validados.  
+14) Redução de testes de controle de qualidade de matérias -
+primas sem dados para certificar fornecedores.  
+15) Testes incompletos de matérias -primas.  
+16) Ausência de validação de métodos analíticos.  
+17) Ausência de validação de processos de produção.  
+18) Mudanças não aprovadas/documentadas no dossiê mestre  
+de produção ou documentos equivalentes.  
+19) Desvios das instruções não aprovados.  
+20) Ausência ou inadequação do programa de auditoria interna.  
+21) Não há procedimento adequado para aprovação de 
+fornecedores.  
+22) Produto retrabalhado sem aprovação adequad a.  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+14/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+23. Ausência de sistemas/procedimentos para gerenciar 
+reclamações e devoluções de mercadorias.  
+24) Testes inadequados de materiais de embalagem.  
+25) Ausência de programa de estabilidade contínua e/ou dados 
+de estabilidade para todos os produtos.  
+26) Ilu minação insuficiente nas áreas de produção ou inspeção.  
+27) Ausência de identificação dos recipientes dos quais 
+amostras foram coletadas.  
+28) Ausência de monitoramento e alarmes para armazenamento 
+com temperatura controlada.  
+29) Sistema de controle de mudanças inadequado. 30. Sistema 
+de investigação de desvios e adoção de CAPA inadequado.  
+31) Ausência de investigação sobre alarmes e excursões de 
+temperatura para desvios dos requisitos de armazenamento ou 
+transporte  
+ 
+8.5. Ações a serem tomadas pela autoridade reguladora em resposta à 
+identificação  de Não Conformidades  
+Ao término da inspeção, o estabelecimento inspecionado deve receber o Formulário de 
+Comunicação de NÃO CONFORMIDADES (Anexo III, do  POP -O-GVS -CFMPS -001 – 
+Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e Insumos 
+Farmacêuticos), contendo a lista de NC identificadas durante a inspeção. Em resposta 
+a esta lista, a empresa deve apresentar o plano de ação. A equipe de inspeção poderá 
+receber e avaliar planos de ação e melhorias durante a inspeção, a seu critério, 
+anotando as informações no relatório de inspeção e no Anexo III, do POP -O-GVS -
+CFMPS -001-Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêutico s. Sendo que nesses casos, quando houver avaliação positiva, 
+faculta -se a emissão dessa NC com plano de ação aprovado, no Formulário de 
+Comunicação que for entregue à empresa. O plano de ação deve tratar  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+15/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+adequadamente de todos os riscos associados às NCs i dentificadas e garantir a 
+segurança do paciente, qualidade e eficácia do produto. Em alguns casos, as ações 
+corretivas e preventivas podem conter medidas provisórias para mitigação de risco 
+enquanto as ações de longo prazo continuam sendo implementadas. As  ações listadas 
+no plano de ação, assim como o prazo para a execução destas, devem ser avaliados 
+de forma crítica pela autoridade sanitária para sua aprovação, de modo a suprimir o 
+risco sanitário associado. Em eventuais NC decorrentes do não cumprimento d e prazos 
+de adequação de legislações vigentes, a equipe de inspeção deve avaliar as 
+justificativas apresentadas pela empresa dentro de um plano de ação. Sem prejuízo de 
+eventuais autuações e abertura de Processo Administrativo Sanitário (PAS) . Se 
+aplicável , deve -se adotar medidas preventivas/cautelares como as constantes no 
+Quadro 3 para promover a proteção da saúde da população por meio de uma situação 
+provisória de segurança diante de um risco inaceitável e dano iminente. A adoção da 
+devida medida prevent iva/cautelar pode se dar de modo voluntário pela própria 
+empresa inspecionada ou de modo determinado pela autoridade sanitária diante da 
+inação da empresa. Para a tomada de decisão sobre medidas preventivas/cautelares 
+devem ser ponderadas:  
+a) A identifica ção de NC Críticas ou um grande número de Não Conformidades 
+Maiores;  
+b) O impacto das Não Conformidades na segurança do paciente;  
+c) O impacto das Não Conformidades em grupos específicos de risco, como crianças, 
+pacientes imunocomprometidos;  
+d) O históri co do estabelecimento;  
+e) Os riscos potenciais associados aos produtos e  
+f) A análise das ações corretivas propostas pelo fabricante.  
+ 
+Quadro 3. Exemplos de Medidas Preventivas/Cautelares  
+Medida Cautelar   Aplicabilidade  
+Interdição cautelar do(s) lote(s) Risco sanitário inaceitável associado a lote(s)  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+16/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+do(s) produto(s) e/ou 
+material(is)  específico(s) de produto(s) e/ou material(is), onde a 
+comprovação final do risco pode ser realizada por 
+análise fiscal.  
+Interdição do(s) l ote(s) do(s) 
+produto(s) e/ou material(is)  Risco sanitário inaceitável associado a lote(s) 
+específico(s) de produto(s) e/ou material(is).  
+Suspensão de fabricação de 
+produto  Risco sanitário inaceitável associado ao processo de 
+fabricação de um produto regul arizado.  
+Proibição de fabricação de 
+produto  Risco sanitário inaceitável associado ao processo de 
+fabricação de um produto não regularizado.  
+Suspensão de fabricação de 
+linha(s) produtiva(s)  Risco sanitário inaceitável associado a uma linha de 
+produção.  
+Recolhimento  Risco sanitário inaceitável associado a um produto já 
+liberado e distribuído no mercado.  
+Interdição do estabelecimento  Risco sanitário inaceitável associado ao 
+estabelecimento como um todo.  
+Suspensão de importação  Risco sanitário inaceitável associado a um produto 
+importado regularizado  
+Proibição de importação  Risco sanitário inaceitável associado a um produto 
+importado  
+ 
+8.6. Classificação do Estabelecimento/linha(s) de Produções Inspecionadas e 
+Condições para a Emissão do Certificado de Boas Práticas de Fabricação e 
+Licença Sanitária.  
+O estabelecimento/linha(s) de produção é certificado e/ou licenciado sempre que 
+atender aos requisitos técnicos de Boas Práticas de Fabricação necessários à 
+comercialização. Eventua is requisitos de licenciamento locais podem ser atribuídos ao 
+processo, a depender da legislação regional.   
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+17/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+As classificações que indicam cumprimento de BPF (Cumpre BPF e Cumpre BPF com 
+Ações Corretivas) podem resultar na certificação de BPF e licenciament o do 
+estabelecimento  ou linha de produção ou forma farmacêutica. No que se refere à 
+certificação de boas práticas de fabricação, é imprescindível que o conjunto de ações 
+propostas e adotadas pela empresa seja considerado satisfatório pela autoridade 
+regula tória para mitigação dos riscos atrelados às NC identificadas. A classificação 
+“Não cumpre BPF” leva ao indeferimento do CBPF e deve indicar não certificação 
+exclusivamente das linhas, formas farmacêuticas, ou estabelecimento que não 
+cumprem as BPF.  
+ 
+Nota  2: Linhas, formas farmacêuticas, que forem  objeto de medida preventiva/ cautelar 
+devem  ser indicadas com status de “Não  Cumpre BPF” e não devem ser incluídas nas 
+certificações ;  
+ 
+Nota 3: Fraude, representação intencionalmente incorreta ou falsificação inte ncional 
+dos produtos ou dados (informações e documentos) ensejam na classificação “Não 
+Cumpre BPF”, com a aplicação de medidas preventivas/cautelares.  
+ 
+Nota 4: Independentemente da classificação do estabelecimento/linha(s) de produção, 
+se for constatado o  descumprimento das normas sanitárias vigentes, a instauração do 
+Processo  Administrativo Sanitário, deve seguir os códigos sanitários aplicáveis a cada 
+ente do Sistema Nacional de Vigilância Sanitária (SNVS), sem prejuízo de outras 
+medidas  administrativas e regulatórias cabíveis.  
+ 
+Nota  5: Em casos que houver aprovação de plano de ação, associados a ações 
+voluntárias  de interdição, suspensão de fabricação ou comercialização, a certificação 
+de boas práticas deve ser concedida após a conclusão das ações corretivas e de 
+melhorias propostas pela empresa.  
+ 
+  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+18/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+8.7. Agrupamento de Estabelecimentos de Acordo com o Risco Regulatório  
+A equipe de inspeção deve classificar o risco regulatório do estabelecimento ou da 
+linha produtiva de acordo com o grau de atendimento à legislação vigente de BPF.  A 
+definição dos grupos é apresentada a seguir:  
+• Estabelecimentos que não tive ram nenhuma NC maior ou crítica, devem ser 
+classificados  no grupo I, que corresponde a um risco regulatório baixo;  
+• Estabelecimentos que tiveram até 5 NC maiores, devem ser classificados no grupo II, 
+que corresponde a um risco regulatório médio;  
+ • Esta belecimentos que apresentaram mais de 5 NC maiores, ou NC crítica, devem ser 
+classificados no grupo III, que corresponde a um risco regulatório alto.  
+ 
+9. ANEXOS  
+Anexo I – Ferramenta de Categorização de Não Conformidades.  
+ 
+ 
+10. HISTÓRICO DE REVISÃO  
+Nº. da 
+Revisão  Item Alterações  
+ 00 N/A Emissão Inicial  
+ 
+01 03 
+06 Atualização nas Referências;  
+ Atualização de Símbolos e Abreviaturas.  
+ 
+2  
+4  
+ Atualização nas referências de legislação sanitária.  
+ 
+ 
+ 
+ 
+ 
+3  
+N/A 
+ 
+ 
+ Alteração da codificação da Gerência – GVSP, para 
+GVSPSS, devido  a junção das Gerências Vigilância 
+Sanitária de produtos e Gerência de Vigilância 
+Sanitária de Serviços de Saúde; e união da CFM e 
+CFPS formando CFMPS.  
+ 
+Todas Páginas  Adequação conforme procedimentos harmonizados do 
+SNVS, POP -O-SNVS-014, revisão 2.   
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+19/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+3.1 Anexo l  Inclusão de numeração sequencial das não conformi-
+dades.  
+ 
+ 
+ 
+4  
+ 
+ 
+3 Alteração da abrangência para inclusão das inspeções 
+voltadas à verificação de CTO em novas formas farma-
+cêuticas ou novas linhas farmacêuticas, e exclusão das 
+inspeções voltadas à verificação de CTO em novos es-
+tabelecimentos ou estabelecimentos interditados que 
+não estejam em funcionamento.  
+4 Atualização das referências  
+6 Atualização dos símbolos e abreviatura  
+ 5 Todas as 
+Páginas  Adequação conforme procedimento harmonizado do 
+SNVS, POP -O-SNVS -014, revisão 4.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+15/ 
+PS 
+ 
+ 
+ 
+ESTADO DE GOIÁS  
+ESTADO DE GOIÁSSuperintendência de Vigilância em Saúde  
+Gerência de Vigilância Sanitária  
+PROCEDIMENTO OPERACIONAL PADRÃO  
+Número:  
+POP -O-GVS -CFMPS -010 Revisão:  
+5 Página:  
+20/20 Vigência:  
+05/2024  
+Título: Categorização de Não Conformidades, Classificação de Estabelecimentos 
+quanto ao Cumprimento das Boas Práticas e Determinação do Risco Regulatório  
+ 
+  
+11. APROVAÇÃO  
+Responsabilidade  Nome  Setor  Assinatura  
+ 
+ 
+Elaboração  
+  
+ 
+Aparecida Gomes 
+dos Santos Lousa   
+ 
+CGQ  
+ 
+  
+ 
+ 
+Revisão   
+ 
+ Sander Antônio 
+Pereira da Silva  
+ 
+ 
+  
+ 
+CFMPS  
+  
+ 
+ 
+Aprovação  
+ 
+ 
+  
+ 
+ 
+Eliane Rodrigues 
+da Cruz  
+ 
+  
+ 
+ 
+GVS   
+ 

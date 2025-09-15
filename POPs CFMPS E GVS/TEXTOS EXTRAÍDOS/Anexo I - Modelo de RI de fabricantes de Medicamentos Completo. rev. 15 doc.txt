@@ -1,0 +1,845 @@
+ 
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 1 de 20  
+ 
+ 
+ 
+ 
+ 
+(Em caso de inspeção conjunta, inserir a logo da outra instituição.)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ RELATÓRIO DE INSPEÇÃO         (Fonte: Arial 18)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+EMPRESA : (PREENCHER COM A RAZÃO SOCIAL DA EMPRESA CONFORME INSCRIÇÃO NA RECEITA 
+FEDERAL ). (FONTE ARIAL 16) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Cidade, XX de XX de XXXX.  
+(Fonte Arial: 12)  
+ 
+ 
+ 
+ 
+ 
+ 
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 2 de 20  
+1. IDENTIFICAÇÃO DA EMPRESA  
+1.1. Razão Social: preencher com a razão social atual da empresa.  
+1.2. CNPJ: preencher com o CNPJ do estabelecimento e assinalar se matriz ou filial.  
+ Matriz  Filial  
+1.3. Endereço: preencher com o endereço da empresa conforme descrito na sua autorização de 
+funcionamento ou no AMP da empresa (com a informação que for mais completa).  
+1.4. País: preencher com o país onde a empresa está localizada.  
+1.5. Telefone: preencher com o número do telefone do responsável técnico pela planta.  
+1.6. Responsável legal: preencher com o nome do responsável legal da empresa.  
+1.7. Responsável técnico: preencher com o nome do responsável técnico da empresa. CRF/UF: 
+preencher com o número da insc rição do RT e unidade da federação.  
+1.8. Licença de Funcionamento n° preencher com o número da licença.    Data: preencher com a 
+data da publicação da licença atual.  
+  Não possui Licença.  
+1.9. Autorização de Funcionamento n° preencher com o número d a Autorização de Funcionamento 
+concedida pela ANVISA.   
+1.10.  Autorização Especial n° preencher com o número da Autorização de Funcionamento concedida 
+pela ANVISA.  
+1.11.  Outros documentos importantes: preencher com outros tipos de licenças que forem relevantes 
+(documen tos legais (licença ambiental, corpo de bombeiros etc.).  
+ 
+2. ATIVIDADES LICENCIADAS (Assinalar as atividades licenciadas/autorizadas)  
+2.1. Atividades licenciadas  
+2.1.1. Medicamentos  
+ Produzir   Importar   Exportar   Distribuir  
+Reembalar  Envasar   Armazenar   Transportar  
+ Fabricar   Embalar   Outras:  
+ 
+2.1.2. Insumos Farm acêuticos  
+Sintetizar   Transformar  Exportar  Fracionar  
+ Extrair   Armazenar  Transportar  Fabricar  
+Outras:  
+ 
+2.2. AFE  
+2.2.1. Medicamentos  
+ Produzir   Importar   Exportar  Distribuir  
+ Reembalar   Envasar   Armazenar   Transportar   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 3 de 20 Fabricar   Embalar  Outras  
+2.2.2. Insumos Farmacêuticos  
+Sintetizar   Transformar   Exportar  Fracionar  
+ Extrair   Armazenar   Transportar   Fabricar  
+Outras:  
+ 
+2.3. AE:  
+2.3.1. Medicamentos  
+Produzir   Importar   Exportar   Distribuir  
+Reembalar   Envasar   Armazenar   Transportar  
+Fabricar   Embalar   Outras  
+ 
+2.3.2. Insumos Farmacêuticos  
+Sintetizar   Transformar   Exportar  Fracionar  
+ Extrair   Armazenar  Transportar  Fabricar  
+Outras:  
+ 
+3. INSP EÇÃO  
+3.1. Período: Preencher com a data do início e a data de encerramento da inspeção.  
+3.2. Objetivo da Inspeção: preencher com a informação sobre o tipo de inspeção – BPF, 
+monitoramento de plano de ação.  
+3.3 Linhas/formas farmacêuticas objeto da inspeçã o/etapas produtivas  (se houver , no caso de 
+medicamentos) / Formas de obtenção do(s) insumo (no caso de insumos) :preencher detalhadamente 
+com as linhas, formas farmacêuticas, etapas e classes terapêuticas, quando aplicável, conforme o 
+Vocabulário Controlado de Formas Farmacêuticas, Vias de Administração e Embalagens de 
+Medicamentos . 
+3.4 Período da Última Inspeção:  
+  Empresa já inspecionada :Inserir  a data da última inspeção.  
+  Empresa inspecionada pela primeira vez  
+3.5 Pro dutos Objeto da inspeção:  
+3.6 Lista de Produtos fabricados por linha:  
+ 
+4. EQUIPE INSPETORA  
+Nome do inspetor 1: preencher com o nome completo do inspetor 1.  
+Código do inspetor 1: preencher com o código de cadastro do inspetor na Anvisa.  
+Nome do inspetor 2: preencher com o nome completo do inspetor 2 .  
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 4 de 20 Código do inspetor 2: preencher com o código de cadastro do inspetor na Anvisa.  
+ 
+5. PESSOAS CONTACTADAS  
+Nome : preencher com o nome completo da pessoa contatada    Cargo : preencher com o cargo 
+da pessoa contatada    Cont ato: preencher com o e -mail da pessoa contatada  
+Nome:    Cargo:    Contato:  
+Nome:   Cargo:    Contato:  
+Nome:   Cargo:    Contato:  
+ 
+6. PRODUTOS/INSUMOS FABRICADOS  
+Produtos  Categoria do 
+produto  Tipo de 
+liberação  Embalagem 
+primária  Local da 
+embalagem 
+secundária  Núm ero do 
+registro / 
+Vencimento 
+do Registro  
+ IFA Biológicos; 
+Radiofármacos; 
+Estéreis  
+ 
+Outros 
+(fitoterápicos)  
+ 
+ Rotulados como 
+de liberação 
+controlada ou 
+prolongada  
+ 
+Medicamentos 
+de liberação 
+imediata   
+  
+ 
+  Os produtos acima informados poss uem como alguns de seus constituintes,  seringas com agulha, 
+filtros, cateteres.  
+  Nenhum dos produtos acima informados possuem como alguns de seus constituintes, seringas com 
+agulha, filtros, cateteres.  
+ 
+Insumos  Forma de obtenção  Materia l de 
+partida  
+Preencher com o nome do 
+insumo conforme DCB, ou na 
+sua falta a DCI da mat éria-
+prima ativa  
+ Preencher com a forma de obtenção 
+discriminando aqueles que pertencem às 
+classes terapêuticas especiais (penicilínicos, 
+citotóxicos, hormonais, cefalo sporínicos, 
+carbapenêmicos)   
+ 
+7. INFORMAÇÕES GERAIS  
+Breve descrição da empresa inspecionada e das atividades desenvolvidas  
+7.1 Quantitativo de prédios/unidades fabris: inserir somente números   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 5 de 20 7.2 Quantitativo de colaboradores nas áreas de Produção, Controle de Qu alidade e Garantia da 
+Qualidade:  
+ menor ou igual a 50;  
+ de 51 a 100;  
+ de 100 a 149;  
+ maior que 150  
+7.3 Tamanho da área fabril em m2: Inserir somente números  
+7.4 Tamanho da área limpa em m2: Inserir somente números  
+7.5 Quantitativo de medicamentos:  
+maior ou igual a 50      21 a 49     menor ou igual a 20  
+7.6 Se fabricante de insumo farmacêutico, quantitativo de insumos farmacêuticos:   
+maior ou igual a 20      11 a 19     menor ou igual a 10  
+7.7 Característica da empresa:  
+ terceirista      empresa do mesmo grupo da solicitante     fabricante de insumo ativo  
+  fabricante de excipiente  
+7.8 Diversidade de processos produtivos:  
+formas farmacêuticas sólidas  
+formas farmacêuticas sólidas citotóxicas  
+formas farmacêutic as sólidas hormonais do tipo sexual ou tireoidiano  
+formas farmacêuticas sólidas penicilínicas  
+formas farmacêuticas sólidas cefalosporínicas  
+formas farmacêuticas sólidas carbapenêmicas  
+formas farmacêuticas sólidas monobactâmicas  
+ formas farmacêuticas líquidas  
+formas farmacêuticas líquidas citotóxicas  
+formas farmacêuticas líquidas hormonais do tipo sexual ou tireoidiano  
+formas farmacêuticas líquidas penicilínicas  
+formas farmacêuticas líquidas cefalosporínicas  
+formas farmacêuticas líquidas carbapenêmicas  
+formas farmacêuticas líquidas monobactâmicas  
+formas farmacêuticas semissólidas  
+formas farmacêuticas semissólidas citotóxicas  
+formas farmacêuticas semissólidas hormonais do tipo sexual ou tireoidiano  
+formas farmacêuticas semissólidas penicilín icas 
+formas farmacêuticas semissólidas cefalosporínicas   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 6 de 20 formas farmacêuticas semissólidas carbapenêmicas  
+formas farmacêuticas semissólidas monobactâmicas  
+formas farmacêuticas com ester ilização terminal  
+formas farmacêuticas com esterilização terminal citotóxicas  
+formas farmacêuticas com esterilização terminal hormonais do tipo sexual ou tireoidiano  
+formas farmacêuticas com esterili zação terminal penicilínicas  
+formas farmacêuticas com esterilização terminal cefalosporínicas  
+formas farmacêuticas com esterilização terminal carbapenêmicas  
+formas farmacêuticas com esterilização termin al monobactâmicas  
+ formas farmacêuticas com preparação asséptica  
+formas farmacêuticas com preparação asséptica citotóxicas  
+formas farmacêuticas com preparação asséptica hormonais do tipo sexual ou tire oidiano  
+formas farmacêuticas com preparação asséptica penicilínicas  
+formas farmacêuticas com preparação asséptica cefalosporínicas  
+formas farmacêuticas com preparação asséptica carbapenêmicas  
+formas farmacêuticas com preparação asséptica monobactâmicas  
+7.9 Destinação da produção:   Nacional      Internacional  
+7.10 A empresa fabrica medicamentos:  
+ em que a dose diária recomendada sej a menor que 500µg;  
+ medicamentos sensibilizantes (penicilínicos, cefalosporínicos, carbapenêmicos ou monobactâmicos);  
+ hormônios sexuais, anabolizantes ou citotóxicos  
+ outros:  
+Descrever a empresa de  maneira geral, se há outras plantas envolvidas na fabricação do(s) insumo(s) 
+farmacêutico(s)/medicamentos, identificando e indicando a situação destas quanto à inspeção, demais 
+insumos produzidos pela empresa, se há fabricação de produtos que não sejam in sumos 
+farmacêuticos/medicamentos, características do local (arredores), informações legais, grupo empresarial, 
+entre outras que o inspetor julgar necessárias.  
+ 
+Nota 1: a inda que importante o controle/escrituração de substâncias e produtos sujeitos a contro le 
+especial (Portaria 344/98), não necessariamente, em termos de inspeção de BPF, tal tema deverá ser 
+abordado em toda inspeção.  
+ 
+7.11 Informações sobre Compartilhamento  
+Descrever informações sobre compartilhamento de áreas e/ou equipamentos com produtos ve terinários, 
+produtos para saúde, produtos de higiene, cosméticos, alimentos, entre outros. Nos casos em que há 
+necessidade de autorização prévia informar o número do expediente protocolado na Anvisa.   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 7 de 20 7.12 Informações sobre Liberação Paramétrica.  
+Descrever  se a empresa adota este sistema de liberação de produto.  
+7.13 Arquivo Mestre da Planta (AMP)  
+Descrever neste item a versão analisada do AMP, além de sua conformidade com relação ao Guia para 
+Elaboração de Arquivos Mestres de Plantas, Anvisa – 2017.  
+ 
+8. UTILIDADES  
+8.1 Sistema de Água 
+8.1.1 A empresa possui:  
+ água potável    água purificada    água ultrapurificada    água para injetáveis  
+8.1.2 Sistemas de Purificação de água:  
+ pré-filtração  
+ adsorção por carvão vegetal  
+ tratamento com aditivos químicos  
+ tratamento com abrandadores  
+ deionização ou eletrodeionização contínua  
+ osmose reversa 
+ ultrafiltração  
+ filtração com carga eletrostática  
+ microfiltração  
+ radiação ultravioleta  
+ destilação  
+ outros  
+8.1.3 Quantitativo de anéis de  Distribuição:  Inserir somente números  
+8.1.4 Tipo de anel de Distribuição:  quente       frio      ambiente  
+Descrever o tipo da água utilizada na produção e  especificação físico -química e microbiológic a utilizada 
+(ex: água purificada; água para injetáveis segundo a Farmacopeia Brasileira, Farmacopeia Europeia, 
+Farmacopeia Americana, etc.); material de construção; o número de pontos de uso e de amostragem; os 
+procedimentos de limpeza e sanitização do sis tema, bem como sua frequência de realização das 
+referidas atividades; a situação (o status) da validação do sistema de água; os procedimentos de 
+monitoramento e revisão periódica do sistema e manutenção. Nos casos excepcionais de ausência de 
+anel de circul ação contínua da água, descrever as justificativas e as medidas adotadas para prevenção 
+da contaminação do sistema.  
+8.2 Sistema de Ar 
+Quantitativo de unidades de tratamento de ar:  Inserir somente números  
+8.2.1 As salas utilizadas para produção de medicame ntos são:  
+ protegida       controlada       classificada      outros:   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 8 de 20 8.2.2 Se classificada, informar a classificação:  
+A classificação das salas produtivas são:  
+  A  
+  B  
+ C  
+  D  
+  CLASSE 100  
+ CLASSE 10.000  
+ CLASSE 100.000  
+ ISO 4.8  
+ ISO 5  
+  ISO 7  
+ ISO 8  
+8.2.3 Descrição da(s) unidade(s) de tratamento de ar:  
+ filtro grosso:  
+ filtro médio:  
+ filtro fino:  
+ filtro absoluto:  
+Descrever em detalhes o sistema de ar de t odas as áreas produtivas, de amostragem e pesagem, 
+relacionando todas as unidades de tratamento de ar e as áreas supridas, sequência de filtração, 
+porcentagem de recirculação de ar, extração e insuflamento. A especificação e os controles de 
+diferencial de pressão entre as áreas, temperatura e umidade devem ser informados, caso haja. Atenção 
+especial deve ser dada às áreas limpas, descrevendo sua classificação. Descrever como é realizada a 
+limpeza, manutenção e monitoramento do sistema de ar. Informar sobre a qualificação do sistema de ar, 
+período em que foi realizada, parâmetros considerados, monitoramento dentre outras.  
+Produtos Estéreis: Descrever de maneira detalhada o sistema de ar das áreas limpas e avaliar a 
+classificação de cada sala no desenho esque mático/diagrama desse sistema. Deve ser informada 
+também a classificação de cada sala e respectivos parâmetros de controle, sistemas de alerta, número 
+mínimo de trocas de ar, monitoramento ambiental, etc. e informando o status de classificação das áreas 
+e qualificação do fluxo laminar (testes contemplados “em repouso” e “em operação”, periodicidade, 
+dentre outras informações).  
+Deve ser mencionada a manutenção dos filtros de todas as áreas, quais controles são realizados e a 
+frequência de sua substituição (l evar em consideração as especificações do fabricante dos filtros).  
+Devem ser descritas as áreas dedicadas ao Controle de Qualidade, fornecendo detalhes das instalações 
+do sistema de ar, quando se tratar de Controle Microbiológico.  
+8.2.4 Outros Sistemas de Suporte/ Utilidades   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 9 de 20 Preencher este campo com os demais sistemas de utilidades que a equipe inspetora julgar pertinentes 
+(exemplos: ar comprimido, nitrogênio e etc.). Caso haja, informar os controles e monitoramentos 
+adotados.  
+ 
+9. AMOSTRAGEM, ARMAZENAMENTO E  TRANSPORTE DE MATERIAIS/PRODUTO  
+9.1 Quantitativo de locais de armazenamento: Inserir somente números  
+9.2 A empresa armazena:  
+ Insumo Farmacêutico  
+ Produto Acabado  
+ Material de embalagem  
+ Matérias -primas sólidas  
+ Matérias -primas líquidas  
+ Solventes (tanques ou tambores)  
+ Intermediários  
+ Produtos perigosos  
+9.3 A empresa    possui    não possui câmara fria.  
+9.4 No almoxarifado de produto acabado, a empresa:  
+ controla  
+ monitora  
+ não controla nem monitora o(s) parâmetro de:   temperatura   umidad e.  
+9.5 A empresa possui sistema de:  
+ manejo  
+ endereçamento do produto acabado por meio de  
+ sistema informatizado   
+ manual. (No caso de sistema informatizado, descrever o nome do sis tema) 
+ A empresa utiliza e/ou armazena e/ou transporta substâncias termolábeis.  
+9.6 Amostragem  
+Descrever a área de amostragem de matérias -primas e materiais de embalagem (condições da área, 
+sistema de ar, procedimentos de limpeza da sala e dos utensílios utilizados para as amostragens e 
+critérios de amostragem); informar os tipos de amostradores utilizados; descrever os planos de 
+amostragem, principalmente se é adotada redução de análises ou/e skip lot (não realização da análise 
+em todos o s lotes recebidos).  
+No caso de medicamentos informar se é realizado o teste de identificação, de forma individual, do 
+conteúdo, de cada recipiente de matérias -primas.  
+9.7 Armazenamento  
+Relatar o número de almoxarifados e prestar informações quanto ao mate rial impresso, produtos 
+rejeitados, devolvidos, recolhidos, áreas separadas para materiais incompatíveis, áreas destinadas ao  
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 10 de 20 armazenamento de produtos perigosos e/ou inflamáveis etc. Relatar se há armazenamento de 
+intermediários e como é feito. Este campo  ainda deve conter informações relativas às instalações e 
+parâmetros ambientais de armazenamento (temperatura e umidade) e medidas adotadas em casos de 
+desvios. Descrever o fluxo de pessoas e materiais nas áreas de armazenamento, desde o almoxarifado, 
+áreas de amostragem, pesagem e produção, indicando o retorno de materiais. Contemplar aspectos 
+relacionados ao controle de estoque de materiais. Descrever se a empresa possui POP que inclua 
+instruções específicas para a recepção e expedição. Informar se as ope rações estão devidamente 
+registradas permitindo a rastreabilidade dos lotes. Descrever sobre o controle de vetores.  
+ 
+Nota 2 :  
+a) No caso de insumos biológicos, relatar também as condições de armazenamento dos bancos 
+celulares. Informar se há restrição de acesso e rastreabilidade de uso dos frascos dos bancos celulares.  
+b) Informar se a empresa realiza o teste de identificação em todos os volumes das matérias -primas 
+utilizadas nos tampões de formulação do IFA biológico de medicamentos estéreis.  
+c) No caso d a fabricação de hemoderivados, se o estabelecimento for o responsável pelo recebimento 
+das unidades de plasma, mencionar se estão disponíveis os resultados dos testes realizados em cada 
+unidade.  
+d) No caso de IFAs sintéticos incluir a descrição do armazena mento de solventes, materiais perigosos e 
+materiais recuperados.  
+ 
+9.8 Transporte  
+Relatar as empresas contratadas para o transporte dos produtos fabricados e suas condições quanto ao 
+licenciamento, à AFE e à AE, caso a empresa transporte também medicamentos sujeitos a controle 
+especial.  
+No caso de transporte próprio informar a situação, manutenção, limpeza e sanitização dos veículos. 
+Descrever se a empresa possui POP que inclua instruções específicas para o transporte de produtos 
+que necessitam de cadeia de f rio, radiofármacos, dentre outros. Citar se a empresa possui POP de 
+forma assegurar que os medicamentos não sejam transportados com produtos que interfiram na sua 
+qualidade.  
+ 
+10. PRODUÇÃO E CONTROLE EM PROCESSO  
+10.1 Áreas de Pesagem e Produção/ Fluxos de Produção e Controles em Processo  
+Descrever instalações, limpeza da área e dos instrumentos utilizados na pesagem.  
+Descrever a indicação das respectivas áreas de produção, dos seus processos produtivos e 
+equipamentos correspondentes, bem como outros aspecto s que a equipe de inspeção julgar relevantes 
+em relação às instalações e pessoal. Mencionar a segregação e exclusividade de áreas de produção na 
+fabricação de determinados produtos (ex: certos hormônios, citotóxicos, penicilínicos etc.). Descrever a 
+vestim enta utilizada nas áreas produtivas e o procedimento de paramentação do pessoal que trabalha 
+em áreas limpas.   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 11 de 20 Descrever o tipo, capacidade, material e número de identificação dos equipamentos utilizados na 
+produção dos produtos objeto da inspeção, bem com o as etapas de produção respectivas. Descrever 
+também os demais insumos que compartilham esses equipamentos.  
+Descrever os fluxos de pessoal e material e os seus processos produtivos correspondentes. Mencionar 
+os principais controles realizados durante o pr ocesso de produção. Em caso de armazenamento de 
+produtos entre etapas de produção, informar se a empresa possui estudos que garantam a estabilidade 
+do intermediário do produto (“ holding time ”). 
+10.2 No caso de substâncias altamente potentes, a(s) sala(s) d e produção são:  
+ multipropósitos    dedicadas.  
+10.3 No caso de substâncias altamente potentes/mais de um produto, a empresa:  
+ compartilha        não compartilha os:   equipamentos     utensílios.  
+ As operações produtivas possibilitam a dispersão de pós ao ambiente, quer pelo desenho dos 
+equipamentos utilizados ou pela natureza das operações de transferência de matérias -primas/ 
+interme diários.  
+ As operações produtivas ocorrem em equipamentos fechados/ cabinados e a transferência de 
+matérias -primas/intermediários por meio de sistemas fechados  
+ As operações produtivas restritas à fabricação de produtos líquidos ou semissólidos são realizadas 
+em sistema aberto  
+10.4 A empresa:  
+ terceiriza   não terceiriza etapas do processo produtivo.  
+São terceirizadas as seguintes etapas:  
+Etapas de Produção/ 
+Controle de Qualidade/ 
+Armazenamento  Empresa (s) 
+Contratante (s) CNPJ  Produto /Forma 
+farmacêutica 
+/Insumo/Ensaio  Situação  
+Descrever a etapa de 
+Produção/ Controle de 
+Qualidade/ Armazenamento 
+em que atua como 
+contratada.  Razão social e 
+endereço da 
+empresa 
+contratante.  CNPJ da 
+empresa 
+contratante.  Descrever o nome 
+do produto/forma 
+farmacêutica/Insum
+o/Ensaio que é 
+contratado.  Descrever 
+a situação 
+do 
+contrato.  
+ 
+10.5 Assinalar os itens a seguir caso se trate de insumo farmacêutico ativo:  
+ A fabricação do(s) insumo( s) farm acêutico(s) ativo(s) se inicie a partir do material de partida.  
+ A fabricação do(s) insumo(s) farmacêutico(s) ativo(s) NÃO se inicie a partir do material de partida.  
+ A fabricação do(s) insumo(s) farmacêutico(s) a tivo(s)  é(são) por fermentação clássica, síntese 
+química ou semissíntese.  
+ A fabricação do(s) insumo(s) farmacêutico(s) ativo(s) é(são)de origem mineral.  
+ A fabricação do(s) insumo(s) farmacêutico(s) ativo(s) é(são) orig em vege tal (fitoterápicos).  
+ A fabricação pode apresentar formas polimórficas ou isomeria óptica.   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 12 de 20  A fabricação NÃO apresenta formas polimórficas ou isomeria óptica.  
+ A fabricação pode ocorrer por difer entes r otas ou processos produtivos, visando a oferta deste em 
+diferentes especificações com diferentes níveis de qualidade  
+ A fabricação NÃO ocorre por diferentes rotas ou processos produtivos, visando a oferta deste em 
+diferentes especi ficaçõe s com diferentes níveis de qualidade  
+ A empresa reutiliza solventes no processo produtivo dos insumos.  
+  A empresa NÃO reutiliza solventes no processo produtivo dos insumos.  
+10.6 Embalagem/Rotulagem  
+Descrever as ativida des relacionadas à embalagem e rotulagem, mencionar como é feito o processo de 
+embalagem, se há fracionamento do insumo/produto final, etc.  
+10.7 Dossiês de Produção  
+Informar os registros de produção verificados e se estes estão baseados em fórmula mestre aprovada e 
+se atendem às disposições da legislação vigente quanto às informações mínimas e correto 
+preenchimento. Informar sobre a garantia de rastreabilidade das informações.  
+10.8 Equipamentos (manutenção, limpeza, calibração, qualificação)  
+Informa r se os  equipamentos de produção estão qualificados, se há programa de requalificação ou como 
+a empresa verifica a manutenção do status  de “qualificado”. Se a empresa possui programa de 
+manutenção e calibração dos equipamentos e se o cronograma das ativida des é c umprido. Descrever o 
+tipo e frequência da limpeza dos equipamentos. Descrever os exemplos e registros verificados.  
+10.9 Outros  
+Informar sobre mistura de lotes, processamento conjunto de lotes, etc. Caso haja, descrever como é 
+realizado, os procedime ntos ut ilizados, critérios, etc.  
+ 
+11. CONTROLE DE QUALIDADE  
+11.1 Instalações/ Atividades  
+Descrever as áreas dedicadas ao Controle de Qualidade, equipamentos utilizados e sistema de ar, 
+quando se tratar do Controle Microbiológico. Descrever as atividades de senvolv idas pelo controle de 
+qualidade. Informar se existe sistema que garanta rastreabilidade das informações no Controle de 
+Qualidade, quanto ao recebimento de amostras, preparo de soluções, registro e aprovação das análises. 
+Informar sobre as condições das ins talações com relação à iluminação, identificação e adequação a 
+quantidade de equipamentos e funcionários que realizam as atividades analíticas. Informar sobre a 
+existência ou não dos equipamentos necessários para realizar todos os testes previstos n as 
+espe cificações dos materiais relacionados ao(s) produto(s) objeto(s) da inspeção. Informar sobre a 
+existência de livros para registro ( logbooks ) de utilização e atividades de calibração e manutenção, para 
+cada equipamento. Informar como são definidos os  prazos  de validade das soluções preparadas.  
+11.2 A empresa possui Laboratório:  
+ físico -químico  
+ microbiológico.  
+11.3 São realizadas análises de:   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 13 de 20  controle em processo de matéria -prima  
+ produto acabado.  
+11.4 A empresa : 
+ terceiriza    não terceiriza testes de Controle de Qualidade para liberação do produto acabado.  
+São terceirizados os seguintes testes:  
+Etapas de Produção/ 
+Controle de Qualidade/ 
+Armazenam ento Empresa (s) 
+Contratante (s) CNPJ  Produto / Forma 
+farmacêutica/ 
+Insumo/Ensaio  Situação  
+Descrever a etapa de 
+Produção/ Controle de 
+Qualidade/ 
+Armazenamento em que 
+atua como contratada.  Razão social e 
+endereço da 
+empresa 
+contratante.  CNPJ da 
+empresa  
+contra tante Descrever o nome 
+do produto/forma 
+farmacêutica/Insum
+o/Ensaio que é 
+contratado.  Descrever 
+a situação 
+do 
+contrato.  
+     
+ 
+11.5 Padrões de Referência e Especificações  
+Mencionar se a empresa utiliza padrões de referência farmacopeicos, estabeleci dos int ernamente ( in-
+house ) ou se utiliza padrões secundários. Descrever o processo de padronização do padrão secundário 
+ou caracterização do padrão, condições de armazenamento, controle de uso.  
+11.6 Cepas de Referência  
+Descrever quais são as cepas de ref erência  utilizadas pelo laboratório microbiológico, seu manuseio e 
+manutenção. Mencionar o número de repiques permitidos nas cepas.  
+11.7 Especificações/ Controle de Impurezas  
+Informar se existem especificações e metodologias para análise de matérias -primas , inter mediários, 
+materiais de embalagem e produto terminado e se são realizadas todas as análises requeridas nas 
+especificações.  
+Verificar se há especificação de solventes e materiais recuperados.  
+Verificar se a empresa estabeleceu um perfil de impurezas  com a variação e a classificação de cada 
+impureza identificada (orgânica, inorgânica, solvente residual, genotóxica etc.). Descrever a forma que a 
+empresa compara, em intervalos definidos, a tendência do perfil de impurezas, de forma a garantir que 
+este s e manté m conforme previamente estabelecido (a empresa deve estabelecer o perfil de impurezas 
+independente de especificação farmacopéica).  
+Descrever se a empresa desenvolveu matriz de risco que defina a sequência de avaliação dos produtos 
+de seu portfólio contemp lando as categorias de risco "muito alto", "alto", "médio", "baixo" e "muito baixo" 
+para a presença de nitrosaminas. As avaliações de risco devem estar finalizadas conforme os prazos de 
+transitoriedade definidos na RDC 677/2022.  
+Para os casos em que  foi id entificado risco de formação de nitrosaminas como conclusão da avaliação 
+de risco, verificar se a empresa prosseguiu para a Etapa 2 de testes confirmatórios (ensaios analíticos).  
+  
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 14 de 20 Para insumos farmacêuticos:  Informar quantas especificações são possí veis pa ra o insumo e se a rota 
+de síntese/processo é a mesma para cada especificação. Informar qual especificação é comercializada 
+no país.  
+11.8 Equipamentos/Instrumentos (manutenção, limpeza, calibração, qualificação)  
+Informar se os equipamentos do contro le de q ualidade estão qualificados, se a empresa possui 
+programa de manutenção e calibração dos equipamentos e se o cronograma das atividades é cumprido. 
+Informar se há registros de uso dos equipamentos. Descrever os exemplos e registros verificados. 
+Descr ever o tipo de vidraria utilizada no laboratório.  
+11.9 Investigação de Resultados Fora de Especificação/ Tendência/ Expectativa  
+Descrever o procedimento adotado em caso de resultados fora das especificações (FDE), quais os 
+critérios utilizados para a realiza ção de retestes e reamostragem. Descrever o que a empresa considera 
+como um resultado fora de tendência (FDT), como isso é monitorado e o procedimento adotado em caso 
+de resultado fora de tendência. Descrever os exemplos de FDE e FDT verificados.  
+11.10 Am ostras de Retenção  
+Informar quanto às amostras de retenção de matéria -prima e produto acabado – quantidade 
+armazenada, condições e período de armazenamento. Mencionar como é a embalagem do insumo 
+acabado e se é compatível com a embalagem utilizada para as amostra s de retenção.  
+11.11 Outros  
+Descrever outros itens referentes ao controle de qualidade que a equipe inspetora considerar relevante.  
+ 
+12. VALIDA ÇÃO 
+12.1 Plano Mestre de Validação  
+Informar neste item a estratégia da empresa para realização das ativida des de validação das utilidades, 
+processos de fabricação, métodos analíticos, limpeza, sistemas computadorizados. O cronograma de 
+validação e revalidação, dentre outros itens relevantes.  
+(Para IFAs) - Verificar se a empresa estabeleceu os materiais de par tida pa ra definir o início das 
+validações.  
+12.2 Validação de Métodos Analíticos  
+Informar sobre as validações dos métodos analíticos, transferências de métodos, parâmetros 
+considerados, critérios, entre outros. Verificar as validações referentes aos métodos  usados  para 
+estabilidade e validação de limpeza. Descrever os exemplos verificados. Informar se as validações de 
+método estão concluídas. Relatar se os métodos não farmacopeicos empregados pela empresa estão 
+validados e se os métodos farmacopeicos tiveram  sua ad equabilidade comprovada nas condições 
+operacionais do laboratório.  
+No caso de métodos microbiológicos, informar sobre a realização de testes de promoção de 
+crescimento, bem como sobre o controle negativo dos meios de cultura.  
+12.3 Validação de Limp eza 
+Informar sobre a abordagem utilizada pela empresa e os critérios utilizados para validação como escolha 
+do pior caso, quando for o caso, amostragem, avaliação e critérios de aceitação para o resíduo de ativo, 
+resíduo de solventes/reagentes, do agente d e limpe za, avaliação microbiológica, etc. Verificar se, para a 
+validação de limpeza, a empresa leva em consideração os intermediários e não apenas produtos finais.  
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 15 de 20 Descrever os exemplos verificados. Informar se as validações de limpeza estão concluídas. De screver  
+se os métodos analíticos utilizados para a quantificação de resíduos de produtos e agentes de limpeza 
+estão validados. Descrever tempos de limpo e sujo validados para equipamentos.  
+No caso de trabalho em campanha, informar sobre os critérios de co ntrole para determinar a 
+periodicidade da limpeza dos equipamentos, bem como o procedimento adotado nas trocas de 
+campanha.  
+12.4 Validação de Processos Produtivos  
+Descrever a abordagem utilizada para a validação dos processos de produção, número e tamanho dos 
+lotes utilizados, se foram consecutivos, amostragem, parâmetros considerados, dentre outros itens 
+considerados relevantes para cada caso. Devem ser consideradas todas as etapas produtivas passíveis 
+de validação, incluindo as que são realizadas em terce iros. D escrever as validações verificadas. Informar 
+se as validações de processos estão concluídas.  
+ 
+Nota 3:  
+a) Para produtos estéreis, descrever a validação do ciclo de esterilização de produtos esterilizados 
+terminalmente e, para produtos fabricados asse pticame nte, a simulação do processamento asséptico 
+com meios de cultura e validação da filtração esterilizante.  
+b) No caso de insumos biológicos, mencionar, quando aplicável, os estudos de validação do 
+procedimento de esterilização do meio de cultura util izado n o cultivo celular; determinação do tempo de 
+vida útil das resinas cromatográficas e membranas de ultrafiltração/diafiltração; inativação/remoção viral; 
+estabilidade de intermediários; armazenamento de resinas utilizadas.  
+c) No caso de hemoderivados,  mencio nar se os procedimentos de inativação/remoção viral são 
+apropriados, se foram validados e se são adotadas medidas para prevenção de contaminação cruzada 
+entre produtos tratados e os não tratados.  
+ 
+12.5 A empresa possui o(s) seguinte(s) métodos de est eriliz ação:  
+ Calor úmido  
+ Calor seco  
+ Radiação Ionizante  
+ Filtração  
+ Óxido de etileno  
+ N/A 
+12.6 Validação de Sistemas Computadorizados  
+Informar sob re o i nventário dos sistemas computadorizados utilizados e sua respectiva categorização; 
+quais foram os sistemas validados.  
+O inspetor deverá selecionar um sistema para avaliar a respectiva documentação de validação. Avaliar 
+os parâmetros considerados; a garant ia de rastreabilidade dos dados ( trilha de auditoria ); o controle de 
+acesso; segurança das informações; backup;  os testes realizados, dentre outros itens relevantes.  
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 16 de 20 Mencionar sobre os procedimentos relacionados à operação do sistema computadorizado escolh ido para 
+avaliação. Descrever os exemplos verificados. Informar se as validações estão concluídas.  
+12.7 Validação de Transporte  
+Nos casos de produtos termolábeis ou pertencentes à cadeia fria, avaliar e descrever sobre as 
+documentações relacionadas à vali dação do procedimento de transporte.  
+12.8 Outros  
+Descrever outros itens referentes ao controle de qualidade que a equipe inspetora considerar relevante.  
+ 
+13. REPROVAÇÃO E REUTILIZAÇÃO DOS MATERIAIS  
+13.1 Reprocesso para Medicamentos  
+Descrever a polít ica da empresa em relação ao assunto, o procedimento, os critérios e condições para a 
+realização do reprocesso.  
+13.2 Reprocesso/Retrabalho para IFA  
+Descrever a política da empresa em relação ao assunto, o procedimento, os critérios e condições para a 
+realização d o reprocesso/retrabalho, se nos casos de retrabalho realizam estabilidade etc. No caso de 
+retrabalho para IFA, verificar se esta atividade está prevista na documentação registrada junto à Anvisa, 
+quando aplicável.  
+13.3 Recuperação de Materiais e Sol ventes (exclusivo para IFA)  
+Descrever a política da empresa em relação ao assunto, o procedimento, os critérios e condições para a 
+realização da recuperação de materiais (água -mãe, reagentes, catalisadores etc.) e solventes, verificar 
+especificações de mat eriais e solventes recuperados etc.  
+ 
+Nota 4:  No caso de insumos biológicos, informar sobre o armazenamento e reutilização das resinas 
+cromatográficas e membranas de ultrafiltração.  
+ 
+13.4 Outros  
+ Descrever outros itens referentes ao controle de qualidade que  a equ ipe inspetora considerar relevante.  
+ 
+14. ESTAB ILIDADE  
+Informar se existe um programa para estudo de estabilidade (incluindo insumos farmacêuticos ativos que 
+sofrem apenas transformação física) e se os estudos são conduzidos conforme legislação vigent e. 
+Mencionar se há qualificação da câmara de estabilidade para zona IVb. Medidas adotadas em casos de 
+resultados discrepantes detectados durante a realização do estudo. Informar se é respeitada a 
+periodicidade, incluindo tolerância, para a retirada de amos tras p ara análises, mencionando também a 
+tolerância para a realização das análises. Informar a situação atual dos estudos de estabilidade e se os 
+métodos analíticos utilizados durante o estudo de estabilidade foram previamente validados.  
+ 
+15. GERENCIAMENTO  DA QU ALIDADE  
+15.1 Informações Técnicas do Produto   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 17 de 20 Informar sobre presença de polimorfos, enantiômeros, toxicidade, instabilidade (higroscopia, 
+termolabilidade, fotoestabilidade etc.).  
+Informar se o insumo possui baixa potência ou alta potência (hormônios  sexua is, anabolizantes, 
+sensibilizantes ou citotóxicos).  
+Verificar como a empresa definiu o material de partida, tipo de obtenção deste material e onde é 
+produzido. Informar os nomes e endereços dos fornecedores do material de partida.  
+ 
+Nota 5:  
+a) No cas o de i nsumos biológicos obtidos a partir de um sistema de bancos celulares ou lotes semente 
+descrever se os bancos são obtidos e mantidos de acordo com as BPF.  
+b) No caso de hemoderivados, informar se a empresa dispõe de um Plasma Master File  que forneça 
+informa ções detalhadas sobre as características do plasma utilizado como material de partida para a 
+fabricação dos hemoderivados.  
+Informar também se existe um sistema que permita que cada doação de sangue seja rastreada, desde o 
+doador até o lote de produto  acaba do e vice -versa.  
+ 
+15.2 Gerenciamento da Documentação  
+Mencionar como a empresa gerencia os documentos (meio físico ou eletrônico, controle e histórico de 
+revisões, período de retenção da documentação etc.).  
+Descrever se o Sistema de Garantia da Qualid ade c onta com gerenciamento (elaboração, distribuição, 
+atualização e arquivamento) adequado das documentações como procedimentos, fórmulas mestre, 
+formulários, livros/registros de atividades, registros de produção e controle de qualidade, etc.  
+15.3 Revisã o Per iódica do Produto  
+Descrever o procedimento e frequência para revisão da qualidade. Mencionar as revisões avaliadas 
+descrevendo os itens verificados, os parâmetros utilizados para avaliar o processo durante o período 
+(ex.: estabilidade e capacidade do proce sso, análise de tendências, etc.) e as discussões e conclusões 
+referentes aos dados obtidos.  
+15.4 Autoinspeção  
+Descrever o programa de autoinspeção, a abrangência, frequência, as responsabilidades de execução e 
+as ações decorrentes de não -conformidade s enc ontradas na autoinspeção.  
+15.5 Controle de Mudanças  
+Descrever como é feito o gerenciamento das mudanças realizadas pela empresa. Mencionar o 
+procedimento, os responsáveis pela avaliação de impacto da mudança, atividades necessárias para sua 
+implementa ção b em como os responsáveis, etc. Descrever os exemplos verificados.  
+15.6 Recolhimento  
+Descrever as ações a serem adotadas pela empresa no caso de um recolhimento, ressaltando as 
+responsabilidades de execução desta ação e previsão de comunicação à Autorid ade S anitária. 
+Descrever se houve recolhimento pela empresa nos últimos anos e em caso positivo citar produto, lote e 
+motivo.  
+15.7 Reclamação   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 18 de 20 Descrever como é feito o gerenciamento de reclamações, processo de investigação e avaliação das 
+reclamações. Infor mar s e existem dados estatísticos das causas das reclamações. Informar as 
+reclamações que foram registradas em período recente. Descrever os exemplos verificados.  
+A equipe inspetora deve avaliar a tratativa dada pela empresa às notificações de queixas técn icas a ela 
+disponibilizadas pelo SNVS, via Notivisa.  
+Avaliar de forma amostral se as investigações foram conduzidas adequadamente e concluídas no 
+Notivisa, como parte da avaliação do sistema de reclamações da empresa. Ainda, verificar se a empresa 
+contempl ou os  resultados das investigações como input para a melhoria contínua do processo. Caso o 
+inspetor discorde da conclusão dada pela empresa, este deve solicitar que a empresa reabra a 
+investigação no Notivisa.  
+15.8 Devolução  
+Descrever como é feito o gerenc iamen to de produtos devolvidos, o procedimento para reintegração de 
+um lote devolvido ao estoque. Descrever se houve devoluções recentes e exemplos verificados.  
+15.9 Treinamento  
+Descrever o Programa de Treinamento dos funcionários da empresa. Informar os t ipos de treinamento, a 
+periodicidade, o sistema de avaliação e registros. Verificar registros de treinamento.  
+15.10 Qualificação de Fornecedores  
+Descrever o Programa de Qualificação de Fornecedores da empresa, descrevendo as ações 
+desencadeadas para a qual ificação e desqualificação de um fornecedor, os critérios e o sistema de 
+classificação dos fornecedores, e o atual status de qualificação dos fornecedores.  
+Informar se há tratamento diferenciado para fornecedores de matérias -primas (em termos de redução d e 
+análises; inclusive para os ensaios analíticos de identificação), levando -se em consideração o status de 
+qualificação, a confiabilidade dos fornecedores e a realização de auditorias periódicas no 
+estabelecimento fabricante.  
+- (para IFAs). Informar os no mes e  endereços dos fornecedores do material de partida (e/ou 
+intermediários avançados). Descrever se há tratamento diferenciado para fornecedores de materiais de 
+partida (se possui o DMF do material de partida, perfil quali/quantitativo, acordo de qualida de, a uditorias 
+etc.).  
+15.11 Numeração de lotes  
+Descrever o sistema de numeração de lotes da empresa, incluindo como são numerados lotes 
+reprocessados e retrabalhados etc.  
+15.12 Liberação de lotes  
+Descrever o processo de liberação dos lotes de produto acaba do, o s itens que devem ser verificados 
+para liberação, os responsáveis, bem como a segurança neste processo, e a participação do 
+Responsável Técnico, Garantia de Qualidade, e demais envolvidos.  
+15.13 Sistema de Investigação de Desvios e controle de ações c orret ivas e preventivas  
+Descrever o gerenciamento e a investigação de desvios de qualidade, se são efetivos, e as medidas 
+preventivas e corretivas adotadas após a identificação das causas dos desvios. Descrever em que 
+situação existe abertura de CAPA, as r espon sabilidades e o prazo de finalização.  
+Descrever os exemplos verificados.  
+15.14 Outros   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 19 de 20 Descrever outros itens referentes ao controle de qualidade que a equipe inspetora considerar relevante  
+ 
+16. CONSIDERAÇÕES FINAIS / AVALIAÇÃO DE RISCOS  
+Durante a ins peção  foram feitas avaliações em uma amostra limitada e aleatória de documentos, 
+processos e instalações da empresa que de forma geral demonstrou possuir um sistema de qualidade 
+estruturado capaz de mitigar os riscos inerentes associados à produção do PROD UTO/I FA/LINHA e 
+FORMA FARMACÊUTICA inspecionada.  
+ 
+17. CONCLUSÃO  
+Informar o nível de cumprimento da empresa com relação às Boas Práticas de Fabricação, utilizando os 
+seguintes status:  
+17.1  Inspeções de BPF:  
+  Cumpre as Boas Práticas de Fabricaç ão: IFA o u Linhas e Formas Farmacêuticas  
+ Cumpre as Boas Práticas de Fabricação com Ação Corretiva: IFA ou Linhas e Formas 
+Farmacêuticas  
+  Não cumpre as Boas Práticas de Fabricação:  IFA ou Linhas e Formas Farmacêuticas  
+17.2 Inspe ções de Escala Comercial:  
+ Em Condições Técnicas Operacionais  
+ Sem Condições Técnicas Operacionais  
+ 
+A conclusão deve descrever de forma clara, quais as linhas e formas farmacêuticas foram objeto 
+de medidas restritiva s (quando houver) e quais linhas e formas farmacêuticas podem permanecer 
+funcionando/iniciar funcionamento.  
+ 
+18. MEDIDAS ADOTADAS/ DOCUMENTOS EMITIDOS  
+Descrever quais foram as medidas adotadas e documentos emitidos pela autoridade sanitária (termos, 
+autos) . 
+ 
+19. AMOSTRAS FISCAIS  
+Descrever se foram tomadas amostras fiscais, referenciar o número do Termo de coleta de amostras.  
+ 
+20. LISTA DE ANEXOS  
+Descrever os documentos que serão anexados ao relatório.  
+ 
+21. ASSINATURAS  
+Nome do Inspetor  
+(informar se o inspet or 
+atuou como 
+observador)  Nome/Sigla da 
+Instituição  
+(a qual o inspetor 
+pertence)  Esfera de Atuação do 
+Inspetor  
+(Federal, Estadual ou 
+Municipal)  Assinatura   
+Anexo I– Modelo do Relatório de Inspeção Completo  – Elaboração de Relatório de Inspeção em Fabricantes de Medicamentos e 
+Insumos Farmacêuticos. POP -O-GVS-CFMPS -001– Rev. 1 5– AN-I-1 
+Página 20 de 20     
+    
+ 
+22. REGISTRO DE REVISÃO  
+22.1. Assinatura do Par Técnico ________________________________ ____ ___________________  
+ 
+23. REGISTRO DE ENTREGA DO RELATÓRIO, TERMOS E AUTOS  
+23.1. Termos e Autos entregues : (preencher com os números dos termos e autos entregues).  
+23.2. Recebido em: ____/____/_____. (preencher com a data de entrega do relatório)  
+23.3.  Nom e e Título do responsável pelo recebimento do relatório: ______________________________  
+23.4. Documento de identificação: (preencher com o número, tipo e órgão expedidor do documento 
+de identificação)  
+23.5. Assinatura: ________________________________ ____ _________________________________  
